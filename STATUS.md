@@ -2,7 +2,7 @@
 
 Canonical file: `STATUS.md` at the root of `printing3dthings-afk/Etsy` on `main`. Both agents read and update this file. Do not keep a second live copy.
 
-Last updated: 2026-11-27 (America/Indianapolis). Benson rows updated 2026-11-27. Snapshot from OPEN.md, muse_log.md, makerworld-uploads.md, threads, growth meetings, and the etsy-store handoff (now a pointer). Unknowns are marked `?`. No financial figures belong here.
+Last updated: 2026-11-28 (America/Indianapolis). Benson rows updated 2026-11-28. Snapshot from OPEN.md, muse_log.md, makerworld-uploads.md, threads, growth meetings, and the etsy-store handoff (now a pointer). Unknowns are marked `?`. No financial figures belong here.
 
 ## How to use this file
 
@@ -37,7 +37,6 @@ Last updated: 2026-11-27 (America/Indianapolis). Benson rows updated 2026-11-27.
 |---|---|---|---|---|
 | #3 Fidget Toy Challenge not entered (no #MWFidgetToy). Click Into Celebration posted Nov 21 | Benson | Entry copy APPROVED by Scott 2026-11-26 (both posts, `fidget-toy-challenge-entry-DRAFT.md`). Post IG + MakerWorld Community entries as soon as the media lands | Scott's ~10s hands-only click clip of the real printed clicker — the challenge requires the printed toy in action (CONTESTS.md); the Nov 25 pilot reel is a screen recording of the model page and does not qualify on its own | Post by 2026-11-28; hard close Nov 30 6:59pm ET |
 | #5 Contest rules weekly | Benson | Re-confirm hashtags/accounts in CONTESTS.md (Printmas still unverified) | — | weekly |
-| #8 Compilation Pilot 001 FB caption still names extra houses? | Benson | Edit FB reel caption (Page browser route). IG already fixed Nov 18 | Page access | 2026-11-15 (overdue) |
 | #10 Village one-colour listing times | Claude | Compare Nov 18 table to Benson's saved live listing text, then Scott approves | Etsy return; Benson's saved copy | before Etsy returns |
 | #21 Kit-card A-frame chalet | Claude | Snap test ready Nov 25. Then G0 brief + 1-plate model | Scott's print and reach pick | 2026-11-22 (waits on print) |
 | #29 Lessons 007 & 008 claim check + Explained slot | Benson | Check each FACTS.md; name the slot (content-ramp thread) | — | 2026-11-22 (overdue) |
@@ -46,6 +45,8 @@ Last updated: 2026-11-27 (America/Indianapolis). Benson rows updated 2026-11-27.
 | #35 BIQU Ep 002 (Panda PEI plate) | Claude cut; Benson posts | Benson posts Fri Nov 27 in the partner slot; BIQU link email after it lands | Scott's verdict given + approved Nov 25 (verbatim verdict in Benson's pack) | 2026-11-27 |
 | #36 Pie Drum Caddy v2 | Claude files ready Nov 26; Benson profiles after | Scott prints full v2. Benson builds profiles; **do not** swap 3621416 until Scott says so | Scott's full v2 print + swap OK | 2026-11-24 (waits on print) |
 | #38 Modular organizer (butterfly keys) | Claude | Fit coupon already with Scott; starter set after his result | Scott's coupon print | 2026-11-25 (waits on print) |
+| #44 Corrected media-kit placement | Benson | Put corrected `media-kit.md` where the design session can read it so it can rebuild `media-kit.pdf`; never attach the Oct 31 PDF | — | before next outreach send |
+| #45 Dumpling Bun Squish Coupon upload | Benson | Upload TEST - Dumpling Bun Squish Coupon (TPU) to Sjack7 Private per READY line in `threads/2026-11-18_ready-for-makerworld.md`; note external-spool TPU feed (not AMS) in the profile | — | 2026-11-29 |
 | #41 Full MW inventory of both accounts | Benson | Sjack7 inventory filed Nov 24 (147 models). Strike remaining not-up list | @P3DT inventory pending — Scott must sign in to that profile | 2026-11-26 (partial) |
 | Design-process first cuts: Gingerbread Tin, Fold Stand, Gear Heart | Claude | On the design branch with SCRIPT.md, kept as they are (not overwritten) | Scott approval (do not post first) | ? |
 | Design-process v2 cut (template v2): Fold Stand v2 | Claude | **Rendered 2026-11-27:** `business/social/design_process/out/fold_stand/fold_stand_design_v2.mp4` (19.5 s) on the design branch, beside the first cut, with SCRIPT_v2 + timeline_v2. Fixed: v2 hinge flicker, floating v3 parts; phone on the stand (a drawn prop, labelled RENDER). Ends on a PLACEHOLDER slate | Scott's approval; **not postable** until Scott's clip of the printed stand holding a phone replaces the placeholder (the full v4 stand isn't printed yet) | ? |
@@ -59,7 +60,7 @@ Last updated: 2026-11-27 (America/Indianapolis). Benson rows updated 2026-11-27.
 
 ## Owed between agents
 
-- **Benson → Claude:** #29 claim checks + Explained slots; #31 motion-kit values/looks/CTAs; #41 @P3DT inventory; #8 FB caption edit; Fidget entry posts once Scott’s click clip lands (caption approved Nov 26); Day 28 FB receipt; post approved caddy design-process video; sound + post the approved Gear Heart v2 video.
+- **Benson → Claude:** #29 claim checks + Explained slots; #31 motion-kit values/looks/CTAs; #41 @P3DT inventory; #44 media-kit.md placement; #45 Dumpling Bun coupon upload (due Nov 29); Fidget entry posts once Scott’s click clip lands (caption approved Nov 26); Day 28 FB receipt; post approved caddy design-process video; sound + post the approved Gear Heart v2 video.
 - **Claude → Benson:** village times vs saved listing text (#10); contest cut in `video_queue/` (requested by 2026-11-27 midday ET; faster IG-repost route should not wait on it); hook scorecard; videos already in the queue (Ep 002, Lessons 007–009, other `tbd_*` packs) kept current with FACTS/captions.
 - **Both waiting on Scott:** Fidget click clip; Gingerbread Tin and Fold Stand video approvals (first cuts; Fold Stand v2 cut), and the Gear Heart first cut (its v2 cut is approved); Fold Stand v2 real clip still owed (the printed stand holding a phone) — Gear Heart hand-turn clip landed Nov 26, committed Nov 27; prints for #21, #36, #38; @P3DT sign-in; Etsy return.
 
@@ -79,6 +80,7 @@ Video queue has several ready packs (`tbd_*`, including Ep 002, ironing already 
 
 ## Done (last 7 days)
 
+- 2026-11-28 — #8 Compilation Pilot 001 FB caption closed: the edit had in fact landed Nov 20 (`muse_log.md`); verified live Nov 28 — closing line names only Santa's Workshop, Gingerbread Cottage and Victorian Cottage. OPEN/STATUS stale entries corrected (FB leg 5 days late).
 - 2026-11-27 — #28 outreach email fixes 1–4 applied to the master pitch template + media kit source (7 days late; OPEN D36). Flagged: media-kit.pdf must be regenerated from the corrected source before the next send.
 - 2026-11-27 — Design-process template v2 (checklist in the design README); Fold Stand v2 cut rendered (placeholder at the end). Gear Heart v2 design-process video (template v2) approved by Scott; Benson adding sound. Gear Heart hand-turn clip committed (tagged EDITED).
 - 2026-11-26 — #27 / D33 test-print takedowns done (6 days late). #39 / D34 `muse_log.md` catch-up Nov 20–26 (2 days late). Fuzzy Skin: 0.12 and 0.18 approved; 3667075 removed. Standard 18 removals (Pie Caddy keeper test, Plinko coupon, ocarina v1). Pie Caddy v2 files ready. Media library stood up (1,896 files / 116 builds). Urban Kid v3 test 3688123 Private; Scott: keep as is, private only. Caddy design-process video approved. #42 closed: row moved to Done in OPEN.md (D35) 2026-11-26.
