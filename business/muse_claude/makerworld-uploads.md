@@ -333,3 +333,10 @@ FILED BUT NOT FOUND on the account (checked Published + Draft + Failed lists by 
 ## Test result — Fuzzy Skin (2026-11-26)
 
 Printed and read by Scott, Nov 26, 2026. Tags printed: 0.06 / 0.12 / 0.18. Scott's verdict, verbatim: "I like both .12 and .18" — **0.12 and 0.18 both pass as approved fuzzy values; 0.06 was not picked.** Evidence filed locally at `~/workspace/your_files/test-evidence/fuzzy-skin-2026-11-26/` (photo of the four cups on the plate + two clips, 8.7s and 11.6s). Test concluded — Fuzzy Skin Sampler 3667075 removed Nov 26 under Standard 18 (see the annotation on its inventory line above). (Correction, Nov 26: the third tag was 0.06, not 0.08 as first filed — corrected per Claude's tag correction on main.)
+
+## Fuzzy Skin Sampler — PUBLIC @P3DT launch (2026-11-26)
+
+- **Fuzzy Skin Sampler — Find Your Texture by Touch, model 3692158, @P3DT, PUBLIC** — https://makerworld.com/en/models/3692158-fuzzy-skin-sampler-find-your-texture-by-touch
+- Profile (Public): Standard 4241061 — single profile by design (no Optimized; the per-object fuzzy settings are the product). Ironing OFF deliberately.
+- Launched Nov 26 on Scott's verdict (0.12 + 0.18 approved — see the test-result section above); test model 3667075 removed the same day under Standard 18.
+- Free-sync done Nov 26: Printables 1930795 · Patreon free post 176484102.
