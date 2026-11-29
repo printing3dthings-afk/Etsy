@@ -1,3 +1,5 @@
+> **FROZEN 2026-11-29 (Scott, via Greg): superseded — STATUS.md at the root of this repo is the only tracker. Kept for history — do not add new items here.**
+
 # WORKLIST — the single queue
 
 **Owner of this file: Benson.** Set up 2026-11-28 under the Roles & Reporting draft (`roles-and-reporting-draft.md`, this folder) at Scott's direction: one list, one owner per item, nothing falls between Benson and Claude.

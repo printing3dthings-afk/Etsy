@@ -1,3 +1,5 @@
+> **FROZEN 2026-11-29 (Scott, via Greg): this file is no longer the tracker. STATUS.md at the root of this repo is the only tracker. Kept for history — do not add new rows here.**
+
 # Open commitments: Benson and Claude
 
 STANDARDS.md 19 (Scott, 2026-11-17): "Claude and Benson need to hold each other accountable."
