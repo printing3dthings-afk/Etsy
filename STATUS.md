@@ -58,6 +58,14 @@ Last updated: 2026-11-29 (America/Indianapolis). Benson rows updated 2026-11-29.
 | Amazon Influencer check (proposal only) | Scott | Check eligibility only; do not sign up yet | Scott's yes to a check | ? |
 | eSUN partnership lead (X engagement, 2026-11-29) | Benson | Follow up @esun3dfilament as a partnership lead — first touch was Greg's approved X reply on their PLA fidget clicker post (2026-11-29). Greg flagged it as a lead; draft outreach for approval before any send | — | follow up |
 
+## Archive candidates (listed 2026-11-29 — move NOTHING yet)
+
+Per Greg (Scott approved): stale files move to `archive/` only after this list is approved. Candidates so far:
+- `business/muse_claude/OPEN.md` — frozen 2026-11-29 (pointer to STATUS.md added). Archive once Claude has seen the freeze on his return (Dec 1).
+- `business/muse_claude/worklist.md` — frozen 2026-11-29 (pointer to STATUS.md added). Same condition.
+- `business/muse_claude/threads/2026-11-19_claude-video-slate.md` — superseded: its audio line was wrong (Claude makes picture, Benson adds sound) and the slate was overtaken by the 2026-11-29 pipeline changes.
+- Still owed: a full sweep of `business/muse_claude/threads/` and `research/` before any more files are named. Nothing moves until Greg approves the list.
+
 ## Owed between agents
 
 - **Benson → Claude:** #31 motion-kit values/looks/CTAs; #41 @P3DT inventory; #44 media-kit.md placement; #45 Dumpling Bun coupon upload (due Nov 29); Fidget entry posts once Scott’s click clip lands (caption approved Nov 26); Day 28 FB receipt; post approved caddy design-process video; sound + post the approved Gear Heart v2 video.
