@@ -11,7 +11,6 @@
 
 ## Benson — open, oldest due first
 
-1. **Row 29 — Lessons 007/008 claim-check record** — due Nov 22 (overdue). 007's assets still only in GitHub video_queue — localise + build sound with the claim check.
 2. **Row 31 — series-motion homework** — due Nov 22 (overdue).
 3. **Motion-kit / Trophy Rack colour values** — filament_colour/flush values routed Nov 25; filing unconfirmed. Confirm or file.
 4. **Row 41 — @P3DT live inventory leg** — due Nov 26 (overdue). BLOCKED: needs Scott signed in to the @P3DT browser profile (Sjack7 half filed Nov 24).
@@ -50,6 +49,8 @@
 - **First weekly gap audit** under the new roles — once the draft is agreed and Claude is back.
 
 ## Closed recently
+
+- Row 29 — Lessons 007/008 claim check: both PASS, filed in the content-ramp thread Nov 29 (OPEN D38); slots named. Sound build + posting remain Benson pipeline work.
 
 - Row 8 — Compilation FB caption verified + filed (Nov 28).
 - Row 28 — sponsorship wording fixes (Nov 27); follow-on is Row 44 above.
