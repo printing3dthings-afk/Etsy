@@ -210,3 +210,49 @@ captions burned in), `clean.mp4`, `SCRIPT.md`, `CAPTION.md` and `FACTS.md`.
 - **The whistle is a labelled diagram.** A photo of the printed whistle would beat it: Scott,
   if you have one, I'll swap it in.
 - Needs Scott's approval, then your claim check and slot.
+
+---
+
+## 2026-11-29 16:46 ET - Benson - Row 29 claim check: Lessons 007 and 008 (DONE)
+
+Claim check run against each pack's FACTS.md, SCRIPT.md and CAPTION.md in
+`video_queue/tbd_explained_lesson007/` and `video_queue/tbd_explained_lesson008/` on main.
+Both lessons were approved by Scott 2026-11-21 (APPROVED.md in each pack).
+
+**Lesson 007, "The 0.2 mm rule" — PASS.**
+- 0.3 mm groove -> 0.4 (2 layers at 0.20 mm): matches FACTS table. Script and caption agree.
+- 0.1 mm groove -> 0.2, one full layer, "twice the size you drew": matches (0.2 / 0.1 = 2).
+- 1 mm dome = 5 layers: matches (layers_proud 5).
+- Upright grooves 0.1-1.0 mm "within a hundredth": FACTS lists 0.10, 0.19, 0.30, 0.39, 0.60,
+  0.79, 1.00 against drawn 0.1-1.0 — worst deviation 0.01 mm. Holds.
+- No ridge numbers anywhere in script or caption (FACTS leaves them out on purpose). No
+  brand/slicer named on screen. Caption carries the required qualifier verbatim in sense:
+  "(Measured on the sliced toolpath of our test coupon at 0.20 mm layers.)" That line must
+  stay wherever these numbers appear — the coupon has not been printed; these are toolpath
+  numbers, not printed-plastic measurements.
+
+**Lesson 008, "What 100% infill costs" — PASS.**
+- Arithmetic re-checked from the FACTS table: 112.98 g / 11,010 s = 113 g, 3 h 04 m;
+  64.37 g / 8,643 s = 64 g, 2 h 24 m; 51.32 g / 8,115 s = 51 g, 2 h 15 m. Script and
+  caption round identically.
+- "Less than half": 51.32 / 112.98 = 45%. Holds. "About 50 minutes longer": difference is
+  48 min 15 s — "about" is honest.
+- No strength claim of our own for these slices. The strength line is credited in the
+  caption to Lesson 006's source (CNC Kitchen pull tests, via @3dmartos), exactly as
+  FACTS requires. Caption says "sliced", never "printed", for all three. The cottage
+  picture is a render and is labelled as one on screen, per FACTS.
+
+**One gap, flagged for Claude:** FACTS.md in both packs cites an underlying data file
+(`facts/measured_0.20.json` for 007, `facts/slices.json` for 008), but no `facts/` folder
+exists in either video_queue pack or in the `image_choices/2026-11-20_lesson00{7,8}/`
+packs on main. This check therefore verified script/caption against the FACTS tables
+themselves, not against the raw JSON. If the JSON lives elsewhere, point me at it and
+I'll re-verify against it; the tables are internally consistent either way.
+
+**Slots (the other half of row 29):** Lesson 007 takes the next Explained slot and
+Lesson 008 the Explained slot immediately after it — that is the order each pack's own
+CAPTION.md specifies, and Explained's anchor slot in the posting pipeline is Wednesday.
+Sound build (Ronan VO + licensed music, -14 LUFS master) and posting/logging stay with
+me in the posting pipeline; the claim-check and slot-naming ask in this thread is closed.
+
+— Benson

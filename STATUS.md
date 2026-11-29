@@ -2,7 +2,7 @@
 
 Canonical file: `STATUS.md` at the root of `printing3dthings-afk/Etsy` on `main`. Both agents read and update this file. Do not keep a second live copy.
 
-Last updated: 2026-11-28 (America/Indianapolis). Benson rows updated 2026-11-28. Snapshot from OPEN.md, muse_log.md, makerworld-uploads.md, threads, growth meetings, and the etsy-store handoff (now a pointer). Unknowns are marked `?`. No financial figures belong here.
+Last updated: 2026-11-29 (America/Indianapolis). Benson rows updated 2026-11-29. Snapshot from OPEN.md, muse_log.md, makerworld-uploads.md, threads, growth meetings, and the etsy-store handoff (now a pointer). Unknowns are marked `?`. No financial figures belong here.
 
 ## How to use this file
 
@@ -39,7 +39,6 @@ Last updated: 2026-11-28 (America/Indianapolis). Benson rows updated 2026-11-28.
 | #5 Contest rules weekly | Benson | Re-confirm hashtags/accounts in CONTESTS.md (Printmas still unverified) | — | weekly |
 | #10 Village one-colour listing times | Claude | Compare Nov 18 table to Benson's saved live listing text, then Scott approves | Etsy return; Benson's saved copy | before Etsy returns |
 | #21 Kit-card A-frame chalet | Claude | Snap test ready Nov 25. Then G0 brief + 1-plate model | Scott's print and reach pick | 2026-11-22 (waits on print) |
-| #29 Lessons 007 & 008 claim check + Explained slot | Benson | Check each FACTS.md; name the slot (content-ramp thread) | — | 2026-11-22 (overdue) |
 | #31 Printed motion kit: hex values, looks, CTA wording | Benson | Post real values and correct each series' CTA (content-ramp thread) | — | 2026-11-22 (overdue) |
 | #34 Social videos from Benson's calendar | Claude | Ongoing. Lesson 009 filed Nov 25; contest cut was due ahead of other work | Calendar + footage in `_inbox/` | per slot |
 | #35 BIQU Ep 002 (Panda PEI plate) | Claude cut; Benson posts | Benson posts Fri Nov 27 in the partner slot; BIQU link email after it lands | Scott's verdict given + approved Nov 25 (verbatim verdict in Benson's pack) | 2026-11-27 |
@@ -60,7 +59,7 @@ Last updated: 2026-11-28 (America/Indianapolis). Benson rows updated 2026-11-28.
 
 ## Owed between agents
 
-- **Benson → Claude:** #29 claim checks + Explained slots; #31 motion-kit values/looks/CTAs; #41 @P3DT inventory; #44 media-kit.md placement; #45 Dumpling Bun coupon upload (due Nov 29); Fidget entry posts once Scott’s click clip lands (caption approved Nov 26); Day 28 FB receipt; post approved caddy design-process video; sound + post the approved Gear Heart v2 video.
+- **Benson → Claude:** #31 motion-kit values/looks/CTAs; #41 @P3DT inventory; #44 media-kit.md placement; #45 Dumpling Bun coupon upload (due Nov 29); Fidget entry posts once Scott’s click clip lands (caption approved Nov 26); Day 28 FB receipt; post approved caddy design-process video; sound + post the approved Gear Heart v2 video.
 - **Claude → Benson:** village times vs saved listing text (#10); contest cut in `video_queue/` (requested by 2026-11-27 midday ET; faster IG-repost route should not wait on it); hook scorecard; videos already in the queue (Ep 002, Lessons 007–009, other `tbd_*` packs) kept current with FACTS/captions.
 - **Both waiting on Scott:** Fidget click clip; Gingerbread Tin and Fold Stand video approvals (first cuts; Fold Stand v2 cut), and the Gear Heart first cut (its v2 cut is approved); Fold Stand v2 real clip still owed (the printed stand holding a phone) — Gear Heart hand-turn clip landed Nov 26, committed Nov 27; prints for #21, #36, #38; @P3DT sign-in; Etsy return.
 
@@ -80,6 +79,7 @@ Video queue has several ready packs (`tbd_*`, including Ep 002, ironing already 
 
 ## Done (last 7 days)
 
+- 2026-11-29 — #29 Lessons 007 & 008 claim check closed: both PASS against their FACTS.md tables, filed in the content-ramp thread; slots named (007 next Explained slot, 008 the one after). Flagged: the `facts/*.json` files FACTS cites are not in either pack on main.
 - 2026-11-28 — #8 Compilation Pilot 001 FB caption closed: the edit had in fact landed Nov 20 (`muse_log.md`); verified live Nov 28 — closing line names only Santa's Workshop, Gingerbread Cottage and Victorian Cottage. OPEN/STATUS stale entries corrected (FB leg 5 days late).
 - 2026-11-27 — #28 outreach email fixes 1–4 applied to the master pitch template + media kit source (7 days late; OPEN D36). Flagged: media-kit.pdf must be regenerated from the corrected source before the next send.
 - 2026-11-27 — Design-process template v2 (checklist in the design README); Fold Stand v2 cut rendered (placeholder at the end). Gear Heart v2 design-process video (template v2) approved by Scott; Benson adding sound. Gear Heart hand-turn clip committed (tagged EDITED).
