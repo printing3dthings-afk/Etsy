@@ -340,3 +340,7 @@ Printed and read by Scott, Nov 26, 2026. Tags printed: 0.06 / 0.12 / 0.18. Scott
 - Profile (Public): Standard 4241061 — single profile by design (no Optimized; the per-object fuzzy settings are the product). Ironing OFF deliberately.
 - Launched Nov 26 on Scott's verdict (0.12 + 0.18 approved — see the test-result section above); test model 3667075 removed the same day under Standard 18.
 - Free-sync done Nov 26: Printables 1930795 · Patreon free post 176484102.
+
+## Dumpling Bun Squish Coupon — test upload (2026-11-30)
+
+- **TEST - Dumpling Bun Squish Coupon (TPU) — Sjack7 model 3718150, PRIVATE** — https://makerworld.com/en/models/3718150-test-dumpling-bun-squish-coupon-tpu — profile 4274297 "Standard". Uploaded Nov 30, 2026; closes owed Row 45.
