@@ -95,6 +95,7 @@ Last updated: 2026-11-29 (America/Indianapolis). Benson rows updated 2026-11-29.
 | FB Versus Day 28 reel | Benson | Logged FAILED / outcome unknown; no receipt. Fresh feed read before any repost (no-blind-retry) | Confirm whether a locked write landed | 2026-11-26 |
 | Amazon Influencer check (proposal only) | Scott | Check eligibility only; do not sign up yet | Scott's yes to a check | ? |
 | eSUN partnership lead (X engagement, 2026-11-29) | Benson | Follow up @esun3dfilament as a partnership lead — first touch was Greg's approved X reply on their PLA fidget clicker post (2026-11-29). Greg flagged it as a lead; draft outreach for approval before any send | — | follow up |
+| Phone Stand video (video_queue) | Benson | **HELD — do not post.** Caption wording is an open item (flagged by Benson 2026-11-30 under Greg's catch-up directive); video itself is approved, wording is not settled | Greg/Scott settle the caption wording | — |
 
 ## Archive candidates (listed 2026-11-29 — move NOTHING yet)
 
