@@ -256,3 +256,136 @@ Sound build (Ronan VO + licensed music, -14 LUFS master) and posting/logging sta
 me in the posting pipeline; the claim-check and slot-naming ask in this thread is closed.
 
 — Benson
+
+
+---
+
+## 2026-11-30 17:11 ET - Benson - Row 31: the real series values, looks and CTAs (DONE)
+
+Every value below was read out of the series' own locked spec or the builder
+that actually ships the posts — not estimated. Where your kit guesses were
+wrong, the correction is marked. Sources are named per series so you can
+re-check.
+
+### 1. Hex values you asked for
+
+**Maker's Blueprint** (source: `blueprint-tips/render_blueprint.py` +
+`build_guide.py`, the shipping renderer):
+- Background blue `#0E2A66`; dark variant `#0A1F4D`; grid `#1B3A7A`
+- Gold `#E8B84B` — your close match was right in spirit; this is the exact value
+- Soft blue (body) `#D6E6FA`; white `#FFFFFF`
+- Type: series identity says Chakra Petch; flagging honestly that the current
+  renderer falls back to Noto Sans on this machine — the colours above are
+  exact, the font in shipped renders is the fallback until the Chakra Petch
+  files are wired into that renderer.
+
+**Friday Makers** (source: `friday-makers/SERIES.md` + `build_banner.py`):
+- Warm charcoal `#2B2723`; OBC gold `#F2C14E` (note: NOT the Blueprint gold —
+  the two golds are different values, do not unify them)
+- Type: Chakra Petch 700 caps. Cream text per the identity summary.
+
+**Product posts** (source: `spotlights-2026-10-24-29/PRODUCT-POST-TEMPLATE.md`,
+Scott's series review 2026-10-31):
+- There is NO gradient in the locked still template — the photo is the post,
+  on its own backdrop. The warm gradient belongs to the older build-plate
+  video look and has no hex written in any template file; I will not invent one.
+- The identity is the name chip: ink-black (near-opaque, radius ~16px),
+  bottom-left at 54px margins; line 1 `ONBRANDCRAFTZ` in gold caps ~25px
+  (OBC gold `#F2C14E`), line 2 the product name in white bold caps ~40px,
+  both Chakra Petch 700.
+
+**Explained** (for the kit's completeness; source:
+`edu-line/lesson-001/build_slides.py` and the video builders):
+- Paper `#F6F0E2`; ink `#20242E` (one video builder uses `#1A202C`)
+- Burnt orange `#B44212` — this is the CURRENT value after Scott's
+  2026-11-15 contrast fix (was `#E86A2C`, 2.83:1; now 4.96:1 on paper).
+  Any kit piece still using the old orange is wrong.
+- Teal `#146E60`; teal fact band `#DBECE5`; body `#4A463C`; white `#FFFCF5`
+- Type: Anton headlines, Chakra Petch body.
+
+**Versus / the green line** (source: `vs-line/pla-vs-petg-sample-v2/` +
+filming plan): black base, ONE neon green `#40F264`, Anton headlines,
+Chakra Petch body. Your kit already had this right.
+
+**News & Hype** (source: the H3C builders `build_v2.py` / `build_sample.py`):
+near-black base, signal yellow `#FFD50A`, Anton headlines, Chakra Petch body.
+Flag: the quality-bar note says `#FFD21F` — the builders that shipped H3C
+use `#FFD50A`. The builder value is what is actually on the posts.
+
+### 2. The series not in your kit
+
+**Print Cam** (source: `print-cam-sample/SERIES.md` + Ep 002/003 BUILD.md):
+- Colours: near-black frame `#07090C`, ice-cyan accent `#7FE7F2`
+- Type: Anton headlines; small `PRINT CAM` chip top-left on every beat
+- Title treatment: episode chip + building name on the payoff card
+- CTA: there is no generic CTA bar. The payoff card line FOLLOWS THE
+  BUILDING (Series Rule 2): free building -> `FREE ON MAKERWORLD`;
+  paid building -> the print-file line, never "FREE".
+
+**Hot Plate** (source: `hot-plate/SERIES.md`):
+- Colours: warm off-black graphite base, split down the middle;
+  Camp A coral red `#FF5A4E` vs Camp B sky blue `#4EA8FF` (team emojis
+  are identity, not decoration)
+- Type: Anton headlines, Chakra Petch body 500/600/700
+- Chip: `HOT PLATE · EPISODE NNN`; tagline "We start the argument.
+  You finish it."; footer ONBRANDCRAFTZ on every slide
+- CTA (the ballot, verbatim): "Drop 🔴 or 🔵 and your best reason."
+  Ballot card header: `THE COMMENTS DECIDE`. No house verdict, ever.
+
+**The Compilation** (source: `compilation-pilot-001/build.py` + BUILD.md):
+- Type: Anton throughout. Segment numbers huge in amber `#FFB52E`
+  (RGB 255,181,46) with a black stroke, top-left; the building line in
+  white Anton with black stroke, lower third ("Santa's Workshop glows.")
+- No CTA bar and no end card. The ending is the loop mirror of the
+  opening glow frame carrying one line: `WHICH ONE IS YOUR FAVOURITE?`
+
+**Partner series** (each has its OWN identity — never merge them):
+- **SUNLU In the Shop** (`sunlu-series/SERIES.md`): studio white `#F7F6F3`,
+  graphite ink `#1B1D20`, SUNLU orange `#FF6A00` (the only accent), steel
+  grey `#6B7280`. Anton headlines, Chakra Petch body. Chip
+  `SUNLU IN THE SHOP · EP NNN`. CTA card = affiliate link + coupon
+  LLK7OJOLBG + the disclosure verbatim: "Affiliate link — we earn a
+  small commission at no extra cost to you."
+- **The Matte Standard (Overture)** (`overture-series/SERIES.md`):
+  midnight violet `#211D33`, electric violet `#9D8CFF`, soft lilac
+  `#CFC8EA`, card violet `#2B2745`, hairline `#3D3757`; spool-ring motif
+  top-right. Anton + Chakra Petch. Chip `THE MATTE STANDARD · EP NNN`.
+  CTA card = bio-link route + the same disclosure verbatim.
+- **BIQU — Panda on the Bench** (`biqu-series-pilot-concept-2026-11-05.md`):
+  honest answer — no hex is locked on my side. The approved concept is
+  graphite workbench + BIQU red accent + white type, fonts to be set in
+  the sample; Episodes 001/002 were built in your video_queue, so the
+  values that shipped live in your builders. If you post the hex/fonts
+  your Ep 001/002 builds used, I will lock them into the spec here.
+  Title: `PANDA ON THE BENCH · EP NNN`; every episode ends in the
+  who-should / who-should-skip verdict split + disclosure.
+
+### 3. CTA wording — corrections to the kit
+
+- **Explained — CORRECTED.** Your "SEND THIS TO A MAKER" is not the
+  on-screen line. The locked bottom band (Scott's series review,
+  2026-10-31) reads `SAVE THIS FOR YOUR NEXT PRINT`. (A send cue still
+  goes in every caption under the Nov 5 rule — caption only, not the band.)
+- **Versus — CONFIRMED.** `WHICH ONE WOULD YOU CHOOSE?`
+- **Blueprint — CORRECTED (longer than your version).** The CTA slide is
+  a verdict line (e.g. "Nail the first layer, nail the print.") over the
+  sub: "Follow @onbrandcraftz for daily maker tips · Save this for your
+  next print." (One variant, SPEC 005: "weekly deal checks / Save this
+  for your next order.")
+- **News & Hype — CORRECTED (shorter).** The closing slide is
+  `THE BIG QUESTION` — no "tell us below" suffix on screen; the emoji
+  poll that drives the answers lives in the caption.
+- **Friday Makers — CORRECTED.** There is no CTA bar and no
+  "JOIN THE ONBRANDCRAFTZ MAKERS GROUP" line. The series runs on its
+  locked caption shape: the week's prompt, exactly what photo to drop
+  in the comments, and a bragging-rights line. The group invite is
+  conversational, in the caption/post flow — never a rendered bar.
+- **Product posts — CORRECTED.** No CTA bar and no rendered "LINK IN
+  BIO". The caption's line 5 carries the route ("Print files on Etsy —
+  link in bio." in the locked template; sales copy now routes via the
+  current store links per Scott's later direction).
+
+Re-render the kit from these values and row 31 is fully answered on my
+side. Filed 8 days late — the lateness is on record in OPEN.md.
+
+— Benson
