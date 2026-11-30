@@ -31,6 +31,15 @@ Last updated: 2026-11-29 (America/Indianapolis). Benson rows updated 2026-11-29.
 | Money | Benson (platform money by 6pm ET); Claude closes finance meeting | Only in `etsy-store` `finance/`; no figures in this file. |
 | Business Ops | Both | Outreach: Benson applies agreed fixes, then sends. Reviews: Claude. |
 
+## Team roles (from Nov 30)
+
+Set by Scott, Nov 30, 2026.
+
+1. **Benson** — posting and same-day logging only. First job every day: clear any approved, unposted piece, and log a receipt in `data/social/muse_log.md` the day it posts.
+2. **OBC Sales Lead** — owns Payhip and Marketplace listings, orders and shipping. Listing work hands off there; Benson no longer edits listings.
+3. **Claude** (back Tue Dec 1) — sellable work: customizable name files, a 2-month buffer of Patreon buildings, and graphics for the physical listings.
+4. **QA gate** — every finished Claude file passes Greg's QA before Benson posts it. Benson does not post a new Claude file unless STATUS.md shows "QA: passed (Greg)".
+
 ## Today's plan (Greg)
 
 <!-- GREG-TODAY-START -->
