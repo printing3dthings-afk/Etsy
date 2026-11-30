@@ -31,6 +31,11 @@ Last updated: 2026-11-29 (America/Indianapolis). Benson rows updated 2026-11-29.
 | Money | Benson (platform money by 6pm ET); Claude closes finance meeting | Only in `etsy-store` `finance/`; no figures in this file. |
 | Business Ops | Both | Outreach: Benson applies agreed fixes, then sends. Reviews: Claude. |
 
+## Today's plan (Greg)
+
+<!-- GREG-TODAY-START -->
+<!-- GREG-TODAY-END -->
+
 ## Open items
 
 | Item | Owner | Next step | Blocked by | Due |
