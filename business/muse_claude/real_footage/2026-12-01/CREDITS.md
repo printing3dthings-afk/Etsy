@@ -47,20 +47,23 @@ Designer name and MakerWorld handle for the three public models were confirmed f
 - License: unknown (private/draft)
 - Tag when posting: **no designer tag.** This is Scott's own test print. Good for a blooper / "fails happen" post. Not cleared to post until Greg's QA.
 
-## video_05 (not committed)
+## B-roll (short clips, kept)
 
-- Source clip: video_05 (~2 s). First layers only; too short to identify from the picture alone. **Too short to post; need a longer clip or photo.** The file was not added to the repo.
+Scott asked that every clip be kept so there is always footage to use. These two are full files as recorded, under `broll/`. Both are **REAL**, horizontal 1280×720 printer-cam, ~2 s, early layers only. They are too short for a standalone post; they can be used as brief b-roll once Greg QAs a cut. Need a longer timelapse or a finished photo for a main clip. No designer tag (Scott's own test prints).
+
+### broll/test_print_3683634_REAL.mp4
+
+- Source clip: video_05 (~2 s). First layers only.
 - Model: Scott's own test print, https://makerworld.com/models/3683634, per Scott. The MakerWorld page is draft/private; the public API returns no title or creator.
 - Designer: Scott Jackson / OnBrandCraftz, per Scott. Handle not confirmed from the API (private/draft).
-- Tag when posting: **no designer tag** (Scott's own design). Do not post this clip as-is.
+- Tag when posting: **no designer tag.** Too short to post on its own.
 
-## video_06 (not committed)
+### broll/test_print_baseplate_REAL.mp4
 
-- Source clip: video_06 (~2 s). Grey brick-stud baseplate, early layers only. Too short; need a full timelapse or finished photo. The file was not added to the repo.
-- Model: unconfirmed. Likely one of Scott's own test prints, https://makerworld.com/models/3683634 or https://makerworld.com/models/3667636, but the clip is too short to match. Both of those MakerWorld pages are draft/private; the public API returns no title or creator.
-- Tag when posting: do not post this clip as-is. If a later full clip confirms it is one of Scott's designs, no designer tag.
-
----
+- Source clip: video_06 (~2 s). Grey brick-stud baseplate, early layers only.
+- Model: **unconfirmed.** Likely one of Scott's own test prints, https://makerworld.com/models/3683634 or https://makerworld.com/models/3667636, but the clip is too short to match, so it is not named for a model ID. Both of those MakerWorld pages are draft/private; the public API returns no title or creator.
+- Designer: Scott Jackson / OnBrandCraftz, if it is one of those two; that match is not confirmed from the picture.
+- Tag when posting: **no designer tag** unless a later full clip confirms a third-party model (none is confirmed now). Too short to post on its own.
 
 ## Scott's own designs, footage pending
 
