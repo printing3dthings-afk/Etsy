@@ -19,3 +19,36 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# ── Added by Greg, 2026-12-01 (additive only; nothing above changed) ──
+# Secrets: never commit these (keys belong in the password vault)
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials*.json
+
+# Upload helpers: base64 parts used to move media through the API
+*.b64
+*.b64.part*
+
+# Editor, OS and tool junk
+*.swp
+*~
+desktop.ini
+.Spotlight-V100/
+.Trashes/
+logs/
+*.log
+node_modules/
+.cache/
+
+# Exports and scratch that belong on OneDrive, not in Git
+*.tmp
+*_scratch/
+render_cache/
+# Note: videos and photos are NOT ignored on purpose; the video queue
+# needs them. See docs/MEDIA_STORAGE_AND_LFS.md for where big media goes.
