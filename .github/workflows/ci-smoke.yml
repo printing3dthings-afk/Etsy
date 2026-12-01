@@ -36,9 +36,12 @@ name: CI Smoke
 # individual named steps above stay too, for per-incident CI visibility.
 
 on:
+  # 2026-12-01: limited to the app branch (Scott approved). Design and business
+  # branches no longer run this check on every push.
   push:
-    branches: ["**"]
+    branches: ["claude/etsy-automation-agents-WFAPU"]
   pull_request:
+    branches: ["claude/etsy-automation-agents-WFAPU"]
 
 jobs:
   smoke:
