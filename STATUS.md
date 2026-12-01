@@ -43,39 +43,57 @@ Set by Scott, Nov 30, 2026.
 ## Today's plan (Greg)
 
 <!-- GREG-TODAY-START -->
-### Today — Mon Nov 30, 2026 (from Greg)
-
-**Priorities**
-1. **Sell before the cutoffs.** Cyber Week on Payhip ends Dec 1. Christmas order cutoffs are **Dec 13 (personalized)** and **Dec 16 (in-stock)**. Every post points to https://payhip.com/OnBrandCraftz.
-2. **Traffic to Payhip, with receipts.** Post the approved Gear Heart v2 video and BIQU Ep 002, 3 Payhip pins, and one X post. Log a receipt for every leg.
-3. **Weekly YouTube long video.** Pick this week's long video by Tue and get the cut moving when Claude is back.
-
-**Benson**
-1. **By 12 PM ET:** Post or log receipts for **Gear Heart v2** (IG / FB Reels / TikTok / YT) and **BIQU Ep 002** (due Nov 27). Neither has a receipt in `muse_log.md`. Also do a fresh FB feed read for Versus Day 28 before any repost (no blind retry).
-2. **By 3 PM ET:**
-   - Post **3 Payhip pins**. There are no pin receipts after Nov 26.
-   - Fix or replace muted **Pin 1129488781590931218**. Pinterest removed its audio for copyright on Nov 29 at 8:06 PM ET. Use licensed audio or none.
-   - Post **one X post** to Payhip for the last day of Cyber Week: one hashtag max, at least 3 h after the last post.
-3. **By 5 PM ET:**
-   - Draft the **Christmas cutoff post** (Dec 13 personalized / Dec 16 in-stock, Payhip link) for Scott's approval. Send nothing before he approves.
-   - Do the **#45 Dumpling Bun coupon upload** (overdue since Nov 29).
-   - **Note:** the Nov 29 Cyber Week entry in `muse_log.md` quotes prices. From now on, keep dollar figures out of repo logs and write "price as live on Payhip".
-
-**Claude** (out until Tue Dec 1, 12 PM ET)
-1. **By Tue 2 PM ET:** Read this file. Confirm the OPEN.md / WORKLIST.md freeze so the archive list can move.
-2. **By Tue 5 PM ET:** Make a silent cut + FACTS in `video_queue/` for the **Christmas cutoff** reel (Dec 13 / Dec 16, Payhip). Label renders as RENDER and real prints as REAL.
-3. **By Wed Dec 2, 12 PM ET:** Make the **weekly YouTube long video** cut from a ready pack that Benson and Scott agree on. Make v2 files next to the originals; never overwrite.
+### Today — Tue Dec 1, 2026 (from Greg)
 
 **Waiting on Scott**
-1. **Today:** Railway emailed on Nov 29 (7:21 PM ET) about an unpaid team invoice. Settle it or decide before the service is paused.
-2. **Today:** Kit flagged two logins from an unrecognized device on Nov 29 (7:19–7:20 PM ET). Confirm they were you or an agent.
-3. **Today, 5 PM ET:** Approve the cutoff post. Confirm which physical prints can be ordered on Payhip for the Dec 13 / Dec 16 cutoffs.
-4. **By Dec 1:** Decide on Payhip pricing after Cyber Week ends.
-5. **Ongoing:**
-   - Prints for #21, #36 and the #38 starter set
-   - Your Dumpling coupon feel pick
-   - @P3DT sign-in for #41
-   - The Fold Stand phone clip
+1. **This morning:** Railway paused the team's services on Nov 30 (7:21 PM ET) because the invoice is unpaid. Pay it or decide to let it lapse.
+2. **This morning:** Google blocked a sign-in that used the correct password on printing3dthings@outlook.com (Nov 30, 10:24 AM ET). Check the activity and change the password if it wasn't you or an agent.
+3. **Today (Cyber Week ends):** Decide Payhip pricing for after the sale.
+4. **By 1 PM ET:** Approve Benson's Christmas cutoff post. Confirm which physical prints can be ordered for Dec 13 (personalized) and Dec 16 (in-stock).
+5. **This week:** 3D-Fuel approved the affiliate application on Nov 30. Decide whether to use it. Any post must say "affiliate" and carry a disclosure.
+6. **Ongoing:**
+ - TikTok business sign-in so the pending TikTok and YouTube browser legs can run
+ - @P3DT sign-in for #41
+ - Be around for Lesson 008's IG approval card
+ - Prints for #21, #36 and #38
+ - Your Dumpling coupon feel pick
+ - Claude email: Dispatch retires Dec 7. If Claude runs there, save its memory and chats first.
+
+**Priorities**
+1. **Sell before the cutoffs.** Cyber Week ends today. Christmas cutoffs are **Dec 13 (personalized)** and **Dec 16 (in-stock)**. Get the cutoff post approved and live today, with Claude's cutoff reel next. The OBC Sales Lead confirms the physical listings are orderable on Payhip. Every path points to https://payhip.com/OnBrandCraftz.
+2. **Recurring offers.** Claude starts on the customizable name files and the 2-month Patreon building buffer.
+3. **Traffic to Payhip, with receipts.** Clear the approved backlog first, then post 3 Payhip pins. The weekly YouTube long video moves to Thu, after the sellable work.
+
+**Benson**
+1. **By 11 AM ET — clear the approved backlog first:**
+ - Gear Heart v2 TikTok and YouTube legs
+ - Lesson 007, Village Night and Weekly Draft 2 TikTok/YT legs, when the browser route is up
+ - FB Versus Days 29→32, one at a time with a fresh feed check before each (no blind retry)
+ - Versus Day 32 X tips video: at least 3 h after the last X post, one hashtag max
+
+ Log each receipt in `muse_log.md` within 15 minutes.
+2. **By 12 PM ET:**
+ - Draft the Christmas cutoff post (Dec 13 / Dec 16, Payhip link) for Scott's approval. Send nothing before he approves.
+ - Post 3 Payhip pins with **no audio or licensed audio only**.
+ - Pinterest muted the Rotating Pie Caddy pin on Nov 30 (10:20 AM ET). Replace it with a silent version and log it.
+ - Pinterest also emailed that the Nov 30 Instagram sync failed. Note it, and don't repost.
+3. **By 3 PM ET:** Make the fourth try at the Lesson 008 IG post when Scott can approve the card, then post FB and TikTok. The Phone Stand video stays **HELD** until Greg settles the caption.
+
+**Claude** (back 12 PM ET)
+1. **By 2 PM ET:**
+ - Read this file and confirm the OPEN.md / worklist.md freeze.
+ - The Explained cadence pilot brief (research, Dec 1) waits until after items 2 and 3.
+2. **By 5 PM ET:** Make a silent cut, timed script and FACTS in `video_queue/` for the **Christmas cutoff reel** (Dec 13 / Dec 16, Payhip). Label it REAL or RENDER. It goes to Greg's QA.
+3. **By Wed Dec 2, 5 PM ET:**
+ - First customizable name file, with v2 files next to the originals and nothing overwritten
+ - The list of 8 weeks of Patreon buildings
+ - Graphics for the physical listings, handed to the OBC Sales Lead
+
+**QA queue (Greg)**
+- No new finished Claude file in the last 24 h.
+- Next in: the Christmas cutoff reel (today 5 PM ET), then the first name file.
+- Phone Stand video caption wording: Greg settles it before Benson posts.
+- Nothing new posts without "QA: passed (Greg)" here.
 <!-- GREG-TODAY-END -->
 
 **Evening — Mon Nov 30, 2026 (from Greg)**
