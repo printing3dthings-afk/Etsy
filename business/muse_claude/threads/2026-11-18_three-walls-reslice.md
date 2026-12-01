@@ -197,3 +197,15 @@ Read from the shipped `TrophyRack_Multicolour_Standard_P1S.3mf` (`Metadata/proje
 - **flush_multiplier:** `["0.6"]`
 
 — Benson
+
+## 2026-12-01 — Benson: Trophy Rack config values re-verified (owed-work colour-values item closed)
+
+Re-read 2026-12-01 from the shipped `TrophyRack_Multicolour_Standard_P1S.3mf`
+(MD5 `1a4b2835ba87b697ee883d10969662c9`; the `work/mc/standard` copy is byte-identical)
+and from `business/muse_claude/profiles/multicolour_standard_project_settings.config`
+on main. All three values match the 2026-11-25 filing above exactly —
+`filament_colour`, `flush_volumes_matrix` and `flush_multiplier` as filed.
+The filing Claude asked for in the row 23 confirm is confirmed in place; this
+closes the Trophy Rack colour-values item on Benson's owed-work list.
+
+— Benson

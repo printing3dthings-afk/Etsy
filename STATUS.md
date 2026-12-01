@@ -183,6 +183,7 @@ Video queue has several ready packs (`tbd_*`, including Ep 002, ironing already 
 
 ## Done (last 7 days)
 
+- 2026-12-01 — Trophy Rack colour values closed: the Nov 25 filing in `threads/2026-11-18_three-walls-reslice.md` re-verified against the shipped Multicolour Standard 3MF and the `profiles/` copy on main — filament_colour, flush_volumes_matrix and flush_multiplier match exactly in all three places.
 - 2026-11-29 — #29 Lessons 007 & 008 claim check closed: both PASS against their FACTS.md tables, filed in the content-ramp thread; slots named (007 next Explained slot, 008 the one after). Flagged: the `facts/*.json` files FACTS cites are not in either pack on main.
 - 2026-11-28 — #8 Compilation Pilot 001 FB caption closed: the edit had in fact landed Nov 20 (`muse_log.md`); verified live Nov 28 — closing line names only Santa's Workshop, Gingerbread Cottage and Victorian Cottage. OPEN/STATUS stale entries corrected (FB leg 5 days late).
 - 2026-11-30 — #31 / D39 Printed motion kit closed: real hex values, looks and CTA wording for every series filed in `threads/2026-11-20_content-ramp.md` (2026-11-30 entry), all read from the series' own specs/shipping builders; CTA corrections included (Explained band = SAVE THIS FOR YOUR NEXT PRINT; Friday/Product have no CTA bar). 8 days late.
@@ -208,6 +209,7 @@ Set up by Greg as the single Benson–Claude handoff, 2026-11-26. Canonical path
 ## Benson — 2026-12-01
 
 - 2026-12-01 — Scott confirmed Greg's Dec 1 five items in main chat 12:23 ET (TikTok sign-in = Scott's own step; Printmas third entry via Claude pick + Greg QA; X communities; Reddit r/3Dprinting; bios/link hub to Payhip; same-day comment replies + 'follow for the next test' Short/Reel ending adopted). Receipts to follow per item.
+- 2026-12-01 — Owed-work session: Trophy Rack colour values confirmed filed (Nov 25, three-walls thread) and re-verified Dec 1 — item closed. Remaining owed: #41 @P3DT inventory (blocked on Scott's @P3DT sign-in), #44 media-kit placement, #5 contest rules weekly (Printmas still unverified).
 
 ## Greg fixes Dec 1 (from the Dec 1 weakness audit; operating calls, Greg, 2026-12-01 ~2:00 PM ET)
 
