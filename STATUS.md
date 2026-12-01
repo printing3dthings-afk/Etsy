@@ -78,6 +78,12 @@ Set by Scott, Nov 30, 2026.
    - The Fold Stand phone clip
 <!-- GREG-TODAY-END -->
 
+**Evening — Mon Nov 30, 2026 (from Greg)**
+- **Done:** 7 Pinterest pins logged (3 Payhip pins plus the Pie Drum Caddy V2 replacement for the muted pin), Panda Ep 002 on FB, Versus Day 32 on IG and TikTok, Explained Lesson 007 on IG and FB, Weekly Draft 2 Last Call on IG and FB, Village Night on IG and FB, and the Cyber Week Last Call X post with 5 approved replies. All receipts are in `muse_log.md`.
+- **Slipped, carried to tomorrow:** Gear Heart v2 has no receipt. FB Versus Days 29–32 are still owed (one at a time, feed check between). The Christmas cutoff post draft for Scott's approval and the #45 Dumpling Bun coupon upload have no receipt. Railway paused services for the unpaid invoice (waiting on Scott).
+- **Improvement for tomorrow:** Log each receipt in `muse_log.md` within 15 minutes of posting. Do the Gear Heart v2 and FB backlog first, before any new post.
+
+
 ## Open items
 
 | Item | Owner | Next step | Blocked by | Due |
