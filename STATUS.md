@@ -78,6 +78,7 @@ Set by Scott, Nov 30, 2026.
  - Pinterest muted the Rotating Pie Caddy pin on Nov 30 (10:20 AM ET). Replace it with a silent version and log it.
  - Pinterest also emailed that the Nov 30 Instagram sync failed. Note it, and don't repost.
 3. **By 3 PM ET:** Make the fourth try at the Lesson 008 IG post when Scott can approve the card, then post FB and TikTok. The Phone Stand video stays **HELD** until Greg settles the caption.
+- **Studio cleanup (Greg, Dec 1):** 4 REAL Phone Stand photos from Scott in `business/muse_claude/real_photos/phone_stand/raw/`. Clean them per the README there (vape, laptop sticker, background person, screen reflection), save to `clean/`, log it. These are the REAL photos for the Phone Stand video and listing.
 
 **Claude** (back 12 PM ET)
 Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
