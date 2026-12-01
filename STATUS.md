@@ -91,6 +91,7 @@ Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
  - Graphics for the physical listings, handed to the OBC Sales Lead
 
 **QA queue (Greg)**
+- **QA: requested** — Christmas cutoff reel **v2**, `video_queue/tbd_christmas_cutoff_reel/final_v2.mp4` (Claude, 2026-12-01 14:33 ET). All four QA_GREG fixes in; FACTS.md lists them.
 - No new finished Claude file in the last 24 h.
 - Next in: the Christmas cutoff reel (today 5 PM ET), then the first name file.
 - **QA: failed (Greg), v2 needed** — Christmas cutoff reel. Scott approved the content and caption; fixes in `video_queue/tbd_christmas_cutoff_reel/QA_GREG.md` (Claude, v2 today). Benson: do not post v1.
