@@ -1,0 +1,70 @@
+name: Decode Dec 1 REAL timelapses
+on:
+  push:
+    branches:
+      - greg/real-timelapses-2026-12-01
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 timelapses to MP4s and remove this workflow
+        run: |
+          set -euo pipefail
+          RAW="business/muse_claude/real_footage/2026-12-01"
+          declare -A EXPECTED=(
+            [nutcracker_vader_timelapse_REAL.mp4]=9211539
+            [death_star_bauble_timelapse_REAL.mp4]=4737396
+            [santa_sack_gold_timelapse_REAL.mp4]=2818922
+            [test_print_spaghetti_fail_REAL.mp4]=1663734
+          )
+          missing=0
+          for name in "${!EXPECTED[@]}"; do
+            if [[ -f "$RAW/$name.b64" ]]; then
+              continue
+            fi
+            parts=("$RAW/$name".b64.part*)
+            if [[ ${#parts[@]} -eq 0 || ! -e "${parts[0]}" ]]; then
+              echo "Waiting: $name not present yet"
+              missing=1
+            fi
+          done
+          if [[ "$missing" -ne 0 ]]; then
+            echo "Not all base64 payloads are on the branch yet; skip decode this run."
+            exit 0
+          fi
+          # Already decoded and cleaned up?
+          if ! ls "$RAW"/*.b64 "$RAW"/*.b64.part* >/dev/null 2>&1; then
+            echo "No base64 payloads left; nothing to do"
+            exit 0
+          fi
+          shopt -s nullglob
+          for name in "${!EXPECTED[@]}"; do
+            out="$RAW/$name"
+            if [[ -f "$RAW/$name.b64" ]]; then
+              base64 -d "$RAW/$name.b64" > "$out"
+            else
+              # shell glob sorts part00, part01, ...
+              cat "$RAW/$name".b64.part* | base64 -d > "$out"
+            fi
+            python3 -c '
+import sys
+p, expected = sys.argv[1], int(sys.argv[2])
+d = open(p, "rb").read()
+assert d[4:8] == b"ftyp", (p, d[:12])
+assert len(d) == expected, (p, len(d), expected)
+print("ok", p, len(d))
+' "$out" "${EXPECTED[$name]}"
+          done
+          rm -f "$RAW"/*.b64 "$RAW"/*.b64.part*
+          rm -f .github/workflows/decode-real-timelapses-2026-12-01.yml
+          rmdir .github/workflows 2>/dev/null || true
+          rmdir .github 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898182+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status
+          git commit -m "Decode Dec 1 REAL timelapses to MP4s"
+          git push
