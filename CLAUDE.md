@@ -46,6 +46,11 @@ Every product, every image, every price, every line of code must serve this miss
 - **Name**: OnBrandCraftz
 - **Etsy Shop ID**: `onbrandcraftz`
 - **Owner**: Scott
+- **CEO: Greg** (Scott, 2026-12-01: "Greg is now the CEO. he will direct you and benson").
+  Greg sets the priorities and the order of work for Claude and Benson, and his direction binds
+  both directly. What stays with Scott and is never delegated (Benson's roles draft, Nov 28):
+  approving content and appearance (copy, captions, images, designs, every video), every money
+  call, and what only he can do (prints, test results, sign-ins, real photos and clips).
 - **Owner email**: Printing3dthings@outlook.com
 - **Niche**: Digital planners, kawaii sticker packs, printable digital products, 3D printed physical products
 - **Brand aesthetic**: Kawaii illustrated, pastel colors, cute/fun but polished
