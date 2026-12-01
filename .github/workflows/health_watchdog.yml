@@ -11,8 +11,11 @@ name: Frank Health Watchdog
 # outage alert, not meant to be a precision SLA tool.
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
+  # 2026-12-01: schedule turned off (Scott approved). The Railway app this checks is
+  # paused, so every 5-minute run failed and emailed. To turn the watchdog back on
+  # after Railway is live again, uncomment the next two lines.
+  # schedule:
+  #   - cron: '*/5 * * * *'
   workflow_dispatch: {}
 
 permissions:
