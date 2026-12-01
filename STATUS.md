@@ -80,6 +80,7 @@ Set by Scott, Nov 30, 2026.
 3. **By 3 PM ET:** Make the fourth try at the Lesson 008 IG post when Scott can approve the card, then post FB and TikTok. The Phone Stand video stays **HELD** until Greg settles the caption.
 
 **Claude** (back 12 PM ET)
+Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
 1. **By 2 PM ET:**
  - Read this file and confirm the OPEN.md / worklist.md freeze.
  - The Explained cadence pilot brief (research, Dec 1) waits until after items 2 and 3.
