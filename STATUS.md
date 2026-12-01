@@ -228,3 +228,9 @@ Nothing here posts, sends or changes an account. Posting still needs Scott's app
 - New `docs/`: `BRANCH_REPORT_2026-12-01.md`, `MEDIA_STORAGE_AND_LFS.md` (big media plan, waiting on Scott's yes), `SYSTEMS_AND_ACCOUNTS.md`.
 - `.gitignore` got additive rules only. Videos and photos are deliberately **not** ignored.
 - Nothing was moved, renamed or deleted, and no branch was touched.
+
+## Scott decisions Dec 1 (recorded by Greg, 6:26 PM ET)
+
+- **Scott decisions Dec 1: Patreon launches first week of Jan 2027 with current tiers; weekly REAL filming session every Sunday, 45 to 60 min.**
+- Big media now goes to OneDrive `OnBrandCraftz/` (`Videos/RAW`, `Videos/Final`, `Photos/RAW`, `Photos/Clean`, `Timelapses`), with a row per upload in `media/MANIFEST.md`. Existing repo media stays put. This replaces "waiting on Scott's yes" in the pointer block above.
+- Cleanup approved by Scott Dec 1: Frank watchdog schedule off, CI Smoke limited to the app branch, stale branches archived as tags then deleted, 5 stale PRs closed. What is done and what is still waiting is on the Systems Map Page. The default branch is unchanged (Scott skipped it).
