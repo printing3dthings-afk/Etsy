@@ -1,0 +1,41 @@
+name: Decode Phone Stand REAL photos
+on:
+  push:
+    branches:
+      - greg/phone-stand-real-photos-2026-12-01
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 photos to JPEGs and remove this workflow
+        run: |
+          set -euo pipefail
+          RAW="business/muse_claude/real_photos/phone_stand/raw"
+          shopt -s nullglob
+          files=("$RAW"/*.jpg.b64)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "No .jpg.b64 files; nothing to do"
+            exit 0
+          fi
+          if [ ${#files[@]} -ne 4 ]; then
+            echo "Expected 4 .jpg.b64 files, found ${#files[@]} — wait for the rest"
+            exit 1
+          fi
+          for f in "${files[@]}"; do
+            out="${f%.b64}"
+            base64 -d "$f" > "$out"
+            python3 -c 'import sys; p=sys.argv[1]; d=open(p,"rb").read(); assert d.startswith(b"\xff\xd8\xff"), p; print("ok", p, len(d))' "$out"
+            rm -f "$f"
+          done
+          rm -f .github/workflows/decode-phone-stand-photos.yml
+          rmdir .github/workflows 2>/dev/null || true
+          rmdir .github 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898182+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status
+          git commit -m "Decode Phone Stand REAL photos to JPEGs"
+          git push
