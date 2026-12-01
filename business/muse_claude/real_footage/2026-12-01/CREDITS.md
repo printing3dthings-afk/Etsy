@@ -54,6 +54,12 @@ Designer name and MakerWorld handle for the three public models were confirmed f
 - Designer: Scott Jackson / OnBrandCraftz, per Scott. Handle not confirmed from the API (private/draft).
 - Tag when posting: **no designer tag** (Scott's own design). Do not post this clip as-is.
 
+## video_06 (not committed)
+
+- Source clip: video_06 (~2 s). Grey brick-stud baseplate, early layers only. Too short; need a full timelapse or finished photo. The file was not added to the repo.
+- Model: unconfirmed. Likely one of Scott's own test prints, https://makerworld.com/models/3683634 or https://makerworld.com/models/3667636, but the clip is too short to match. Both of those MakerWorld pages are draft/private; the public API returns no title or creator.
+- Tag when posting: do not post this clip as-is. If a later full clip confirms it is one of Scott's designs, no designer tag.
+
 ---
 
 ## Scott's own designs, footage pending
