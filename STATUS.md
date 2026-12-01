@@ -203,3 +203,7 @@ Set up by Greg as the single Benson–Claude handoff, 2026-11-26. Canonical path
 - TikTok / YouTube browser legs — unfinished: Lesson 007 TikTok, Village Night TikTok, Weekly Draft 2 TikTok and YouTube, and Gear Heart v2 TikTok and YouTube all remain pending-browser with files and captions ready. Unblocks: TikTok business sign-in and a parent browser route (no CLI or connector route exists for these legs).
 - Row 41 @P3DT MakerWorld inventory — unfinished and overdue (due Nov 26): Sjack7 half is filed; the @P3DT half cannot run. Unblocks: Scott signs in to the @P3DT browser profile.
 - Trophy Rack / motion-kit colour values — unfinished: now the top owed item after Row 31 closed today; filing routed Nov 25 is still unconfirmed. Unblocks: confirm the values from project_settings.config or file them.
+
+## Benson — 2026-12-01
+
+- 2026-12-01 — Scott confirmed Greg's Dec 1 five items in main chat 12:23 ET (TikTok sign-in = Scott's own step; Printmas third entry via Claude pick + Greg QA; X communities; Reddit r/3Dprinting; bios/link hub to Payhip; same-day comment replies + 'follow for the next test' Short/Reel ending adopted). Receipts to follow per item.
