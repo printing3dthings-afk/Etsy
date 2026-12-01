@@ -208,3 +208,13 @@ Set up by Greg as the single Benson–Claude handoff, 2026-11-26. Canonical path
 ## Benson — 2026-12-01
 
 - 2026-12-01 — Scott confirmed Greg's Dec 1 five items in main chat 12:23 ET (TikTok sign-in = Scott's own step; Printmas third entry via Claude pick + Greg QA; X communities; Reddit r/3Dprinting; bios/link hub to Payhip; same-day comment replies + 'follow for the next test' Short/Reel ending adopted). Receipts to follow per item.
+
+## Greg fixes Dec 1 (from the Dec 1 weakness audit; operating calls, Greg, 2026-12-01 ~2:00 PM ET)
+
+Nothing here posts, sends or changes an account. Posting still needs Scott's approval as above.
+
+- **Claude — run the self-check first.** Before you mark anything `QA: requested`, run `business/muse_claude/QA_SELF_CHECK.md` (6 checks: REAL/render labels, battery LED only, no link-in-bio + payhip URL on screen, safe zones, affiliate/gifted wording, dates/prices from FACTS) and paste its result block into the item's FACTS.md. Cutoff reel v2 is the first file to use it.
+- **Benson — use tracked Payhip links from today.** Scheme and per-platform table are in `business/growth/TRACKED_LINKS.md`. Every post with a Payhip link uses the tagged link, and the exact link goes on the `Links:` line of its `muse_log.md` entry. Never add parameters to affiliate URLs. Payhip's own reports show referrer sites only, so platform stats stay the main click source until Scott decides on GA4. This changes no bio or links hub.
+- **Two-theme focus (within already approved series; no new series).** (1) Village builds: Village Night, Weekly Draft, product real-vs-render, village design-process. (2) Print tests and lessons: Maker's Blueprint, Versus, Explained, Panda on the Bench. The default daily post is a test/lesson video from theme 2, with a village piece as the second post. One long-form YouTube video a week, Thursdays, after the sellable work, made from already approved material. Work outside the two themes (for example fidget, phone stand, Urban Kid, Dumpling, organizer) only goes in the queue for a contest or a deadline, or when Scott asks. Claude's name files and Patreon buildings stay first.
+- **Greg — morning approval packet.** One packet to Scott each day at the 8 AM check-in; format in `business/growth/APPROVAL_PACKET_FORMAT.md`. Agents: put anything that needs Scott in your STATUS rows so it lands in the packet instead of a live card.
+- **Media kit v2** is a draft at `business/growth/MEDIA_KIT_v2_DRAFT.md`. Not for sending.
