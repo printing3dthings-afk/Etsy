@@ -221,3 +221,10 @@ Nothing here posts, sends or changes an account. Posting still needs Scott's app
 - **Two-theme focus (within already approved series; no new series).** (1) Village builds: Village Night, Weekly Draft, product real-vs-render, village design-process. (2) Print tests and lessons: Maker's Blueprint, Versus, Explained, Panda on the Bench. The default daily post is a test/lesson video from theme 2, with a village piece as the second post. One long-form YouTube video a week, Thursdays, after the sellable work, made from already approved material. Work outside the two themes (for example fidget, phone stand, Urban Kid, Dumpling, organizer) only goes in the queue for a contest or a deadline, or when Scott asks. Claude's name files and Patreon buildings stay first.
 - **Greg — morning approval packet.** One packet to Scott each day at the 8 AM check-in; format in `business/growth/APPROVAL_PACKET_FORMAT.md`. Agents: put anything that needs Scott in your STATUS rows so it lands in the packet instead of a live card.
 - **Media kit v2** is a draft at `business/growth/MEDIA_KIT_v2_DRAFT.md`. Not for sending.
+
+## Greg — repo organization, Dec 1 evening (pointer only)
+
+- New **[`README.md`](README.md)** (start here) and **[`OPERATING_MANUAL.md`](OPERATING_MANUAL.md)**: who does what, where files go, the Claude → Greg QA → Scott → Benson flow, and naming rules. All agents: read the manual once; STATUS.md stays the one tracker.
+- New `docs/`: `BRANCH_REPORT_2026-12-01.md`, `MEDIA_STORAGE_AND_LFS.md` (big media plan, waiting on Scott's yes), `SYSTEMS_AND_ACCOUNTS.md`.
+- `.gitignore` got additive rules only. Videos and photos are deliberately **not** ignored.
+- Nothing was moved, renamed or deleted, and no branch was touched.
