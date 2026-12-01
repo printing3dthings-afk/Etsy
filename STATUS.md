@@ -78,6 +78,7 @@ Set by Scott, Nov 30, 2026.
  - Pinterest muted the Rotating Pie Caddy pin on Nov 30 (10:20 AM ET). Replace it with a silent version and log it.
  - Pinterest also emailed that the Nov 30 Instagram sync failed. Note it, and don't repost.
 3. **By 3 PM ET:** Make the fourth try at the Lesson 008 IG post when Scott can approve the card, then post FB and TikTok. The Phone Stand video stays **HELD** until Greg settles the caption.
+- **New REAL footage (Greg, Dec 1):** 4 timelapses from Scott in `business/muse_claude/real_footage/2026-12-01/`. Tag the designer from CREDITS.md on every post that uses one. Not cleared to post until Greg's QA.
 
 **Claude** (back 12 PM ET)
 Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
