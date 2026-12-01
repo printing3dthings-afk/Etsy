@@ -48,11 +48,17 @@ cuts can be rebuilt as they were. Never overwrite a cut: a new version goes besi
 
 **Frame**
 - [ ] Renders fill the frame, 9:16: shots set `res=[1080, 1920]`. No small box in the middle.
-- [ ] Every caption, heading, tag and the watermark sits on a dark backing box, at least 20% up
-      from the bottom. `compose_v2.py` refuses to write a frame with text below that line.
+- [ ] Every caption, heading, tag and the watermark sits on a dark backing box, inside the
+      platforms' safe zones (Greg's QA of the cutoff reel, Dec 1): nothing in the top 10%, nothing
+      in the bottom 20%, nothing at the lower right edge (the platforms' buttons). `compose_v2.py`
+      refuses to write a frame that breaks any of the three.
+- [ ] The tag (REAL / RENDER / REAL · EDITED) and the watermark are on **every** frame, through
+      every dissolve (they are drawn apart from the words and never fade).
 
 **Ending**
-- [ ] No separate end card. The follow line fades in over the last shot, 1.5 s at most.
+- [ ] No separate end card. The follow line fades in over the last shot, 1.5 s at most, and the
+      link stays on screen under it. Never "link in bio" (team rule): show the real link.
+- [ ] One product, one moment: shots of the same product sit back to back.
 
 **Pace and motion**
 - [ ] 2-3 s per version, and one short caption per version (it has to be read in that time).

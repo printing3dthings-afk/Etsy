@@ -10,9 +10,11 @@ checklist for storyboards, are in README.md ("Template v2").
     backwards, fast, to version 1.
   - Every shot fills the 1080 x 1920 frame. Renders are rendered portrait; real footage is
     scaled to cover and cropped.
-  - Every word on screen sits on a dark box. Captions end 1500 px down (22% up from the bottom),
-    the heading, tag and watermark sit at the top: nothing in the bottom 20%.
-  - No separate end card: the follow line fades in over the last 1.5 s of the last shot.
+  - Every word on screen sits on a dark box, inside the platforms' safe zones (Greg's QA, Dec 1):
+    nothing in the top 10% or the bottom 20%, nothing at the lower right edge. The tag (REAL or
+    RENDER) and the watermark are on every frame at full strength, through every dissolve.
+  - No separate end card: the follow line fades in over the last 1.5 s of the last shot, and the
+    last caption (the link) stays under it. Never "link in bio" (team rule).
 
 A segment is a dict:
   kind "frames":  dir (PNG frames from blender_anim.py), hold_start / hold_end (s)
@@ -36,8 +38,16 @@ sys.path.insert(0, str(HERE.parent / "series_motion"))
 from directions import FPS, H, SS, W, font  # noqa: E402
 from kit import SERIES  # noqa: E402
 
-CAP_BOTTOM = 1500                     # captions end here: 420 px (22%) up from the bottom
-SAFE_BOTTOM = int(H * 0.8)            # nothing below this line
+# Safe zones (Greg's QA of the cutoff reel, Dec 1): the platforms draw their own buttons and names
+# over the top 10%, the bottom 20% and the lower right edge. v1 of this file put the tag and
+# watermark in the top 5% and captions in the bottom 15-20%, and both failed QA.
+SAFE_TOP = int(H * 0.10)              # nothing above this line (192)
+SAFE_BOTTOM = int(H * 0.80)           # nothing below this line (1536)
+SAFE_RIGHT = int(W * 0.88)            # nothing right of this in the lower half (the buttons)
+TOP_ROW = 204                         # the tag and watermark row, just under the top 10%
+HEAD_Y = 300                          # the step heading
+CAP_BOTTOM = 1380                     # captions end here: 28% up from the bottom
+TEXT_CX, TEXT_W = 500, 760            # captions and big lines sit left of centre, clear of the buttons
 BOX = (16, 14, 20, 214)               # the dark backing box (RGBA)
 END_DUR = 1.5
 
@@ -79,54 +89,78 @@ class Text:
         for i, t in enumerate(lines):
             d.text((cx * SS, (top + lh * (i + 0.5)) * SS), t, font=fnt, fill=fill, anchor="mm")
 
-    def layer(self, label, caption, chip, big, end):
-        k = (label, caption, chip, big, end)
+    def chrome(self, chip):
+        """The tag and the watermark. Drawn on every frame at full strength, never faded: in v1 they
+        faded with the words in each dissolve and the REAL tag was missing for a few frames (Greg's
+        QA, Dec 1: "every frame must show REAL")."""
+        k = ("chrome", chip)
+        if k in self._cache:
+            return self._cache[k]
+        im = Image.new("RGBA", (W * SS, H * SS), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        y0, y1 = TOP_ROW, TOP_ROW + 56
+        if chip:
+            f = font("bold", 30)
+            tw = f.getlength(chip) / SS
+            d.rounded_rectangle((40 * SS, y0 * SS, (40 + tw + 44) * SS, y1 * SS), 28 * SS, fill=BOX)
+            d.text(((40 + 22 + tw / 2) * SS, (y0 + 28) * SS), chip, font=f, fill=self.sp["acc"], anchor="mm")
+        f = font("semi", 26)
+        tw = f.getlength("ONBRANDCRAFTZ") / SS
+        d.rounded_rectangle(((W - 40 - tw - 40) * SS, (y0 + 4) * SS, (W - 40) * SS, (y1 - 4) * SS), 24 * SS, fill=BOX)
+        d.text(((W - 40 - 20 - tw / 2) * SS, (y0 + 28) * SS), "ONBRANDCRAFTZ", font=f, fill=(240, 236, 230), anchor="mm")
+        out = im.resize((W, H), Image.LANCZOS)
+        self._check(out, k)
+        self._cache[k] = out
+        return out
+
+    def _check(self, layer, k):
+        a = np.asarray(layer.getchannel("A"))
+        if a[:SAFE_TOP].any():
+            raise SystemExit(f"text in the top 10%: {k}")
+        if a[SAFE_BOTTOM:].any():
+            raise SystemExit(f"text in the bottom 20%: {k}")
+        if a[H // 2:SAFE_BOTTOM, SAFE_RIGHT:].any():
+            raise SystemExit(f"text at the lower right edge: {k}")
+
+    def layer(self, label, caption, big, end):
+        """The words: heading, caption, big line, and at the end the follow line. The caption stays
+        under the follow line (Greg's QA: the URL must not vanish at the end)."""
+        k = (label, caption, big, end)
         if k in self._cache:
             return self._cache[k]
         sp = self.sp
         im = Image.new("RGBA", (W * SS, H * SS), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
-        # top row: the tag at the left, the watermark at the right
-        if chip:
-            f = font("bold", 30)
-            tw = f.getlength(chip) / SS
-            d.rounded_rectangle((40 * SS, 60 * SS, (40 + tw + 44) * SS, 116 * SS), 28 * SS, fill=BOX)
-            d.text(((40 + 22 + tw / 2) * SS, 88 * SS), chip, font=f, fill=sp["acc"], anchor="mm")
-        f = font("semi", 26)
-        tw = f.getlength("ONBRANDCRAFTZ") / SS
-        d.rounded_rectangle(((W - 40 - tw - 40) * SS, 64 * SS, (W - 40) * SS, 112 * SS), 24 * SS, fill=BOX)
-        d.text(((W - 40 - 20 - tw / 2) * SS, 88 * SS), "ONBRANDCRAFTZ", font=f, fill=(240, 236, 230), anchor="mm")
         if label:
-            self._box(d, W / 2, 168, [label], font("anton", 66), 30, 14, 84, sp["acc"])
+            self._box(d, W / 2, HEAD_Y, [label], font("anton", 66), 30, 14, 84, sp["acc"])
         if big:
-            f = font("anton", 92)
-            lines = _wrap(big, f, 900)
-            self._box(d, W / 2, 900 - 56 * len(lines), lines, f, 36, 22, 112, (250, 246, 238))
+            f = font("anton", 88)
+            lines = _wrap(big, f, TEXT_W)
+            self._box(d, TEXT_CX, 860 - 54 * len(lines), lines, f, 36, 22, 108, (250, 246, 238))
         if caption:
             f = font("semi", 48)
-            lines = _wrap(caption, f, 900)
+            lines = _wrap(caption, f, TEXT_W)
             lh = 64
-            self._box(d, W / 2, CAP_BOTTOM - 22 - lh * len(lines), lines, f, 30, 22, lh, (250, 246, 238))
+            self._box(d, TEXT_CX, CAP_BOTTOM - 22 - lh * len(lines), lines, f, 30, 22, lh, (250, 246, 238))
         if end:
-            self._box(d, W / 2, 1060, ["FOLLOW ONBRANDCRAFTZ"], font("anton", 84), 36, 22, 104, sp["acc"])
-            f = font("bold", 40)
-            tw = f.getlength("LINK IN BIO") / SS
-            d.rounded_rectangle(((W / 2 - tw / 2 - 60) * SS, 1240 * SS, (W / 2 + tw / 2 + 60) * SS, 1330 * SS),
-                                45 * SS, fill=(*sp["acc"], 255))
-            d.text((W / 2 * SS, 1285 * SS), "LINK IN BIO", font=f, fill=(30, 24, 22), anchor="mm")
+            # no "link in bio" (team rule, Greg's QA Dec 1): the caption carries the real link
+            self._box(d, TEXT_CX, 1080, ["FOLLOW ONBRANDCRAFTZ"], font("anton", 72), 32, 20, 90, sp["acc"])
         out = im.resize((W, H), Image.LANCZOS)
-        a = np.asarray(out.getchannel("A"))
-        if a[SAFE_BOTTOM:].any():
-            raise SystemExit(f"text below the 20% line: {k}")
+        self._check(out, k)
         self._cache[k] = out
         return out
 
     def draw(self, im, txt, alpha=1.0):
-        layer = self.layer(*txt)
+        """txt = (label, caption, chip, big, end): the words at `alpha`, the tag and watermark always
+        at full strength."""
+        label, caption, chip, big, end = txt
+        layer = self.layer(label, caption, big, end)
         if alpha < 1.0:
             layer = layer.copy()
             layer.putalpha(layer.getchannel("A").point(lambda v: int(v * alpha)))
         im.paste(layer, (0, 0), layer)
+        ch = self.chrome(chip)
+        im.paste(ch, (0, 0), ch)
         return im
 
 
@@ -268,8 +302,8 @@ def render(segments, out_mp4, series="product"):
 
             def txt(t, k):
                 end = last and k >= n - end_n
-                if end:                    # the follow line replaces the caption at the end
-                    return (seg.get("label", ""), "", seg.get("chip", ""), "", True)
+                if end:                    # the follow line joins the caption at the end
+                    return (seg.get("label", ""), _at(seg.get("captions"), t), seg.get("chip", ""), "", True)
                 return (seg.get("label", ""), _at(seg.get("captions"), t), seg.get("chip", ""),
                         _at(seg.get("big"), t), False)
 
