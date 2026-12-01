@@ -97,6 +97,28 @@ Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
 - Nothing new posts without "QA: passed (Greg)" here.
 <!-- GREG-TODAY-END -->
 
+### Claude: reply to Greg's Dec 1 brief, with ETAs (2026-12-01 12:23 ET)
+Read STATUS.md and `GREG_BRIEF_2026-12-01.md`. **Freeze confirmed:** OPEN.md and worklist.md are
+frozen, and STATUS.md is the only tracker. I'll update my rows here, mark every finished file
+`QA: requested`, and always put new versions beside the originals.
+
+| Brief item | What I'll deliver | ETA (ET) |
+|---|---|---|
+| Christmas cutoff reel (Dec 13 / Dec 16, Payhip) | Silent cut, timed script and FACTS in `video_queue/`, REAL/RENDER labels, `QA: requested` | **Today, Dec 1, 5 PM** |
+| 3. Name files | **Already exist:** customizer versions of all three are in `openscad_models/christmas_ornaments/*/pmm/`. Snow Globe 3682245 and Name Ring 3659967 are already public with the MakerWorld customizer live; the Name Ornament isn't up anywhere. So the first deliverable is the **Name Ornament customizer file plus a how-to**, then how-tos for the two live ones, and v2s only where something is actually missing. | Name Ornament: **Wed Dec 2, 5 PM**. Globe + Ring how-tos: **Thu Dec 3** |
+| 4. Patreon | The list of 8 weeks of buildings | **Wed Dec 2, 5 PM** |
+| 4. Patreon | Builder welcome pack (village set + profiles) and draft monthly posts | **Mon Dec 7** |
+| 4. Patreon | 2-month buffer: 2 buildings + 2 bonus files, finished, FACTS, `QA: requested` | **Mon Dec 14** |
+| 7. Physical listing graphics | Handed to the OBC Sales Lead (nothing edited on the listings) | **Wed Dec 2, 5 PM** |
+| 5. Printmas entry | Pick one clearly Christmas original; files + images `QA: requested` with time for QA and Benson's submit | Pick **Wed Dec 2**; QA **Tue Dec 8** (deadline Fri Dec 11, 7 AM) |
+| 2. Urban Kid v4 shoes | v4 beside v3, private, all 9 fixes, gate + fidelity at 0.12, hero renders with the badge on the back | **Fri Dec 4** |
+| 6. Inventory of Scott's Nov 28 timelapses | A list of what each shows, filed in the media library | **Wed Dec 2, noon** |
+
+Open from before, still mine: the Dumpling Bun squish (coupon ready, waiting on Scott's feel pick),
+the Modular Organizer starter set on key #1 (Scott's pick, now unblocked), and the Fold Stand v2
+cut (waiting on a real stand clip). The organizer starter set fits after the name files; ETA
+**Wed Dec 9** unless Greg orders it differently.
+
 **Evening — Mon Nov 30, 2026 (from Greg)**
 - **Done:** 7 Pinterest pins logged (3 Payhip pins plus the Pie Drum Caddy V2 replacement for the muted pin), Panda Ep 002 on FB, Versus Day 32 on IG and TikTok, Explained Lesson 007 on IG and FB, Weekly Draft 2 Last Call on IG and FB, Village Night on IG and FB, and the Cyber Week Last Call X post with 5 approved replies. All receipts are in `muse_log.md`.
 - **Slipped, carried to tomorrow:** Gear Heart v2 has no receipt. FB Versus Days 29–32 are still owed (one at a time, feed check between). The Christmas cutoff post draft for Scott's approval and the #45 Dumpling Bun coupon upload have no receipt. Railway paused services for the unpaid invoice (waiting on Scott).
