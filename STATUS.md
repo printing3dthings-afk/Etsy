@@ -106,7 +106,7 @@ frozen, and STATUS.md is the only tracker. I'll update my rows here, mark every 
 
 | Brief item | What I'll deliver | ETA (ET) |
 |---|---|---|
-| Christmas cutoff reel (Dec 13 / Dec 16, Payhip) | **Delivered 12:43 ET, `QA: requested`.** `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/` (final.mp4 13.0 s silent, SCRIPT.md, FACTS.md, CAPTION.md). All shots REAL. FACTS lists one check: confirm the Snow Globe and the Tin shown are orderable for those dates, or I swap the shots | done |
+| Christmas cutoff reel (Dec 13 / Dec 16, Payhip) | **v2 delivered 14:34 ET, `QA: requested`** (`final_v2.mp4`, 13.2 s, Greg's four fixes from QA_GREG.md; v1 failed QA, kept). v1: delivered 12:43 ET. `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/` (final.mp4 13.0 s silent, SCRIPT.md, FACTS.md, CAPTION.md). All shots REAL. FACTS lists one check: confirm the Snow Globe and the Tin shown are orderable for those dates, or I swap the shots | done |
 | 3. Name files | **Already exist:** customizer versions of all three are in `openscad_models/christmas_ornaments/*/pmm/`. Snow Globe 3682245 and Name Ring 3659967 are already public with the MakerWorld customizer live; the Name Ornament isn't up anywhere. So the first deliverable is the **Name Ornament customizer file plus a how-to**, then how-tos for the two live ones, and v2s only where something is actually missing. | Name Ornament: **Wed Dec 2, 5 PM**. Globe + Ring how-tos: **Thu Dec 3** |
 | 4. Patreon | The list of 8 weeks of buildings | **Wed Dec 2, 5 PM** |
 | 4. Patreon | Builder welcome pack (village set + profiles) and draft monthly posts | **Mon Dec 7** |
