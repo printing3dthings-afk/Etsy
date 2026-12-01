@@ -18,7 +18,7 @@ Payhip is the only live store. Marketplace is off (Scott, Dec 1). Etsy is down.
 
 ```
 Scott (prints, REAL photos/clips)
-   │  photos/clips → Greg in chat, or OneDrive for big files
+   │  photos/clips → OneDrive/OnBrandCraftz (big files) + a row in media/MANIFEST.md
    ▼
 Claude makes the file ──► runs QA_SELF_CHECK.md ──► marks "QA: requested" in STATUS.md
    ▼
@@ -54,7 +54,8 @@ Rules that hold at every step:
 |---|---|---|
 | Status, plans, decisions | `STATUS.md` | No financial figures |
 | Video packs | `business/muse_claude/video_queue/<item>/` | `final.mp4`, `final_v2.mp4`, `SCRIPT*.md`, `FACTS.md`, `CAPTION.md`, `QA_GREG*.md` |
-| Footage for Claude | `business/muse_claude/video_queue/_inbox/` | Large files: see `docs/MEDIA_STORAGE_AND_LFS.md` |
+| **Big media (decided Dec 1)** | **OneDrive `OnBrandCraftz/`**: `Videos/RAW`, `Videos/Final`, `Photos/RAW`, `Photos/Clean`, `Timelapses` | One row per upload in `media/MANIFEST.md`. Existing repo media stays put. Files up to about 10 MB that a reviewer must open may still go in Git |
+| Footage for Claude | OneDrive `Videos/RAW` and a manifest row; `video_queue/_inbox/` only for small clips | See `docs/MEDIA_STORAGE_AND_LFS.md` |
 | Scott's REAL photos and clips | `business/muse_claude/real_photos/<product>/`, `real_footage/<YYYY-MM-DD>/` | Filename ends `_REAL` |
 | Image options | `business/image_choices/<YYYY-MM-DD>_<topic>/` | |
 | Posting receipts | `data/social/muse_log.md` | Append-only |

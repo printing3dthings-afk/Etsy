@@ -1,6 +1,20 @@
 # Media storage: Git LFS vs OneDrive (recommendation)
 
-Written by Greg, Dec 1, 2026 (America/Indianapolis). Recommendation only: nothing was moved, deleted or converted. Every change below needs Scott's yes.
+Written by Greg, Dec 1, 2026 (America/Indianapolis). Nothing was moved, deleted or converted.
+
+## DECIDED (Scott, Dec 1, 2026, 6:26 PM ET)
+
+**Big media goes to OneDrive from now on.** The folders exist: `OneDrive/OnBrandCraftz/` with `Videos/RAW`, `Videos/Final`, `Photos/RAW`, `Photos/Clean` and `Timelapses`. The repo keeps only small text files: a manifest row per upload in `media/MANIFEST.md` (template there). Existing repo media stays where it is; nothing is moved. Git LFS on `main` is **not** adopted. The older folder names and options below are superseded by this block.
+
+| Kind | OneDrive folder |
+|---|---|
+| Raw video clips | `OnBrandCraftz/Videos/RAW/<YYYY-MM-DD>/` |
+| Finished videos | `OnBrandCraftz/Videos/Final/<series>_<slug>/` |
+| Raw photos | `OnBrandCraftz/Photos/RAW/<product>/` |
+| Cleaned or edited photos | `OnBrandCraftz/Photos/Clean/<product>/` |
+| Timelapses | `OnBrandCraftz/Timelapses/<YYYY-MM-DD>_<item>/` |
+
+Files up to about 10 MB that a reviewer must open in Git (final cuts, stills) may still be committed. Anything bigger goes to OneDrive plus a manifest row.
 
 ## What we have (measured Dec 1, 2026)
 
@@ -23,9 +37,8 @@ GitHub Free includes 10 GiB of LFS storage and 10 GiB of download bandwidth a mo
 
 ## Recommendation
 
-1. **Raw footage and big media go to OneDrive, not Git** (needs Scott's yes for the folder plan):
-   `OneDrive/OnBrandCraftz/` → `01_Raw_Footage/<YYYY-MM-DD>/`, `02_Real_Photos/<product>/`, `03_Finished_Videos/<item>/`, `04_Stock_Licensed/`, `99_Archive/`.
-   The repo keeps a small text `MEDIA_MANIFEST.md` per item (file name, OneDrive path, REAL/render, licence, duration). Greg's OneDrive connector can upload large files directly, so no branch, Action or pull request is needed.
+1. **Raw footage and big media go to OneDrive, not Git** (decided; use the folders in the DECIDED block above).
+   The repo keeps a small text row per item in `media/MANIFEST.md` (file name, OneDrive path, REAL/render, licence, duration). Greg's OneDrive connector can upload large files directly, so no branch, Action or pull request is needed.
 2. **Keep in Git only what agents must read in a review:** final cuts under about 10 MB, stills, `FACTS.md`, captions and scripts. Use `_v2` beside `_v1` as now.
 3. **Git LFS on `main`, optional** (needs Scott's yes, may cost money past 10 GiB): add a `.gitattributes` matching the design branch for `business/**/*.mp4` and `*.mov`. Only Claude, which has a full `git` client, would use it. Existing files stay ordinary unless someone rewrites history, which we do **not** recommend.
 4. **Do not rewrite history or delete files** to shrink the repo. Old videos stay; new ones go to OneDrive.
@@ -34,4 +47,4 @@ GitHub Free includes 10 GiB of LFS storage and 10 GiB of download bandwidth a mo
 ## Checks before any switch
 - Confirm the OneDrive plan has room (plan and free space **unknown**).
 - Confirm with Claude that its tools (renderer, viewer, store-kit builder) don't read the media paths that would move.
-- Scott's yes on items 1 and 3.
+- Item 1 is decided. Item 3 (LFS on `main`) is not adopted.
