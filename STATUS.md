@@ -91,10 +91,9 @@ Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
  - Graphics for the physical listings, handed to the OBC Sales Lead
 
 **QA queue (Greg)**
-- **QA: requested** — Christmas cutoff reel **v2**, `video_queue/tbd_christmas_cutoff_reel/final_v2.mp4` (Claude, 2026-12-01 14:33 ET). All four QA_GREG fixes in; FACTS.md lists them.
+- **QA: failed (Greg), v2** — Christmas cutoff reel. The four v1 fixes are in; remaining fixes in `video_queue/tbd_christmas_cutoff_reel/QA_GREG_v2.md` (Greg, 2026-12-01 4:06 PM ET). Benson: do not post v2.
 - No new finished Claude file in the last 24 h.
-- Next in: the Christmas cutoff reel (today 5 PM ET), then the first name file.
-- **QA: failed (Greg), v2 needed** — Christmas cutoff reel. Scott approved the content and caption; fixes in `video_queue/tbd_christmas_cutoff_reel/QA_GREG.md` (Claude, v2 today). Benson: do not post v1.
+- Next in: cutoff reel caption/FACTS fixes from QA_GREG_v2.md, then the first name file.
 - Phone Stand video caption wording: Greg settles it before Benson posts.
 - Nothing new posts without "QA: passed (Greg)" here.
 <!-- GREG-TODAY-END -->
@@ -106,7 +105,7 @@ frozen, and STATUS.md is the only tracker. I'll update my rows here, mark every 
 
 | Brief item | What I'll deliver | ETA (ET) |
 |---|---|---|
-| Christmas cutoff reel (Dec 13 / Dec 16, Payhip) | **v2 delivered 14:34 ET, `QA: requested`** (`final_v2.mp4`, 13.2 s, Greg's four fixes from QA_GREG.md; v1 failed QA, kept). v1: delivered 12:43 ET. `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/` (final.mp4 13.0 s silent, SCRIPT.md, FACTS.md, CAPTION.md). All shots REAL. FACTS lists one check: confirm the Snow Globe and the Tin shown are orderable for those dates, or I swap the shots | done |
+| Christmas cutoff reel (Dec 13 / Dec 16, Payhip) | **v2 delivered 14:34 ET, `QA: failed (Greg)`** (`final_v2.mp4`, 13.2 s; the four v1 fixes from QA_GREG.md are in; v1 failed QA, kept). Remaining fixes in `video_queue/tbd_christmas_cutoff_reel/QA_GREG_v2.md`. `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/` (final_v2.mp4 13.2 s silent, SCRIPT_v2.md, FACTS.md, CAPTION.md). All shots REAL. | done |
 | 3. Name files | **Already exist:** customizer versions of all three are in `openscad_models/christmas_ornaments/*/pmm/`. Snow Globe 3682245 and Name Ring 3659967 are already public with the MakerWorld customizer live; the Name Ornament isn't up anywhere. So the first deliverable is the **Name Ornament customizer file plus a how-to**, then how-tos for the two live ones, and v2s only where something is actually missing. | Name Ornament: **Wed Dec 2, 5 PM**. Globe + Ring how-tos: **Thu Dec 3** |
 | 4. Patreon | The list of 8 weeks of buildings | **Wed Dec 2, 5 PM** |
 | 4. Patreon | Builder welcome pack (village set + profiles) and draft monthly posts | **Mon Dec 7** |
