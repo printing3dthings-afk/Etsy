@@ -35,7 +35,6 @@ jobs:
             echo "Not all base64 payloads are on the branch yet; skip decode this run."
             exit 0
           fi
-          # Already decoded and cleaned up?
           if ! ls "$RAW"/*.b64 "$RAW"/*.b64.part* >/dev/null 2>&1; then
             echo "No base64 payloads left; nothing to do"
             exit 0
@@ -46,17 +45,9 @@ jobs:
             if [[ -f "$RAW/$name.b64" ]]; then
               base64 -d "$RAW/$name.b64" > "$out"
             else
-              # shell glob sorts part00, part01, ...
               cat "$RAW/$name".b64.part* | base64 -d > "$out"
             fi
-            python3 -c '
-import sys
-p, expected = sys.argv[1], int(sys.argv[2])
-d = open(p, "rb").read()
-assert d[4:8] == b"ftyp", (p, d[:12])
-assert len(d) == expected, (p, len(d), expected)
-print("ok", p, len(d))
-' "$out" "${EXPECTED[$name]}"
+            python3 -c 'import sys; p, expected = sys.argv[1], int(sys.argv[2]); d = open(p, "rb").read(); assert d[4:8] == b"ftyp", (p, d[:12]); assert len(d) == expected, (p, len(d), expected); print("ok", p, len(d))' "$out" "${EXPECTED[$name]}"
           done
           rm -f "$RAW"/*.b64 "$RAW"/*.b64.part*
           rm -f .github/workflows/decode-real-timelapses-2026-12-01.yml
