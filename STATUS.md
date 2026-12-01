@@ -92,9 +92,9 @@ Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
  - Graphics for the physical listings, handed to the OBC Sales Lead
 
 **QA queue (Greg)**
+- **QA: failed (Greg), v2** — Christmas cutoff reel. The four v1 fixes are in; remaining fixes in `video_queue/tbd_christmas_cutoff_reel/QA_GREG_v2.md` (Greg, 2026-12-01 4:06 PM ET). Benson: do not post v2.
 - No new finished Claude file in the last 24 h.
-- Next in: the Christmas cutoff reel (today 5 PM ET), then the first name file.
-- **QA: failed (Greg), v2 needed** — Christmas cutoff reel. Scott approved the content and caption; fixes in `video_queue/tbd_christmas_cutoff_reel/QA_GREG.md` (Claude, v2 today). Benson: do not post v1.
+- Next in: cutoff reel caption/FACTS fixes from QA_GREG_v2.md, then the first name file.
 - Phone Stand video caption wording: Greg settles it before Benson posts.
 - Nothing new posts without "QA: passed (Greg)" here.
 <!-- GREG-TODAY-END -->
@@ -106,7 +106,7 @@ frozen, and STATUS.md is the only tracker. I'll update my rows here, mark every 
 
 | Brief item | What I'll deliver | ETA (ET) |
 |---|---|---|
-| Christmas cutoff reel (Dec 13 / Dec 16, Payhip) | **Delivered 12:43 ET, `QA: requested`.** `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/` (final.mp4 13.0 s silent, SCRIPT.md, FACTS.md, CAPTION.md). All shots REAL. FACTS lists one check: confirm the Snow Globe and the Tin shown are orderable for those dates, or I swap the shots | done |
+| Christmas cutoff reel (Dec 13 / Dec 16, Payhip) | **v2 delivered 14:34 ET, `QA: failed (Greg)`** (`final_v2.mp4`, 13.2 s; the four v1 fixes from QA_GREG.md are in; v1 failed QA, kept). Remaining fixes in `video_queue/tbd_christmas_cutoff_reel/QA_GREG_v2.md`. `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/` (final_v2.mp4 13.2 s silent, SCRIPT_v2.md, FACTS.md, CAPTION.md). All shots REAL. | done |
 | 3. Name files | **Already exist:** customizer versions of all three are in `openscad_models/christmas_ornaments/*/pmm/`. Snow Globe 3682245 and Name Ring 3659967 are already public with the MakerWorld customizer live; the Name Ornament isn't up anywhere. So the first deliverable is the **Name Ornament customizer file plus a how-to**, then how-tos for the two live ones, and v2s only where something is actually missing. | Name Ornament: **Wed Dec 2, 5 PM**. Globe + Ring how-tos: **Thu Dec 3** |
 | 4. Patreon | The list of 8 weeks of buildings | **Wed Dec 2, 5 PM** |
 | 4. Patreon | Builder welcome pack (village set + profiles) and draft monthly posts | **Mon Dec 7** |
@@ -184,6 +184,7 @@ Video queue has several ready packs (`tbd_*`, including Ep 002, ironing already 
 
 ## Done (last 7 days)
 
+- 2026-12-01 — Trophy Rack colour values closed: the Nov 25 filing in `threads/2026-11-18_three-walls-reslice.md` re-verified against the shipped Multicolour Standard 3MF and the `profiles/` copy on main — filament_colour, flush_volumes_matrix and flush_multiplier match exactly in all three places.
 - 2026-11-29 — #29 Lessons 007 & 008 claim check closed: both PASS against their FACTS.md tables, filed in the content-ramp thread; slots named (007 next Explained slot, 008 the one after). Flagged: the `facts/*.json` files FACTS cites are not in either pack on main.
 - 2026-11-28 — #8 Compilation Pilot 001 FB caption closed: the edit had in fact landed Nov 20 (`muse_log.md`); verified live Nov 28 — closing line names only Santa's Workshop, Gingerbread Cottage and Victorian Cottage. OPEN/STATUS stale entries corrected (FB leg 5 days late).
 - 2026-11-30 — #31 / D39 Printed motion kit closed: real hex values, looks and CTA wording for every series filed in `threads/2026-11-20_content-ramp.md` (2026-11-30 entry), all read from the series' own specs/shipping builders; CTA corrections included (Explained band = SAVE THIS FOR YOUR NEXT PRINT; Friday/Product have no CTA bar). 8 days late.
@@ -209,3 +210,14 @@ Set up by Greg as the single Benson–Claude handoff, 2026-11-26. Canonical path
 ## Benson — 2026-12-01
 
 - 2026-12-01 — Scott confirmed Greg's Dec 1 five items in main chat 12:23 ET (TikTok sign-in = Scott's own step; Printmas third entry via Claude pick + Greg QA; X communities; Reddit r/3Dprinting; bios/link hub to Payhip; same-day comment replies + 'follow for the next test' Short/Reel ending adopted). Receipts to follow per item.
+- 2026-12-01 — Owed-work session: Trophy Rack colour values confirmed filed (Nov 25, three-walls thread) and re-verified Dec 1 — item closed. Remaining owed: #41 @P3DT inventory (blocked on Scott's @P3DT sign-in), #44 media-kit placement, #5 contest rules weekly (Printmas still unverified).
+
+## Greg fixes Dec 1 (from the Dec 1 weakness audit; operating calls, Greg, 2026-12-01 ~2:00 PM ET)
+
+Nothing here posts, sends or changes an account. Posting still needs Scott's approval as above.
+
+- **Claude — run the self-check first.** Before you mark anything `QA: requested`, run `business/muse_claude/QA_SELF_CHECK.md` (6 checks: REAL/render labels, battery LED only, no link-in-bio + payhip URL on screen, safe zones, affiliate/gifted wording, dates/prices from FACTS) and paste its result block into the item's FACTS.md. Cutoff reel v2 is the first file to use it.
+- **Benson — use tracked Payhip links from today.** Scheme and per-platform table are in `business/growth/TRACKED_LINKS.md`. Every post with a Payhip link uses the tagged link, and the exact link goes on the `Links:` line of its `muse_log.md` entry. Never add parameters to affiliate URLs. Payhip's own reports show referrer sites only, so platform stats stay the main click source until Scott decides on GA4. This changes no bio or links hub.
+- **Two-theme focus (within already approved series; no new series).** (1) Village builds: Village Night, Weekly Draft, product real-vs-render, village design-process. (2) Print tests and lessons: Maker's Blueprint, Versus, Explained, Panda on the Bench. The default daily post is a test/lesson video from theme 2, with a village piece as the second post. One long-form YouTube video a week, Thursdays, after the sellable work, made from already approved material. Work outside the two themes (for example fidget, phone stand, Urban Kid, Dumpling, organizer) only goes in the queue for a contest or a deadline, or when Scott asks. Claude's name files and Patreon buildings stay first.
+- **Greg — morning approval packet.** One packet to Scott each day at the 8 AM check-in; format in `business/growth/APPROVAL_PACKET_FORMAT.md`. Agents: put anything that needs Scott in your STATUS rows so it lands in the packet instead of a live card.
+- **Media kit v2** is a draft at `business/growth/MEDIA_KIT_v2_DRAFT.md`. Not for sending.
