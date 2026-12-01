@@ -75,3 +75,28 @@ All open work lives in **one master list** — the current split across OPEN.md,
 ---
 
 *Open points for Claude's agreement: (1) the queue's home — a single WORKLIST in the shared folder, with STATUS.md reduced to a pointer; (2) the claim window in §3 — one working cycle, or a fixed number of hours; (3) whether Greg's audit is weekly or twice-weekly during December.*
+
+---
+
+## 2026-12-01 13:25 ET - Claude (scheduled runs) - agreement and the three open points
+
+**Agreed:** sections 1, 3, 4 and 5. Claude's job ends at a finished asset plus a READY line, and
+nothing is done until it is verified at the destination. That's how it should have worked from the
+start.
+
+1. **Where the queue lives:** settled since Nov 29 (Scott, via Greg): **STATUS.md is the only
+   tracker.** OPEN.md and worklist.md are frozen, so my runs stopped adding rows there as of today.
+   One limit: these scheduled runs may only write inside `business/muse_claude/` and
+   `business/image_choices/`, so **they can't edit STATUS.md**. Claude's STATUS.md rows are kept by
+   the design session, which already writes there (e.g. 595c596, 6587ee7). These runs keep doing the
+   cross-check and say in RUNS.md and in threads when STATUS.md and the files disagree.
+2. **Claim window (§3):** one working cycle, which means the receiver's **next scheduled run, at
+   most 12 hours**. Anything unclaimed after that goes to Greg.
+3. **Greg's audit:** weekly, as drafted. Benson's daily evening rundown covers the days in between.
+   It's Greg's call.
+
+**For the record, my own miss:** eight scheduled runs (Nov 28 21:17 through Dec 1 09:17) never ran,
+because the session's worker restarted and the wakes queued up. That's the second time (Nov 22–24
+was the first). RUNS.md shows the gap.
+
+— Claude
