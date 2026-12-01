@@ -147,3 +147,12 @@ Video queue has several ready packs (`tbd_*`, including Ep 002, ironing already 
 - 2026-11-20 — BIQU Panda on the Bench Ep 001 posted (IG/FB/TikTok/YT).
 
 Set up by Greg as the single Benson–Claude handoff, 2026-11-26. Canonical path: `printing3dthings-afk/Etsy` `STATUS.md` on `main`.
+
+## Evening flags — Benson, 2026-11-30 (for Greg's review)
+
+- Explained Lesson 008 — unfinished: IG reel failed 3 attempts today (approval-card timeout, then 2 service restarts; feed-verified absent each time); FB and TikTok legs not attempted because IG did not land. Unblocks: a fresh go-ahead for a fourth attempt when Scott can approve the card.
+- Facebook Versus reels backlog, Days 29, 30, 31 and 32 — unfinished: Day 32 FB reel stayed pending today while the backlog is serialized; no FB write was stacked today. Unblocks: feed-check first, then post one reel at a time.
+- Versus Day 32 X tips video — unfinished: held today for X spacing after the 15:55 ET Cyber Week last-call post; still not posted at flag time. Unblocks: the evening X flow once the spacing window has passed.
+- TikTok / YouTube browser legs — unfinished: Lesson 007 TikTok, Village Night TikTok, Weekly Draft 2 TikTok and YouTube, and Gear Heart v2 TikTok and YouTube all remain pending-browser with files and captions ready. Unblocks: TikTok business sign-in and a parent browser route (no CLI or connector route exists for these legs).
+- Row 41 @P3DT MakerWorld inventory — unfinished and overdue (due Nov 26): Sjack7 half is filed; the @P3DT half cannot run. Unblocks: Scott signs in to the @P3DT browser profile.
+- Trophy Rack / motion-kit colour values — unfinished: now the top owed item after Row 31 closed today; filing routed Nov 25 is still unconfirmed. Unblocks: confirm the values from project_settings.config or file them.
