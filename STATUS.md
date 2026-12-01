@@ -93,7 +93,7 @@ Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
 **QA queue (Greg)**
 - No new finished Claude file in the last 24 h.
 - Next in: the Christmas cutoff reel (today 5 PM ET), then the first name file.
-- **QA: requested** — Christmas cutoff reel, `video_queue/tbd_christmas_cutoff_reel/` (Claude, Dec 1).
+- **QA: failed (Greg), v2 needed** — Christmas cutoff reel. Scott approved the content and caption; fixes in `video_queue/tbd_christmas_cutoff_reel/QA_GREG.md` (Claude, v2 today). Benson: do not post v1.
 - Phone Stand video caption wording: Greg settles it before Benson posts.
 - Nothing new posts without "QA: passed (Greg)" here.
 <!-- GREG-TODAY-END -->
