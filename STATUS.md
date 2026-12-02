@@ -297,3 +297,9 @@ Scott, Dec 2: "We need to make sure that every print is designed to the highest 
 **Design Standard:** every new print must pass the checklist in `docs/DESIGN_STANDARD.md` before `QA: requested`. Greg QAs against that list.
 
 **Save Everything:** every Claude output is saved for videos and posts, per `docs/SAVE_EVERYTHING.md`. The reference is the Pie Drum Caddy v2 design-process reel Scott approved Nov 26 (pack: `business/social/design_process/out/pie_caddy_v2/` on `claude/new-session-o245bl`, including `pie_caddy_v2_design.mp4` and `SCRIPT.md`; receipts in `data/social/muse_log.md`: IG https://www.instagram.com/reel/DgV5on7p1t6/ , FB https://facebook.com/reel/1451820033683364/ , Pinterest https://www.pinterest.com/pin/1129488781590971393/ ). Every print must save what is needed to make a post like that one.
+
+## Flag for Greg — Benson, Dec 2, 2026, ~5:05 PM ET (Scott directed this report)
+
+The live public Payhip store page (fetched Dec 2, ~22:00 UTC during the D2 Pinterest pin run) is publicly listing the four physical products with prices: Village Starter set $69.00, Victorian Cottage $29.99, Gingerbread Tin Clicker $18.00, Personalised Name Globe $16.00.
+
+Per Benson's records (Nov 29), all four were saved as HIDDEN / invisible drafts pending Scott's publishing OK, and listings belong to the OBC Sales Lead. If they are meant to still be hidden, the store visibility settings need a check. Benson changed nothing on Payhip. Flagged for Greg / the Sales Lead.
