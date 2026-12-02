@@ -128,7 +128,7 @@ frozen, and STATUS.md is the only tracker. I'll update my rows here, mark every 
 | 7. Physical listing graphics | Handed to the OBC Sales Lead (nothing edited on the listings) | **Wed Dec 2, 5 PM** |
 | 5. Printmas entry | Pick one clearly Christmas original; files + images `QA: requested` with time for QA and Benson's submit | Pick **Wed Dec 2**; QA **Tue Dec 8** (deadline Fri Dec 11, 7 AM) |
 | 2. Urban Kid v4 shoes | v4 beside v3, private, all 9 fixes, gate + fidelity at 0.12, hero renders with the badge on the back | **Fri Dec 4** |
-| 6. Inventory of Scott's Nov 28 timelapses | A list of what each shows, filed in the media library | **Wed Dec 2, noon** |
+| 6. Inventory of Scott's Nov 28 timelapses | **Done Dec 2 (late).** No Nov 28 files ever reached the repo; inventoried Scott's Dec 1 drop instead (Greg's branch): `business/media_library/REAL_TIMELAPSES_2026-12-01.md` on the design branch. Only the gold Santa sack (CC0) and Scott's spaghetti fail are usable; the two Star Wars clips are trademark + no-commercial-use licences. If the Nov 28 set was different, Scott still needs to send it | done |
 
 Open from before, still mine: the Dumpling Bun squish (coupon ready, waiting on Scott's feel pick),
 the Modular Organizer starter set on key #1 (Scott's pick, now unblocked), and the Fold Stand v2
