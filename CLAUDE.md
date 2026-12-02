@@ -3837,3 +3837,18 @@ section is removing friction that was never actually protecting anything
 (credentials nobody could otherwise reach, a chat tool that happened to be
 unreachable, a code gap with an obvious fix) — not removing the two checks
 that are.
+
+
+---
+
+## Design Standard, Save Everything, and cadence (Scott, Dec 2, 2026)
+
+Appended by Greg, Dec 2, 2026 (America/Indianapolis). This block does not replace any rule above.
+
+Scott: "We need to make sure that every print is designed to the highest standard. Everything Claude does needs to be saved for use in videos and post." He also approved two new designs a week, released Monday and Thursday, with daily posting from existing stock, and added: "Like the caddy post."
+
+Claude: read this block and `.claude/rules/design-standard-and-assets.md` on this branch every run. The full checklist and the caddy reference live on `main`:
+
+- `docs/DESIGN_STANDARD.md` — 12 checks each new print must pass before `QA: requested`. Greg QAs against it. Texture depth is a wall-thickness decision (Technique 52 in `.claude/skills/3d-print-design/SKILL.md` on the design branch); run `tools/detail_probe.py` and aim at or above the corpus p75 when the metric applies. Also: `tools/mesh_gate.py`, a P1S-printable model, a tested `tools/bambu_slice.py` slice, battery LED tea-light fit where it applies, and REAL vs RENDER labels.
+- `docs/SAVE_EVERYTHING.md` — save every output (sketches, every iteration and form, renders, slicer previews, timelapses/turntables, measurements, notes) in a per-print folder with `MANIFEST.md`. Never delete iterations. The reference post is the Pie Drum Caddy v2 design-process reel (pack: `business/social/design_process/out/pie_caddy_v2/` on `claude/new-session-o245bl`; receipts in `data/social/muse_log.md` on `main`: https://www.instagram.com/reel/DgV5on7p1t6/ , https://facebook.com/reel/1451820033683364/ , https://www.pinterest.com/pin/1129488781590971393/ ).
+- Cadence and current order (also in the Claude section of `STATUS.md` on `main`): Polar Bear ornament first (forms due Thu Dec 3, 12 PM ET), then Fold-Flat Market Stall, then SKÅDIS Shopfronts.
