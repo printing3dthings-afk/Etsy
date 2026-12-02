@@ -57,7 +57,7 @@ Cutoff post caption: no standalone final text was in the repo, in Outlook, or on
 | D2-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2, same rules as P1, a different product. | recurring Payhip pins | standing rule Dec 2 | Benson | LATE |  |  |
 | D2-P3 | 12:30 PM | 1:00 PM | Pinterest | Payhip pin 3, same rules as P1, a different product. | recurring Payhip pins | standing rule Dec 2 | Benson | LATE |  |  |
 | D2-S6 | 1:30 PM | 2:00 PM | X | Versus Day 32 tips video (One at a time vs Full plate; same file as the Nov 30 IG/TikTok legs). Open on the comparison, close on a question, one hashtag max. | already posted on IG/TikTok Nov 30 | standing rule Dec 2 | Benson | LATE |  |  |
-| D2-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 29 reel. Feed check first (Dec 1 write was uncertain and the feed showed it not landed). | already in the Versus series, posted on other platforms | standing rule Dec 2 | Benson | LATE |  |  |
+| D2-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 29 reel. Feed check first (Dec 1 write was uncertain and the feed showed it not landed). | already in the Versus series, posted on other platforms | standing rule Dec 2 | Benson | POSTED | 10:10 AM | muse_log.md 2026-12-02 10:10 EST Facebook line |
 | D2-S8 | 5:00 PM | 5:30 PM | X | Versus Day 33 tips video (at least 3 hours after D2-S6). Open on the comparison, close on a question, one hashtag max. | already in the Versus series | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D2-TT1 | — | — | TikTok, YouTube | Lesson 008 TikTok already live Dec 1 (receipt still owed). Remaining legs: Gear Heart v2, Lesson 007, Village Night, Weekly Draft 2. | files and captions ready; posted or approved on other platforms | — | Benson | BLOCKED: TikTok business sign-in, Scott |  |  |
 
