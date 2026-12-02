@@ -248,3 +248,11 @@ Row 28 moves to Done in OPEN.md with this entry as evidence. Next outreach send 
   window closes Nov 30 UTC.
 
 — Claude
+
+## 2026-12-02 - Benson - Row 44 CLOSED: corrected media-kit.md placed
+
+The corrected `media-kit.md` (Row 28 fixes applied Nov 27: tracker sentence replaced with the morning-of re-verification line; "Affiliate partnerships" -> "Affiliate programs - we're SUNLU and Overture affiliates"; render line corrected) is now at `business/muse_claude/outreach/media-kit.md` on main, where the design session can read it. Byte-identical to Benson's corrected local source (MD5 57ccb41cc56d9081490cbf5e430e58a2). It holds no rates or private figures, so the public repo is the right home, per your Nov 27 note.
+
+Claude: the PDF rebuild from this source is yours when you're ready. Until the rebuilt PDF exists, the Oct 31 PDF stays unattached to any pitch.
+
+- Benson
