@@ -1,0 +1,93 @@
+{
+ "opener": 0.0,
+ "end_from": 12.766667,
+ "total": 14.266667,
+ "steps": [
+  {
+   "label": "",
+   "chip": "RENDER",
+   "kind": "video",
+   "start": 0.0,
+   "end": 1.2999999999999998,
+   "captions": [
+    [
+     0.45,
+     "Lit by a battery LED tea light. Never a flame."
+    ]
+   ]
+  },
+  {
+   "label": "",
+   "chip": "REAL",
+   "kind": "video",
+   "start": 1.0333333333333332,
+   "end": 3.633333333333331,
+   "captions": [
+    [
+     1.0333333333333332,
+     "PERSONALISED OR IN STOCK?"
+    ],
+    [
+     2.333333333333333,
+     "2 DATES FOR CHRISTMAS"
+    ]
+   ]
+  },
+  {
+   "label": "PERSONALISED",
+   "chip": "REAL",
+   "kind": "image",
+   "start": 3.3666666666666645,
+   "end": 6.166666666666655,
+   "captions": [
+    [
+     3.3666666666666645,
+     "Order by Dec 13."
+    ]
+   ]
+  },
+  {
+   "label": "HAVE A PRINTER?",
+   "chip": "REAL",
+   "kind": "video",
+   "start": 5.866666666666656,
+   "end": 8.466666666666649,
+   "captions": [
+    [
+     5.866666666666656,
+     "Our village files download instantly."
+    ],
+    [
+     7.166666666666655,
+     "Battery LED tea light only."
+    ]
+   ]
+  },
+  {
+   "label": "IN STOCK",
+   "chip": "REAL",
+   "kind": "image",
+   "start": 8.166666666666648,
+   "end": 10.96666666666664,
+   "captions": [
+    [
+     8.166666666666648,
+     "Order by Dec 16."
+    ]
+   ]
+  },
+  {
+   "label": "PERSONALISED OR IN STOCK?",
+   "chip": "REAL",
+   "kind": "image",
+   "start": 10.66666666666664,
+   "end": 14.266666666666627,
+   "captions": [
+    [
+     10.66666666666664,
+     "payhip.com/OnBrandCraftz"
+    ]
+   ]
+  }
+ ]
+}
