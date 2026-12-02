@@ -344,3 +344,35 @@ Printed and read by Scott, Nov 26, 2026. Tags printed: 0.06 / 0.12 / 0.18. Scott
 ## Dumpling Bun Squish Coupon — test upload (2026-11-30)
 
 - **TEST - Dumpling Bun Squish Coupon (TPU) — Sjack7 model 3718150, PRIVATE** — https://makerworld.com/en/models/3718150-test-dumpling-bun-squish-coupon-tpu — profile 4274297 "Standard". Uploaded Nov 30, 2026; closes owed Row 45.
+
+## Full live inventory — @P3DT / Printing3DThings (captured 2026-12-01, OPEN row 41 — CLOSES the row)
+
+Account check PASSED: avatar menu reads "Printing3DThings" (@P3DT), confirmed 2026-12-01 22:05 EST after Scott signed in to the P3DT browser profile himself. Read-only; nothing edited/uploaded/deleted.
+TOTAL: 24 published models, 88 print profiles (page total matches the per-model sum). ALL 24 Public. Private: 0. Failed (0) / Verifying (0).
+Source: the account's own model management list makerworld.com/en/@P3DT/upload ("3D Models" tab, viewed as owner), paged to "No more data". Per-model profile counts only; release dates not captured in this pass.
+Draft (1): an unpublished EDIT of published model 3560658 (Gingerbread Tin Clicker), 1 profile shown ("Tin Clicker — Standard", last edited 2026-11-06 19:45); the edit page shows Visibility = Public. Not a separate model.
+
+1. Fuzzy Skin Sampler — Find Your Texture by Touch | 3692158 | Public | profiles: 1
+2. Personalised Snow Globe Ornament — Customizer | 3682245 | Public | profiles: 2
+3. Ironing Test Coupon — 4 Settings, One Plate | 3665620 | Public | profiles: 1
+4. Gear Heart — 15 Turning Gears & Barbed Pins | 3665396 | Public | profiles: 4
+5. Personalised Name Ring Ornament — Customizer | 3659967 | Public | profiles: 2
+6. Candy Lighthouse | 3605973 | Public | profiles: 4
+7. Gift Box Lantern | 3598216 | Public | profiles: 5
+8. Crescent Valet | 3598189 | Public | profiles: 5
+9. Gingerbread Tin Clicker — Storage Tin + Clicker Lid | 3560658 | Public | profiles: 6
+10. Fit Test Plate — Find Clearances That Work | 3521760 | Public | profiles: 2
+11. Victorian Santa's Workshop | 3518521 | Public | profiles: 4
+12. Candy Cane Chapel | 3516480 | Public | profiles: 4
+13. Townhouse | 3516417 | Public | profiles: 4
+14. Tombstone — Carved | 3516369 | Public | profiles: 4
+15. Haunted Undertaker | 3516305 | Public | profiles: 4
+16. Haunted Schoolhouse | 3508999 | Public | profiles: 4
+17. Gingerbread Cottage | 3499387 | Public | profiles: 4
+18. Haunted Cemetery | 3497569 | Public | profiles: 4
+19. Haunted Chapel | 3497393 | Public | profiles: 4
+20. Haunted Post Office | 3496014 | Public | profiles: 4
+21. Haunted Bakery | 3495721 | Public | profiles: 4
+22. Haunted General Store | 3495691 | Public | profiles: 4
+23. Victorian Clock Tower | 3493682 | Public | profiles: 4
+24. Victorian Cottage | 3489955 | Public | profiles: 4
