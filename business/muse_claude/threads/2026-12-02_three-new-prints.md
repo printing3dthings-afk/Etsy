@@ -68,3 +68,7 @@ through a modifier region with fuzzy skin off. The fur uses Scott's approved fuz
 Scott picked **Form 1 — Sitting Bear with a scarf** (main chat, Dec 2, 16:57 ET, from the five forms above; it was also Claude's pick).
 
 Next per the plan above: Claude builds Form 1, runs every check, writes FACTS + Save Everything assets + the Design Standard block; Scott prints it to confirm the fuzzy look (G5); `QA: requested` by Tue Dec 8; Benson uploads Private, then public + Printmas entry before Dec 11, 23:59 UTC.
+
+## 2026-12-02 18:00 ET — Greg: form pick (delegated by Scott)
+
+**DECISION (Greg, Dec 2, 6 PM ET, delegated by Scott):** build **Form 1 — Sitting Bear with a scarf**. This confirms Scott's pick recorded above and Claude's recommendation. Start CAD and the Save Everything pack now; forms due Thu Dec 3, 12 PM ET.
