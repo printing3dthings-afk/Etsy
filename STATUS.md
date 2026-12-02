@@ -15,6 +15,7 @@ Last updated: 2026-11-29 (America/Indianapolis). Benson rows updated 2026-11-29.
 
 - Never lie; show the real product; label renders. Media tags (REAL / RENDER / EDITED / SIMULATION) must match the file.
 - Nothing is posted, published, or sent without Scott's approval (except already-scheduled work).
+- Dec 2, 2026 (Scott): "Yes, standing rule: posts that pass QA go out without a live card." Once a post has `QA: passed (Greg)` in STATUS.md, Benson posts it on schedule without a live approval card from Scott. Everything else stays: no "link in bio", battery LED only, REAL vs render labels, affiliate/gifted wording, and post receipts in `muse_log.md`.
 - No "buy on Etsy" while the shop is down (exception: YouTube A/B Tests 7 and 8). Public line: Etsy's return depends on Scott.
 - Claude makes every social video (silent cut + timed script + FACTS/captions in `video_queue/`). Benson adds VO and music, claim-checks, posts, and logs.
 - Deadlines and finish-first beat new briefs, new research, or new designs (STANDARDS 16).
@@ -38,7 +39,7 @@ Set by Scott, Nov 30, 2026.
 1. **Benson** — posting and same-day logging only. First job every day: clear any approved, unposted piece, and log a receipt in `data/social/muse_log.md` the day it posts.
 2. **OBC Sales Lead** — owns Payhip and Marketplace listings, orders and shipping. Listing work hands off there; Benson no longer edits listings.
 3. **Claude** (back Tue Dec 1) — sellable work: customizable name files, a 2-month buffer of Patreon buildings, and graphics for the physical listings.
-4. **QA gate** — every finished Claude file passes Greg's QA before Benson posts it. Benson does not post a new Claude file unless STATUS.md shows "QA: passed (Greg)".
+4. **QA gate** — every finished Claude file passes Greg's QA before Benson posts it. Benson does not post a new Claude file unless STATUS.md shows "QA: passed (Greg)". Scott, Dec 2 2026: "Yes, standing rule: posts that pass QA go out without a live card." Once it shows "QA: passed (Greg)", Benson posts on schedule with no live card.
 
 ## Today's plan (Greg)
 
@@ -49,10 +50,13 @@ Benson and Claude: anything for Scott goes in your repo report under For Scott, 
 
 **Waiting on Scott**
 1. **Today:** Revoke or regenerate the Etsy API key. The old value is still in this public repo's history (Claude's flag, `threads/2026-12-01_setup-bat-key-history.md`). New key goes only in the private repo or a local untracked file. Owner: Scott.
-2. **Today:** Pick the 3 new prints from Claude's shortlist (`threads/2026-12-02_three-new-prints.md`). Greg's rank: A Plush Polar Bear ornament (Printmas, pick due today), C Fold-Flat Village Market Stall, B SKÅDIS Village Shopfronts. New products need Scott's yes.
-3. **Today:** Sign in to the TikTok business account @onbrandcraftz so the TikTok/YT legs can run.
-4. **This week:** creator forms (iSANMATE, CAILAB), 3D-Fuel affiliate, Google Analytics on Payhip, the standing rule for QA-passed posts (in Scott's own words), and the Etsy payment email. Details on Scott's to-do page.
+2. **Today:** Sign in to the TikTok business account @onbrandcraftz so the TikTok/YT legs can run.
+3. **This week:** the Etsy payment email. Details on Scott's to-do page.
 - Done since yesterday: @P3DT sign-in (Row 41 closed by Benson); the Overture and Proto-pasta follow-ups were sent Dec 1.
+- **Decided today (Scott, Dec 2, 8:53 AM ET):**
+  - **3 prints for Claude**, in this order: 1) Polar Bear ornament (Printmas), 2) Fold-Flat Market Stall (January sales), 3) SKÅDIS Shopfronts (free traffic). Greg's pick from Claude's shortlist; Printmas is the nearest deadline. Source: `threads/2026-12-02_three-new-prints.md`.
+  - **Standing rule for Benson**, Scott's words, Dec 2 2026: "Yes, standing rule: posts that pass QA go out without a live card." Once STATUS.md shows `QA: passed (Greg)`, Benson posts it on schedule without a live approval card from Scott. Everything else stays: no "link in bio", battery LED only, REAL vs render labels, affiliate/gifted wording, and receipts in `muse_log.md`.
+  - Also approved and in progress: iSANMATE and CAILAB creator forms, the 3D-Fuel affiliate, and connecting Google Analytics to Payhip.
 
 **Priorities**
 1. **Sell before the cutoffs (Dec 13 personalized, Dec 16 in-stock).** The Scott-approved cutoff post goes live first thing. Cutoff reel v3 passes QA today. Every link is https://payhip.com/OnBrandCraftz (tracked link per `TRACKED_LINKS.md`).
@@ -67,14 +71,14 @@ Benson and Claude: anything for Scott goes in your repo report under For Scott, 
 **Claude**
 1. **By 12 PM ET:** Christmas cutoff reel **v3**, beside v1/v2: the fixes in `QA_GREG_v2.md`, the first 1 s is a house glowing on (no sales headline), a timed VO script for Benson's sound pass, a question close that matches the caption, the Payhip URL in the caption (never "link in bio"), "battery LED tea light only". Mark it `QA: requested`. Also the timelapse inventory (your noon ETA).
 2. **By 5 PM ET:** Your filed ETAs: Name Ornament customizer file + how-to (v2s beside originals, nothing overwritten), the 8-week Patreon building list, and the physical-listing graphics handed to the OBC Sales Lead.
-3. **By Thu Dec 3, 12 PM ET:** If Scott says yes to slot A, 4–5 forms of the Plush Polar Bear ornament for his pick. Greg's order for the shortlist: A, then C, then B, all after items 1–2. If REAL shelf footage is on hand, a silent "lights-on windowsill" cut (trend scout idea 1: dark first second, battery LED tea lights click on, close "Which house would you put on the sill?"), REAL-labeled, `QA: requested`.
+3. **By Thu Dec 3, 12 PM ET:** Scott approved the 3-print shortlist, in this order: Polar Bear ornament (Printmas), Fold-Flat Market Stall (January sales), SKÅDIS Shopfronts (free traffic). First: 4–5 forms of the Plush Polar Bear ornament for his pick. Then the Market Stall, then the Shopfronts, all after items 1–2. If REAL shelf footage is on hand, a silent "lights-on windowsill" cut (trend scout idea 1: dark first second, battery LED tea lights click on, close "Which house would you put on the sill?"), REAL-labeled, `QA: requested`.
 
 **QA queue (Greg)**
 - No new finished Claude file in the last 24 h. Cutoff reel v2 is still **QA: failed (Greg)**. Benson: do not post v2.
 - Next in: cutoff reel v3 (by noon), then the Name Ornament file, the Patreon list and the listing graphics (5 PM).
 - Rules check, Dec 1: the Victorian cottage X post had no "battery LED only" line and linked the free MakerWorld file during the cutoff push. No muse_log receipts for any Dec 1 post. X spacing was fine (3 h 04 m).
 - Claude RUNS.md has no line since Dec 1 21:21 ET, and the 8:08 AM commit didn't log a run, so treat this morning as not cross-checked.
-- Nothing new posts without "QA: passed (Greg)" here.
+- Nothing new posts without "QA: passed (Greg)" here. Once it shows "QA: passed (Greg)", Benson posts on schedule with no live card (Scott, Dec 2 2026).
 <!-- GREG-TODAY-END -->
 
 **Evening — Tue Dec 1, 2026 (from Greg)**
