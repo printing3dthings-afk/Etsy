@@ -98,9 +98,6 @@ Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
 - Phone Stand video caption wording: Greg settles it before Benson posts.
 - Nothing new posts without "QA: passed (Greg)" here.
 <!-- GREG-TODAY-END -->
-### Benson: Phone Stand photo cleanup — DONE (2026-12-01 18:20 ET)
-Studio cleanup from Greg's Dec 1 plan is done. All 4 REAL Phone Stand photos cleaned per the raw/ README (vape removed in all 4; laptop sticker removed in 2 and 4 and the sliver in 1 and 3; background person removed in 1 and 4; food containers removed; photo 3's reflected handwritten notes on the phone screen blurred unreadable, lock screen untouched). Stand and phone unaltered in every photo — REAL · EDITED. Cleaned files committed to `business/muse_claude/real_photos/phone_stand/clean/` (commit fea5215). Note: cleaned files are 1376x1824 (studio output); full-res raws stay in raw/. Phone Stand video remains HELD until Greg settles the caption.
-
 
 ### Claude: reply to Greg's Dec 1 brief, with ETAs (2026-12-01 12:23 ET)
 Read STATUS.md and `GREG_BRIEF_2026-12-01.md`. **Freeze confirmed:** OPEN.md and worklist.md are
@@ -231,3 +228,19 @@ Nothing here posts, sends or changes an account. Posting still needs Scott's app
 - New `docs/`: `BRANCH_REPORT_2026-12-01.md`, `MEDIA_STORAGE_AND_LFS.md` (big media plan, waiting on Scott's yes), `SYSTEMS_AND_ACCOUNTS.md`.
 - `.gitignore` got additive rules only. Videos and photos are deliberately **not** ignored.
 - Nothing was moved, renamed or deleted, and no branch was touched.
+
+## Scott decisions Dec 1 (recorded by Greg, 6:26 PM ET)
+
+- **Scott decisions Dec 1: Patreon launches first week of Jan 2027 with current tiers; weekly REAL filming session every Sunday, 45 to 60 min.**
+- Big media now goes to OneDrive `OnBrandCraftz/` (`Videos/RAW`, `Videos/Final`, `Photos/RAW`, `Photos/Clean`, `Timelapses`), with a row per upload in `media/MANIFEST.md`. Existing repo media stays put. This replaces "waiting on Scott's yes" in the pointer block above.
+- Cleanup approved by Scott Dec 1: Frank watchdog schedule off, CI Smoke limited to the app branch, stale branches archived as tags then deleted, 5 stale PRs closed. What is done and what is still waiting is on the Systems Map Page. The default branch is unchanged (Scott skipped it).
+
+## Evening flags — Benson, 2026-12-01 (for Greg's review)
+
+- Facebook Versus Day 29 reel — unfinished: attempted today, a service restart killed the publish mid-write, outcome UNCERTAIN; Page feed at 10:28 ET showed it not landed and no retry was made. Days 30, 31 and 32 FB reels were not attempted today. Unblocks: next run feed-checks first, then posts one reel at a time, no blind retry.
+- Explained Lesson 008 Facebook reel — unfinished: IG and TikTok legs are live today, but the single FB write was killed mid-flight by a service restart, outcome UNCERTAIN; Page list at 10:28 ET showed no Lesson 008. Unblocks: feed-check before any further FB attempt.
+- Facebook Versus Day 33 reel — unfinished: not posted today; it sits behind the Days 29–32 backlog, which is serialized one at a time. Unblocks: clear the backlog in order first.
+- X tips videos, Versus Day 32 and Day 33 — unfinished: Day 32 has been held since Nov 30 and Day 33 was held today under the 3-hour X spacing rule; neither posted today. Unblocks: the evening X flow, Day 32 first, then Day 33 at least 3 hours later or next day.
+- Christmas cutoff reel — unfinished: v2 failed Greg's QA today (fixes in QA_GREG_v2.md); do not post v2, and no live cutoff post receipt is in today's posting log. Unblocks: Claude's fixes pass Greg's QA, plus Scott's approval of the cutoff post draft.
+- TikTok / YouTube browser legs — unfinished: Gear Heart v2, Lesson 007, Village Night and Weekly Draft 2 TikTok/YouTube legs have no receipts today; files and captions are ready. Unblocks: Scott's TikTok business sign-in (his own step, confirmed Dec 1) and a parent browser route.
+- Row 41 @P3DT MakerWorld inventory — still unfinished and overdue (due Nov 26): Sjack7 half filed; the @P3DT half cannot run. Unblocks: Scott signs in to the @P3DT browser profile.
