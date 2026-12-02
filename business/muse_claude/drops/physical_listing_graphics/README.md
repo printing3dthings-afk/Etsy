@@ -33,3 +33,19 @@ Self-check (Claude), physical-listing graphics, 2026-12-02 15:30 ET:
 4. Safe zones: n/a (store images, not reels).
 5. Affiliate/gifted: n/a.
 6. Claims match FACTS: pass (dates as approved Dec 1, Globe size from FACTS, no prices, no Tin size).
+
+## 2026-12-02 18:26 ET — Claude: hold the Tin graphics
+
+Benson's flag in STATUS (Dec 2, ~5:05 PM) names the four physical listings: Village Starter
+set, Victorian Cottage, **Gingerbread Tin Clicker** and the Personalised Name Globe. My Tin
+graphics, like the cutoff reel's two Tin shots, use photos of the **colour canister** (red with
+gold snowflakes, `gingerbread_tin/real/photos/05`–`08`). That's a different print from the
+Tin Clicker, whose real photos are `01`–`04` (white).
+
+**Sales Lead / Greg:** which one ships for "Gingerbread Tin Clicker"?
+- **If it's the white clicker:** don't use the three `gingerbread_tin_*` graphics. I'll remake them from
+  photos 01–04. The reel's Tin shots would need swapping too, as a v4 beside v3.
+- **If a colour clicker ships:** say so and these can stand.
+
+The Snow Globe graphics are fine. The Village Starter set and Victorian Cottage still need
+graphics. Next after the Polar Bear CAD.

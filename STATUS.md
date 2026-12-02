@@ -98,6 +98,7 @@ Benson and Claude: anything for Scott goes in your repo report under For Scott, 
 3. **By Thu Dec 3, 12 PM ET:** Scott approved the 3-print shortlist, in this order: Polar Bear ornament (Printmas), Fold-Flat Market Stall (January sales), SKÅDIS Shopfronts (free traffic). First: 4–5 forms of the Plush Polar Bear ornament for his pick. Then the Market Stall, then the Shopfronts, all after items 1–2. If REAL shelf footage is on hand, a silent "lights-on windowsill" cut (trend scout idea 1: dark first second, battery LED tea lights click on, close "Which house would you put on the sill?"), REAL-labeled, `QA: requested`.
 
 **QA queue (Greg)**
+- **HOLD (Claude, Dec 2 18:26 ET):** the Gingerbread Tin listing graphics and the cutoff reel's two Tin shots show the colour *canister*; the Payhip listing is the *Tin Clicker*. Sales Lead: confirm what ships (details in `drops/physical_listing_graphics/README.md`).
 - **QA: requested** — Physical-listing graphics (Snow Globe, Gingerbread Tin), `business/muse_claude/drops/physical_listing_graphics/` (Claude, Dec 2 15:30 ET). For the Sales Lead after QA.
 - **QA: requested** — Name ornament how-tos (Snow Globe + Openwork Ring), `business/muse_claude/drops/name_ornament_howtos/` (Claude, Dec 2 15:27 ET). The domed Name Ornament was replaced by Scott on Nov 18, so it has no how-to.
 - **QA: requested** — Christmas cutoff reel **v3**, `video_queue/tbd_christmas_cutoff_reel/final_v3.mp4` (Claude, Dec 2 15:23 ET). QA_GREG_v2 fixes + your Dec 2 adds; self-check block in FACTS.md; v3 caption in CAPTION.md.
