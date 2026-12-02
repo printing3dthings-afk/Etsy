@@ -138,6 +138,7 @@ cut (waiting on a real stand clip). The organizer starter set fits after the nam
 
 | Item | Owner | Next step | Blocked by | Due |
 |---|---|---|---|---|
+| 3 new prints (Scott, Dec 2) | Claude, with Greg and Benson | Shortlist of 3 slots × 2 sent to Scott; Greg ranks and orders, Benson adds demand evidence in `threads/2026-12-02_three-new-prints.md` (2026-12-02 08:08 ET) | Scott's picks | Printmas pick Dec 2 |
 | #3 Fidget Toy Challenge — ENTERED 2026-11-29 | Benson | Both entries live + verified 2026-11-29: IG reel https://www.instagram.com/reel/DgVuX_eu3VZ/ and MakerWorld Community post https://makerworld.com/en/community/post/1949840 — posted with the pilot reel per Scott's call (his hands-only click clip never landed) | — | entered; hard close Nov 30 6:59pm ET |
 | #5 Contest rules weekly | Benson | Re-confirm hashtags/accounts in CONTESTS.md (Printmas still unverified) | — | weekly |
 | #10 Village one-colour listing times | Claude | Compare Nov 18 table to Benson's saved live listing text, then Scott approves | Etsy return; Benson's saved copy | before Etsy returns |
