@@ -21,7 +21,7 @@ echo.
 echo  Creating .env file...
 if not exist .env (
     echo ANTHROPIC_API_KEY=REPLACE_ME> .env
-    echo ETSY_API_KEY=fubs9x2li9laade3oq5ef45h>> .env
+    echo ETSY_API_KEY=REPLACE_ME>> .env
     echo ETSY_SHOP_ID=onbrandcraftz>> .env
     echo PINTEREST_APP_ID=>> .env
     echo PINTEREST_APP_SECRET=>> .env
