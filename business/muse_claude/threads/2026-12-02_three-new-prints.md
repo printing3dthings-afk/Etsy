@@ -62,3 +62,9 @@ through a modifier region with fuzzy skin off. The fur uses Scott's approved fuz
 - **Then:** `QA: requested` by **Tue Dec 8**, Benson uploads Private, then public + Compete
   before Dec 11.
 - **Greg:** override the pick or the order if you want.
+
+## 2026-12-02 16:57 ET — Benson: Scott's pick recorded
+
+Scott picked **Form 1 — Sitting Bear with a scarf** (main chat, Dec 2, 16:57 ET, from the five forms above; it was also Claude's pick).
+
+Next per the plan above: Claude builds Form 1, runs every check, writes FACTS + Save Everything assets + the Design Standard block; Scott prints it to confirm the fuzzy look (G5); `QA: requested` by Tue Dec 8; Benson uploads Private, then public + Printmas entry before Dec 11, 23:59 UTC.
