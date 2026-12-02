@@ -1,0 +1,185 @@
+name: One-time branch cleanup (Dec 1, 2026)
+
+# Scott approved Dec 1: archive-tag then delete the listed stale branches,
+# and close five stale PRs. Manual only. Type CLEANUP in the confirm input
+# or the job exits without changing anything. Safe to re-run.
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: Type CLEANUP (exactly) to run. Anything else exits with no changes.
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Require confirm=CLEANUP
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          if [ "$CONFIRM" != "CLEANUP" ]; then
+            echo "::error::confirm must equal CLEANUP. Exiting with no changes."
+            exit 1
+          fi
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Close stale PRs, then archive-tag and delete approved branches
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -uo pipefail
+
+          # 14 stale branches from docs/BRANCH_REPORT_2026-12-01.md, plus
+          # greg/phone-stand-real-photos-2026-12-01 (squash-merged in PR #26).
+          # Checked against live heads on Dec 1, 2026 before this file was committed.
+          # Not in this list: main, claude/etsy-automation-agents-WFAPU,
+          # greg/real-timelapses-2026-12-01, claude/new-session-o245bl.
+          BRANCHES=(
+            claude/bambu-studio-cli-handoff-4u0den
+            claude/etsy-automation-agents-continue-f22my6
+            claude/etsy-agent-hub-9nnCM
+            claude/advertising-agent-system-bHF0u
+            claude/zero-budget-business-model-PumBN
+            claude/windows-optimization-tool-0leAN
+            claude/implement-todo-item-ZmsWk
+            codex/pebble-gecko-mushroom-pop
+            codex/chomp-design-review
+            codex/gobble-desk-buddy
+            codex/crescent-valet
+            codex/soft-frame-drawers
+            codex/glow-headphone-stand-v2
+            railway/fix-deploy-b1f475
+            greg/phone-stand-real-photos-2026-12-01
+          )
+
+          # Refuse even if a protected name is later added to BRANCHES.
+          is_protected() {
+            case "$1" in
+              main|claude/etsy-automation-agents-WFAPU|greg/real-timelapses-2026-12-01)
+                return 0
+                ;;
+              *)
+                return 1
+                ;;
+            esac
+          }
+
+          DEFAULT_BRANCH=$(gh repo view --json defaultBranchRef --jq .defaultBranchRef.name)
+          echo "Default branch is $DEFAULT_BRANCH (also protected)."
+
+          tagged=0
+          tag_existed=0
+          deleted=0
+          already_gone=0
+          skipped=0
+          failed=0
+          pr_closed=0
+          pr_already=0
+          pr_failed=0
+
+          echo "::group::Close stale PRs"
+          for n in 1 14 17 22 23; do
+            state=$(gh pr view "$n" --json state --jq .state 2>/dev/null || echo MISSING)
+            if [ "$state" = "OPEN" ]; then
+              if gh pr comment "$n" --body "Closed in Dec 1 cleanup; branch archived as tag." \
+                && gh pr close "$n"; then
+                echo "Closed PR #$n"
+                pr_closed=$((pr_closed + 1))
+              else
+                echo "::warning::Could not close PR #$n"
+                pr_failed=$((pr_failed + 1))
+              fi
+            elif [ "$state" = "MISSING" ]; then
+              echo "PR #$n not found; skipping"
+              pr_already=$((pr_already + 1))
+            else
+              echo "PR #$n already $state; skipping"
+              pr_already=$((pr_already + 1))
+            fi
+          done
+          echo "::endgroup::"
+
+          echo "::group::Archive tags and delete branches"
+          for branch in "${BRANCHES[@]}"; do
+            if is_protected "$branch" || [ "$branch" = "$DEFAULT_BRANCH" ]; then
+              echo "GUARD: refusing to tag or delete protected branch $branch"
+              skipped=$((skipped + 1))
+              continue
+            fi
+
+            if ! git fetch --no-tags origin "refs/heads/${branch}:refs/remotes/origin/${branch}" 2>/tmp/fetch.err; then
+              if git ls-remote --heads origin "refs/heads/${branch}" | grep -q .; then
+                echo "::warning::Fetch failed for $branch"
+                cat /tmp/fetch.err
+                failed=$((failed + 1))
+              else
+                echo "Branch $branch already absent"
+                already_gone=$((already_gone + 1))
+              fi
+              continue
+            fi
+
+            sha=$(git rev-parse "refs/remotes/origin/${branch}")
+            tag="archive/${branch}"
+
+            if git ls-remote --tags origin "refs/tags/${tag}" | grep -q .; then
+              echo "Tag $tag already exists; skipping create (head $sha)"
+              tag_existed=$((tag_existed + 1))
+            else
+              git tag "$tag" "$sha"
+              if git push origin "refs/tags/${tag}"; then
+                echo "Tagged $tag at $sha"
+                tagged=$((tagged + 1))
+              else
+                echo "::warning::Failed to push tag $tag"
+                failed=$((failed + 1))
+                continue
+              fi
+            fi
+
+            if git push origin --delete "$branch"; then
+              echo "Deleted branch $branch"
+              deleted=$((deleted + 1))
+            else
+              echo "::warning::Failed to delete branch $branch (tag is in place)"
+              failed=$((failed + 1))
+            fi
+          done
+          echo "::endgroup::"
+
+          summary=$(cat <<EOF
+          ## One-time cleanup summary
+
+          - PRs closed now: ${pr_closed}
+          - PRs already closed or missing: ${pr_already}
+          - PR close failures: ${pr_failed}
+          - Tags created: ${tagged}
+          - Tags already present: ${tag_existed}
+          - Branches deleted: ${deleted}
+          - Branches already absent: ${already_gone}
+          - Protected/skipped: ${skipped}
+          - Failures: ${failed}
+          EOF
+          )
+          echo "$summary"
+          echo "$summary" >> "$GITHUB_STEP_SUMMARY"
+
+          if [ "$pr_failed" -gt 0 ] || [ "$failed" -gt 0 ]; then
+            echo "::error::Cleanup finished with failures. Safe to re-run; it is idempotent."
+            exit 1
+          fi
