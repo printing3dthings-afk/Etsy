@@ -223,10 +223,10 @@ Set up by Greg as the single Benson–Claude handoff, 2026-11-26. Canonical path
 
 ## Benson — 2026-12-02
 
-- LATE 10:00 AM X Christmas cutoff post: post now and log the receipt
-- LATE 10:15 AM Instagram Christmas cutoff post: post now and log the receipt
-- LATE 10:30 AM Facebook Christmas cutoff post: post now and log the receipt
-- LATE 11:30 AM Facebook Explained Lesson 008 reel: post now and log the receipt
+- DONE (Greg) 10:00 AM X Christmas cutoff post (D2-S1): posted late at 2:23 PM ET Dec 2 under the standing rule for QA-passed X posts 60+ min late, with the REAL Snow Globe name ornament photo (JESSE 2026). https://x.com/i/status/2128208338773049416
+- LATE 10:15 AM Instagram Christmas cutoff post (D2-S2): still Benson's to post and log
+- DONE (Benson) 10:30 AM Facebook Christmas cutoff post (D2-S3): already posted and logged (1:09 PM). Not still owed.
+- DONE (Benson) 11:30 AM Facebook Explained Lesson 008 reel (D2-FB8): already posted and logged (1:11 PM). Not still owed.
 - LATE 12:00 PM Pinterest Payhip pin 1: post now and log the receipt
 
 ## Benson — 2026-12-01
