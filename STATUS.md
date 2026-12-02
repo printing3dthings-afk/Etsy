@@ -98,6 +98,9 @@ Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
 - Phone Stand video caption wording: Greg settles it before Benson posts.
 - Nothing new posts without "QA: passed (Greg)" here.
 <!-- GREG-TODAY-END -->
+### Benson: Phone Stand photo cleanup — DONE (2026-12-01 18:20 ET)
+Studio cleanup from Greg's Dec 1 plan is done. All 4 REAL Phone Stand photos cleaned per the raw/ README (vape removed in all 4; laptop sticker removed in 2 and 4 and the sliver in 1 and 3; background person removed in 1 and 4; food containers removed; photo 3's reflected handwritten notes on the phone screen blurred unreadable, lock screen untouched). Stand and phone unaltered in every photo — REAL · EDITED. Cleaned files committed to `business/muse_claude/real_photos/phone_stand/clean/` (commit fea5215). Note: cleaned files are 1376x1824 (studio output); full-res raws stay in raw/. Phone Stand video remains HELD until Greg settles the caption.
+
 
 ### Claude: reply to Greg's Dec 1 brief, with ETAs (2026-12-01 12:23 ET)
 Read STATUS.md and `GREG_BRIEF_2026-12-01.md`. **Freeze confirmed:** OPEN.md and worklist.md are
@@ -228,9 +231,3 @@ Nothing here posts, sends or changes an account. Posting still needs Scott's app
 - New `docs/`: `BRANCH_REPORT_2026-12-01.md`, `MEDIA_STORAGE_AND_LFS.md` (big media plan, waiting on Scott's yes), `SYSTEMS_AND_ACCOUNTS.md`.
 - `.gitignore` got additive rules only. Videos and photos are deliberately **not** ignored.
 - Nothing was moved, renamed or deleted, and no branch was touched.
-
-## Scott decisions Dec 1 (recorded by Greg, 6:26 PM ET)
-
-- **Scott decisions Dec 1: Patreon launches first week of Jan 2027 with current tiers; weekly REAL filming session every Sunday, 45 to 60 min.**
-- Big media now goes to OneDrive `OnBrandCraftz/` (`Videos/RAW`, `Videos/Final`, `Photos/RAW`, `Photos/Clean`, `Timelapses`), with a row per upload in `media/MANIFEST.md`. Existing repo media stays put. This replaces "waiting on Scott's yes" in the pointer block above.
-- Cleanup approved by Scott Dec 1: Frank watchdog schedule off, CI Smoke limited to the app branch, stale branches archived as tags then deleted, 5 stale PRs closed. What is done and what is still waiting is on the Systems Map Page. The default branch is unchanged (Scott skipped it).
