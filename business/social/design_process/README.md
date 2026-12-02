@@ -122,3 +122,12 @@ Every video's state is also in the one status file: `STATUS.md` at the root of t
 ## Not in git
 `out/*/shots/` (rendered frames), `out/*/meshes/`, `out/*/kit/`. Each storyboard rebuilds them.
 The finished video, its timeline and SCRIPT.md are committed.
+
+
+## Save Everything and the Design Standard (Scott, Dec 2, 2026)
+
+Added by Greg, Dec 2, 2026. This section does not replace the standing rule or the template v2 checklist above.
+
+Scott, Dec 2: "Everything Claude does needs to be saved for use in videos and post." He added: "Like the caddy post." This folder's Pie Drum Caddy v2 pack is that reference: `out/pie_caddy_v2/pie_caddy_v2_design.mp4` and `SCRIPT.md`, storyboard `pie_caddy_v2.py`, with receipts in `data/social/muse_log.md` on `main` (IG https://www.instagram.com/reel/DgV5on7p1t6/ , FB https://facebook.com/reel/1451820033683364/ , Pinterest https://www.pinterest.com/pin/1129488781590971393/ ).
+
+Every new print must save the same class of assets (process shots, cutaways, renders, slices, REAL clips when they exist, SCRIPT/captions, measurements, notes) and a `MANIFEST.md`. Full rule: `docs/SAVE_EVERYTHING.md` on `main`. Every new print must also pass `docs/DESIGN_STANDARD.md` before `QA: requested`. Cadence: two new designs a week, Monday and Thursday; through Christmas the order is Polar Bear ornament, then Fold-Flat Market Stall, then SKÅDIS Shopfronts.
