@@ -57,7 +57,8 @@ WHICH ONE WOULD YOU CHOOSE?
 
 ## 2026-11-10 (EST, exact time not recorded in run log) — Facebook — Versus Day 12 reel (video)
 - Account: Onbrandcraftz Page (page_id 1358962047302375; post read-back owner_name = Onbrandcraftz, owner_id 61595553412715 — NOT Scott's personal profile)
-- Link: https://facebook.com/reel/1676045107431398/ (post 122112232287518447)- Product: Standing Word Sign 240 (no Etsy link — shop down)
+- Link: https://facebook.com/reel/1676045107431398/ (post 122112232287518447)
+- Product: Standing Word Sign 240 (no Etsy link — shop down)
 - Media: vs-flat-vs-standing-video.mp4 (90.1s, Ronan voiceover, music "Up on a Housetop" by Kevin MacLeod)
 - Caption: 3D printed sign: lay it flat or stand it up? Same sign, two ways to print it — one grew spaghetti inside the letters. 💚
 
@@ -116,6 +117,7 @@ Team FLAT or team STANDING — WHICH ONE WOULD YOU CHOOSE?
 - Product: Standing Word Sign 240 (no Etsy link — shop down)
 - Media: 6 items — 5 image slides plus the muted clip (video 1118763827690260) at position 4
 - Caption: SWIPE ➡️ 3D printed sign orientation: lay it flat vs stand it up — same sign, two ways to print it.
+
 Slide 3: head-to-head — standing takes the pristine face + standing alone; flat takes counters, clean-up, design-out — 3–2 flat. Slide 4: the standing print in motion. Slide 5: the split verdict.
 
 Flat back + letter counters → flat. Freestanding shelf piece → standing rail.
@@ -175,7 +177,8 @@ WHICH ONE WOULD YOU CHOOSE?
 - Claims made: the source footage itself carries the queue-original burned-in overlay "Print files on Etsy - OnBrandCraftz" (true of all 30 queue videos); the description carries the MakerWorld swap because the Etsy shop is down
 - Replies/DMs sent: none
 - Results: not available yet
-- Problems: burned-in "Print files on Etsy" overlay remains in the video image itself (standing condition, flagged in the run log); Studio checks "No issues found"; filename duplicate check cleanUpdate 2026-11-11: template title/description found in pipeline-media-2026-11-04/yt-short-21.txt and pipeline-media-2026-11-05/yt-short-22.txt — template title 'Watch the Shop House print layer by layer 🎄 | 3D Print Timelapse'; uploaded descriptions carried the MakerWorld swap (Etsy link replaced) per the Nov 10 run log, so the exact as-uploaded wording remains unrecorded; whether the live title carries the '🎄 | 3D Print Timelapse' suffix is unverified.
+- Problems: burned-in "Print files on Etsy" overlay remains in the video image itself (standing condition, flagged in the run log); Studio checks "No issues found"; filename duplicate check clean
+Update 2026-11-11: template title/description found in pipeline-media-2026-11-04/yt-short-21.txt and pipeline-media-2026-11-05/yt-short-22.txt — template title 'Watch the Shop House print layer by layer 🎄 | 3D Print Timelapse'; uploaded descriptions carried the MakerWorld swap (Etsy link replaced) per the Nov 10 run log, so the exact as-uploaded wording remains unrecorded; whether the live title carries the '🎄 | 3D Print Timelapse' suffix is unverified.
 
 ## 2026-11-10 20:30 (EST, scheduled go-live; uploaded and Studio-verified earlier in the day's pipeline run) — YouTube — Short #22
 - Account: OnBrandCraftz (YouTube)
@@ -234,6 +237,7 @@ Update 2026-11-11: template title/description found in pipeline-media-2026-11-04
 - Caption: textured PEI plate: Bambu Textured $15.99 vs Dual-Texture $17.49 — a dollar fifty. That's the whole fight: one textured plate, or one plate with two faces? 💚
 
 Checked this morning, Nov 11, on the Bambu Lab US store (never Amazon): Textured PEI Plate $15.99 (list $19.99). Dual-Texture PEI Plate $17.49 (list $24.99). The dual puts a different texture on each face — flip it for a different finish: textured one side, smooth + matte the other (store page).
+
 Head-to-head: textured takes price and textured grip on both faces. Dual takes the second finish, the smooth face and the bigger saving — 3–2 dual-texture.
 
 Send this to the maker whose spare plate is still in the plastic.
@@ -293,6 +297,7 @@ Slide 3 is the head-to-head — textured takes price and grip on both faces; dua
 One material, one finish, forever → Textured at $15.99. Ever want a smoother finish without a second plate → Dual-Texture at $17.49 — a second finish for $1.50.
 
 Send this to the maker whose spare plate is still in the plastic.
+
 Day 12 — Lay it flat vs stand it up is on our profile · Day 14 lands here tomorrow, same time
 
 Sources: Bambu Lab US store product pages, checked Nov 11, 2026. Dual: "Two Textures (Textured and Smooth) in One Plate."
@@ -352,6 +357,7 @@ Send this to the maker whose spare plate is still in the plastic.
 Day 12 — Lay it flat vs stand it up is on our profile · Day 14 lands here tomorrow, same time
 
 Sources: Bambu Lab US store product pages, checked Nov 11, 2026.
+
 Music: Nouvelle Noel by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0
 
 #TexturedPEI #BambuLab #3DPrinting #BuildPlate #MakerCommunity
@@ -411,7 +417,8 @@ WHICH ONE WOULD YOU CHOOSE?
 - Results: published, Public, state=published; read-back verified caption verbatim and Page authorship
 - Problems: none
 
-## 2026-11-13 09:48 EST — Facebook — Group share (OnBrandCraftz Makers group) + seed comment 09:53 EST- Account: Onbrandcraftz Page (group post read-back owner_name = Onbrandcraftz, owner_id 61595553412715, Admin — NOT Scott's personal profile; share identity confirmed as Onbrandcraftz in the share dialog before posting)
+## 2026-11-13 09:48 EST — Facebook — Group share (OnBrandCraftz Makers group) + seed comment 09:53 EST
+- Account: Onbrandcraftz Page (group post read-back owner_name = Onbrandcraftz, owner_id 61595553412715, Admin — NOT Scott's personal profile; share identity confirmed as Onbrandcraftz in the share dialog before posting)
 - Link: https://facebook.com/groups/1488065163368472/permalink/1515069387334716/ (group post 1515069387334716)
 - Product: none — Friday Makers Week 4 community ritual (Fail Edition), share of the Page post above
 - Media: shared Page post photo (same friday-makers-week4-fail-edition.jpg, banner visible — verified displaying on the group post as a viewer)
@@ -470,7 +477,8 @@ Update 2026-11-12: Coaching Inn cover corrected — the 4:3 landscape rebuild (c
 - Results: both models flipped back to Private the same morning, all 10 profiles re-checked; the Sjack7 originals remain Private
 - Problems: the two launches went public on the private-library account by mistake; Scott caught it and they were corrected the same morning. Account rule restated: public launches live on @P3DT ONLY — Sjack7 is the private library, never flip a Sjack7 model public as a launch
 
-## 2026-11-12 (EST, exact time not recorded) — MakerWorld — two public launches (@P3DT)- Account: @P3DT "Printing3DThings" (public)
+## 2026-11-12 (EST, exact time not recorded) — MakerWorld — two public launches (@P3DT)
+- Account: @P3DT "Printing3DThings" (public)
 - Link: https://makerworld.com/en/models/3598189-crescent-valet / https://makerworld.com/en/models/3598216-gift-box-lantern
 - Product: Crescent Valet / Gift Box Lantern
 - Media: professional covers + galleries (public cover standard)
@@ -529,6 +537,7 @@ Overture's own matte page: a frosted, gloss-free finish whose texture "conceals 
 Head-to-head: matte takes finish, hidden layer lines and ready-unpainted. Standard takes adhesion and load-bearing. 3–2 matte — for anything meant to be looked at.
 
 Send this to the maker still sanding layer lines that matte never shows.
+
 Day 13 — Bambu plates is on our profile · Day 15 lands here tomorrow, same time
 
 Sources: Overture Matte PLA product page + FAQ (read Oct 31, 2026); village result is our own, labelled as ours.
@@ -588,6 +597,7 @@ Send this to the maker still sanding layer lines that matte never shows.
 Day 13 — Bambu plates is on our profile · Day 15 lands here tomorrow, same time
 
 Sources: Overture Matte PLA product page + FAQ (read Oct 31, 2026); village result is our own, labelled as ours.
+
 Music: Deck the Halls B by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0
 
 #MattePLA #3DPrinting #ChristmasVillage #TeaLightHouse #MakerCommunity
@@ -647,6 +657,7 @@ Sources: Overture Matte PLA product page + FAQ (read Oct 31, 2026); village resu
 Music: Deck the Halls B by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0
 
 #MattePLA #3DPrinting #ChristmasVillage #TeaLightHouse #MakerCommunity
+
 WHICH ONE WOULD YOU CHOOSE?
 - Links in the post: none (incompetech.com appears in the music credit as text); no affiliate links
 - Claims made: Overture Matte PLA page + FAQ figures (read Oct 31, 2026) — matte layer adhesion 10.9 MPa vs standard PLA 38.9 MPa, nearly 3.5×; head-to-head score 3–2 to Matte; village result labelled as ours
@@ -706,7 +717,8 @@ Question for the comments: what's YOUR wall count and infill on a part that has 
 ## 2026-11-12 13:27 (EST) — Instagram — 3D Printing, Explained — Lesson 006 carousel (6 slides)
 - Account: @onbrandcraftz2026
 - Link: https://www.instagram.com/p/DfpsP22CVgw/ (media 18081055427723727)
-- Product: Explained Lesson 006 "100% infill is a myth" (teaching post; no Etsy link)- Media: 6 slides (edu006_slide01-06.png)
+- Product: Explained Lesson 006 "100% infill is a myth" (teaching post; no Etsy link)
+- Media: 6 slides (edu006_slide01-06.png)
 - Caption: Full lesson on YouTube — link in bio 🎓 Lesson 006: 100% infill is the most expensive myth in 3D printing.
 
 Here's the test. Same hook, pulled to breaking (CNC Kitchen's pull rig, broken down by @3dmartos): 2 walls at 100% infill snapped at 64 kg and used 82 g of filament. 5 walls at 20% infill held 108 kg — on 54 g. That's 68% stronger on 35% less plastic.
@@ -766,6 +778,7 @@ Our prints run 3 walls at 12–15% infill, and the village houses are hollow she
 Send this to the maker who prints everything at 100% infill.
 
 Question for the comments: what's YOUR wall count and infill on a part that has to hold weight?
+
 #3dprinting #3dprintingtips #maker #filament #3dprinted
 - Links in the post: none in the caption; no affiliate links
 - Claims made: same sourced figures as the IG reel entry (CNC Kitchen via @3dmartos); our settings stated as ours
@@ -824,7 +837,8 @@ Question for the comments: what's YOUR wall count and infill on a part that has 
 ## 2026-11-12 17:25 (EST) — Facebook — Maker's Blueprint — SPEC 006 "Nozzle Math" reel (Page)
 - Account: Onbrandcraftz Page (read-back owner = Onbrandcraftz Page profile 61595553412715 / page 1358962047302375 — NOT Scott's personal profile)
 - Link: https://facebook.com/reel/1622350939097803/ (post 122113159737518447)
-- Product: Maker's Blueprint SPEC 006 "Nozzle Math" (teaching post; no Etsy link per the series rule)- Media: spec006_nozzle_math_v1.mp4 (75.6s animated explainer, Ronan voiceover, original audio)
+- Product: Maker's Blueprint SPEC 006 "Nozzle Math" (teaching post; no Etsy link per the series rule)
+- Media: spec006_nozzle_math_v1.mp4 (75.6s animated explainer, Ronan voiceover, original audio)
 - Caption: same caption as the IG entry (verbatim with send cue + 5 hashtags per the posting log; full text not preserved in local records — see the IG entry)
 - Links in the post: none recorded; no affiliate links
 - Claims made: nozzle-size teaching content (0.2 / 0.4 / 0.6 mm); no sales claims
@@ -883,6 +897,7 @@ Print files on MakerWorld — @P3DT, link in bio. No supports, matte PLA.
 - Replies/DMs sent: none
 - Results: not available yet — E-011 read points 48h (Sat Nov 14 ~11 PM EST) and 72h (Sun Nov 15 ~11 PM EST): views, average watch time, sends+follows per 1,000, comment count vs the regular-reel baseline (≈98 views / ≈6.5s avg watch)
 - Problems: none — caption byte-verified on read-back, original audio not muted. Known build deviation (logged in experiments.md under E-011): segments 3 (Turret House) and 6 (Coaching Inn) end on finished-but-unlit photos — no lit photo of either building exists in the workspace; the other five segments end on true lit shots. New format, approved by Scott Nov 12 ("Looks good")
+
 ## 2026-11-12 23:02 (EST) — Facebook — Compilation Pilot 001 (E-011) reel (Page)
 - Account: Onbrandcraftz Page (author verified as the Page — page_id 1358962047302375 / profile 61595553412715 — before AND after)
 - Link: https://facebook.com/reel/1124154476908987/ (post 122113178331518447)
@@ -942,7 +957,8 @@ Print files on MakerWorld — @P3DT, link in bio. No supports, matte PLA.
 ## 2026-11-12 23:16 (EST) — YouTube — Compilation Pilot 001 (E-011) Short
 - Account: OnBrandCraftz (YouTube)
 - Link: https://youtube.com/shorts/DZkcYRT_hRU
-- Product: Compilation Pilot 001 "7 houses, one village" — numbered ASMR compilation (same seven buildings as the IG entry)- Media: compilation-pilot-001-7-houses-one-village.mp4 (60.0s, 1080×1920, printer-ASMR bed only)
+- Product: Compilation Pilot 001 "7 houses, one village" — numbered ASMR compilation (same seven buildings as the IG entry)
+- Media: compilation-pilot-001-7-houses-one-village.mp4 (60.0s, 1080×1920, printer-ASMR bed only)
 - Caption: Title: "7 Houses, One Village — 3D Printed Christmas Village" — description = the pilot caption (see the IG entry) followed by the MakerWorld link https://makerworld.com/en/@P3DT on its own line
 - Links in the post: https://makerworld.com/en/@P3DT (not an affiliate link)
 - Claims made: same as the IG entry (tea-light-hollow village houses; files on MakerWorld @P3DT)
@@ -1001,7 +1017,8 @@ Print files on MakerWorld — @P3DT, link in bio. No supports, matte PLA.
 - Account: Onbrandcraftz Page
 - Link: https://facebook.com/reel/2523055648184281/ (post 122113363239518447)
 - Product: Bambu PETG HF vs Inland PETG (third-party filament products in a Versus deal matchup — not our design; hero visual is our Candy Cane Chapel cover, captioned UNLIT)
-- Media: vs-petg-hf-inland-video.mp4 (105.2s, Ronan voiceover, music "Dance of the Sugar Plum Fairy" by Kevin MacLeod; frame-1 on-screen keyword pill "PETG filament")- Caption: PETG filament — Bambu PETG HF $15.99 vs Inland PETG $11.99, 1 kg each. Is HF worth $4? 💚
+- Media: vs-petg-hf-inland-video.mp4 (105.2s, Ronan voiceover, music "Dance of the Sugar Plum Fairy" by Kevin MacLeod; frame-1 on-screen keyword pill "PETG filament")
+- Caption: PETG filament — Bambu PETG HF $15.99 vs Inland PETG $11.99, 1 kg each. Is HF worth $4? 💚
 
 Prices checked Nov 13, 2026. Bambu page: up to 2× standard PETG speed* (*depends on model/geometry), RFID AMS params, outdoor/water/UV resistance, dry first. Inland (Micro Center, in stock): 49 MPa, 230–250°C, no RFID.
 
@@ -1060,6 +1077,7 @@ WHICH ONE WOULD YOU CHOOSE?
 - Caption: SWIPE ➡️ PETG filament — Bambu PETG HF $15.99 vs Inland PETG $11.99, 1 kg each. Prices checked Nov 13, 2026. Is HF worth $4?
 
 Slide 3: head-to-head — Inland takes price + value; Bambu takes speed (up to 2×*), RFID + outdoor resistance. 3–2 Bambu. Slide 4: the split verdict.
+
 Budget, planters, outdoor bits → Inland. Bambu profiles + HF speed → Bambu HF. Village files free on MakerWorld: https://makerworld.com/en/@P3DT
 
 Send this to the maker whose PETG lives outside all summer.
@@ -1119,6 +1137,7 @@ Prices checked Nov 13, 2026. Bambu's own page: PETG HF is designed for speed —
 Head-to-head: Inland takes price, $4 a kilo. Bambu takes speed, RFID setup and outdoor resistance. 3–2 Bambu — only if you'll use what the $4 buys. Our village files are free on MakerWorld — link in bio.
 
 Send this to the maker whose PETG lives outside all summer.
+
 Day 14 — Matte PLA vs Standard PLA is on our profile · Day 16 lands here tomorrow, same time — sealed box vs open shelf storage
 
 Sources: Bambu US store PETG HF page + Micro Center Inland PETG Green page (SKU 715532), both checked Nov 13, 2026.
@@ -1178,7 +1197,8 @@ Our village files are on MakerWorld — link in bio: https://makerworld.com/en/@
 
 Send this to the maker who always has something on the plate.
 
-— OnBrandCraftzYouTube: https://www.youtube.com/@onbrandcraftz | TikTok: https://www.tiktok.com/@onbrandcraftz
+— OnBrandCraftz
+YouTube: https://www.youtube.com/@onbrandcraftz | TikTok: https://www.tiktok.com/@onbrandcraftz
 
 #3DPrinting #ChristmasVillage #MakerCommunity
 - Links in the post: https://www.facebook.com/groups/1488065163368472, https://makerworld.com/en/@P3DT, https://www.youtube.com/@onbrandcraftz and https://www.tiktok.com/@onbrandcraftz (none are affiliate links)
@@ -1238,6 +1258,7 @@ WHICH ONE WOULD YOU CHOOSE?
 - Replies/DMs sent: none
 - Results: not available yet
 - Problems: none — receipt state=published, caption verbatim, and Page read-back placed the post under the Onbrandcraftz Page (page 1358962047302375 / profile 61595553412715); no navigation comment was posted (navigation is in the caption; facebook-cli comments post as Scott personally)
+
 ## 2026-11-14 10:10 (EST) — Instagram — Versus Day 16 reel (video)
 - Account: @onbrandcraftz2026
 - Link: https://www.instagram.com/reel/Dfufk92Dl8N/ (media 18101999495388181)
@@ -1297,6 +1318,7 @@ WHICH ONE WOULD YOU CHOOSE?
 - Replies/DMs sent: none
 - Results: not available yet
 - Problems: the first TikTok upload was DISCARDED unpublished at 10:19 EST — TikTok's copyright check matched the original "Christmas Rap" bed across 00:00–01:22; TikTok Studio verified the post count was unchanged (85) and nothing published. Only the TikTok cut was remastered, swapping the bed to "Deck the Halls A" with the Ronan voiceover identical; the retry passed the copyright check ("No issues found"), was Everyone/public, and the voiceover was audible on the playback check. The live IG/FB versions keep "Christmas Rap" and were not changed
+
 ## 2026-11-14 13:05 (EST) — Thangs — Victorian Cottage model publish (ACTION)
 - Account: OnBrandCraftz (Thangs; printing3dthings@outlook.com)
 - Link: https://thangs.com/designer/OnBrandCraftz/3d-model/Victorian%20Cottage-1652869
@@ -1355,7 +1377,8 @@ Send this to the maker who thinks one printer can't build a whole Christmas vill
 
 #bambulab #3dprinting #christmasvillage #3dprinted #maker"; Links: https://facebook.com/reel/1627443785290437/ (post 122114785545518447); Claims made: every village building was printed on one Bambu Lab P1S; four buildings appear in this cut; matte white PLA; a battery tea light in each building; the design files are OnBrandCraftz's own; Replies/DMs sent: none; Results: posted and verified live on the Onbrandcraftz Page at posting (Public; read-back 2026-11-17 ~13:41 EST, caption verbatim, single copy); Problems: the Instagram leg of the same approved post is still pending — first post-feed attempt was interrupted by a service restart and feed-verified absent, then the Instagram connector approval expired (approval_expired, action not performed); TikTok and YouTube legs not yet posted (browser route).
 
-2026-11-17 (EST, exact time not recorded in run log) — Instagram — Stories x3; Account: OnBrandCraftz (@onbrandcraftz2026); Product: Horse & Sleigh spotlight / Tuesday product teaser / Versus Day 19 (Bambu PLA Matte vs Inland Matte PLA White deal); Media: 3 story graphics (pipeline-media-2026-11-17/), media 18145478155613274 (Horse & Sleigh spotlight teaser, native link sticker "FILES ON MAKERWORLD" -> MakerWorld) / 18172098559477353 (Tuesday product teaser) / 18442518079194070 (Versus Day 19 teaser); Caption: not recorded word-for-word in run log (story graphics); Links: native link sticker to https://makerworld.com/en/@P3DT on the spotlight story (MakerWorld CTA under the Etsy-down swap; not an affiliate link); Claims made: none beyond the spotlight/Versus teasers themselves; Replies/DMs sent: none; Results: own-stories read-back verified exactly 3 live on @onbrandcraftz2026; Problems: none.2026-11-17 (EST, exact time not recorded in run log) — Facebook — Horse & Sleigh spotlight photo post (Page post); Account: Onbrandcraftz Page (author verified as the Page, page_id 1358962047302375, not Scott's personal profile); Product: Horse & Sleigh; Media: victorian_horse_sleigh_colour_three_quarter.png (colour render); Caption: "3D printed Christmas village — today's spotlight is the Horse & Sleigh 🎄
+2026-11-17 (EST, exact time not recorded in run log) — Instagram — Stories x3; Account: OnBrandCraftz (@onbrandcraftz2026); Product: Horse & Sleigh spotlight / Tuesday product teaser / Versus Day 19 (Bambu PLA Matte vs Inland Matte PLA White deal); Media: 3 story graphics (pipeline-media-2026-11-17/), media 18145478155613274 (Horse & Sleigh spotlight teaser, native link sticker "FILES ON MAKERWORLD" -> MakerWorld) / 18172098559477353 (Tuesday product teaser) / 18442518079194070 (Versus Day 19 teaser); Caption: not recorded word-for-word in run log (story graphics); Links: native link sticker to https://makerworld.com/en/@P3DT on the spotlight story (MakerWorld CTA under the Etsy-down swap; not an affiliate link); Claims made: none beyond the spotlight/Versus teasers themselves; Replies/DMs sent: none; Results: own-stories read-back verified exactly 3 live on @onbrandcraftz2026; Problems: none.
+2026-11-17 (EST, exact time not recorded in run log) — Facebook — Horse & Sleigh spotlight photo post (Page post); Account: Onbrandcraftz Page (author verified as the Page, page_id 1358962047302375, not Scott's personal profile); Product: Horse & Sleigh; Media: victorian_horse_sleigh_colour_three_quarter.png (colour render); Caption: "3D printed Christmas village — today's spotlight is the Horse & Sleigh 🎄
 
 A grey horse in a salmon harness, green collar, pulling a salmon sleigh with a green seat — loaded with green-and-white presents, all on a white snowy base.
 
@@ -1414,6 +1437,7 @@ WHICH ONE WOULD YOU CHOOSE?"; Links: https://facebook.com/reel/1133728069638676/
 Both are 1 kg matte rolls from the brands' own stores. Prices checked Nov 17, 2026. This is a pure price verdict — no print-quality claim for either roll. Matte white is our village colour: we print our Christmas village houses in matte white PLA, so the per-kilo saving adds up fast.
 
 Head-to-head: Inland takes price per kilo, the $5.00 saving and village volume. Bambu takes RFID/AMS convenience and the shade range. 3–2 Inland — on price for the colour we print most.
+
 Free village files: free on MakerWorld — link in bio
 
 Send this to the maker printing a whole Christmas village in matte white.
@@ -1473,7 +1497,8 @@ Our village files are on MakerWorld: https://makerworld.com/en/@P3DT — free on
 
 Send this to the village collector whose street is missing its centrepiece.
 
-#3DPrinting #ChristmasVillage"; Links: https://www.facebook.com/61595553412715/posts/122115114681518447 (canonical: https://facebook.com/61595553412715/posts/pfbid025WSvFj34zdFV9JYhUBWhpCEdmJaG5wRjM8Mj3ijFE39jTd6aKkcNbH7VeA2kXjPBl/); in-post link https://makerworld.com/en/@P3DT (not an affiliate link); Claims made: the well scene description as captioned; our village files are on MakerWorld — no per-file "free" claim for the Village Well itself; Replies/DMs sent: none; Results: live and Public per Facebook's own record ("Photo published at Wednesday, November 18, 2026 at 10:00 AM"); Problems: none.2026-11-18 (EST, exact time not recorded in run log) — X — Village Well spotlight post; Account: Onbrandcraftz (X); Product: Village Well; Media: victorian_village_well_colour_three_quarter.png (colour render); Caption: "3D printed Christmas village — today's spotlight is the Village Well 🎄 Red-brown banded round base, white posts, dark navy roof, green wreath with a red bow. Our village files are on MakerWorld https://makerworld.com/en/@P3DT #3dprinting #christmasvillage
+#3DPrinting #ChristmasVillage"; Links: https://www.facebook.com/61595553412715/posts/122115114681518447 (canonical: https://facebook.com/61595553412715/posts/pfbid025WSvFj34zdFV9JYhUBWhpCEdmJaG5wRjM8Mj3ijFE39jTd6aKkcNbH7VeA2kXjPBl/); in-post link https://makerworld.com/en/@P3DT (not an affiliate link); Claims made: the well scene description as captioned; our village files are on MakerWorld — no per-file "free" claim for the Village Well itself; Replies/DMs sent: none; Results: live and Public per Facebook's own record ("Photo published at Wednesday, November 18, 2026 at 10:00 AM"); Problems: none.
+2026-11-18 (EST, exact time not recorded in run log) — X — Village Well spotlight post; Account: Onbrandcraftz (X); Product: Village Well; Media: victorian_village_well_colour_three_quarter.png (colour render); Caption: "3D printed Christmas village — today's spotlight is the Village Well 🎄 Red-brown banded round base, white posts, dark navy roof, green wreath with a red bow. Our village files are on MakerWorld https://makerworld.com/en/@P3DT #3dprinting #christmasvillage
 (Media: victorian_village_well_colour_three_quarter.png colour render — ~/workspace/your_files/patreon-media-kits/village-well/images/victorian_village_well_colour_three_quarter.png. MakerWorld CTA under the Etsy-down swap — no Etsy link, no Pinterest pin. No per-file "free" claim for the Village Well itself — its individual free status on MakerWorld is not verified in local records.)"; Links: https://x.com/Onbrandcraftz/status/2123069965154787341; in-post link https://makerworld.com/en/@P3DT (not an affiliate link); Claims made: our village files are on MakerWorld — no per-file "free" claim for the Village Well itself (its individual free status is not verified in local records); Replies/DMs sent: none; Results: posted; Problems: none — MakerWorld CTA under the Etsy-down swap, no Etsy link, Pinterest pin skipped under the same swap rule.
 2026-11-18 (EST, exact time not recorded in run log) — Instagram — Versus Day 20 reel (video); Account: OnBrandCraftz (@onbrandcraftz2026); Product: Versus Day 20 — Scarf Seam vs Random Seam (green line, question matchup); Media: vs-scarf-vs-random-video.mp4 (Ronan voiceover; bed "Up on a Housetop" by Kevin MacLeod, credited in caption); Caption: "3D print seam settings — Scarf seam vs Random seam for smooth display walls. Blend the seam, or scatter it? 💚
 
@@ -1532,7 +1557,8 @@ Music: Up on a Housetop by Kevin MacLeod (incompetech.com), Licensed under Creat
 WHICH ONE WOULD YOU CHOOSE?"; Links: https://www.tiktok.com/@onbrandcraftz/video/7709534333664546062; in-caption link: none clickable ("free on MakerWorld — link in bio"); no affiliate links; Claims made: same settings verdict as the Day 20 reel entry (no OBC A/B result claimed); Replies/DMs sent: none; Results: posted and verified live (crosspost as-is per the TikTok crosspost-only rule); Problems: none recorded.
 2026-11-18 14:30 EST — YouTube — Turret House white Short (neutral banner); Account: OnBrandCraftz (YouTube); Product: Turret House (timelapse Short, queue #29); Media: youtube_short_draft_2026-11-12_turret_house_white_neutral.mp4 (neutral banner); Caption: Title: "Watch the Turret House print layer by layer | 3D Print Timelapse" — description follows the locked Shorts template with the MakerWorld swap; the full as-posted description wording was not separately recorded word-for-word; Links: https://youtube.com/shorts/H5_G60DngME; in-description link https://makerworld.com/en/@P3DT (not an affiliate link); Claims made: none beyond the timelapse itself; Replies/DMs sent: none; Results: Scheduled in YouTube Studio and published Wed Nov 18 2:30 PM EST (Studio-verified in the Nov 18 pipeline run, 09:50–09:57 EST); Problems: none — the neutral file had already been uploaded in the Nov 15 re-export batch.
 2026-11-18 20:30 EST — YouTube — Turret House colour Short (neutral banner); Account: OnBrandCraftz (YouTube); Product: Turret House (timelapse Short, queue #30); Media: youtube_short_draft_2026-11-13_turret_house_color_neutral.mp4 (neutral banner version built Nov 18 from the Nov 13 draft with the approved banner recipe; 720x1280, 5.33s); Caption: Title: "Watch the Turret House print layer by layer | 3D Print Timelapse" — description follows the locked Shorts template with the MakerWorld swap; the full as-posted description wording was not separately recorded word-for-word. Music: "Dance of the Sugar Plum Fairy" by Kevin MacLeod (credited in the template); Links: https://youtube.com/shorts/kVjVzU4oQkg; in-description link https://makerworld.com/en/@P3DT (not an affiliate link); Claims made: none beyond the timelapse itself; Replies/DMs sent: none; Results: uploaded via YouTube Studio Nov 18 (duplicate check clean), Scheduled, published Wed Nov 18 8:30 PM EST (Studio-verified), checks no issues; Problems: none. This was queue #30 — the last of the 30 queue sources.
-2026-11-18 20:30 EST — YouTube — Cookie Clock Tower white Short (neutral banner); Account: OnBrandCraftz (YouTube); Product: Cookie Clock Tower (timelapse Short, from the Nov 15 re-make batch); Media: neutral-banner re-export from the Nov 15 batch; Caption: Title: "Cookie Clock Tower Timelapse" (per the platform record) — description follows the locked Shorts template with the MakerWorld swap; the full as-posted description wording was not separately recorded word-for-word; Links: https://youtube.com/shorts/F8HBb2_zE2o; in-description link https://makerworld.com/en/@P3DT (not an affiliate link); Claims made: none beyond the timelapse itself; Replies/DMs sent: none; Results: Scheduled and published Wed Nov 18 8:30 PM EST (Studio-verified Nov 18), sharing the 8:30 PM slot with the Turret House colour Short; Problems: none.2026-11-18 (EST) — UPDATE to the 2026-11-16 ~12:11 EST You Pick the Print Pilot 001 Instagram entry above; Links: https://www.instagram.com/p/Dfz3PfnjC6S/ ; Change: caption edited Nov 18 at Scott's approval (tap approval ~16:55 EST) — the Dumpling Clicker line "A — Dumpling Clicker: a little bao with a face that clicks like a keyboard switch. 24 minutes on the printer." now reads "A — Dumpling Clicker: a little bao with a face that clicks like a keyboard switch. About 35 minutes in one colour." (the corrected figure is from the 34 m Bambu slice at 3 walls / 15%; the original "24 minutes" came from the older-settings slice). Rest of the caption unchanged; edited and verified live.
+2026-11-18 20:30 EST — YouTube — Cookie Clock Tower white Short (neutral banner); Account: OnBrandCraftz (YouTube); Product: Cookie Clock Tower (timelapse Short, from the Nov 15 re-make batch); Media: neutral-banner re-export from the Nov 15 batch; Caption: Title: "Cookie Clock Tower Timelapse" (per the platform record) — description follows the locked Shorts template with the MakerWorld swap; the full as-posted description wording was not separately recorded word-for-word; Links: https://youtube.com/shorts/F8HBb2_zE2o; in-description link https://makerworld.com/en/@P3DT (not an affiliate link); Claims made: none beyond the timelapse itself; Replies/DMs sent: none; Results: Scheduled and published Wed Nov 18 8:30 PM EST (Studio-verified Nov 18), sharing the 8:30 PM slot with the Turret House colour Short; Problems: none.
+2026-11-18 (EST) — UPDATE to the 2026-11-16 ~12:11 EST You Pick the Print Pilot 001 Instagram entry above; Links: https://www.instagram.com/p/Dfz3PfnjC6S/ ; Change: caption edited Nov 18 at Scott's approval (tap approval ~16:55 EST) — the Dumpling Clicker line "A — Dumpling Clicker: a little bao with a face that clicks like a keyboard switch. 24 minutes on the printer." now reads "A — Dumpling Clicker: a little bao with a face that clicks like a keyboard switch. About 35 minutes in one colour." (the corrected figure is from the 34 m Bambu slice at 3 walls / 15%; the original "24 minutes" came from the older-settings slice). Rest of the caption unchanged; edited and verified live.
 2026-11-18 (EST) — UPDATE to the 2026-11-16 ~12:18 EST You Pick the Print Pilot 001 Facebook entry above; Links: https://www.facebook.com/61595553412715/posts/122114366781518447 ; Change: the same caption edit as the Instagram leg, made Nov 18 via the browser with the Page identity selected and verified — "24 minutes on the printer" corrected to "About 35 minutes in one colour" in the Dumpling Clicker line; rest of the caption unchanged; verified live after the edit, author still the Onbrandcraftz Page.
 2026-11-18 (EST) — UPDATE to the 2026-11-12 23:00 (EST) Compilation Pilot 001 (E-011) Instagram reel entry above; Links: https://www.instagram.com/reel/DfquLacibQf/ ; Change: caption edited Nov 18 and verified live — the closing line "Print files on MakerWorld — @P3DT, link in bio." now reads "Print files on MakerWorld — @P3DT, link in bio: Santa's Workshop, Gingerbread Cottage and Victorian Cottage. No supports, matte PLA." The original caption had implied all seven houses in the compilation were on @P3DT; only those three are. Rest of the caption unchanged. (The Facebook reel, post 122113178331518447, carries the same original caption — its edit was still pending the Page browser route at the time of this update.)
 2026-11-19 10:27 EST — Instagram — Stories x3; Account: OnBrandCraftz (@onbrandcraftz2026); Product: Gingerbread Sweet Shop spotlight / Thursday maker tea-light teaser / Versus Day 21 (Bambu PLA Basic vs Inland PLA deal); Media: 3 story graphics (pipeline-media-2026-11-19/), media 18140362150646402 (Sweet Shop spotlight teaser, native link sticker "FILES ON MAKERWORLD" -> https://makerworld.com/en/@P3DT) / 18120486341586522 (Thursday maker tea-light teaser) / 18109113203358112 (Versus Day 21 teaser); Caption: not recorded word-for-word in run log (story graphics); Links: native link sticker to https://makerworld.com/en/@P3DT on the spotlight story (MakerWorld CTA under the Etsy-down swap; not an affiliate link); Claims made: none beyond the spotlight/Versus teasers themselves; Replies/DMs sent: none; Results: own-stories read-back verified exactly 3 live on @onbrandcraftz2026; Problems: none.
@@ -1591,6 +1617,7 @@ Sources: Bambu Lab US Store · Micro Center (SKU 258079). Prices checked Nov 19,
 Music: Deck the Halls A by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0
 
 #FilamentDeals #3DPrinting #ChristmasVillage
+
 WHICH ONE WOULD YOU CHOOSE?"; Links: https://facebook.com/reel/2399429750822004/ (post 122115518901518447); in-caption link https://makerworld.com/en/@P3DT (not an affiliate link); Claims made: same verified prices and verdict as the Day 21 reel entry; Replies/DMs sent: none; Results: live and Public per Facebook's own record ("Video published at Thursday, November 19, 2026 at 10:59 AM"); Problems: attempt 1 (~10:15 EST) disappeared mid-publish and two retries were blocked by the connector write-lock (attempt-1 write still running server-side); Page feed read-backs at 10:24–10:55 EST showed NO Day 21 post (newest was Day 20), so the leg was carried as PENDING all morning — the locked write then landed at 10:59 EST, four minutes after the final check (the Day 13/14 late-landing pattern). No duplicate: the retries never wrote.
 2026-11-19 10:59 EST — Facebook — Gingerbread Sweet Shop spotlight photo post (Page post) — LATE LANDING of the morning attempts; Account: Onbrandcraftz Page; Product: Gingerbread Sweet Shop; Media: gingerbread_sweet_shop_colour_three_quarter.png (colour three-quarter image); Caption: "3D printed Christmas village — today's spotlight is the Gingerbread Sweet Shop 🎄
 
@@ -1650,6 +1677,7 @@ Question for the comments: what's YOUR wall count and infill on a part that has 
 
 #3dprinting #3dprintingtips #maker #filament #3dprinted"; Links: https://www.tiktok.com/@onbrandcraftz/video/7710069697940589855; in-caption link: none; no affiliate links; Claims made: same claim-checked figures as the Instagram replacement entry (34% corrected); Replies/DMs sent: none; Results: posted Nov 19 21:08 EST via TikTok Studio and verified on the @onbrandcraftz profile (first tile under Latest) and on the video page; music copyright check and content check both "No issues found"; visibility Everyone; Problems: REPLACEMENT post — the Nov 12 original (video 7707357904554200333) was deleted in TikTok Studio and verified gone before this posted. Verification of the profile briefly hit a TikTok slider CAPTCHA, which timed out and cleared; the video was verified directly afterward.
 2026-11-19 21:29 EST — YouTube — 3D Printing, Explained — Lesson 006 Short (REPLACEMENT); Account: OnBrandCraftz (YouTube); Product: Explained Lesson 006 "100% infill is a myth" (teaching post); Media: lesson006_v2.mp4 (same video as the Instagram leg; Studio lists 0:55); Caption: Title: "100% Infill Is a Myth — Lesson 006 | 3D Printing, Explained" — description is the corrected lesson caption, word-for-word as in the Instagram replacement entry above; Links: https://www.youtube.com/shorts/1PSFsrQrZqA; in-description link: none (the description carries the lesson caption only); no affiliate links; Claims made: same claim-checked figures as the Instagram replacement entry (34% corrected); Replies/DMs sent: none; Results: published Public Nov 19 via YouTube Studio; copyright and Community Guidelines checks both "No issues found"; not made for kids; verified live on the Shorts page; Problems: REPLACEMENT post — the Nov 12 original (Short yEE85FspaRU, which had 218 views) was deleted forever in Studio and verified gone before this uploaded.
+
 2026-11-20 09:50 EST — Instagram — Stories x3; Account: OnBrandCraftz (@onbrandcraftz2026); Product: Gingerbread Turret House spotlight / Friday Makers Week 5 teaser / Versus Day 22 (Warm white vs cool white light); Media: 3 story graphics (pipeline-media-2026-11-20/story1_turret.png / story2_friday_makers.png / story3_versus.png), media 17889714069689774 (Turret House teaser) / 18136579108709326 (Friday Makers Week 5 teaser) / 18645313054012661 (Versus Day 22 teaser); Caption: not recorded word-for-word in run log (story graphics); Links: native link sticker "FILES ON MAKERWORLD" -> https://makerworld.com/en/@P3DT on the Turret House story (not an affiliate link; MakerWorld CTA under the Etsy-down swap (Etsy shop suspended for non-payment; swap applied all week)); Claims made: none beyond the spotlight/Versus teasers themselves; Replies/DMs sent: none; Results: own-stories read-back verified exactly 3 live on @onbrandcraftz2026; sticker render QC pass; Problems: none
 2026-11-20 09:51 EST — X — Gingerbread Turret House spotlight post; Account: Onbrandcraftz (X); Product: Gingerbread Turret House; Media: colour three-quarter render (pipeline-media-2026-11-20); Caption: "3D printed Christmas village — today's spotlight is the Gingerbread Turret House 🎄 Round gingerbread house, tall side turret, icing-drip roof + gumdrops on top. Tea-light lantern, no supports. Files on MakerWorld https://makerworld.com/en/@P3DT #3dprinting"; Links: https://x.com/Onbrandcraftz/status/2123791266093867040; in-post link https://makerworld.com/en/@P3DT (not an affiliate link; MakerWorld CTA under the Etsy-down swap (Etsy shop suspended for non-payment; swap applied all week)); Claims made: the house description as captioned; files on MakerWorld under the Etsy-down swap; Replies/DMs sent: none; Results: posted via the browser leg 09:48–09:52 EST; duplicate check clean; render displays and MakerWorld link clickable on viewer check; business account only; Problems: none
 2026-11-20 10:07 EST — Instagram — Versus Day 22 reel (video); Account: OnBrandCraftz (@onbrandcraftz2026); Product: Versus Day 22 — Warm white vs cool white light (green line, question matchup; hero = Turret House lit real print); Media: vs-warm-vs-cool-video.mp4 (Ronan voiceover; bed "Dance of the Sugar Plum Fairy" by Kevin MacLeod, credited in caption); Caption: "tea light house — warm white vs cool white light. Same house, same light spot. Which glow actually wins? 💚
@@ -1710,6 +1738,7 @@ We lit our Turret House (matte white PLA) both ways. Warm white (~2700–3000K) 
 Free village files: https://makerworld.com/en/@P3DT — free on MakerWorld
 
 Send this to the maker whose village glows blue at night.
+
 Day 21 — Bambu Basic vs Inland deal is on our profile · Day 23 lands here tomorrow
 
 Sources: our observed results; Kelvin = ranges LED makers print on the box.
@@ -1769,6 +1798,7 @@ Every shot is labelled: simulation or real timelapse.
 Music: "Cut and Run" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0"; Links: https://www.tiktok.com/@onbrandcraftz/video/7710626803668372750; Claims made: the sign is designed on screen, then printed for real (as shown in the video); Replies/DMs sent: none; Results: live ~09:10 EST (posted by the parent flow completing the pending browser leg); the daily pipeline's own browser leg duplicate-checked, found it already live, and SKIPPED — no duplicate; Problems: none. UPDATE 2026-11-25: this post was DELETED after the 21.5s replacement verified live (see the Nov 25 replacement entries)
 2026-11-21 09:10 EST — YouTube — OBC desk sign "Digital Then Real" Short (Product post); Account: OnBrandCraftz (YouTube); Product: OnBrandCraftz desk sign — digital-then-real product video (16.1s cut); Media: obc_sign_digital_vs_real_master.mp4 (16.1s; music "Cut and Run" by Kevin MacLeod, credited); Caption: Title: "Printed on Screen First, Then for Real | OnBrandCraftz #shorts" — description = the Nov 21 OBC sign caption (see the Instagram entry below); Links: https://www.youtube.com/shorts/DYQddsXHwNw; Claims made: the sign is designed on screen, then printed for real (as shown in the video); Replies/DMs sent: none; Results: live today (posted by the parent flow completing the pending browser leg; it is the day's YouTube Short — new finished material, the queue being exhausted); the pipeline browser leg duplicate-checked and SKIPPED — no duplicate. The Short had 155 views at deletion; Problems: none. UPDATE 2026-11-25: this Short was DELETED after the 21.5s replacement verified live (see the Nov 25 replacement entries)
 2026-11-21 14:00 EST — Instagram — OBC desk sign "Digital Then Real" reel (Product post); Account: OnBrandCraftz (@onbrandcraftz2026); Product: OnBrandCraftz desk sign — digital-then-real product video (16.1s cut); Media: obc_sign_digital_vs_real_master.mp4 (16.1s, −14.17 LUFS; music "Cut and Run" by Kevin MacLeod, credited in caption); Caption: "We print it on screen first, then for real.
+
 The digital run is the toolpath simulation of the sliced file, so we can see every layer before the printer moves. Then the real print on our P1S: the black plaque, then the gold OBC.
 
 Every shot is labelled: simulation or real timelapse.
@@ -1827,6 +1857,7 @@ Music: Deck the Halls A by Kevin MacLeod (incompetech.com), Licensed under Creat
 
 WHICH ONE WOULD YOU CHOOSE?"; Links: https://www.tiktok.com/@onbrandcraftz/video/7710668768443125005; in-caption link: none clickable; no affiliate links; Claims made: same verified prices and verdict as the Day 23 reel entry; Replies/DMs sent: none; Results: posted via the browser leg and verified live (TikTok Studio count 96→97; copyright check "No issues found"; Everyone/public; voiceover audible on the public playback check; caption verbatim); Problems: none
 2026-11-21 10:44 EST — Facebook — Versus Day 23 reel (Page reel) — FAILED, never landed; Account: Onbrandcraftz Page; Product: Versus Day 23 — Bambu PLA Matte single vs 10+ bulk deal (green line); Media: vs-single-vs-bulk-video.mp4 (same video as the Instagram leg); Caption: "matte PLA filament — one roll at a time vs buy 10+. Same roll, two prices. 💚
+
 Checked today (Nov 21, 2026) on Bambu Lab's official US store: one Bambu PLA Matte refill lists at $15.99; 10+ rolls drop to $10.39 each — ten rolls $103.90 vs $159.90, saving $56. Bulk takes price, total + free shipping; single takes cash up front + new colours. 3–2 bulk. Pick bulk for a trusted colour (our village prints in this matte white); pick one roll to test a colour or keep cash tight.
 
 Free village files: https://makerworld.com/en/@P3DT — free on MakerWorld
@@ -1886,7 +1917,8 @@ No verdict from us (we dry the TPU and PETG; the PLA often prints straight off t
 Send this to the maker whose printer pops and crackles like breakfast bacon.
 Music: "Hidden Agenda" by Kevin MacLeod (incompetech.com), CC BY 4.0.
 #3dprinting #3dprinter #maker #hotplate"; Links: https://facebook.com/reel/1820748615847218/ (post 122116203603518447); no affiliate links; Claims made: same honest Ep 002 ballot readback as the Ep 003 reel entry; Replies/DMs sent: none; Results: create receipt state=published, page_id 1358962047302375; Page post list read-back: owner Onbrandcraftz Page, caption verbatim, single copy; Problems: no navigation comment was posted (facebook-cli comments post under Scott's personal profile — hard rule; the ballot lives in the caption)
-2026-11-21 13:27 EST — Facebook — Hot Plate Ep 003 carousel (4 slides); Account: Onbrandcraftz Page; Product: Hot Plate Ep 003 — Dry filament vs never-dry; Media: 4 slides (same set as the Instagram carousel); Caption: "HOT PLATE · Episode 003 🔥Dry filament — 🔴 DRY IT FIRST or 🔵 JUST PRINT IT?
+2026-11-21 13:27 EST — Facebook — Hot Plate Ep 003 carousel (4 slides); Account: Onbrandcraftz Page; Product: Hot Plate Ep 003 — Dry filament vs never-dry; Media: 4 slides (same set as the Instagram carousel); Caption: "HOT PLATE · Episode 003 🔥
+Dry filament — 🔴 DRY IT FIRST or 🔵 JUST PRINT IT?
 🔴 Camp Dry: water turns to steam in the hotend — stringing, oozing, holes, rough surfaces, weaker prints (Bambu Lab + Polymaker).
 🔵 Camp Never-Dry: PLA barely changes with humidity (Prusa), fresh spools ship pre-dried and sealed (Polymaker), and drying PLA takes 12 hours.
 No verdict from us (we dry the TPU and PETG; the PLA often prints straight off the spool — the comments decide). Drop your 🔴 or 🔵 with your best reason — Episode 002 got no votes, so best comment headlines Episode 004.
@@ -1945,6 +1977,7 @@ WHICH ONE WOULD YOU CHOOSE?"; Links: post 122116518603518447 (reel https://faceb
 A round little shop house: salmon-pink brick on the ground floor, a white half-timbered upper floor with grey-blue beams, and a steep grey-blue roof capped with snow. There's a small dormer window up top, a tall salmon chimney, green window and door details — and a tiny green wreath on the front door. It all sits on a snowy white oval base.
 
 Drop a battery tea light inside and the windows glow — it's a hollow tea-light lantern, printed with no supports.
+
 🎄 Today's spotlight: the Victorian Shop House — free on MakerWorld — link in bio: https://makerworld.com/en/@P3DT
 
 Send this to the village collector whose high street is still missing its shop.
@@ -2004,6 +2037,7 @@ Send this to the maker whose tea lights never quite fit the houses they print.
 2026-11-23 10:20 EST — Facebook — Victorian Townhouse spotlight photo post (Page post); Account: Onbrandcraftz Page; Product: Victorian Townhouse; Media: colour render (pipeline-media-2026-11-23/townhouse-hero-v1.png); Caption: "3D printed Christmas village — today's spotlight is the Victorian Townhouse 🎄
 
 Three storeys tall in salmon-pink brick, with white arched windows on every floor and white stone trim up the corners. A round corner turret wraps the front, topped with a grey-blue conical roof dusted with snow. The steep grey-blue main roof carries snow along the top, a small white dormer window, icicle trim under the eaves — and a tall salmon chimney. Down at street level there's a dark front door with a tiny green wreath, a small green window box above it, and the whole house sits on a snowy white base.
+
 Drop a battery tea light inside and the windows glow — it's a hollow tea-light lantern, printed with no supports.
 
 🎄 Today's spotlight: the Victorian Townhouse — free on MakerWorld — link in bio: https://makerworld.com/en/@P3DT
@@ -2063,6 +2097,7 @@ Day 24 — Brim ON vs Brim OFF, is on our profile · Day 26 lands here tomorrow,
 Sources: our observed results on our own prints (labelled OUR RESULT).
 
 Music: We Wish You a Merry Christmas by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0
+
 #3DPrinting #ChristmasVillage #TeaLightHouse
 
 WHICH ONE WOULD YOU CHOOSE?"; Links: https://www.tiktok.com/@onbrandcraftz/video/7711391127894560013; in-caption link: none clickable; no affiliate links; Claims made: same as the Day 25 reel entry; Replies/DMs sent: none; Results: posted via the browser leg and verified live (caption verbatim); Problems: none
@@ -2122,6 +2157,7 @@ Music: Deck the Halls A by Kevin MacLeod (incompetech.com), Licensed under Creat
 
 WHICH ONE WOULD YOU CHOOSE?"; Links: https://facebook.com/reel/1152559420471950/ (post 122117132913518447); in-caption link https://makerworld.com/en/@P3DT (not an affiliate link); Claims made: same our-result verdict as the Day 26 reel entry; Replies/DMs sent: none; Results: attempt 1 was killed by a service restart mid-run and attempt 3 was blocked by the connector write-lock; attempt 2's locked write landed server-side at 11:54 AM EST — feed read-back: single copy, Public, caption verbatim, owner Onbrandcraftz Page; Problems: late landing after disrupted attempts; no duplicate
 2026-11-24 11:54 EST — Facebook — Versus Day 26 carousel (5 slides); Account: Onbrandcraftz Page; Product: Versus Day 26 — 2 walls vs 3 walls (green line); Media: 5 slides (same set as the Instagram carousel); Caption: "tea light house — 2 walls vs 3 walls. Same houses, same tea light. Which wall count glows brighter? 💚
+
 Our result (our matte PLA village houses, our own bench): 2 walls win glow brightness, window glow, and print time. 3 walls win detail and strength — stronger, crisper, survives handling and yearly packing. 3–2 to 2 walls — all scores our observed result. Pick 2 walls for shelf-display houses that live lit; pick 3 walls for houses handled often, kids, or packed away each year.
 
 Free village files: https://makerworld.com/en/@P3DT — free on MakerWorld
@@ -2181,7 +2217,8 @@ Send this to the village collector whose high street is missing its toy shop.
 
 A: no ironing
 B: 0.10 mm spacing, 10% flow, 15 mm/s
-C: 0.15 mm spacing, 10% flow, 30 mm/sD: 0.20 mm spacing, 15% flow, 20 mm/s
+C: 0.15 mm spacing, 10% flow, 30 mm/s
+D: 0.20 mm spacing, 15% flow, 20 mm/s
 
 C won, and C is Bambu Studio's stock ironing. So our rule: every flat face a customer sees gets ironed.
 
@@ -2241,6 +2278,7 @@ Store link in bio. Send this to the maker who's been waiting for the Etsy shop t
 2026-11-25 08:36 EST — Instagram — Weekly Draft 2 — Crescent Valet FREE release carousel (2 photos); Account: OnBrandCraftz (@onbrandcraftz2026); Product: Crescent Valet — free phone stand + nesting tray release; Media: set-front-studio.jpg + set-side-studio.jpg (real-print studio photos); Caption: "3D printed phone stand — meet the Crescent Valet, and it's FREE. 🌙
 
 A crescent-shaped desk valet in two prints: a base with an upright phone stand and a cable slot so your charging cable runs straight out the front, plus a tray that nests right into the base beside it. Keys, coins, earbuds, the ring you take off at your desk — they live in the tray now. Lift it out and use it on its own whenever you like.
+
 No supports, no hardware. Printed here in dark grey + light grey — print yours in any colours. Top surfaces are ironed, so the flats come off the plate smooth.
 
 Free on Printables and as a free post on our Patreon — links in bio. Send this to the maker whose desk is one cable away from chaos.
@@ -2299,6 +2337,7 @@ Free village files: free on MakerWorld — link in bio
 Send this to the maker still paying full price roll by roll.
 
 Day 26 — 2 Walls vs 3 Walls, is on our profile · Day 28 lands here tomorrow, same time
+
 Sources: Bambu Lab US store — PLA Basic product page ($9.74/roll lowest at 10+, MSRP $14.99; free shipping $59+) and Black Friday sale terms (35% off at 10+ rolls; 1 complimentary filament per 10), checked Nov 25, 2026.
 
 Music: Jingle Bells (Calm) by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0
@@ -2358,6 +2397,7 @@ It's hollow for a battery tea light, so the windows glow — a no-supports tea-l
 Free village files on MakerWorld — link in bio 🎄 https://makerworld.com/en/@P3DT
 
 Send this to the village collector whose square is still missing its clock tower.
+
 #3DPrinting #ChristmasVillage #TeaLightHouse #3DPrintedVillage #MakerCommunity" (prepared caption; posted Nov 26 — see the Nov 26 entry); Links: none on Nov 25 — no post existed until Nov 26 (media 18648159580033464); Claims made: the product description as captioned (prepared); Replies/DMs sent: none; Results: BLOCKED on Nov 25: instagram-cli hit the HTTP 429 daily limit at 09:06 EST (consumed by parallel flows) and the leg was not retried per the 429 rule. The Facebook photo leg was CUT the same day (Facebook video-only trial Nov 25–Dec 8), so the spotlight ran on X + Pinterest only on Nov 25; the Instagram carousel posted on Nov 26 (see below); Problems: Meta daily publishing limit
 2026-11-25 21:22 EST — YouTube — A/B Test 8 — Santa's Workshop (white) Short, music swap variant; Account: OnBrandCraftz (YouTube); Product: Santa's Workshop (Victorian, white) — A/B Test 8: same picture as the original Short, music swapped from "Nouvelle Noel" to "Up on a Housetop" (both Kevin MacLeod, CC BY 4.0); Media: test8-santas-workshop-white-up-on-a-housetop.mp4 (5.33s, picture byte-identical to the original, master −14.00 LUFS); Caption: Title: "Watch Santa's Workshop print layer by layer 🎄" — description: "Watch the Santa's Workshop from the OnBrandCraftz Christmas village print layer by layer. Get the 3D print files on Etsy and print your own Christmas village at home! https://www.etsy.com/shop/OnBrandCraftz — Watch how a 3D print is developed, start to finish: https://www.youtube.com/watch?v=tSv9EVdMtrs
 Music: Up on a Housetop by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0
@@ -2417,6 +2457,7 @@ Free village files: free on MakerWorld — link in bio
 Send this to the maker still ripping grid supports off curved prints.
 
 Day 27 — Bambu PLA Basic single vs bulk deal, is on our profile · Day 29 lands here tomorrow, same time
+
 Sources: Bambu Lab Wiki — Support (Bambu Studio); scores are our observed result.
 
 Music: Up on a Housetop by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0
@@ -2476,7 +2517,8 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-11-29 17:40 EST — X — Greg-approved reply 3 (matte PLA mask) under the target post; Account: Onbrandcraftz (X); Links: https://x.com/Onbrandcraftz/status/2127170959815704631; Results: LIVE + verified, exact text; Problems: none
 2026-11-29 17:45 EST — X — Greg-approved reply 4 (eSUN fidget clicker; flagged as a partnership lead in STATUS.md) under the target post; Account: Onbrandcraftz (X); Links: https://x.com/Onbrandcraftz/status/2127172062792102138; Results: LIVE + verified, exact text; Problems: none
 2026-11-29 17:49 EST — X — Greg-approved reply 5 (Garolite/PEI hold-and-release) under the target post; Account: Onbrandcraftz (X); Links: https://x.com/Onbrandcraftz/status/2127173162374955220; Results: LIVE + verified, exact text; Problems: none
-2026-11-30 09:55 EST — Instagram — Versus Day 32 reel — One at a time vs Full plate (green line); Account: @onbrandcraftz2026; Links: no permalink recorded; media 18030897830698289; Results: LIVE + verified single copy (48kHz re-encode after attempt 1 HTTP 500 finalize, feed-verified absent before retry); Problems: none on this leg2026-11-30 10:14 EST — TikTok — Versus Day 32 — One at a time vs Full plate video crosspost; Account: @onbrandcraftz; Links: https://www.tiktok.com/@onbrandcraftz/video/7713983129609981197; Results: LIVE + verified, copyright check "No issues found", Everyone/public, VO audible on playback check; Problems: none
+2026-11-30 09:55 EST — Instagram — Versus Day 32 reel — One at a time vs Full plate (green line); Account: @onbrandcraftz2026; Links: no permalink recorded; media 18030897830698289; Results: LIVE + verified single copy (48kHz re-encode after attempt 1 HTTP 500 finalize, feed-verified absent before retry); Problems: none on this leg
+2026-11-30 10:14 EST — TikTok — Versus Day 32 — One at a time vs Full plate video crosspost; Account: @onbrandcraftz; Links: https://www.tiktok.com/@onbrandcraftz/video/7713983129609981197; Results: LIVE + verified, copyright check "No issues found", Everyone/public, VO audible on playback check; Problems: none
 2026-11-30 morning (EST, exact time not recorded in run log) — Instagram — Stories x3 — Maker Monday tea-light fit (native link sticker to MakerWorld @P3DT) / Versus Day 32 verdict teaser / Cyber Week (native link sticker to the Payhip store); Account: @onbrandcraftz2026; Links: no story permalinks; media 18130088896930707 / 18135343408786762 / 18057705347818915; Results: LIVE, receipts returned for all 3; Problems: none
 2026-11-30 10:10 EST — Pinterest — Victorian Church pin (direct upload to "OnBrandCraftz — 3D Prints", destination the product's Payhip page, Cyber Week — price as live on Payhip); Account: printing3dthings (Pinterest); Links: https://www.pinterest.com/pin/1129488781590971110/; Results: LIVE, destination clicked through and verified; Problems: none
 2026-11-30 10:10 EST — Pinterest — Drum Lantern pin (direct upload to "OnBrandCraftz — 3D Prints", destination the product's Payhip page, Cyber Week — price as live on Payhip); Account: printing3dthings (Pinterest); Links: https://www.pinterest.com/pin/1129488781590971535/; Results: LIVE, destination clicked through and verified; Problems: none
