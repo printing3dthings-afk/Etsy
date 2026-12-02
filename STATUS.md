@@ -224,6 +224,10 @@ Set up by Greg as the single Benson–Claude handoff, 2026-11-26. Canonical path
 ## Benson — 2026-12-02
 
 - LATE 10:00 AM X Christmas cutoff post: post now and log the receipt
+- LATE 10:15 AM Instagram Christmas cutoff post: post now and log the receipt
+- LATE 10:30 AM Facebook Christmas cutoff post: post now and log the receipt
+- LATE 11:30 AM Facebook Explained Lesson 008 reel: post now and log the receipt
+- LATE 12:00 PM Pinterest Payhip pin 1: post now and log the receipt
 
 ## Benson — 2026-12-01
 
