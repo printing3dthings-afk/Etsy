@@ -49,7 +49,7 @@ Cutoff post caption: no standalone final text was in the repo, in Outlook, or on
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D2-S1 | 10:00 AM | 10:30 AM | X | Caption "X" below. REAL photo of Snow Globe or Gingerbread Tin. | passed (Greg), Dec 2 | Scott approved dates + reel caption Dec 1; standing rule Dec 2 | Benson | BLOCKED: no X CLI route — needs live-browser task, parent agent |  |  |
+| D2-S1 | 10:00 AM | 10:30 AM | X | Caption "X" below. REAL photo of Snow Globe or Gingerbread Tin. | passed (Greg), Dec 2 | Scott approved dates + reel caption Dec 1; standing rule Dec 2 | Benson | POSTED (late, by Greg) | 2:23 PM | https://x.com/i/status/2128208338773049416 |
 | D2-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Instagram" below. Same REAL photo. | passed (Greg), Dec 2 | same | Benson | BLOCKED: instagram content.publish approval card awaiting a tap in the main chat, Scott |  |  |
 | D2-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Facebook" below. Same REAL photo. Feed check first. | passed (Greg), Dec 2 | same | Benson | POSTED | 1:09 PM | muse_log.md 2026-12-02 13:09 EST Facebook line |
 | D2-FB8 | 11:30 AM | 12:00 PM | Facebook | Explained Lesson 008 reel (same file as the Dec 1 IG/TikTok legs). Feed check first; do not repost IG or TikTok. | passed (Scott, Nov 21, "The videos look good.") | standing rule Dec 2 | Benson | POSTED | 1:11 PM | muse_log.md 2026-12-02 13:11 EST Facebook line |
