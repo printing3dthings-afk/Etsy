@@ -73,7 +73,7 @@ Every number comes from this folder. The source is on each line (STANDARDS 15).
 ## Media
 | file | shows | version |
 |---|---|---|
-| `real/photos/01_front_jesse_2026.jpg` | **photo**, front, "Jesse 2026", black / lavender / gold | v1 |
+| `real/photos/01_front_jesse_2026.jpg` | **photo**, front, "JESSEE 2026", black / lavender / gold | v1 |
 | `real/photos/02_front_angle.jpg` | **photo**, front at an angle | v1 |
 | `real/photos/03_back_obc_mark.jpg` | **photo**, the back and the OBC mark | v1 |
 | `images/name_globe_colour_top.png` | front, colour render, "Olivia 2026" | v1 |
@@ -82,3 +82,12 @@ Every number comes from this folder. The source is on each line (STANDARDS 15).
 
 ## Light fit
 - Not a light piece.
+
+## Buyer how-to (2026-12-02 15:27 ET) — QA: requested (Greg)
+- **`guide/Snow_Globe_Name_Ornament_HowTo.pdf`**, one page, built by `../guide/build_name_guides.py` (PNG preview beside it).
+- What it covers: open the MakerWorld customizer, name, year, colours, preview, download or
+  send, print flat with supports off, hang.
+- Picture: REAL photo (`real/photos/01_front_jesse_2026.jpg`), tagged on the page.
+- Every number is from this file. The slice figures are stated with their settings.
+- It doesn't call the design tested beyond Scott's one print.
+- No licence claim: which MakerWorld licence the listing uses isn't recorded here.

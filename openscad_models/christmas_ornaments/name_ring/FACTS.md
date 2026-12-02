@@ -67,3 +67,12 @@ Every number comes from this folder. The source is on each line (STANDARDS 15).
 
 ## Light fit
 - Not a light piece. It's open, so a tree light behind it shows through.
+
+## Buyer how-to (2026-12-02 15:27 ET) — QA: requested (Greg)
+- **`guide/Openwork_Name_Ornament_HowTo.pdf`**, one page, built by `../guide/build_name_guides.py` (PNG preview beside it).
+- What it covers: open the MakerWorld customizer, name, year, colours, preview, download or
+  send, print flat with supports off, hang.
+- Picture: RENDER (`images/name_ring_colour_top.png`; not printed yet), tagged on the page.
+- Every number is from this file. The slice figures are stated with their settings.
+- It doesn't call the design tested.
+- No licence claim: which MakerWorld licence the listing uses isn't recorded here.
