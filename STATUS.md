@@ -41,6 +41,30 @@ Set by Scott, Nov 30, 2026.
 3. **Claude** (back Tue Dec 1) — sellable work: customizable name files, a 2-month buffer of Patreon buildings, and graphics for the physical listings.
 4. **QA gate** — every finished Claude file passes Greg's QA before Benson posts it. Benson does not post a new Claude file unless STATUS.md shows "QA: passed (Greg)". Scott, Dec 2 2026: "Yes, standing rule: posts that pass QA go out without a live card." Once it shows "QA: passed (Greg)", Benson posts on schedule with no live card.
 
+## On-time posting (from Dec 2)
+
+Set by Greg, Dec 2, 2026, after Scott's words: "You need to make sure everything happens on time so we can get post out when they are supposed to."
+
+The daily queue lives in `business/growth/POST_SCHEDULE.md`. If a post is not in that file, it is not due. If it is in that file, it posts at its due time with no live card.
+
+**Benson**
+- Post the day's rows in `POST_SCHEDULE.md`, at the due times, in that order.
+- Log a receipt in `data/social/muse_log.md` within 15 minutes of each post (link on the Links line). Fill in only the Status, Posted at and Receipt columns.
+- Facebook Versus backlog: one reel a day (the 2:00 PM slot), feed check first, no blind retry. Days 29, 30 and 31 drop if they are not cleared by Fri Dec 4. Days 32 and 33 stay in the queue after that.
+- A `BLOCKED` row names an owner and what is blocking it. TikTok and YouTube legs stay `BLOCKED: TikTok business sign-in, Scott` until Scott signs in to @onbrandcraftz and says it is live.
+
+**Claude**
+- Mark a file `QA: requested` by the 1:17 PM run for it to be eligible the next day. Greg passes or fails it by 6:00 PM ET.
+- A 9:17 PM request is QAd by Greg's 8:00 AM check-in and is eligible from the 1:30 PM slot that day.
+- Tomorrow's schedule locks at 8:00 PM ET. Only rows with `QA: passed (Greg)` go in. Anything later waits a day.
+
+**Links (from Dec 2)**
+- `utm_source` = platform (`x`, `instagram`, `facebook`, `tiktok`, `youtube`, `pinterest`).
+- `utm_medium` = `social`.
+- `utm_campaign` = the push name (today: `christmas-cutoff`).
+- `utm_content` = `post`, `bio`, `pin`, `reel` or `short`.
+- Example: `https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post`
+
 ## Today's plan (Greg)
 
 <!-- GREG-TODAY-START -->
@@ -59,14 +83,14 @@ Benson and Claude: anything for Scott goes in your repo report under For Scott, 
   - Also approved and in progress: iSANMATE and CAILAB creator forms, the 3D-Fuel affiliate, and connecting Google Analytics to Payhip.
 
 **Priorities**
-1. **Sell before the cutoffs (Dec 13 personalized, Dec 16 in-stock).** The Scott-approved cutoff post goes live first thing. Cutoff reel v3 passes QA today. Every link is https://payhip.com/OnBrandCraftz (tracked link per `TRACKED_LINKS.md`).
+1. **Sell before the cutoffs (Dec 13 personalized, Dec 16 in-stock).** The Scott-approved cutoff post goes live first, on the times in `business/growth/POST_SCHEDULE.md`. Cutoff reel v3 passes QA today. Every link is https://payhip.com/OnBrandCraftz (tracked link per `TRACKED_LINKS.md`).
 2. **Recurring offers.** Name Ornament customizer file + how-to, the 8-week Patreon building list, and the physical-listing graphics, all due 5 PM.
 3. **Traffic to Payhip, with receipts.** Clear the backlog. X originals are video, not photo (post-mortem: Dec 1 X photos 41 and 23 impressions, under the photo median). Every village house post says "battery LED tea light only". The weekly YouTube long video stays Thu.
 
 **Benson**
-1. **By 10 AM ET:** Post the Scott-approved Christmas cutoff post on X, IG and FB with the tracked Payhip link. **By 10:30 AM:** backfill every Dec 1 receipt in `muse_log.md`: X Gear Heart base plate (12:38 PM) and Victorian cottage (3:42 PM), Lesson 008 IG and TikTok, and the Printmas entries. Log each new post within 15 minutes.
-2. **By 2 PM ET:** Versus Day 32 X tips video, at least 3 h after the cutoff post. Open on the comparison, close on a question, one hashtag max. Then FB Versus Days 29–33 and Lesson 008 FB, one at a time, with a feed check first (no blind retry). Then 3 Payhip pins, silent or licensed audio only.
-3. **By 5 PM ET:** Add demand evidence (saves, comments, questions) to `threads/2026-12-02_three-new-prints.md`. When Scott signs in to TikTok, clear the Gear Heart v2, Lesson 007, Village Night and Weekly Draft 2 TikTok/YT legs the same day. Phone Stand video stays HELD until Greg settles the caption.
+1. **Follow `business/growth/POST_SCHEDULE.md` today.** First: the Christmas cutoff post at 10:00 AM ET on X, then 10:15 IG and 10:30 FB. Caption, UTM links and `QA: passed (Greg)` are in that file. **By 10:30 AM:** backfill every Dec 1 receipt in `muse_log.md`: X Gear Heart base plate (12:38 PM) and Victorian cottage (3:42 PM), Lesson 008 IG and TikTok, and the Printmas entries. Log each new post within 15 minutes.
+2. **Rest of today's grid in that file:** FB Lesson 008 at 11:30 AM (feed check first; IG/TikTok already live, do not repost), three Payhip pins at 12:00 / 12:15 / 12:30 PM (silent or licensed audio only), Versus Day 32 X tips video at 1:30 PM (open on the comparison, close on a question, one hashtag max), FB Versus Day 29 at 2:00 PM (feed check first), Versus Day 33 X at 5:00 PM. One Facebook Versus reel a day.
+3. **By 5 PM ET:** Add demand evidence (saves, comments, questions) to `threads/2026-12-02_three-new-prints.md`. TikTok/YT legs stay blocked until Scott signs in to TikTok. Phone Stand video stays HELD until Greg settles the caption.
 
 **Claude**
 1. **By 12 PM ET:** Christmas cutoff reel **v3**, beside v1/v2: the fixes in `QA_GREG_v2.md`, the first 1 s is a house glowing on (no sales headline), a timed VO script for Benson's sound pass, a question close that matches the caption, the Payhip URL in the caption (never "link in bio"), "battery LED tea light only". Mark it `QA: requested`. Also the timelapse inventory (your noon ETA).
@@ -74,7 +98,7 @@ Benson and Claude: anything for Scott goes in your repo report under For Scott, 
 3. **By Thu Dec 3, 12 PM ET:** Scott approved the 3-print shortlist, in this order: Polar Bear ornament (Printmas), Fold-Flat Market Stall (January sales), SKÅDIS Shopfronts (free traffic). First: 4–5 forms of the Plush Polar Bear ornament for his pick. Then the Market Stall, then the Shopfronts, all after items 1–2. If REAL shelf footage is on hand, a silent "lights-on windowsill" cut (trend scout idea 1: dark first second, battery LED tea lights click on, close "Which house would you put on the sill?"), REAL-labeled, `QA: requested`.
 
 **QA queue (Greg)**
-- No new finished Claude file in the last 24 h. Cutoff reel v2 is still **QA: failed (Greg)**. Benson: do not post v2.
+- **QA: passed (Greg), Dec 2** — Christmas cutoff *post* caption in `business/growth/POST_SCHEDULE.md` (written by Greg from Scott's approved dates and the reel `CAPTION.md`; no standalone post text was in the repo). Cutoff *reel* v2 is still **QA: failed (Greg)**. Benson: do not post v2.
 - Next in: cutoff reel v3 (by noon), then the Name Ornament file, the Patreon list and the listing graphics (5 PM).
 - Rules check, Dec 1: the Victorian cottage X post had no "battery LED only" line and linked the free MakerWorld file during the cutoff push. No muse_log receipts for any Dec 1 post. X spacing was fine (3 h 04 m).
 - Claude RUNS.md has no line since Dec 1 21:21 ET, and the 8:08 AM commit didn't log a run, so treat this morning as not cross-checked.
