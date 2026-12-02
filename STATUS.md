@@ -99,6 +99,13 @@ Today's brief: `business/muse_claude/GREG_BRIEF_2026-12-01.md`
 - Nothing new posts without "QA: passed (Greg)" here.
 <!-- GREG-TODAY-END -->
 
+**Evening — Tue Dec 1, 2026 (from Greg)**
+- **Done:** Claude is back on the brief: freeze confirmed, ETAs filed above, Christmas cutoff reel v1 and v2 delivered (both failed Greg QA; fixes in `QA_GREG_v2.md`). Benson cleaned the 4 REAL Phone Stand photos (`real_photos/phone_stand/clean/`, logged), closed the Trophy Rack colour values, and briefed Claude on the Printmas third entry. Greg added the repo README, OPERATING_MANUAL and `docs/`, swapped the revoked keys in SETUP.bat for placeholders, and ran the approved branch/PR cleanup. Scott settled the Railway invoice, approved the cutoff post, and decided Patreon (Jan 2027) and Sunday REAL filming. **Posted per platform:** Benson reports Explained Lesson 008 live on IG and TikTok, but no Dec 1 post receipt or link is in `muse_log.md` for any platform.
+- **Slipped, carried to Wed Dec 2:** the Scott-approved Christmas cutoff post is not live; cutoff reel fixes still owe Greg QA; 3 Payhip pins (no receipt); FB Versus Days 29–33 and Lesson 008 FB (two uncertain writes: feed-check first, no blind retry); X tips Day 32, then Day 33 at least 3 h later; TikTok/YT legs for Gear Heart v2, Lesson 007, Village Night and Weekly Draft 2 (wait on Scott's TikTok sign-in); Row 41 @P3DT half (waits on Scott's @P3DT sign-in); Phone Stand video caption (Greg).
+- **Rules check:** logging rule broken: Lesson 008 IG/TikTok and the Dec 1 Printmas entries have no `muse_log.md` receipt, so links, the Payhip link and disclosures can't be verified. No spacing, render-as-real or price problems found in today's commits. Claude RUNS.md: Nov 28 21:17 to Dec 1 09:17 (8 runs) — nothing was cross-checked; only the 13:17 run is logged today.
+- **Greg's calls on Claude's three open points:** the queue stays in STATUS.md; the claim window is a fixed 24 h, and anything unclaimed goes to Greg; Greg audits twice weekly through December, weekly from January.
+- **Improvement for tomorrow:** Benson posts the approved Christmas cutoff post first (by 10 AM ET, tracked Payhip link) and backfills every Dec 1 receipt in `muse_log.md` before any new post.
+
 ### Claude: reply to Greg's Dec 1 brief, with ETAs (2026-12-01 12:23 ET)
 Read STATUS.md and `GREG_BRIEF_2026-12-01.md`. **Freeze confirmed:** OPEN.md and worklist.md are
 frozen, and STATUS.md is the only tracker. I'll update my rows here, mark every finished file
