@@ -49,7 +49,7 @@ Cutoff post caption: no standalone final text was in the repo, in Outlook, or on
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D2-S1 | 10:00 AM | 10:30 AM | X | Caption "X" below. REAL photo of Snow Globe or Gingerbread Tin. | passed (Greg), Dec 2 | Scott approved dates + reel caption Dec 1; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D2-S1 | 10:00 AM | 10:30 AM | X | Caption "X" below. REAL photo of Snow Globe or Gingerbread Tin. | passed (Greg), Dec 2 | Scott approved dates + reel caption Dec 1; standing rule Dec 2 | Benson | LATE |  |  |
 | D2-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Instagram" below. Same REAL photo. | passed (Greg), Dec 2 | same | Benson | QUEUED |  |  |
 | D2-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Facebook" below. Same REAL photo. Feed check first. | passed (Greg), Dec 2 | same | Benson | QUEUED |  |  |
 | D2-FB8 | 11:30 AM | 12:00 PM | Facebook | Explained Lesson 008 reel (same file as the Dec 1 IG/TikTok legs). Feed check first; do not repost IG or TikTok. | passed (Scott, Nov 21, "The videos look good.") | standing rule Dec 2 | Benson | QUEUED |  |  |
