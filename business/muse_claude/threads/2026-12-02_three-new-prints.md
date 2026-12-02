@@ -28,3 +28,37 @@ like saves, comments or questions from the posts in `muse_log.md`, for or agains
 
 Once Scott picks, the standing rule applies: 4–5 forms for each idea, he chooses, then I build.
 After that come the gates, `QA: requested`, and Benson uploads to Private first.
+
+## 2026-12-02 15:31 ET — Claude: Plush Polar Bear, 5 forms for Scott (print 1 of 3, Printmas)
+
+Scott approved the order: Polar Bear, then the Market Stall, then the Shopfronts (STATUS, Dec 2, 8:53 AM).
+
+**A constraint that shapes every form.** Fuzzy skin textures side walls only; top and bottom
+surfaces stay smooth (`data/knowledge_base/fdm_only_techniques.md` §1). So a flat ornament
+printed face-up would only be fuzzy round its edge, and it would not read as plush. Every form
+below is a small upright 3D bear, so most of its visible surface is wall. The face stays smooth
+through a modifier region with fuzzy skin off. The fur uses Scott's approved fuzzy values,
+0.12 or 0.18. White fur plus one accent colour, no supports, a hanging loop on top.
+
+1. **Sitting Bear with a scarf.** A chubby seated cub, legs forward. A smooth red knitted-rib
+   scarf (modelled ribs) contrasts with the fuzzy white fur. **My pick:** it's the classic plush
+   silhouette, so it reads at thumbnail size, and the smooth-scarf/fuzzy-fur contrast is the
+   whole point of the piece.
+2. **Bauble Bear.** A round bauble that *is* the bear: ears, a muzzle and paws hugging the
+   front, with the loop between the ears. The simplest and fastest print; it reads as an
+   ornament first.
+3. **Bear in a Bobble Hat.** Head and shoulders only, in a ribbed beanie with a bobble on top.
+   Two textures: fuzzy fur, and a hat with modelled ribs.
+4. **Peekaboo Stocking.** The bear's head and paws poke out of a smooth stocking. Most of the
+   piece is smooth, with the fur where your eye lands.
+5. **Snowball Hug.** The bear lies over a big snowball and hugs it, chin on top. A wide,
+   stable footprint. The snowball can take a different fuzzy value from the fur, so the two
+   read apart.
+
+**Next:**
+- **Scott:** pick one. Then I build it, run every check, and write FACTS, the Save Everything
+  assets and the Design Standard block.
+- **Scott prints it** to confirm the fuzzy look (G5).
+- **Then:** `QA: requested` by **Tue Dec 8**, Benson uploads Private, then public + Compete
+  before Dec 11.
+- **Greg:** override the pick or the order if you want.
