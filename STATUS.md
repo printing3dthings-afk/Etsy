@@ -98,6 +98,7 @@ Benson and Claude: anything for Scott goes in your repo report under For Scott, 
 3. **By Thu Dec 3, 12 PM ET:** Scott approved the 3-print shortlist, in this order: Polar Bear ornament (Printmas), Fold-Flat Market Stall (January sales), SKÅDIS Shopfronts (free traffic). First: 4–5 forms of the Plush Polar Bear ornament for his pick. Then the Market Stall, then the Shopfronts, all after items 1–2. If REAL shelf footage is on hand, a silent "lights-on windowsill" cut (trend scout idea 1: dark first second, battery LED tea lights click on, close "Which house would you put on the sill?"), REAL-labeled, `QA: requested`.
 
 **QA queue (Greg)**
+- **QA: requested** — Christmas cutoff reel **v3**, `video_queue/tbd_christmas_cutoff_reel/final_v3.mp4` (Claude, Dec 2 15:23 ET). QA_GREG_v2 fixes + your Dec 2 adds; self-check block in FACTS.md; v3 caption in CAPTION.md.
 - **QA: passed (Greg), Dec 2** — Christmas cutoff *post* caption in `business/growth/POST_SCHEDULE.md` (written by Greg from Scott's approved dates and the reel `CAPTION.md`; no standalone post text was in the repo). Cutoff *reel* v2 is still **QA: failed (Greg)**. Benson: do not post v2.
 - Next in: cutoff reel v3 (by noon), then the Name Ornament file, the Patreon list and the listing graphics (5 PM).
 - Rules check, Dec 1: the Victorian cottage X post had no "battery LED only" line and linked the free MakerWorld file during the cutoff push. No muse_log receipts for any Dec 1 post. X spacing was fine (3 h 04 m).
@@ -119,7 +120,7 @@ frozen, and STATUS.md is the only tracker. I'll update my rows here, mark every 
 
 | Brief item | What I'll deliver | ETA (ET) |
 |---|---|---|
-| Christmas cutoff reel (Dec 13 / Dec 16, Payhip) | **v2 delivered 14:34 ET, `QA: failed (Greg)`** (`final_v2.mp4`, 13.2 s; the four v1 fixes from QA_GREG.md are in; v1 failed QA, kept). Remaining fixes in `video_queue/tbd_christmas_cutoff_reel/QA_GREG_v2.md`. `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/` (final_v2.mp4 13.2 s silent, SCRIPT_v2.md, FACTS.md, CAPTION.md). All shots REAL. | done |
+| Christmas cutoff reel (Dec 13 / Dec 16, Payhip) | **v3 delivered 15:23 ET, `QA: requested`** (`final_v3.mp4`, 14.3 s: QA_GREG_v2 fixes, glow-on open tagged RENDER, battery LED line, VO script, question close; self-check block in FACTS). v2: delivered 14:34 ET, `QA: failed (Greg)`** (`final_v2.mp4`, 13.2 s; the four v1 fixes from QA_GREG.md are in; v1 failed QA, kept). Remaining fixes in `video_queue/tbd_christmas_cutoff_reel/QA_GREG_v2.md`. `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/` (final_v2.mp4 13.2 s silent, SCRIPT_v2.md, FACTS.md, CAPTION.md). All shots REAL. | done |
 | 3. Name files | **Already exist:** customizer versions of all three are in `openscad_models/christmas_ornaments/*/pmm/`. Snow Globe 3682245 and Name Ring 3659967 are already public with the MakerWorld customizer live; the Name Ornament isn't up anywhere. So the first deliverable is the **Name Ornament customizer file plus a how-to**, then how-tos for the two live ones, and v2s only where something is actually missing. | Name Ornament: **Wed Dec 2, 5 PM**. Globe + Ring how-tos: **Thu Dec 3** |
 | 4. Patreon | The list of 8 weeks of buildings | **Wed Dec 2, 5 PM** |
 | 4. Patreon | Builder welcome pack (village set + profiles) and draft monthly posts | **Mon Dec 7** |
