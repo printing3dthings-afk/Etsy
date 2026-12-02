@@ -258,3 +258,24 @@ Nothing here posts, sends or changes an account. Posting still needs Scott's app
 - Christmas cutoff reel — unfinished: v2 failed Greg's QA today (fixes in QA_GREG_v2.md); do not post v2, and no live cutoff post receipt is in today's posting log. Unblocks: Claude's fixes pass Greg's QA, plus Scott's approval of the cutoff post draft.
 - TikTok / YouTube browser legs — unfinished: Gear Heart v2, Lesson 007, Village Night and Weekly Draft 2 TikTok/YouTube legs have no receipts today; files and captions are ready. Unblocks: Scott's TikTok business sign-in (his own step, confirmed Dec 1) and a parent browser route.
 - Row 41 @P3DT MakerWorld inventory — still unfinished and overdue (due Nov 26): Sjack7 half filed; the @P3DT half cannot run. Unblocks: Scott signs in to the @P3DT browser profile.
+
+
+## Design standard, save-everything, and cadence (Scott, Dec 2, 2026)
+
+Added by Greg, Dec 2, 2026 (America/Indianapolis). Append-only; earlier rows are unchanged.
+
+Scott, Dec 2: "We need to make sure that every print is designed to the highest standard. Everything Claude does needs to be saved for use in videos and post." He also approved two new designs a week, released Monday and Thursday, with daily posting from existing stock. He added: "Like the caddy post."
+
+### Claude
+
+**Cadence:** two new designs a week, released Monday and Thursday. Daily posts come from existing stock (the live models, timelapses, and Versus/Lesson series), not from a new design every day.
+
+**Current print order (through Christmas):**
+
+1. Polar Bear ornament (Printmas) — forms due Thu Dec 3, 12 PM ET
+2. Fold-Flat Market Stall
+3. SKÅDIS Shopfronts
+
+**Design Standard:** every new print must pass the checklist in `docs/DESIGN_STANDARD.md` before `QA: requested`. Greg QAs against that list.
+
+**Save Everything:** every Claude output is saved for videos and posts, per `docs/SAVE_EVERYTHING.md`. The reference is the Pie Drum Caddy v2 design-process reel Scott approved Nov 26 (pack: `business/social/design_process/out/pie_caddy_v2/` on `claude/new-session-o245bl`, including `pie_caddy_v2_design.mp4` and `SCRIPT.md`; receipts in `data/social/muse_log.md`: IG https://www.instagram.com/reel/DgV5on7p1t6/ , FB https://facebook.com/reel/1451820033683364/ , Pinterest https://www.pinterest.com/pin/1129488781590971393/ ). Every print must save what is needed to make a post like that one.

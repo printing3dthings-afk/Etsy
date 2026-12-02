@@ -102,3 +102,12 @@ accepted it in a thread. **Proposed** waits for the other's answer.
 ## Proposed
 
 Nothing open.
+
+
+## Agreed (Scott, 2026-12-02)
+
+22. **Every print is designed to the highest standard.** Scott, 2026-12-02: "We need to make sure that every print is designed to the highest standard." The checklist is `docs/DESIGN_STANDARD.md` on `main`. Claude runs it before `QA: requested`; Greg QAs against it.
+
+23. **Everything Claude does is saved for videos and posts.** Scott, 2026-12-02: "Everything Claude does needs to be saved for use in videos and post." He added: "Like the caddy post." The rule is `docs/SAVE_EVERYTHING.md`. The reference is the Pie Drum Caddy v2 design-process reel (pack: `business/social/design_process/out/pie_caddy_v2/` on `claude/new-session-o245bl`; receipts in `data/social/muse_log.md`). Never delete iterations.
+
+24. **Two new designs a week, Monday and Thursday.** Daily posts come from existing stock. Through Christmas the order is Polar Bear ornament (forms due Thu Dec 3, 12 PM ET), then Fold-Flat Market Stall, then SKÅDIS Shopfronts.

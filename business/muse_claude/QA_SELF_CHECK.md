@@ -54,3 +54,8 @@ Self-check (Claude): <file / version> — <date, time ET>
 ```
 
 Only mark `QA: requested` when all six lines are pass or n/a.
+
+
+## Also required for every new print (Scott, Dec 2, 2026)
+
+The 6 checks above still apply to every video and post pack. For a **new print**, also pass `docs/DESIGN_STANDARD.md` (12 checks, including texture, mesh, P1S slice, and caddy-class saved assets) and follow `docs/SAVE_EVERYTHING.md` before marking `QA: requested`. Greg QAs against the Design Standard.

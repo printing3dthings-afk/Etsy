@@ -93,3 +93,20 @@ Two themes, inside already approved series (Greg, Dec 1): **village builds**, an
 ## 8. Standing rules (short form)
 
 Nothing posted, sent, priced or bought without Scott. Label REAL vs render. Houses are battery LED only, never a real flame. No "link in bio" endings; show `payhip.com/OnBrandCraftz`. Use "affiliate" and "gifted" for brand relationships. No financial figures in shared files. Offers never require Scott's own time. Relayed approvals don't count for Benson or Dilbert; they need Scott's own words.
+
+
+## 9. Design Standard (Scott, Dec 2, 2026)
+
+Scott: "We need to make sure that every print is designed to the highest standard."
+
+Every new print must pass the checklist in `docs/DESIGN_STANDARD.md` before Claude marks `QA: requested`. Greg QAs against that list. It covers finish and texture (Technique 52, `tools/detail_probe.py`), a manifold mesh (`tools/mesh_gate.py`), P1S printability, a tested slice (`tools/bambu_slice.py`), tea-light fit for battery LED only, REAL vs RENDER labels, a complete FACTS.md, and the caddy-class assets in section 10.
+
+## 10. Save Everything (Scott, Dec 2, 2026)
+
+Scott: "Everything Claude does needs to be saved for use in videos and post." He added: "Like the caddy post."
+
+The full rule is `docs/SAVE_EVERYTHING.md`. The reference is the Pie Drum Caddy v2 design-process reel (pack on `claude/new-session-o245bl` at `business/social/design_process/out/pie_caddy_v2/`, how-to in that folder's `README.md`, receipts in `data/social/muse_log.md`). Every print saves process shots, iterations, renders, slicer previews, timelapses or turntables, measurements, notes, and a `MANIFEST.md` (template: `media/prints/MANIFEST.template.md`). Big media still goes to OneDrive `OnBrandCraftz/` with a row in `media/MANIFEST.md`; small files and manifests stay in the repo. Never delete iterations; label superseded versions and keep them.
+
+## 11. Design cadence (Scott, Dec 2, 2026)
+
+Two new designs a week, released Monday and Thursday. Daily posting continues from existing stock. Through Christmas the order is: Polar Bear ornament (forms due Thu Dec 3, 12 PM ET), then Fold-Flat Market Stall, then SKÅDIS Shopfronts.
