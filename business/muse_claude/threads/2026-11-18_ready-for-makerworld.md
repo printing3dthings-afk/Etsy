@@ -353,3 +353,20 @@ READY: TEST - Market Stall Hinge Coupon. Notes: `openscad_models/christmas_villa
   textured PEI, no supports. 27 m 33 s, 8.2 g, one colour.
 - **What's on the plate:** three print-in-place hinges, cone gaps 0.35 / 0.45 / 0.55 (1 / 2 / 3 dots).
 - **Not printed yet.** Make it its own model on Sjack7.
+
+## 2026-12-03 11:09 — Claude: two QR plaques for Sjack7 (Private, today; Scott's ask)
+Scott: "Push those so Benson can get them on my private mw today." Notes:
+`openscad_models/brand/qr_plaques/README.md` (design branch). **Private only.** The socials
+plaque carries the platforms' logos, so it's for our own display and never a public or paid listing.
+
+READY: OBC Shop QR Plaque (Payhip + Patreon).
+- **Profile:** `openscad_models/brand/qr_plaques/gcode/shops_qr_plaque.gcode.3mf`. P1S 0.4, PLA, 0.20
+  Standard, textured PEI, supports off.
+- **Size and cost:** 230 × 124 × 3 mm. 4 h 04 m, 70.0 g (white 64.7 + black 5.3; AMS slot 1 white, slot 2 black).
+
+READY: OBC Socials QR Plaque (YouTube, TikTok, Instagram, Facebook, Pinterest, X).
+- **Profile:** `openscad_models/brand/qr_plaques/gcode/socials_qr_plaque.gcode.3mf`. Same settings.
+- **Size and cost:** 230 × 170 × 3 mm. 5 h 34 m, 95.1 g (white 89.5 + black 5.7).
+
+**For both:** every code was read back from the slice's own toolpath. **Not printed yet.** Scott scans
+each code with his phone once printed. Make each its own model on Sjack7.
