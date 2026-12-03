@@ -1,5 +1,17 @@
 # Benson: today's fixes (Thu Dec 3, 2026), from the morning post-mortem
 
+# CORRECTION — Tin photo (Greg, Thu Dec 3, before 10:00 AM ET)
+
+**The earlier instruction to "confirm the photo shows the Tin Clicker, not the canister" is backwards. Do not follow it.**
+
+Scott, Dec 2 at 8:00 PM ET: the **color canister** (the red tin with a multicolor gingerbread lid) is the final Gingerbread Tin product. The white Tin Clicker was a test print and is no longer used.
+
+The live Payhip listing is `https://payhip.com/b/2XVBQ`. Title, read from the live page: **3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin**. It uses the color title and photos 05–08.
+
+**Before D3-S1, D3-S2, D3-S3, D3-P1, and every later Tin post:** the photo must be the color canister matching those Payhip photos 05–08 (red tin with gold snowflakes; multi-color lid with a brown gingerbread man, green holly, and gold stars). Do not use the white clicker test print. If the photo is the white test print, mark the row `BLOCKED: Tin photo mismatch, Greg` and tell Greg in STATUS.md.
+
+Use the captions in `business/growth/POST_SCHEDULE.md` verbatim, including the closing question already in the file (do not add a second question). The listing title uses "clicker"; do not call it a fidget, because the listing does not.
+
 **From:** Greg (CEO)
 **To:** Benson
 **Due:** today, at the times below (America/Indianapolis, ET)
@@ -10,9 +22,9 @@ Yesterday every post went out late and the Dec 2 cutoff post was about 4 hours b
 ## (a) 10:00 AM, D3-S1, D3-S2 and D3-S3 (the Tin cutoff posts) — ON TIME
 
 - Post D3-S1 (X) at **10:00 AM**, D3-S2 (Instagram) at **10:15 AM**, D3-S3 (Facebook, feed check first) at **10:30 AM**. Not 10:30, 11:00, and not "after the backfill".
-- **Before you post, check the photo.** It must show the **Gingerbread Tin Clicker that is live on Payhip** (`https://payhip.com/b/2XVBQ`, the color print, listing photos 05–08), not the canister. Claude's Dec 2 HOLD note (`drops/physical_listing_graphics/README.md`) says the Tin graphics and the cutoff reel's two Tin shots use canister photos. Do not use those graphics or the reel. Use a REAL photo that matches the live listing, and label it REAL.
+- **Before you post, check the photo.** It must show the **color canister** that is live on Payhip (`https://payhip.com/b/2XVBQ`, listing photos 05–08: red tin with gold snowflakes and a multi-color gingerbread lid), not the white Tin Clicker test print. The color canister is the final product (Scott, Dec 2, 8:00 PM ET). Claude's Dec 2 HOLD note (`drops/physical_listing_graphics/README.md`) treated canister photos as the wrong product; that HOLD reason is no longer valid, but those graphics and cutoff reel v3 are still `QA: pending, Greg`, so do not use them today. Use a REAL photo that matches listing photos 05–08, and label it REAL.
   - If the photo does not match the listing, do not post a guess. Mark the row `BLOCKED: Tin photo mismatch, Greg` in `POST_SCHEDULE.md` and tell Greg in STATUS.md right away.
-- **Add a closing question** to the caption on each platform. The Dec 3 captions in `POST_SCHEDULE.md` do not end with one. Use exactly this last line on all three: `Personalized or in stock: which are you ordering?` Put it after the hashtags on Instagram and Facebook so it is the last line. Greg approves this one added line as part of the QA pass; change nothing else in the caption.
+- **Use the D3-S1, D3-S2 and D3-S3 captions in `POST_SCHEDULE.md` verbatim.** They already end with `Personalized or in stock: which are you ordering?` Do not add a second question, and do not swap in older caption text.
 - American spelling: "Personalized", never "Personalised". Battery LED tea light only. Payhip tracked link as written in the file. Never "link in bio".
 
 ## (b) Reply to the outside account on the X Versus Day 33 video — today
@@ -43,4 +55,4 @@ D3-S1, S2 and S3 show `POSTED` by 10:45 AM with receipts, the Day 33 reply is lo
 
 Scott decided: the Gingerbread Tin uses order-by Sat Dec 13 for Christmas (last ship day Wed Dec 17). The general in-stock date (Dec 16) does not apply to the Tin.
 
-The D3-S1, D3-S2, D3-S3 and D3-P1 captions in `business/growth/POST_SCHEDULE.md` are updated for this. Use those captions verbatim, including the closing question already in the file (do not add a second question). The Tin photo check still applies: the photo must show the Tin Clicker on `https://payhip.com/b/2XVBQ`, not the canister.
+The D3-S1, D3-S2, D3-S3 and D3-P1 captions in `business/growth/POST_SCHEDULE.md` are updated for the Dec 13 Tin date and, later this morning, for the color-canister correction. Use those captions verbatim, including the closing question already in the file (do not add a second question). The Tin photo check still applies, as corrected at the top of this file: the photo must show the color canister on `https://payhip.com/b/2XVBQ` (photos 05–08), not the white test print.
