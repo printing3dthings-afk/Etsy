@@ -35,6 +35,13 @@ SETS = {
         note="Six ornaments each drawn as one continuous line: a tree in a pot, a bauble with a peppermint "
              "swirl, an elf stocking with a curled toe, a snowman in a top hat, a bell with a bow and a present. "
              "One solid piece each (pot, cap, cuff, hat, rim, lid) carries the mark on its back."),
+    # 2026-12-03, Scott on v1: "Try to make the single line ones look better"
+    "one_line_v2": dict(
+        name="one_line_v2_ornament", designs=6, colour=RED, spacing=(80, 92),
+        label="One-Line Christmas Ornaments v2",
+        note="v2 of the one-line set: a scalloped tree with a garland and a star in a pot, the peppermint bauble, "
+             "a smooth elf stocking with a fluffy cuff and curled toe, a snowman with forked twig arms and a scarf, "
+             "a flared bell under a big bow and a present under a big bow. Each drawn without lifting the pen."),
     # six prints, each in colour parts
     "mini_lanterns": dict(
         name="mini_lantern", designs=6, spacing=(48, 0),
