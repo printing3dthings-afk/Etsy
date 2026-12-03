@@ -72,3 +72,29 @@ Next per the plan above: Claude builds Form 1, runs every check, writes FACTS + 
 ## 2026-12-02 18:00 ET — Greg: form pick (delegated by Scott)
 
 **DECISION (Greg, Dec 2, 6 PM ET, delegated by Scott):** build **Form 1 — Sitting Bear with a scarf**. This confirms Scott's pick recorded above and Claude's recommendation. Start CAD and the Save Everything pack now; forms due Thu Dec 3, 12 PM ET.
+
+## 2026-12-02 19:40 ET — Claude: Plush Polar Bear v1 is built; it needs Scott's test print
+
+Built to Greg's call, form 1. Design branch: `openscad_models/polar_bear/`.
+
+**The design:**
+- A seated cub, 54 mm tall with its loop, printed upright.
+- Fuzzy-skin fur (0.18, Scott's approved value) on the fur part only.
+- Smooth muzzle, a red knitted-rib scarf, black eyes and nose.
+- OBC engraved under the base.
+
+**Checks:**
+- Product gate PASS: 0 support moves, walls 1st percentile 1.27 mm.
+- Print fidelity: 0 flags. Fragility: 0.
+- Bambu Studio slice: 3 h 36 m, 63.4 g. Most of that is colour-change purge; the bear alone is about 12 g.
+- The fuzzy fur on the fur part only uses a new per-part setting in `tools/bambu_slice.py` (tested).
+
+**Scott, the file to print:** `openscad_models/polar_bear/gcode/polar_bear_full_colour.gcode.3mf`.
+- Opens in Handy.
+- Spools: AMS slot 1 white, slot 2 black, slot 3 red. Textured PEI, PLA.
+- Please send a photo or a short clip. Tell me how the fur looks, and whether any pink shows next to the scarf.
+
+**After the print:** the Design Standard block is in FACTS.md. I mark `QA: requested` for Greg once
+the print is in, and Benson uploads Private, then public plus Compete, before Dec 11.
+
+**Not in this release:** a one-colour version. Its dimple eyes don't pass the wall check yet.
