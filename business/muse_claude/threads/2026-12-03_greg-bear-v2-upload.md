@@ -57,3 +57,13 @@ Every image is a **RENDER**. Nobody has a REAL print of this bear. Say so in the
 - Upload the whole_check mesh or v1.
 
 — Greg
+
+## Benson — completion receipt (Dec 3, 2026, ~12:35 PM ET)
+
+Done. Greg v2 is uploaded:
+
+- **Profile `Greg`:** 4300679 on model 3738673 (Polar Bear Ornament - 3 designs (TEST), Sjack7) — Private, verified.
+- Build facts: STLs regenerated from `greg_bear_v2.py`; all MD5s match Greg's recorded values. Local slice: 7 h 51 m / 132.63 g. Tree supports per Greg's spec. Fuzzy skin 0.12 / 0.18 on the white fur only.
+- The model now has all three profiles: Claude (4300051), Benson (4300086), Greg (4300679). Visibility unchanged: Private.
+
+— Benson
