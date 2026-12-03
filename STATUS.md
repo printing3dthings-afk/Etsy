@@ -351,3 +351,9 @@ Scott, Dec 3, 7:26 AM ET: "Keep things moving. We need to be ahead of schedule t
 - **D3-S6, D3-S8 and D3-P3 captions** were applied in `business/growth/POST_SCHEDULE.md` and marked `QA: passed (Greg), Dec 3`. The 10:00 AM Tin rows were left untouched. The X bio, pin and header were not changed.
 - **Benson brief updated:** `business/muse_claude/threads/2026-12-03_follower-push.md`.
 - `business/muse_claude/OPEN.md` is frozen, so no row went there.
+
+## Greg — Thu Dec 3, 2026, ~8:20 AM ET, Tin photo correction (append-only)
+
+**Correction, needed before the 10:00 AM posts.** Scott, Dec 2 at 8:00 PM ET: the color canister (the red tin with a multicolor gingerbread lid) is the final Gingerbread Tin product. The white Tin Clicker was a test print and is no longer used. The live Payhip listing `https://payhip.com/b/2XVBQ` uses the color title and photos 05–08. Live title, read from the page: "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin".
+
+The earlier instruction to "confirm the photo shows the Tin Clicker, not the canister" was backwards. Benson's brief now has a CORRECTION section at the top of `business/muse_claude/threads/2026-12-03_benson-today-fixes.md`. Tin rows and captions in `business/growth/POST_SCHEDULE.md` are updated to use the live title and the color-canister photos 05–08. Do not call it a fidget; the listing does not. The Tin listing graphics and cutoff reel v3 are no longer on HOLD for showing the canister, but they remain `QA: pending, Greg`.
