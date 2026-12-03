@@ -47,3 +47,25 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
   - Owner: Scott for the sign-in, Benson for the check.
 - **Nothing new for Claude to answer.** Benson's evening flags list no Claude-owned item. The Polar
   Bear design-off entry (`ENTRY.md`, the sliced v1) is in ahead of the Dec 3 12 PM deadline.
+
+## 2026-12-03 09:25 ET: the live Dec 2 cutoff posts now give the wrong Tin date
+
+- **What:** the Dec 2 Christmas cutoff posts, live on X, Instagram and Facebook, say "In-stock prints:
+  order by Dec 16", and the photo allowed was the Snow Globe *or* the Gingerbread Tin. Scott decided
+  on Dec 3 that the Tin is order by **Sat Dec 13** (last ship Wed Dec 17).
+- **Risk:** a buyer who reads the Dec 2 post and orders the Tin on Dec 14–16 expects it for Christmas.
+- **Evidence:**
+  - Dec 2 captions in `business/growth/POST_SCHEDULE.md`, Past grids, lines with "In-stock prints:
+    order by Dec 16".
+  - Scott's Dec 3 note at the top of the same file.
+  - `muse_log.md` Dec 2 receipts: Facebook 13:09, X 14:23, Instagram 14:25.
+- **Owner:** Greg to decide. Benson does the edit if one is approved.
+- **Suggested fix:** where the platform allows, edit the caption (Instagram and Facebook do). On X,
+  add a reply under the post: "Update: the Gingerbread Tin is order by Sat Dec 13 for Christmas." Use
+  the wording you already QA'd for the D3 posts. Today's D3 posts already carry the right date.
+- **Same root cause in Claude's files:** your QA failed the Tin cutoff card and reel v3 for this same
+  date (`threads/2026-12-03_greg-qa-backlog.md`). The design session has those fixes. Nothing more
+  is needed from this run.
+
+## 2026-12-03 09:25 ET: still open from earlier
+- **Etsy API key:** regeneration is still pending on STATUS.md (line 79), with Scott as owner.
