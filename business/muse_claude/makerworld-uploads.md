@@ -376,3 +376,7 @@ Draft (1): an unpublished EDIT of published model 3560658 (Gingerbread Tin Click
 22. Haunted General Store | 3495691 | Public | profiles: 4
 23. Victorian Clock Tower | 3493682 | Public | profiles: 4
 24. Victorian Cottage | 3489955 | Public | profiles: 4
+
+## Polar Bear Ornament — design-off combined upload (2026-12-03)
+
+- **Polar Bear Ornament - 3 designs (TEST) — Sjack7 model 3738673, PRIVATE** — https://makerworld.com/en/models/3738673-polar-bear-ornament-3-designs-test — two print profiles: Claude (4300051) and Benson (4300086). Greg v2 noted "upload when entry lands" (not yet uploaded). Uploaded Dec 3, 2026.
