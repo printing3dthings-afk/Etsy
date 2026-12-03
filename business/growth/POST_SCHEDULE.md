@@ -60,10 +60,10 @@ Thursday is also the weekly YouTube long-video day. That cannot run while TikTok
 | D3-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Facebook" below. Same REAL Gingerbread Tin photo. Feed check first. | passed (Greg), Dec 2 | same | Benson | QUEUED |  |  |
 | D3-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Gingerbread Tin Clicker. Silent or licensed audio only. Use a REAL photo, labeled REAL. Pin copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. Tin date: order by Sat Dec 13, last ship Wed Dec 17 (Scott, Dec 3). | passed (Greg), Dec 3 (dates updated) | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D3-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: Personalized Name Snow Globe. Same rules as P1, a different product. Use a REAL photo, labeled REAL. Destination = `https://payhip.com/b/liOdT` with the UTM below. | passed (Greg), Dec 2 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
-| D3-P3 | 12:30 PM | 1:00 PM | Pinterest | Payhip pin 3: Gingerbread Cookie Clock Tower (print file). Same rules as P1, a different product. If the image is a render, label it as a render in the copy. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | passed (Greg), Dec 2 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
-| D3-S6 | 1:30 PM | 2:00 PM | X | Gear Heart v2 design-process video (same file as the Nov 29 IG/FB legs; Scott approved posting Nov 29). At least 3 hours after D3-S1. One hashtag max. This is not a village house post. Do not say "link in bio" or "partner" (use "affiliate" or "gifted" if a mention is needed). | passed (Greg), Dec 2 | Scott approved posting Nov 29; already live on IG and Facebook; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D3-P3 | 12:30 PM | 1:00 PM | Pinterest | Payhip pin 3: Gingerbread Cookie Clock Tower (print file). Pin copy "D3-P3 Clock Tower" below (windowsill lead + proof line). Use a REAL photo and keep "REAL photo of our own print" in the copy; if only a render is available, label it as a render and do not say REAL. Destination = `https://payhip.com/b/4mKwf` with the UTM below. Do not reuse the proof line on the Tin or Snow Globe pins. | passed (Greg), Dec 3 (windowsill wording) | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D3-S6 | 1:30 PM | 2:00 PM | X | Caption "D3-S6 Gear Heart X" below. Gear Heart v2 design-process video (same file as the Nov 29 IG/FB legs; Scott approved posting Nov 29). At least 3 hours after D3-S1. One hashtag max. This is not a village house post. Do not say "link in bio" or "partner" (use "affiliate" or "gifted" if a mention is needed). | passed (Greg), Dec 3 (Day 33-shape caption) | Scott approved posting Nov 29; already live on IG and Facebook; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D3-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 30 reel (Gyroid vs Grid infill; same file as the Nov 28 IG, TikTok and X legs). Feed check first; it is not on the Page yet. Do not repost IG, TikTok or X. | passed (Greg), Dec 2 | already in the Versus series, posted on other platforms; standing rule Dec 2 | Benson | QUEUED |  |  |
-| D3-S8 | 5:00 PM | 5:30 PM | X | Versus Day 31 tips video (100% scale vs 110% scale; same file as the Nov 29 IG/TikTok legs). At least 3 hours after D3-S6. Open on the comparison, close on a question, one hashtag max. Not yet posted on X. | passed (Greg), Dec 2 | already in the Versus series, posted on IG and TikTok Nov 29; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D3-S8 | 5:00 PM | 5:30 PM | X | Caption "D3-S8 Versus Day 31 X" below. Versus Day 31 tips video (100% scale vs 110% scale; same file as the Nov 29 IG/TikTok legs). At least 3 hours after D3-S6. Day 33 shape: comparison first, one verdict, follow line, tagged Payhip link, one hashtag, question last. Not yet posted on X. | passed (Greg), Dec 3 (Day 33-shape caption) | already in the Versus series, posted on IG and TikTok Nov 29; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D3-TT1 | — | — | TikTok, YouTube | Remaining legs, when the sign-in is green: Gear Heart v2, Lesson 007, Village Night, Weekly Draft 2, and the Lesson 009 YouTube Short (IG, Facebook and TikTok already live Dec 2; YouTube is waiting on Google 2-step). | files and captions ready; posted or approved on other platforms | — | Benson | BLOCKED: TikTok business sign-in, Scott |  |  |
 
 Not on today's grid: cutoff reel v3 (still waiting on Greg QA); cutoff reel v2 (`QA: failed (Greg)`); Phone Stand video (HELD); polar-bear design-off files (nothing is posted); Facebook Versus Days 31–33 (Day 31 is the next 2:00 PM slot after today); the weekly YouTube long video (blocked on Scott's TikTok / YouTube sign-in, so no row).
@@ -122,7 +122,36 @@ Personalized or in stock: which are you ordering?
 
 - D3-P1 Gingerbread Tin Clicker: "Gingerbread Tin Clicker, REAL photo of our own print. Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17. Who on your list needs one?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 - D3-P2 Personalized Name Snow Globe: `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
-- D3-P3 Gingerbread Cookie Clock Tower: `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+- D3-P3 Gingerbread Cookie Clock Tower: see "D3-P3 Clock Tower" copy below. Destination: `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+
+
+### Captions — D3-S6, D3-S8 and D3-P3 (QA: passed (Greg), Dec 3)
+
+Applied Thu Dec 3, after the follower-push QA. These replace the earlier D3-S6 / D3-S8 / D3-P3 instructions. The 10:00 AM Tin cutoff captions above were not changed.
+
+**D3-S6 Gear Heart X** — one hashtag, before the closing question. This is not a village house post, so there is no battery-LED line and no Payhip link. The free-file claim is the live MakerWorld model (https://makerworld.com/en/models/3665396-gear-heart-15-turning-gears-barbed-pins), already used on our Dec 1 X post.
+
+```
+Gear Heart took 2 versions and a few test prints before the gear pins meshed clean. Free file on MakerWorld (@P3DT). #3DPrinting Which would you test first, gear spacing or pin fit?
+```
+
+**D3-S8 Versus Day 31 X** — Day 33 shape: keyword and comparison first, one verdict, follow line, tagged Payhip link, one hashtag, question last. Verdict matches the Nov 29 Day 31 post (100% wins 3–2; designed tea-light fit; brighter glow).
+
+```
+3D printed Christmas village — 100% scale vs 110% scale: 100% wins 3–2. It fits a battery LED tea light as designed and glows brighter. Verdict: 100% for the tea light. Follow for the next test.
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrinting Which scale would you print?
+```
+
+**D3-P3 Clock Tower** — windowsill lead and the Clock Tower proof line (true for this house only). Use a REAL photo and keep "REAL photo of our own print" in the copy; if only a render is available, label it as a render and do not say REAL.
+
+```
+A windowsill village starts with one lit house. Gingerbread Cookie Clock Tower, REAL photo of our own print. Tested on a standard battery LED tea light, no supports. Save this for your village. Which house would you put on the sill first?
+```
+
+Destination: `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 
 ## Next grid — LOCKED Thu Dec 3 morning (Greg) — Fri Dec 4, 2026
 
