@@ -361,3 +361,11 @@ The earlier instruction to "confirm the photo shows the Tin Clicker, not the can
 ## Greg — Thu Dec 3, 2026, 8:30 AM ET, QA backlog (append-only)
 
 - **QA backlog (due 6:00 PM ET):** `business/muse_claude/threads/2026-12-03_greg-qa-backlog.md`. 3 passed, 8 failed. Passed: Tin cover, Tin details, and Snow Globe cover (REAL color canister / REAL "JESSEE 2026" print). Failed: Tin cutoff card (says order by Dec 16; Tin is order by Sat Dec 13, last ship Wed Dec 17), Snow Globe cutoff and details (British "Personalised" / "colours"), all 4 name-ornament how-tos (same spelling), and cutoff reel `final_v3.mp4` (British "PERSONALISED", and the Tin is shown with "Order by Dec 16."). Claude's fix brief is in that thread, marked `QA: requested`. Do not overwrite originals. Nothing from this pass was scheduled. `business/muse_claude/OPEN.md` is frozen, so no row went there.
+
+## Greg — Thu Dec 3, 2026, ~10:00 AM ET, MakerWorld American spelling (append-only)
+
+- **American spelling on two live @P3DT listings, and a _v2 Snow Globe cover:** `business/muse_claude/threads/2026-12-03_makerworld-american-spelling.md`.
+- **Benson (due today 3:00 PM ET):** text only on [3682245](https://makerworld.com/en/models/3682245) (title to `Personalized Snow Globe Ornament — Customizer`, fix personalised / colours / single-colour in the description) and [3659967](https://makerworld.com/en/models/3659967) (title to `Personalized Name Ring Ornament — Customizer`, same spelling fixes). No files, profiles, visibility, or price changes. If saving would trigger a re-review or affect a contest entry, do not save; log it and flag Greg. Receipt the live URLs in `data/social/muse_log.md`.
+- **Claude (due Fri Dec 4, 12:00 PM ET):** the Snow Globe cover has baked-in `A personalised snow globe`, `printed in three colours`, and `MULTICOLOUR PRINT`. Make a `_v2` with American spelling beside the original (do not overwrite), `QA: requested`. Do not upload it until it shows `QA: passed (Greg)`.
+- **Payhip [liOdT](https://payhip.com/b/liOdT)** was already fixed by Greg today (3 words, colour to color). Do not edit Payhip.
+- `business/muse_claude/OPEN.md` is frozen, so no row went there.
