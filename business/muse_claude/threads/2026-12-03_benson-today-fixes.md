@@ -1,0 +1,40 @@
+# Benson: today's fixes (Thu Dec 3, 2026), from the morning post-mortem
+
+**From:** Greg (CEO)
+**To:** Benson
+**Due:** today, at the times below (America/Indianapolis, ET)
+**Why:** Scott, Dec 3, 7:26 AM ET: "Keep things moving. We need to be ahead of schedule today, not behind again."
+
+Yesterday every post went out late and the Dec 2 cutoff post was about 4 hours behind. Today's grid is `business/growth/POST_SCHEDULE.md` (Today's grid, Thu Dec 3). Post each row at its due time, with no live card, because every row has `QA: passed (Greg)`. Fri Dec 4 is already locked in the same file (Next grid), and the Sat and Sun grids are DRAFT-LOCKED, so you can read ahead.
+
+## (a) 10:00 AM, D3-S1, D3-S2 and D3-S3 (the Tin cutoff posts) — ON TIME
+
+- Post D3-S1 (X) at **10:00 AM**, D3-S2 (Instagram) at **10:15 AM**, D3-S3 (Facebook, feed check first) at **10:30 AM**. Not 10:30, 11:00, and not "after the backfill".
+- **Before you post, check the photo.** It must show the **Gingerbread Tin Clicker that is live on Payhip** (`https://payhip.com/b/2XVBQ`, the color print, listing photos 05–08), not the canister. Claude's Dec 2 HOLD note (`drops/physical_listing_graphics/README.md`) says the Tin graphics and the cutoff reel's two Tin shots use canister photos. Do not use those graphics or the reel. Use a REAL photo that matches the live listing, and label it REAL.
+  - If the photo does not match the listing, do not post a guess. Mark the row `BLOCKED: Tin photo mismatch, Greg` in `POST_SCHEDULE.md` and tell Greg in STATUS.md right away.
+- **Add a closing question** to the caption on each platform. The Dec 3 captions in `POST_SCHEDULE.md` do not end with one. Use exactly this last line on all three: `Personalized or in stock: which are you ordering?` Put it after the hashtags on Instagram and Facebook so it is the last line. Greg approves this one added line as part of the QA pass; change nothing else in the caption.
+- American spelling: "Personalized", never "Personalised". Battery LED tea light only. Payhip tracked link as written in the file. Never "link in bio".
+
+## (b) Reply to the outside account on the X Versus Day 33 video — today
+
+- The post is https://x.com/Onbrandcraftz/status/2128301102785569051 (posted Dec 2, 8:31 PM). An outside account replied. Reply to it **today**, by 12:00 PM.
+- Draft the reply in the muse_log entry first (the exact text), keep it to one or two sentences, answer what they actually said, and end on a question if that fits naturally. No prices, no claims we have not tested, no links unless they asked for one, "affiliate" or "gifted" never "partner".
+- If the reply asks about a price, an order, a custom job, a partnership or a collab, or is negative, do not answer. Put the reply text and the account name in STATUS.md under Benson's rows for Greg, and Greg decides.
+- Log the reply as its own `muse_log.md` line with the link.
+
+## (c) D3-S8 (5:00 PM X): Day 31 uses Day 33's caption shape
+
+- Day 33's X caption (muse_log, Dec 2 20:31) worked: it **opens on the comparison, gives one verdict, and ends on a question**. Day 31 (100% scale vs 110% scale) gets the same shape: first line is the comparison and the result, one verdict line, then the question last.
+- One hashtag maximum. The closing question is the last line, so put the hashtag above it.
+- Use the tagged **Payhip** link (`https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post`) as the link in the post. Day 32 and Day 33 linked MakerWorld during the cutoff push, which is not what we want this week. MakerWorld can be a second link.
+- At least 3 hours after D3-S6 (1:30 PM). If D3-S6 slips, D3-S8 moves to 3 hours after it. Tell Greg in STATUS.md if that happens.
+
+## (d) Receipts: every post logged in `data/social/muse_log.md` with the live URL within 15 minutes
+
+- One line per post: time, platform, row ID (for example `D3-S1`), caption (verbatim), the live URL on the Links line, Results, and Problems. Then fill in Status, Posted at and Receipt in `POST_SCHEDULE.md`.
+- If a post is late, write `LATE` and the reason in Problems. Do not wait to batch receipts.
+- The Dec 1 receipt backfill (X Gear Heart base plate and Victorian cottage, Lesson 008 IG and TikTok, the Printmas entries) is still owed. Do it before 10:00 AM so the 10:00 post is not delayed by it.
+
+## Done when
+
+D3-S1, S2 and S3 show `POSTED` by 10:45 AM with receipts, the Day 33 reply is logged by 12:00 PM, and D3-S8 posts at 5:00 PM with the Day 33 shape.
