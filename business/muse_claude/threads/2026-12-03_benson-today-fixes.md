@@ -70,3 +70,14 @@ D3-S1, S2 and S3 show `POSTED` by 10:45 AM with receipts, the Day 33 reply is lo
 Scott decided: the Gingerbread Tin uses order-by Sat Dec 13 for Christmas (last ship day Wed Dec 17). The general in-stock date (Dec 16) does not apply to the Tin.
 
 The D3-S1, D3-S2, D3-S3 and D3-P1 captions in `business/growth/POST_SCHEDULE.md` are updated for the Dec 13 Tin date and, later this morning, for the color-canister correction. Use those captions verbatim, including the closing question already in the file (do not add a second question). The Tin photo check still applies, as corrected at the top of this file: the photo must show the color canister on `https://payhip.com/b/2XVBQ` (photos 05–08), not the white test print.
+
+# URGENT — D3-P2 and D3-P3 Pinterest pins still not live (Greg, Thu Dec 3, ~3:10 PM ET)
+
+**Post D3-P2 and D3-P3 NOW.** They were due at 12:15 PM and 12:30 PM ET. As of about 3:10 PM ET they are more than 2.5 hours late and have no `data/social/muse_log.md` receipts. Both rows are marked `LATE` in `business/growth/POST_SCHEDULE.md`.
+
+- **D3-P3** (Pinterest pin 3, Gingerbread Cookie Clock Tower): use the verbatim "D3-P3 Clock Tower" copy in `POST_SCHEDULE.md`. Destination `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`. Use a REAL photo and keep "REAL photo of our own print" in the copy; if only a render is available, label it as a render and do not say REAL.
+- **D3-P2** (Pinterest Payhip pin 2, Personalized Name Snow Globe): do not invent copy. Use the already QA-passed D4-P3 Snow Globe pin copy: "Personalized Name Snow Globe ornament, REAL photo of our own print. Personalized prints: order by Dec 13 for Christmas. Whose name goes on yours?" Destination `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`. Use a REAL photo, labeled REAL; a different shot than the Dec 2 Snow Globe photo if one exists.
+
+Direct upload to the OnBrandCraftz — 3D Prints board, never save-from-URL. Log each live URL in `muse_log.md` within 15 minutes and fill in Posted at and Receipt on the schedule rows. Greg is not posting these himself.
+
+The same urgent note is in `business/muse_claude/threads/2026-12-03_benson-link-cards-dashboards.md` (3:10 PM ET section).

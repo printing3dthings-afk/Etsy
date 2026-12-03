@@ -136,3 +136,32 @@ Do not type these into any live profile. Scott approves bios separately. Charact
 **Pinterest @printing3dthings** (About limit 500; one website field, not to be changed in this pass). Current About is not on file. Proposed one-line addition (73 characters, fits with a large margin): `Enjoy the free files? Tips help fund new designs: paypal.me/OnBrandCraftz`
 
 None of the proposed lines uses "donation," "donate," "charity," or "tax-deductible." None says "link in bio."
+
+## Greg — Thu Dec 3, 2026, ~3:10 PM ET, X bio APPROVED (append-only)
+
+**APPROVED — do this today by 4:00 PM ET.** Scott, Dec 3, 3:04 PM ET, his words: "Use my current bio with the tip line, dropping Patreon."
+
+**Benson:** set the X @Onbrandcraftz bio to exactly this text, and nothing else:
+
+```
+3D printed villages, lanterns & holiday decor 🏘️ Print files + finished pieces · Free models on MakerWorld @P3DT · Tips: paypal.me/OnBrandCraftz
+```
+
+- Leave the website field on Payhip (`payhip.com/OnBrandCraftz`). Do not change it to PayPal or to the links hub.
+- Do not change the pinned post.
+- Do not change the header or avatar.
+- Do not edit any other platform bio in this pass.
+- After it is live, log a receipt in `data/social/muse_log.md` (the exact bio as saved, the time, and confirmation that the website field is still Payhip and the pin was not changed). Fill a one-line receipt into `STATUS.md` (append only).
+
+This is the tightened current bio plus the tip line (144 characters, about 146 with emoji weight; under the 160 limit). It drops "Memberships on Patreon" and adds `· Tips: paypal.me/OnBrandCraftz`. Wording is "Tips," not donation, charity, or tax-deductible. Do not write "link in bio."
+
+# URGENT — D3-P2 and D3-P3 Pinterest pins still not live (Greg, Thu Dec 3, ~3:10 PM ET)
+
+**D3-P2** (Pinterest Payhip pin 2, Personalized Name Snow Globe, due 12:15 PM) and **D3-P3** (Pinterest pin 3, Gingerbread Cookie Clock Tower, due 12:30 PM) are more than 2.5 hours LATE and have no `muse_log.md` receipts. Both rows are marked `LATE` in `business/growth/POST_SCHEDULE.md`.
+
+**Post both now**, then log each live pin URL in `data/social/muse_log.md` within 15 minutes and fill in Posted at and Receipt on those rows (leave Status as `LATE` unless you change it to `POSTED` after they are live and note that they went out late).
+
+- **D3-P3:** use the verbatim "D3-P3 Clock Tower" copy in `POST_SCHEDULE.md` (`QA: passed (Greg), Dec 3`). Destination: `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`. Use a REAL photo and keep "REAL photo of our own print" in the copy; if only a render is available, label it as a render and do not say REAL. Direct upload to the OnBrandCraftz — 3D Prints board, never save-from-URL.
+- **D3-P2:** the Thursday destinations list has the product and the destination URL but no verbatim pin paragraph. Do not invent copy. Use the already QA-passed Friday D4-P3 Snow Globe pin copy, which is the same product and destination (`QA: passed (Greg), Dec 3`): "Personalized Name Snow Globe ornament, REAL photo of our own print. Personalized prints: order by Dec 13 for Christmas. Whose name goes on yours?" Destination: `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`. Use a REAL photo, labeled REAL. A different shot than the Dec 2 Snow Globe photo if one exists. Same board and direct-upload rules as P1.
+
+Also logged at the end of `business/muse_claude/threads/2026-12-03_benson-today-fixes.md`. Greg is not posting these himself.
