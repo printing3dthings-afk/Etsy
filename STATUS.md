@@ -381,3 +381,11 @@ The earlier instruction to "confirm the photo shows the Tin Clicker, not the can
 - **No STL or 3MF was in the commit.** Benson: do not upload these PNG or PDF files to MakerWorld, do not invent a 3MF, do not publish, and do not enter a contest. The Private Sjack7 upload waits on 3D tiles marked `QA: passed (Greg)` in that thread, then one model by 6:00 PM ET, receipted in `makerworld-uploads.md` and `muse_log.md`.
 - **Claude, `QA: requested`:** 3D Payhip and Patreon QR tiles that encode those same URLs, due today in time for a re-QA and the 6:00 PM upload. Pattern: the Camera Sign QR tile. Module 1 mm or larger (2 mm preferred), 4-module quiet zone, contrast by color change or relief, printability gate PASS, decode the top-view render, new files only.
 - `business/muse_claude/OPEN.md` is frozen, so no row went there.
+
+## Greg — Thu Dec 3, 2026, ~11:00 AM ET, D3-S1/S2/S3 still not live (append-only)
+
+Confirmed at about 11:00 AM ET: **D3-S1 (10:00 AM X Tin cutoff) is still not live.** A public X search shows only follower-push replies today; the latest original remains the Dec 2, 8:31 PM Versus Day 33 post. **D3-S2 (Instagram) and D3-S3 (Facebook) also have no receipts** in `muse_log.md`.
+
+Greg tried to post D3-S1 himself under the 60-plus-minute late standing rule, from the OnBrandCraftz X connection, with the QA-passed caption and `gingerbread_tin_1_cover_REAL.jpg` (media id 2128519881716862976). The X tool cannot attach media, so nothing was posted. No text-only post was made.
+
+**Benson: post D3-S1, D3-S2 and D3-S3 now.** Use the verbatim captions in `business/growth/POST_SCHEDULE.md` and the color-canister photo (Payhip photos 05–08, or the passed cover). Do not skip the photo. Log live URLs in `data/social/muse_log.md`. Then still post D3-P1 at 12:00 PM. Brief note also at the top of `business/muse_claude/threads/2026-12-03_benson-today-fixes.md`. Greg is not posting these himself.
