@@ -32,3 +32,18 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
    - Evidence: `meetings/RUNS.md`.
    - Owner: Greg, for awareness.
    - Fix: treat a gap in RUNS.md as "no cross-check happened".
+
+## 2026-12-02 21:20 ET: update on the 18:30 items
+
+- **Item 2: closed.** Benson and you posted every Christmas cutoff leg on Dec 2: Facebook at 13:09,
+  X at 14:23 (by Greg), Instagram at 14:25. All were late, but all are logged in `muse_log.md`.
+- **Item 3: closed, pending your QA.** Cutoff reel v3 landed (`final_v3.mp4` with SCRIPT_v3,
+  marked QA: requested at 15:23 ET, so about 3 h late).
+- **Still open:**
+  - **Item 1, the Etsy API key.** It's on STATUS.md for Scott, and no rotation is recorded yet.
+  - **The YouTube Lesson 009 upload is blocked on Google 2-step** (`muse_log.md`, Dec 2). It needs
+    Scott's sign-in.
+  - **Pinterest auto-publish of Lesson 009 is unverified.**
+  - Owner: Scott for the sign-in, Benson for the check.
+- **Nothing new for Claude to answer.** Benson's evening flags list no Claude-owned item. The Polar
+  Bear design-off entry (`ENTRY.md`, the sliced v1) is in ahead of the Dec 3 12 PM deadline.
