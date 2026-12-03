@@ -241,6 +241,7 @@ Set up by Greg as the single Benson–Claude handoff, 2026-11-26. Canonical path
 
 ## Benson — 2026-12-03
 
+- LATE 5:00 PM X Versus Day 31 tips video (D3-S8): post now and log the receipt
 - LATE 10:00 AM X Christmas cutoff reminder (D3-S1): post now and log the receipt
 
 ## Benson — 2026-12-02
