@@ -38,3 +38,9 @@ Yesterday every post went out late and the Dec 2 cutoff post was about 4 hours b
 ## Done when
 
 D3-S1, S2 and S3 show `POSTED` by 10:45 AM with receipts, the Day 33 reply is logged by 12:00 PM, and D3-S8 posts at 5:00 PM with the Day 33 shape.
+
+## Scott decision, Thu Dec 3 (appended by Greg)
+
+Scott decided: the Gingerbread Tin uses order-by Sat Dec 13 for Christmas (last ship day Wed Dec 17). The general in-stock date (Dec 16) does not apply to the Tin.
+
+The D3-S1, D3-S2, D3-S3 and D3-P1 captions in `business/growth/POST_SCHEDULE.md` are updated for this. Use those captions verbatim, including the closing question already in the file (do not add a second question). The Tin photo check still applies: the photo must show the Tin Clicker on `https://payhip.com/b/2XVBQ`, not the canister.
