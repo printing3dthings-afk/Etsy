@@ -331,3 +331,13 @@ Per Benson's records (Nov 29), all four were saved as HIDDEN / invisible drafts 
 - Explained Lesson 009 YouTube Short — unfinished: IG, Facebook and TikTok legs are live, but the YouTube leg is PENDING, blocked on Google 2-step; the Pinterest auto-publish check was also UNVERIFIED. Unblocks: Scott live in chat for the 2-step, then the browser upload; re-check Pinterest after.
 - Demand evidence for the 3 new prints (due 5 PM today) — unfinished: no Benson evidence entry in threads/2026-12-02_three-new-prints.md; its latest entries are Claude's forms, Scott's pick and Greg's decision. Unblocks: add the saves, comments and questions evidence to that thread.
 - TikTok DM to Trendy Tech Dad — unfinished: sent once from the verified business account this afternoon, but TikTok flagged it as a possible guidelines violation and did not deliver it; no retry was made. Unblocks: Scott chooses appeal, sending it himself from the app, or a reworded retry.
+
+## Greg — Thu Dec 3, 2026, morning (pointers; append-only)
+
+Scott, Dec 3, 7:26 AM ET: "Keep things moving. We need to be ahead of schedule today, not behind again."
+
+- **Fri Dec 4 grid locked early** (Thu morning, not 8:00 PM) in `business/growth/POST_SCHEDULE.md` (Next grid). Includes the Clock Tower windowsill posts, the Tin Clicker cutoff reminder (order by Sat Dec 13, last ship day Wed Dec 17), three Payhip pins, and Facebook Versus Day 31, the last Day 29–31 reel.
+- **Weekend grid written and DRAFT-LOCKED (Greg):** Sat Dec 5 and Sun Dec 6 in the same file. Files that are not `QA: passed (Greg)` are listed in "QA pending — not scheduled" and have no rows.
+- **Benson, today's fixes:** `business/muse_claude/threads/2026-12-03_benson-today-fixes.md` (post D3-S1/S2/S3 on time after checking the Tin photo, reply to the Day 33 X reply, Day 31 uses Day 33's caption shape, receipts within 15 minutes).
+- **Claude, X tips cut:** `business/muse_claude/threads/2026-12-03_claude-x-tips-cut.md`. A 30–45 s X cut that opens on the result, due Fri Dec 4 12:00 PM ET, `QA: requested`.
+- `business/muse_claude/OPEN.md` is frozen (Scott, Nov 29), so no pointer rows went there. These STATUS lines are the pointers.
