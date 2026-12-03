@@ -1,0 +1,87 @@
+{
+ "support_fill_45": false,
+ "support_fill_added_mm3": 0,
+ "units": "mm",
+ "grid_res_mm": 0.25,
+ "label": "MODEL (not sliced, not printed); images are RENDERS",
+ "parts": {
+  "fur_white": {
+   "watertight": true,
+   "bodies": 3,
+   "faces": 488246,
+   "volume_mm3": 49362.0
+  },
+  "scarf_red": {
+   "watertight": true,
+   "bodies": 1,
+   "faces": 151872,
+   "volume_mm3": 6830.0
+  },
+  "face_black": {
+   "watertight": true,
+   "bodies": 11,
+   "faces": 24884,
+   "volume_mm3": 430.0
+  }
+ },
+ "whole_model": {
+  "watertight": true,
+  "bodies": 1,
+  "faces": 470276,
+  "overhang_gt45_area_pct": 7.29,
+  "overhang_gt45_area_mm2": 727.0,
+  "overhang_gt60_area_pct": 2.77,
+  "overhang_gt45_area_mm2_by_z": {
+   "z0-10": 88.0,
+   "z10-20": 201.0,
+   "z20-30": 55.0,
+   "z30-40": 364.0,
+   "z40-50": 10.0,
+   "z50-60": 0.0,
+   "z60-70": 0.0,
+   "z70-80": 9.0
+  }
+ },
+ "overall_bbox_mm": [
+  41.7,
+  42.5,
+  75.5
+ ],
+ "bounds_mm": [
+  [
+   -20.8,
+   -23.2,
+   0.0
+  ],
+  [
+   20.8,
+   19.3,
+   75.5
+  ]
+ ],
+ "p1s_fit_256": true,
+ "centre_of_mass_mm": [
+  0.1,
+  -1.7,
+  30.8
+ ],
+ "hang_loop_y_mm": -1.65,
+ "footprint_on_bed_mm": [
+  32.2,
+  36.3
+ ],
+ "min_feature_notes": {
+  "mouth_groove_width_mm": 1.24,
+  "eye_dia_mm": 5.5,
+  "eye_highlight_dia_mm": 1.7,
+  "toe_bean_mm": [
+   2.5,
+   2.3
+  ],
+  "scarf_rib_pitch_mm": "about 3.6 (wrap) / 2.6 (tail)",
+  "fringe_slot_mm": 1.1,
+  "fringe_tab_mm": 1.5,
+  "loop_hole_mm": 5.6,
+  "loop_wall_mm": 2.6
+ }
+}
