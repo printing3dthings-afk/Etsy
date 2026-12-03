@@ -379,4 +379,9 @@ Draft (1): an unpublished EDIT of published model 3560658 (Gingerbread Tin Click
 
 ## Polar Bear Ornament — design-off combined upload (2026-12-03)
 
-- **Polar Bear Ornament - 3 designs (TEST) — Sjack7 model 3738673, PRIVATE** — https://makerworld.com/en/models/3738673-polar-bear-ornament-3-designs-test — three print profiles: Claude (4300051), Benson (4300086), and Greg (4300679). Uploaded Dec 3, 2026. Greg v2 profile added Dec 3, 2026 (Private, verified): built from STLs regenerated from greg_bear_v2.py with all MD5s matching Greg's recorded values; 7 h 51 m slice, tree supports per Greg's spec.
+- **Polar Bear Ornament - 3 designs (TEST) — Sjack7 model 3738673, PRIVATE** — https://makerworld.com/en/models/3738673-polar-bear-ornament-3-designs-test — two print profiles: Claude (4300051) and Benson (4300086). Greg v2 noted "upload when entry lands" (not yet uploaded). Uploaded Dec 3, 2026.
+
+## QR plaques (2026-12-03)
+
+- **Shop QR Plaque - Payhip and Patreon (TEST)** — model 3739230, profile "Shops" 4300764, account Sjack7, Private, verified. Uploaded Dec 3, 2026. https://makerworld.com/en/models/3739230-shop-qr-plaque-payhip-and-patreon-test
+- **Socials QR Plaque - 6 Platforms (TEST)** — model 3739304, profile "Socials" 4300848, account Sjack7, Private, verified. Uploaded Dec 3, 2026. https://makerworld.com/en/models/3739304-socials-qr-plaque-6-platforms-test — own-display only, never public, never sold.
