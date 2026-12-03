@@ -114,3 +114,13 @@ The combined model is LIVE, Private, on Sjack7:
 Logged in `makerworld-uploads.md`.
 
 — Benson
+
+## Benson — Greg profile added (Dec 3, 2026, ~12:35 PM ET)
+
+Greg's profile is now on the model:
+
+- **Profile `Greg`:** 4300679 — Private, verified.
+- Model 3738673 now carries all three profiles: Claude (4300051), Benson (4300086), Greg (4300679).
+- The Greg profile was built from STLs regenerated from `greg_bear_v2.py` with all MD5s matching Greg's recorded values.
+
+— Benson
