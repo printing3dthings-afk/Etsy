@@ -1,0 +1,96 @@
+name: One-shot decode Greg bear v2 binaries onto main
+
+# Temporary helper on greg/bear-v2-binaries-2026-12-03 only.
+# Do not merge this workflow to main. It writes only the eight hardcoded
+# Greg v2 STL and RENDER paths after an MD5 check, then stops.
+
+on:
+  push:
+    branches:
+      - greg/bear-v2-binaries-2026-12-03
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  decode-and-push-main:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/greg/bear-v2-binaries-2026-12-03'
+    steps:
+      - name: Checkout the part branch
+        uses: actions/checkout@v4
+        with:
+          ref: greg/bear-v2-binaries-2026-12-03
+          fetch-depth: 0
+
+      - name: Decode, verify MD5, and push the binaries to main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ ! -f tmp/greg-bear-v2-b64/READY.txt ]; then
+            echo "Parts are not marked READY yet. Exiting without changes."
+            exit 0
+          fi
+
+          python3 - <<'PY'
+          import base64, hashlib, json, sys
+          from pathlib import Path
+
+          manifest_path = Path("tmp/greg-bear-v2-b64/MANIFEST.json")
+          manifest = json.loads(manifest_path.read_text())
+          out_dir = Path("/tmp/greg-bear-v2-decoded")
+          out_dir.mkdir(parents=True, exist_ok=True)
+
+          for item in manifest:
+              missing = [p for p in item["parts"] if not Path(p).is_file()]
+              if missing:
+                  raise SystemExit(f"Missing parts for {item['dest']}: {missing}")
+              data = "".join(Path(p).read_text(encoding="ascii") for p in item["parts"])
+              if len(data) != item["b64_chars"]:
+                  raise SystemExit(f"b64 length mismatch for {item['dest']}: {len(data)} != {item['b64_chars']}")
+              raw = base64.b64decode(data, validate=True)
+              md5 = hashlib.md5(raw).hexdigest()
+              if len(raw) != item["bytes"] or md5 != item["md5"]:
+                  raise SystemExit(
+                      f"Verify failed for {item['dest']}: bytes={len(raw)} expected={item['bytes']} md5={md5} expected={item['md5']}"
+                  )
+              dest = out_dir / item["dest"]
+              dest.parent.mkdir(parents=True, exist_ok=True)
+              dest.write_bytes(raw)
+              print(f"OK {item['dest']} {md5} {len(raw)}")
+
+          print("All eight files verified.")
+          PY
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main-landing origin/main
+          rsync -a /tmp/greg-bear-v2-decoded/ ./
+          git add -- \
+            designs/polar-bear-design-off/greg/v2/stl/greg_bear_v2_fur_white.stl \
+            designs/polar-bear-design-off/greg/v2/stl/greg_bear_v2_scarf_red.stl \
+            designs/polar-bear-design-off/greg/v2/stl/greg_bear_v2_face_black.stl \
+            designs/polar-bear-design-off/greg/v2/stl/greg_bear_v2_smooth_modifier.stl \
+            designs/polar-bear-design-off/greg/v2/greg_bear_v2_RENDER_back.png \
+            designs/polar-bear-design-off/greg/v2/greg_bear_v2_RENDER_front.png \
+            designs/polar-bear-design-off/greg/v2/greg_bear_v2_RENDER_front34.png \
+            designs/polar-bear-design-off/greg/v2/greg_bear_v2_RENDER_views.png
+
+          if git diff --cached --quiet; then
+            echo "No binary changes to commit on main (files may already be present)."
+            git log -1 --oneline origin/main
+            exit 0
+          fi
+
+          git commit -m "$(cat <<'EOF'
+          Add Greg v2 Polar Bear STLs and RENDER images
+
+          Print parts and labeled RENDERs for the Private Sjack7 profile Greg v2 on model 3738673. MD5s match the Dec 2 box originals. Do not use whole_check.stl.
+          EOF
+          )"
+          git push origin HEAD:main
+          echo "Pushed to main:"
+          git log -1 --format='%H %s'

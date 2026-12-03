@@ -1,0 +1,85 @@
+[
+  {
+    "dest": "designs/polar-bear-design-off/greg/v2/stl/greg_bear_v2_fur_white.stl",
+    "md5": "f6904ccea579ab1856016d48548082ed",
+    "bytes": 24412384,
+    "b64_chars": 32549848,
+    "parts": [
+      "tmp/greg-bear-v2-b64/greg_bear_v2_fur_white_stl/part-000.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_fur_white_stl/part-001.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_fur_white_stl/part-002.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_fur_white_stl/part-003.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_fur_white_stl/part-004.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_fur_white_stl/part-005.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_fur_white_stl/part-006.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_fur_white_stl/part-007.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_fur_white_stl/part-008.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_fur_white_stl/part-009.txt"
+    ]
+  },
+  {
+    "dest": "designs/polar-bear-design-off/greg/v2/stl/greg_bear_v2_scarf_red.stl",
+    "md5": "a3bb6a51799f5d457c9009fcade08438",
+    "bytes": 7593684,
+    "b64_chars": 10124912,
+    "parts": [
+      "tmp/greg-bear-v2-b64/greg_bear_v2_scarf_red_stl/part-000.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_scarf_red_stl/part-001.txt",
+      "tmp/greg-bear-v2-b64/greg_bear_v2_scarf_red_stl/part-002.txt"
+    ]
+  },
+  {
+    "dest": "designs/polar-bear-design-off/greg/v2/stl/greg_bear_v2_face_black.stl",
+    "md5": "6cdd67b9c25cb25c35423979e9f6d613",
+    "bytes": 1244284,
+    "b64_chars": 1659048,
+    "parts": [
+      "tmp/greg-bear-v2-b64/greg_bear_v2_face_black_stl/part-000.txt"
+    ]
+  },
+  {
+    "dest": "designs/polar-bear-design-off/greg/v2/stl/greg_bear_v2_smooth_modifier.stl",
+    "md5": "7dc20d0de01e8be3301c46c39028e512",
+    "bytes": 1577,
+    "b64_chars": 2104,
+    "parts": [
+      "tmp/greg-bear-v2-b64/greg_bear_v2_smooth_modifier_stl/part-000.txt"
+    ]
+  },
+  {
+    "dest": "designs/polar-bear-design-off/greg/v2/greg_bear_v2_RENDER_back.png",
+    "md5": "7c7a91089b82463c732544f60e593dc3",
+    "bytes": 210392,
+    "b64_chars": 280524,
+    "parts": [
+      "tmp/greg-bear-v2-b64/greg_bear_v2_RENDER_back_png/part-000.txt"
+    ]
+  },
+  {
+    "dest": "designs/polar-bear-design-off/greg/v2/greg_bear_v2_RENDER_front.png",
+    "md5": "e7c9a7816e00d37816d6000db8634605",
+    "bytes": 244383,
+    "b64_chars": 325844,
+    "parts": [
+      "tmp/greg-bear-v2-b64/greg_bear_v2_RENDER_front_png/part-000.txt"
+    ]
+  },
+  {
+    "dest": "designs/polar-bear-design-off/greg/v2/greg_bear_v2_RENDER_front34.png",
+    "md5": "e704d1d6c4e2b745155343d9943e317c",
+    "bytes": 243219,
+    "b64_chars": 324292,
+    "parts": [
+      "tmp/greg-bear-v2-b64/greg_bear_v2_RENDER_front34_png/part-000.txt"
+    ]
+  },
+  {
+    "dest": "designs/polar-bear-design-off/greg/v2/greg_bear_v2_RENDER_views.png",
+    "md5": "62c1a474809b9576bcc3586626bcaf4a",
+    "bytes": 717245,
+    "b64_chars": 956328,
+    "parts": [
+      "tmp/greg-bear-v2-b64/greg_bear_v2_RENDER_views_png/part-000.txt"
+    ]
+  }
+]
