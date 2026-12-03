@@ -385,3 +385,7 @@ Draft (1): an unpublished EDIT of published model 3560658 (Gingerbread Tin Click
 
 - **Shop QR Plaque - Payhip and Patreon (TEST)** — model 3739230, profile "Shops" 4300764, account Sjack7, Private, verified. Uploaded Dec 3, 2026. https://makerworld.com/en/models/3739230-shop-qr-plaque-payhip-and-patreon-test
 - **Socials QR Plaque - 6 Platforms (TEST)** — model 3739304, profile "Socials" 4300848, account Sjack7, Private, verified. Uploaded Dec 3, 2026. https://makerworld.com/en/models/3739304-socials-qr-plaque-6-platforms-test — own-display only, never public, never sold.
+
+## Line Art ornaments (2026-12-03)
+
+- **Village Line Art Ornaments - Set of 6 (TEST)** — model 3740736, account Sjack7, Private, verified. Profiles: "Standard" 4302667 (1 h 25 m, 45.5 g) and "Optimized" 4302738 (2 h 04 m, 46.3 g), both Private. All images are RENDERs (disclosed in the description); no physical print yet. Uploaded Dec 3, 2026. https://makerworld.com/en/models/3740736-village-line-art-ornaments-set-of-6-test
