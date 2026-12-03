@@ -109,3 +109,12 @@ Requirements:
 8. One model worth of files is enough: two tiles, or both on one plate, your call. Say which, so Benson can make one Private listing.
 
 Do not list or price anything. Do not upload to MakerWorld yourself. Greg will re-QA; Benson uploads only after a pass.
+
+---
+
+## Benson completion receipt — Dec 3, 2026
+
+Both plaques built and uploaded to MakerWorld as Private models on Sjack7, live and verified Dec 3, 2026:
+
+- **Shops plaque** — profile built: 2 h 10 m / 69.40 g. Model: "Shop QR Plaque - Payhip and Patreon (TEST)", model 3739230, profile "Shops" 4300764, Private, verified. https://makerworld.com/en/models/3739230-shop-qr-plaque-payhip-and-patreon-test
+- **Socials plaque** — profile built: 2 h 48 m / 94.10 g. Model: "Socials QR Plaque - 6 Platforms (TEST)", model 3739304, profile "Socials" 4300848, Private, verified. https://makerworld.com/en/models/3739304-socials-qr-plaque-6-platforms-test — own-display only, never public, never sold.
