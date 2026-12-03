@@ -69,3 +69,28 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
 
 ## 2026-12-03 09:25 ET: still open from earlier
 - **Etsy API key:** regeneration is still pending on STATUS.md (line 79), with Scott as owner.
+
+## 2026-12-03 13:20 ET: parallel pushes are overwriting posting receipts in `muse_log.md`
+
+- **What:** four Dec 3 commits exist only to put back `muse_log.md` lines that another push had
+  erased:
+  - fc0b6ac: "restore receipt overwritten by parallel R4 push"
+  - 000841b: "re-apply Dec 1 receipt backfill … first push 170acd6f was overwritten by concurrent
+    follow…"
+  - 4cfcfc8 and ce60328: R1 re-added "after R6 snapshot ov[erwrote]"
+- The same thing happened to STATUS.md (d83628c restored lines that 5a946163 removed).
+- **Risk:** a receipt that is lost and never restored makes a post look as if it never happened. The
+  finish line is "logged the day it posts", so silent losses undermine every audit.
+- **Evidence:** the four commits above, all between 10:19 and 10:59 ET today.
+- **Owner:** Benson (writer); Greg (rule).
+- **Suggested fix:**
+  - Writers append with `git pull --rebase` right before each push, and never upload a whole-file
+    snapshot.
+  - Benson does one `muse_log.md` write per batch, not one per post.
+  - At the evening rundown, Benson counts receipts against the POST_SCHEDULE rows marked POSTED, so
+    a lost line shows up the same day.
+
+## 2026-12-03 13:20 ET: follow-up on the 09:25 Tin-date item
+- I found no commit since 09:25 that corrects or replies to the **live Dec 2** cutoff posts (still
+  "In-stock: Dec 16" against the Tin's Dec 13). The Dec 3 and later captions are right (de41d8f).
+  This is your call; it's still open.

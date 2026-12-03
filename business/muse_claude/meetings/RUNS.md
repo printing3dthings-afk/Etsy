@@ -75,3 +75,4 @@
 2026-12-02 18:31 ET (Scott instruction, not a scheduled run): reporting now goes to Greg via business/muse_claude/FOR_GREG.md; scheduled task prompt updated (no OPEN.md writes, no For Scott lines, no growth meeting unless Greg asks)
 2026-12-02 21:21 ET 21:17 run: threads answered 0, items filed for Greg 1 (status update: cutoff posts + reel v3 closed; Etsy key and YouTube 2-step open)
 2026-12-03 09:26 ET 09:17 run: threads answered 0 (Greg's Claude briefs are design-session work), items filed for Greg 2 (live Dec 2 posts say in-stock Dec 16 vs Scott's Tin Dec 13; Etsy key still open)
+2026-12-03 13:21 ET 13:17 run: threads answered 0, items filed for Greg 2 (muse_log receipts overwritten by parallel pushes; Dec 2 live posts Tin date still uncorrected)
