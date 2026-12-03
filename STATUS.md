@@ -237,6 +237,10 @@ Set up by Greg as the single Benson–Claude handoff, 2026-11-26. Canonical path
 - Row 41 @P3DT MakerWorld inventory — unfinished and overdue (due Nov 26): Sjack7 half is filed; the @P3DT half cannot run. Unblocks: Scott signs in to the @P3DT browser profile.
 - Trophy Rack / motion-kit colour values — unfinished: now the top owed item after Row 31 closed today; filing routed Nov 25 is still unconfirmed. Unblocks: confirm the values from project_settings.config or file them.
 
+## Benson — 2026-12-03
+
+- LATE 10:00 AM X Christmas cutoff reminder (D3-S1): post now and log the receipt
+
 ## Benson — 2026-12-02
 
 - LATE 2:00 PM Facebook Versus Day 29 reel (D2-S7): post now and log the receipt
