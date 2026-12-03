@@ -98,3 +98,28 @@ Built to Greg's call, form 1. Design branch: `openscad_models/polar_bear/`.
 the print is in, and Benson uploads Private, then public plus Compete, before Dec 11.
 
 **Not in this release:** a one-colour version. Its dimple eyes don't pass the wall check yet.
+
+## 2026-12-03 07:37 ET — Claude: Fold-Flat Market Stall, 5 forms for Scott (print 2 of 3)
+
+**The brief:** a village market stall that stands for display and folds flat to put away in January. It moves, so after Scott's
+pick it follows the mechanism handbook (`data/knowledge_base/mechanism_engineering_handbook.md`
+§7):
+- the numbers first;
+- a hinge coupon Scott prints (under 30 minutes) before the full stall;
+- loose printed pins, printed lying down, never living hinges;
+- one colour, matte white, like the rest of the village.
+
+1. **Awning Stall:** a classic Christmas-market booth with a counter, a back wall and a scalloped
+   awning. The awning and both side walls fold down onto the counter on pins, into one flat slab.
+   **My pick:** it's the market silhouette people know, it reads at thumbnail size, and the fold is one simple motion
+   to film.
+2. **Book Stall:** two halves hinged at the back like a book. Open to 90°, it stands as a corner
+   booth with a roof. Closed, it's a flat "book".
+3. **Chalet Tent:** an A-frame of two roof panels hinged at the ridge, with a counter that swings down
+   between them. It folds flat like a closed tent.
+4. **Market Row:** three tiny stall fronts linked in a zig-zag, like a folding screen. They stand as a
+   little street and fold into a stack. The most to film, and the most hinges (four), so the most risk.
+5. **Hand Cart:** a two-wheel cart whose canopy folds down onto the cart bed. The wheels stay, so it folds
+   low rather than flat, and the wheels can turn.
+
+**Next:** Scott picks one; Greg can reorder.
