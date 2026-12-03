@@ -1,0 +1,25 @@
+slicing 2 part(s), 2 filament(s) ...
+15 layers parsed
+  layer 0/15
+
+PRINT FIDELITY  (15 layers, model 85460.5 mm3)
+  dropped (modelled, not printed): 0.0 mm3
+  filled  (printed, not modelled): 0.0 mm3
+  colour  (printed, other filament): 0.1 mm3
+  flagged for review (dropped/filled >= 0.5 mm deep and >= 0.2 wide, colour >= 0.4 mm wide): 0
+       colour  #F4F1EA slot 1     0.012 mm3  z 2.4-3.0 (3 layers)  front at [202.8, 12.3]  0.09 mm wide
+       colour  #F4F1EA slot 1     0.008 mm3  z 2.4-3.0 (3 layers)  front at [95.4, 12.4]  0.06 mm wide
+       colour  #F4F1EA slot 1     0.007 mm3  z 2.4-3.0 (3 layers)  front at [24.9, 10.3]  0.02 mm wide
+       colour  #F4F1EA slot 1     0.007 mm3  z 2.4-3.0 (3 layers)  front at [133.5, 12.3]  0.06 mm wide
+       colour  #F4F1EA slot 1     0.007 mm3  z 2.4-3.0 (3 layers)  front at [182.0, 12.3]  0.06 mm wide
+       colour  #F4F1EA slot 1     0.006 mm3  z 2.4-3.0 (3 layers)  front at [73.8, 12.3]  0.05 mm wide
+       colour  #24201F slot 2     0.005 mm3  z 2.4-3.0 (3 layers)  front at [93.6, 12.4]  0.04 mm wide
+       colour  #24201F slot 2     0.004 mm3  z 2.4-3.0 (3 layers)  front at [93.6, 10.4]  0.03 mm wide
+       colour  #24201F slot 2     0.004 mm3  z 2.4-3.0 (3 layers)  front at [201.1, 10.4]  0.03 mm wide
+       colour  #F4F1EA slot 1     0.003 mm3  z 2.4-3.0 (3 layers)  back at [166.8, 107.9]  0.05 mm wide
+       colour  #F4F1EA slot 1     0.003 mm3  z 2.4-3.0 (3 layers)  back at [98.3, 107.5]  0.05 mm wide
+       colour  #F4F1EA slot 1     0.003 mm3  z 2.4-3.0 (3 layers)  front at [135.9, 10.5]  0.05 mm wide
+       colour  #F4F1EA slot 1     0.003 mm3  z 2.4-2.8 (2 layers)  front at [173.5, 12.4]  0.04 mm wide
+       colour  #F4F1EA slot 1     0.003 mm3  z 2.4-2.8 (2 layers)  front at [189.0, 12.4]  0.04 mm wide
+       colour  #F4F1EA slot 1     0.003 mm3  z 2.4-2.8 (2 layers)  front at [144.3, 12.4]  0.04 mm wide
+  ... 12 smaller

@@ -1,0 +1,7 @@
+ok    https://www.youtube.com/@onbrandcraftz
+ok    https://www.tiktok.com/@onbrandcraftz
+ok    https://www.instagram.com/onbrandcraftz2026
+ok    https://www.facebook.com/profile.php?id=61595553412715
+ok    https://www.pinterest.com/printing3dthings/
+ok    https://x.com/OnBrandCraftz
+socials: top layer z 3.0, 138116 extrusions; ALL CODES READ FROM THE TOOLPATH

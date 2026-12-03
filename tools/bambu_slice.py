@@ -393,9 +393,35 @@ def layout(groups: list[list[tuple[Path, str]]]) -> list[tuple[float, float, flo
     return out
 
 
+def place_at(groups, at: tuple[float, float]) -> list[tuple[float, float, float]]:
+    """--at X,Y (2026-12-02): put one object's front-left corner at (X, Y) on the bed, for a
+    plate-filling piece the row layout's 12 mm margins refuse (Scott's 230 mm QR plaques). It
+    is checked against the real limits instead: the bed, the keep-out corner and the tower."""
+    import trimesh
+    if len(groups) != 1:
+        raise ValueError("--at places exactly one object")
+    lo = [1e9] * 3
+    hi = [-1e9] * 3
+    for path, _ in groups[0]:
+        b_lo, b_hi = trimesh.load(path, force="mesh").bounds
+        lo = [min(a, c) for a, c in zip(lo, b_lo)]
+        hi = [max(a, c) for a, c in zip(hi, b_hi)]
+    x0, y0 = at
+    x1, y1 = x0 + hi[0] - lo[0], y0 + hi[1] - lo[1]
+    m = 2.0   # room for the first-layer squish and a brim line
+    if x0 < m or y0 < m or x1 > BED - m or y1 > BED - m:
+        raise ValueError(f"--at: the object spans x {x0:.1f}-{x1:.1f}, y {y0:.1f}-{y1:.1f}; the bed is 0-{BED:.0f}")
+    if x0 < EXCLUDE[0] + m and y0 < EXCLUDE[1] + m:
+        raise ValueError("--at: the object's front-left corner is in the P1S's keep-out area")
+    if x1 > TOWER[0] - m and y1 > TOWER[1] - m:
+        raise ValueError("--at: the object runs into the prime tower's corner")
+    return [(x0 - lo[0], y0 - lo[1], -lo[2])]
+
+
 def build_bambu_3mf(groups: list[list[tuple[Path, str]]], out: Path,
                     object_settings: dict[int, dict[str, str]] | None = None,
-                    part_settings: dict[str, dict[str, str]] | None = None) -> list[str]:
+                    part_settings: dict[str, dict[str, str]] | None = None,
+                    at: tuple[float, float] | None = None) -> list[str]:
     """A 3MF the way Bambu Studio reads multi-part objects: each part its own
     mesh object, each printed object a component object over its parts, and
     Metadata/model_settings.config giving every part its filament slot.
@@ -413,7 +439,7 @@ def build_bambu_3mf(groups: list[list[tuple[Path, str]]], out: Path,
             slots.setdefault(c, len(slots) + 1)
     res, build, settings = [], [], []
     oid = 0
-    places = layout(groups)
+    places = place_at(groups, at) if at else layout(groups)
     for gi, g in enumerate(groups):
         part_ids, part_cfg = [], []
         for path, colour in g:
@@ -464,7 +490,7 @@ def slice_parts(groups: list[list[tuple[Path, str]]], out: Path, quality: str = 
                 filament: str = "pla_basic", brim: float | None = None, bed: str = "textured",
                 extra: dict | None = None, object_settings: dict | None = None,
                 slot_filaments: dict | None = None, supports: str | None = None,
-                part_settings: dict | None = None) -> dict:
+                part_settings: dict | None = None, at: tuple[float, float] | None = None) -> dict:
     """Slice the given parts for the P1S. Returns the slice's own summary."""
     ensure_installed()
     if supports == "tree":
@@ -474,7 +500,7 @@ def slice_parts(groups: list[list[tuple[Path, str]]], out: Path, quality: str = 
     with tempfile.TemporaryDirectory(prefix="bambu_slice_") as td:
         work = Path(td)
         model = work / "model.3mf"
-        colours = build_bambu_3mf(groups, model, object_settings, part_settings)
+        colours = build_bambu_3mf(groups, model, object_settings, part_settings, at)
         settings, filaments = write_profiles(work, quality, colours, retail, filament, brim, bed, extra, slot_filaments)
         outdir = work / "out"
         outdir.mkdir()
@@ -683,12 +709,14 @@ def main() -> None:
                     help="a setting for object N only (1 = the first, objects split by +)")
     ap.add_argument("--part-set", action="append", default=[], metavar="NAME:KEY=VALUE",
                     help="a setting for one part only, by its file stem, e.g. muzzle:fuzzy_skin=none")
+    ap.add_argument("--at", metavar="X,Y", help="one object's front-left corner on the bed, mm (checked against the bed, keep-out and tower)")
     a = ap.parse_args()
     s = slice_parts(parse_parts(a.parts), Path(a.out), a.quality, a.pause_at, retail=not a.bambu_defaults,
                     filament=a.filament, brim=a.brim, bed=a.bed,
                     extra=dict(kv.split("=", 1) for kv in a.set), object_settings=_object_sets(a.object_set),
                     slot_filaments={int(n): k for n, k in (x.split(":", 1) for x in a.slot_filament)},
-                    supports=a.supports, part_settings=_part_sets(a.part_set))
+                    supports=a.supports, part_settings=_part_sets(a.part_set),
+                    at=tuple(float(v) for v in a.at.split(",")) if a.at else None)
     print(json.dumps(s, indent=1))
     if s["support_lines"] and not a.supports:
         sys.exit(2)

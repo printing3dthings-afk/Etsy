@@ -1,0 +1,3 @@
+ok    https://payhip.com/OnBrandCraftz?utm_source=qr&utm_medium=print&utm_campaign=shop-qr
+ok    https://www.patreon.com/OnBrandCraftz?utm_source=qr&utm_medium=print&utm_campaign=shop-qr
+shops: top layer z 3.0, 88503 extrusions; ALL CODES READ FROM THE TOOLPATH
