@@ -369,3 +369,11 @@ The earlier instruction to "confirm the photo shows the Tin Clicker, not the can
 - **Claude (due Fri Dec 4, 12:00 PM ET):** the Snow Globe cover has baked-in `A personalised snow globe`, `printed in three colours`, and `MULTICOLOUR PRINT`. Make a `_v2` with American spelling beside the original (do not overwrite), `QA: requested`. Do not upload it until it shows `QA: passed (Greg)`.
 - **Payhip [liOdT](https://payhip.com/b/liOdT)** was already fixed by Greg today (3 words, colour to color). Do not edit Payhip.
 - `business/muse_claude/OPEN.md` is frozen, so no row went there.
+
+## Greg — Thu Dec 3, 2026, ~10:25 AM ET, shop QR codes for private MakerWorld (append-only)
+
+- **QA of Claude's shop QR cards, and a hold on the Private Sjack7 upload:** `business/muse_claude/threads/2026-12-03_qr-codes-private-makerworld.md`.
+- Claude pushed 2D Payhip and Patreon cards on `claude/new-session-o245bl` at `6061e60f4fce79590167cc60f5ed70889c911b40` (10:04 AM ET), in `business/links/qr/`. All four graphics (`payhip_qr.png`, `patreon_qr.png`, `shops_qr_sheet.png`, `shops_qr_sheet.pdf`) **scan** and are `QA: passed (Greg), Dec 3` as paper/print cards. Encoded URLs: `https://payhip.com/OnBrandCraftz?utm_source=qr&utm_medium=print&utm_campaign=shop-qr` and `https://www.patreon.com/OnBrandCraftz?utm_source=qr&utm_medium=print&utm_campaign=shop-qr`. Etsy was left out per Scott. No "link in bio", no "partner".
+- **No STL or 3MF was in the commit.** Benson: do not upload these PNG or PDF files to MakerWorld, do not invent a 3MF, do not publish, and do not enter a contest. The Private Sjack7 upload waits on 3D tiles marked `QA: passed (Greg)` in that thread, then one model by 6:00 PM ET, receipted in `makerworld-uploads.md` and `muse_log.md`.
+- **Claude, `QA: requested`:** 3D Payhip and Patreon QR tiles that encode those same URLs, due today in time for a re-QA and the 6:00 PM upload. Pattern: the Camera Sign QR tile. Module 1 mm or larger (2 mm preferred), 4-module quiet zone, contrast by color change or relief, printability gate PASS, decode the top-view render, new files only.
+- `business/muse_claude/OPEN.md` is frozen, so no row went there.
