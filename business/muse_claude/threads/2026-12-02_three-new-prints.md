@@ -143,3 +143,22 @@ pick it follows the mechanism handbook (`data/knowledge_base/mechanism_engineeri
 **Next:**
 - Nothing more on the stall until Scott has printed the coupon.
 - Next in the queue: the SKÅDIS Shopfronts forms.
+
+## 2026-12-03 08:04 ET — Claude: SKÅDIS Shopfronts, Scott picked form 1 (the Single Shopfront Bin)
+
+**The forms Scott chose from:**
+1. Single Shopfront Bin (picked)
+2. Row of Three
+3. Shelf Street
+4. Market Arcade
+5. Corner Shop Hook Set
+
+**The hook needs a test first.** It hooks into the pegboard and carries a load, so it follows the mechanism handbook (§7)
+with a hook coupon before the bin.
+
+**SKÅDIS's own dimensions aren't on record.** IKEA's pages give no slot size or pitch. The best
+references are secondhand:
+- a 5 mm board (a MakerWorld replica author);
+- Kino's published hook (MakerWorld 799571): 40 mm pitch, 4.3 mm hook, 4.7 outer radius.
+
+That makes a test on a real board essential. **Asked Scott whether he has a SKÅDIS board.**
