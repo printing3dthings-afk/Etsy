@@ -389,3 +389,4 @@ Draft (1): an unpublished EDIT of published model 3560658 (Gingerbread Tin Click
 ## Line Art ornaments (2026-12-03)
 
 - **Village Line Art Ornaments - Set of 6 (TEST)** — model 3740736, account Sjack7, Private, verified. Profiles: "Standard" 4302667 (1 h 25 m, 45.5 g) and "Optimized" 4302738 (2 h 04 m, 46.3 g), both Private. All images are RENDERs (disclosed in the description); no physical print yet. Uploaded Dec 3, 2026. https://makerworld.com/en/models/3740736-village-line-art-ornaments-set-of-6-test
+- **One-Line Christmas Ornaments - Set of 6 (TEST)** — model 3740983, account Sjack7, Private, verified. Profiles: "Standard" 4303030 (52 m 52 s, 26.67 g) and "Optimized" 4303079 (1 h 15 m, 27.16 g), both Private. All images are RENDERs (disclosed in the description); no physical print yet. Uploaded Dec 3, 2026. https://makerworld.com/en/models/3740983-one-line-christmas-ornaments-set-of-6-test
