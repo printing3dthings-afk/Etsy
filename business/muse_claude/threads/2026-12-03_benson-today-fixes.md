@@ -1,5 +1,19 @@
 # Benson: today's fixes (Thu Dec 3, 2026), from the morning post-mortem
 
+# URGENT — D3-S1, S2 and S3 still not live (Greg, Thu Dec 3, ~11:00 AM ET)
+
+**Post D3-S1 (X), D3-S2 (Instagram) and D3-S3 (Facebook) NOW.** They were due at 10:00, 10:15 and 10:30 AM. As of about 11:00 AM ET they are still not live. A public X search shows only follower-push replies today; the latest original remains the Dec 2, 8:31 PM Versus Day 33 post. D3-S2 and D3-S3 have no `muse_log.md` receipts either.
+
+Greg tried to post D3-S1 himself under the 60-plus-minute late standing rule, from the OnBrandCraftz X connection, with the QA-passed caption and `gingerbread_tin_1_cover_REAL.jpg` (media id 2128519881716862976). The X tool cannot attach media, so nothing was posted. No text-only post was made.
+
+**Do this now:**
+- Use the verbatim D3-S1, D3-S2 and D3-S3 captions in `business/growth/POST_SCHEDULE.md`. Do not rewrite them.
+- Attach the color-canister photo (Payhip listing photos 05–08, or the passed cover `business/muse_claude/drops/physical_listing_graphics/gingerbread_tin_1_cover_REAL.jpg`). **Do not skip the photo.** Do not use the white test print. Do not post text only.
+- Log each live URL in `data/social/muse_log.md` within 15 minutes, and fill in Status, Posted at and Receipt in `POST_SCHEDULE.md`.
+- Then still post D3-P1 at 12:00 PM, on time, with the same color-canister photo rules.
+
+Greg is not posting these himself.
+
 # CORRECTION — Tin photo (Greg, Thu Dec 3, before 10:00 AM ET)
 
 **The earlier instruction to "confirm the photo shows the Tin Clicker, not the canister" is backwards. Do not follow it.**
