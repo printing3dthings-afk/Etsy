@@ -47,18 +47,18 @@ Instagram and TikTok captions are not clickable; put the plain `payhip.com/OnBra
 
 Filled the evening of Wed Dec 2, 2026, after the 8:00 PM lock was missed. Every row uses content that already has `QA: passed (Greg)` or was approved by Scott and is already used on other platforms: the Christmas cutoff reminder (approved dates and battery-LED line), Versus and Explained/Lesson series videos, Gear Heart v2 (Scott approved posting Nov 29), REAL photos of orderable prints, and recurring Payhip pins. Do not post cutoff reel v2 or v3, the Phone Stand video, or anything from the polar-bear design-off.
 
-The Christmas cutoff reminder uses a REAL photo of the Gingerbread Tin Clicker (the color print, which is the final). Do not reuse the Snow Globe photo from Dec 2. No render.
+The Christmas cutoff reminder uses a REAL photo of the color canister Gingerbread Tin, matching the live Payhip listing photos 05–08 (red tin with gold snowflakes and a multi-color gingerbread lid). That color canister is the final product (Scott, Dec 2, 8:00 PM ET). Do not use the white Tin Clicker test print. Do not reuse the Snow Globe photo from Dec 2. No render.
 
-**Scott, Dec 3:** the Gingerbread Tin Clicker uses order-by Sat Dec 13 for Christmas (last ship day Wed Dec 17). The general in-stock date (Dec 16) does not apply to the Tin. Captions below were updated this morning for that decision (QA: passed (Greg), Dec 3).
+**Scott, Dec 3:** the color canister Gingerbread Tin (live Payhip title: "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin", `https://payhip.com/b/2XVBQ`) uses order-by Sat Dec 13 for Christmas (last ship day Wed Dec 17). The general in-stock date (Dec 16) does not apply to the Tin. Captions below use that live title (QA: passed (Greg), Dec 3). The listing uses "clicker" in the title; it does not say "fidget".
 
 Thursday is also the weekly YouTube long-video day. That cannot run while TikTok / YouTube stays `BLOCKED: TikTok business sign-in, Scott`, so there is no long-video row today.
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D3-S1 | 10:00 AM | 10:30 AM | X | Caption "X" below. REAL photo of the Gingerbread Tin Clicker (different from the Dec 2 Snow Globe photo). Tin date: order by Sat Dec 13, last ship Wed Dec 17 (Scott, Dec 3). | passed (Greg), Dec 3 (dates updated) | Scott approved dates + reel caption Dec 1; Tin date confirmed Dec 3; standing rule Dec 2 | Benson | QUEUED |  |  |
-| D3-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Instagram" below. Same REAL Gingerbread Tin photo. One Instagram post today. | passed (Greg), Dec 2 | same | Benson | QUEUED |  |  |
-| D3-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Facebook" below. Same REAL Gingerbread Tin photo. Feed check first. | passed (Greg), Dec 2 | same | Benson | QUEUED |  |  |
-| D3-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Gingerbread Tin Clicker. Silent or licensed audio only. Use a REAL photo, labeled REAL. Pin copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. Tin date: order by Sat Dec 13, last ship Wed Dec 17 (Scott, Dec 3). | passed (Greg), Dec 3 (dates updated) | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D3-S1 | 10:00 AM | 10:30 AM | X | Caption "X" below. REAL photo of the color canister matching Payhip `2XVBQ` photos 05–08 (red tin, multi-color gingerbread lid). Do not use the white test print. Tin date: order by Sat Dec 13, last ship Wed Dec 17 (Scott, Dec 3). | passed (Greg), Dec 3 (title + photo correction) | Scott approved dates + reel caption Dec 1; Tin date confirmed Dec 3; color canister is the final product, Scott Dec 2 8 PM; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D3-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Instagram" below. Same REAL color-canister photo as D3-S1 (Payhip photos 05–08). One Instagram post today. | passed (Greg), Dec 3 (title + photo correction) | same | Benson | QUEUED |  |  |
+| D3-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Facebook" below. Same REAL color-canister photo as D3-S1 (Payhip photos 05–08). Feed check first. | passed (Greg), Dec 3 (title + photo correction) | same | Benson | QUEUED |  |  |
+| D3-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. Silent or licensed audio only. REAL color-canister photo matching Payhip photos 05–08, labeled REAL. Do not use the white test print. Pin copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. Tin date: order by Sat Dec 13, last ship Wed Dec 17 (Scott, Dec 3). | passed (Greg), Dec 3 (title + photo correction) | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D3-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: Personalized Name Snow Globe. Same rules as P1, a different product. Use a REAL photo, labeled REAL. Destination = `https://payhip.com/b/liOdT` with the UTM below. | passed (Greg), Dec 2 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D3-P3 | 12:30 PM | 1:00 PM | Pinterest | Payhip pin 3: Gingerbread Cookie Clock Tower (print file). Pin copy "D3-P3 Clock Tower" below (windowsill lead + proof line). Use a REAL photo and keep "REAL photo of our own print" in the copy; if only a render is available, label it as a render and do not say REAL. Destination = `https://payhip.com/b/4mKwf` with the UTM below. Do not reuse the proof line on the Tin or Snow Globe pins. | passed (Greg), Dec 3 (windowsill wording) | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D3-S6 | 1:30 PM | 2:00 PM | X | Caption "D3-S6 Gear Heart X" below. Gear Heart v2 design-process video (same file as the Nov 29 IG/FB legs; Scott approved posting Nov 29). At least 3 hours after D3-S1. One hashtag max. This is not a village house post. Do not say "link in bio" or "partner" (use "affiliate" or "gifted" if a mention is needed). | passed (Greg), Dec 3 (Day 33-shape caption) | Scott approved posting Nov 29; already live on IG and Facebook; standing rule Dec 2 | Benson | QUEUED |  |  |
@@ -70,16 +70,15 @@ Not on today's grid: cutoff reel v3 (still waiting on Greg QA); cutoff reel v2 (
 
 ### Captions — Christmas cutoff reminder (QA: passed (Greg), Dec 3)
 
-Updated Dec 3 after Scott's decision: the Gingerbread Tin Clicker uses order-by Sat Dec 13 for Christmas (last ship day Wed Dec 17). The general in-stock date (Dec 16) stays for other in-stock prints only. Use a REAL photo of the Tin Clicker that matches `https://payhip.com/b/2XVBQ`, not the canister and not the Snow Globe photo from Dec 2. American spelling. The closing question is already in these captions.
+Updated Dec 3: live Payhip title is "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin" (`https://payhip.com/b/2XVBQ`). Order by Sat Dec 13 for Christmas (last ship day Wed Dec 17). The general in-stock date (Dec 16) stays for other in-stock prints only. Use a REAL photo of the color canister that matches listing photos 05–08, not the white test print and not the Snow Globe photo from Dec 2. American spelling. The closing question is already in these captions. The listing uses "clicker" in the title; do not say "fidget".
 
 **X** — no hashtag (the question is the last line). Product link in the post:
 
 ```
-Gingerbread Tin Clicker. REAL photo of our own print.
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. REAL photo of our own print.
 
 Order by Sat Dec 13 for Christmas. Last ship day is Wed Dec 17.
-
-Personalized prints also order by Dec 13. Other in-stock prints: order by Dec 16.
+Other in-stock: Dec 16.
 
 https://payhip.com/b/2XVBQ?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
 
@@ -89,7 +88,7 @@ Personalized or in stock: which are you ordering?
 **Instagram** — caption link is not clickable; use the plain URL here and put the tagged bio link on the profile: `https://payhip.com/OnBrandCraftz?utm_source=instagram&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=bio`
 
 ```
-Gingerbread Tin Clicker. This is a REAL photo of our own print.
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. This is a REAL photo of our own print.
 
 Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17.
 
@@ -105,7 +104,7 @@ Personalized or in stock: which are you ordering?
 **Facebook** — tagged product link in the post or the first comment:
 
 ```
-Gingerbread Tin Clicker. This is a REAL photo of our own print.
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. This is a REAL photo of our own print.
 
 Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17.
 
@@ -120,7 +119,7 @@ Personalized or in stock: which are you ordering?
 
 **Pinterest destinations** (pins 1–3): product URL with `?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`.
 
-- D3-P1 Gingerbread Tin Clicker: "Gingerbread Tin Clicker, REAL photo of our own print. Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17. Who on your list needs one?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+- D3-P1 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin: "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. REAL photo of our own print. Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17. Who on your list needs one?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 - D3-P2 Personalized Name Snow Globe: `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 - D3-P3 Gingerbread Cookie Clock Tower: see "D3-P3 Clock Tower" copy below. Destination: `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 
@@ -159,10 +158,10 @@ Locked early on Thu Dec 3, about 8 AM, instead of the 8:00 PM lock, so Benson ca
 
 What is in it and why:
 - **Windowsill hook** (from the Dec 2 nightly research): "windowsill" leads the Clock Tower posts, with the proof line "Tested on a standard battery LED tea light, no supports." The Clock Tower is hollow for a battery tea light and prints with no supports (our own print, logged in `muse_log.md`), so the line is true for it. Use that line only on posts about a village house.
-- **Christmas cutoff reminder for the Gingerbread Tin Clicker** (Scott, Dec 3: order by Sat Dec 13 for Christmas delivery; last ship day Wed Dec 17; processing 3 business days; free US shipping by USPS Ground Advantage). The general in-stock date (Dec 16) does not apply to the Tin.
+- **Christmas cutoff reminder for the color canister Gingerbread Tin** (live title: "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin"; Scott, Dec 3: order by Sat Dec 13 for Christmas delivery; last ship day Wed Dec 17; processing 3 business days; free US shipping by USPS Ground Advantage). The general in-stock date (Dec 16) does not apply to the Tin.
 - **Facebook Versus Day 31** is the last Day 29–31 reel. Day 29 posted Dec 2 and Day 30 goes out today, so this clears the backlog before the Fri Dec 4 drop date.
-- **Photos:** every photo is a REAL photo of our own print, taken from the live Payhip listing or Benson's own studio photos. Label each one REAL in the copy. Do not use the `drops/physical_listing_graphics/` files (QA pending, Tin set on HOLD). Do not use any render in these rows.
-- **Tin photo check (Benson, before D4-S6 and D4-P2):** the photo must show the Tin Clicker that is on `https://payhip.com/b/2XVBQ`, not the canister. If it does not match, mark the row `BLOCKED: Tin photo mismatch, Greg`.
+- **Photos:** every photo is a REAL photo of our own print, taken from the live Payhip listing or Benson's own studio photos. Label each one REAL in the copy. Do not use the `drops/physical_listing_graphics/` files (still `QA: pending, Greg`; the Tin graphics are no longer on HOLD for showing the canister). Do not use any render in these rows.
+- **Tin photo check (Benson, before D4-S6 and D4-P2):** the photo must show the **color canister** that is on `https://payhip.com/b/2XVBQ`, matching listing photos 05–08 (red tin with gold snowflakes; multi-color lid with a brown gingerbread man, green holly, and gold stars). The white Tin Clicker was a test print and must not be used. If the photo is the white test print or does not match photos 05–08, mark the row `BLOCKED: Tin photo mismatch, Greg`.
 - No "link in bio" anywhere. Use `payhip.com/OnBrandCraftz`. Battery LED tea light only. Say "affiliate" or "gifted", never "partner". American spelling. Every caption ends with a question (hashtags go before the closing question).
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
@@ -172,9 +171,9 @@ What is in it and why:
 | D4-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Clock Tower Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
 | D4-S4 | 11:30 AM | 12:00 PM | TikTok | Explained Lesson 007 (`video_queue/tbd_explained_lesson007/final.mp4`), TikTok caption "Lesson 007 TikTok" below. IG and Facebook legs are live; TikTok is posting again (Lesson 009 went live there Dec 2). Check the @onbrandcraftz profile first so it is not posted twice. | passed (Scott, Nov 21, "The videos look good."); caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D4-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower. Silent or licensed audio only. REAL lit photo, labeled REAL. Pin copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
-| D4-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: Gingerbread Tin Clicker. Same rules as P1. REAL photo that matches the Payhip listing (Tin photo check above). Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D4-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. Same rules as P1. REAL color-canister photo matching Payhip photos 05–08 (Tin photo check above). Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 (title + photo correction) | same | Benson | QUEUED |  |  |
 | D4-P3 | 12:30 PM | 1:00 PM | Pinterest | Payhip pin 3: Personalized Name Snow Globe. Same rules as P1. REAL photo, a different shot than the Dec 3 pin if one exists. Destination = `https://payhip.com/b/liOdT` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
-| D4-S6 | 1:30 PM | 2:00 PM | X | Caption "Tin cutoff X" below. REAL photo of the Gingerbread Tin Clicker that matches the Payhip listing (Tin photo check above). At least 3 hours after D4-S1. | caption passed (Greg), Dec 3; photo: Benson confirms it matches `2XVBQ` | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D4-S6 | 1:30 PM | 2:00 PM | X | Caption "Tin cutoff X" below. REAL color-canister photo matching Payhip `2XVBQ` photos 05–08 (Tin photo check above). Do not use the white test print. At least 3 hours after D4-S1. | caption passed (Greg), Dec 3 (title + photo correction); photo: Benson confirms it matches photos 05–08 | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D4-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 31 reel (100% scale vs 110% scale; same file as the Nov 29 IG and TikTok legs). Feed check first. Use the Nov 29 IG caption, add a closing question if it has none, and put the tagged Payhip link in the first comment. This clears the Day 29–31 backlog. Do not repost IG, TikTok or X. | already in the Versus series, posted on IG and TikTok Nov 29; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D4-S8 | 5:00 PM | 5:30 PM | X | Explained Lesson 009 (`video_queue/tbd_explained_lesson009/final.mp4`), caption "Lesson 009 X" below. At least 3 hours after D4-S6. One hashtag. Not yet on X. | IG, Facebook and TikTok live Dec 2; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D4-TT2 | — | — | YouTube | Lesson 009 Short and the other YouTube legs. | files ready | — | Benson | BLOCKED: Google 2-step prompt, Scott (needs Scott live in chat) |  |  |
@@ -232,13 +231,13 @@ Which house would you put on your windowsill?
 **Tin cutoff X** — link in the post:
 
 ```
-Gingerbread Tin Clicker. REAL photo of our own print.
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. REAL photo of our own print.
 
-Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17. Processing time: 3 business days. Free US shipping by USPS Ground Advantage.
+Order by Sat Dec 13 for Christmas. Last ship day is Wed Dec 17. Processing: 3 business days. Free US shipping.
 
 https://payhip.com/b/2XVBQ?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
 
-Who on your list needs a fidget this Christmas?
+Who on your list needs one this Christmas?
 ```
 
 **Lesson 007 TikTok** (hashtags before the closing question):
@@ -268,7 +267,7 @@ Which hole size would you test next?
 **Pinterest pin copy and destinations** (REAL photos, labeled REAL; do not say the ocarina is for sale):
 
 - D4-P1 Cookie Clock Tower: "Windowsill village starter: the Gingerbread Cookie Clock Tower print file, instant download. REAL photo of our own print. Tested on a standard battery LED tea light, no supports. Which house would you put on the sill?" → `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
-- D4-P2 Gingerbread Tin Clicker: "Gingerbread Tin Clicker, REAL photo of our own print. Order by Dec 13 for Christmas delivery; last ship day is Dec 17. Who on your list needs one?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+- D4-P2 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin: "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. REAL photo of our own print. Order by Dec 13 for Christmas delivery; last ship day is Dec 17. Who on your list needs one?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 - D4-P3 Personalized Name Snow Globe: "Personalized Name Snow Globe ornament, REAL photo of our own print. Personalized prints: order by Dec 13 for Christmas. Whose name goes on yours?" → `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 
 ## Weekend grid — Sat Dec 5, 2026 (DRAFT-LOCKED by Greg, Thu Dec 3)
@@ -281,7 +280,7 @@ Written Thu Dec 3 so the weekend is not built at 8 PM Friday. DRAFT-LOCKED means
 | D5-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Snow Globe Instagram" below. Same REAL photo. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
 | D5-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Snow Globe Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
 | D5-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower, a different REAL angle than D4-P1 if one exists. Copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
-| D5-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: Gingerbread Tin Clicker. Tin photo check applies. Copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D5-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. Tin photo check applies (color canister, Payhip photos 05–08; no white test print). Copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 (title + photo correction) | same | Benson | QUEUED |  |  |
 | D5-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 008 (`video_queue/tbd_explained_lesson008/final.mp4`), caption "Lesson 008 X" below. Not yet on X. | IG, Facebook and TikTok live; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D5-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 32 reel (One at a time vs Full plate; same file as the Nov 30 IG and TikTok legs). Feed check first. Use the Nov 30 IG caption, add a closing question if it has none, tagged Payhip link in the first comment. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
 
@@ -344,38 +343,37 @@ Do you print solid, or slice it both ways first?
 **Pinterest pin copy** (REAL photos, labeled REAL):
 
 - D5-P1 Cookie Clock Tower: "One lit house on the windowsill is where a village starts. Gingerbread Cookie Clock Tower print file, instant download, REAL photo of our own print. Tested on a standard battery LED tea light, no supports. Where would yours sit?" → `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
-- D5-P2 Gingerbread Tin Clicker: "Last ship day for Christmas is Dec 17; order by Sat Dec 13. Gingerbread Tin Clicker, REAL photo of our own print, free US shipping. Who is it for?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+- D5-P2 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin: "Last ship day for Christmas is Dec 17; order by Sat Dec 13. 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin, REAL photo of our own print, free US shipping. Who is it for?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 
 ## Weekend grid — Sun Dec 6, 2026 (DRAFT-LOCKED by Greg, Thu Dec 3)
 
 Same rules as Saturday. Scott's Sunday REAL filming is not a post row; anything it produces is `QA: requested` for Greg and joins the grid only after it passes. The cutoff is 7 days out.
 
-The "Two dates for Christmas" wording stays for personalized prints (Dec 13) and other in-stock prints (Dec 16). **Scott, Dec 3:** the Gingerbread Tin Clicker is not in that Dec 16 in-stock date. It uses order-by Sat Dec 13 (last ship day Wed Dec 17). The Clock Tower photo on D6-S1 to D6-S3 is a print file, not the Tin; the captions still name the Tin exception so the two dates cannot be read as covering the Tin.
+The "Two dates for Christmas" wording stays for personalized prints (Dec 13) and other in-stock prints (Dec 16). **Scott, Dec 3:** the color canister Gingerbread Tin (live title: "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin") is not in that Dec 16 in-stock date. It uses order-by Sat Dec 13 (last ship day Wed Dec 17). The Clock Tower photo on D6-S1 to D6-S3 is a print file, not the Tin; the captions still name the Tin exception so the two dates cannot be read as covering the Tin.
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
 | D6-S1 | 10:00 AM | 10:30 AM | X | Caption "Cutoff X" below (two dates for general prints, plus the Tin exception: order by Sat Dec 13, last ship Wed Dec 17). REAL lit photo of the Cookie Clock Tower, a different shot than D4-S1 if one exists. | caption passed (Greg), Dec 3 (Tin date updated) | Scott approved two-date wording Dec 1; Tin date confirmed Dec 3; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D6-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Cutoff Instagram" below. Same REAL photo. | same | same | Benson | QUEUED |  |  |
 | D6-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Cutoff Facebook" below. Same REAL photo. Feed check first. | same | same | Benson | QUEUED |  |  |
-| D6-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Gingerbread Tin Clicker. Tin photo check applies. Copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D6-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. Tin photo check applies (color canister, Payhip photos 05–08; no white test print). Copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 (title + photo correction) | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D6-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: Personalized Name Snow Globe. Copy below. Destination = `https://payhip.com/b/liOdT` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
 | D6-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 007 (`video_queue/tbd_explained_lesson007/final.mp4`), caption "Lesson 007 X" below. Not yet on X. | IG, Facebook live; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D6-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 33 reel (Standard mode vs Sport mode; same file as the Dec 1 IG and TikTok legs and the Dec 2 X leg). Feed check first. Use the Dec 1 IG caption, add a closing question if it has none, tagged Payhip link in the first comment. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
 
 ### Captions — Sun Dec 6 (QA: passed (Greg), Dec 3)
 
-The two-date wording is for personalized prints (Dec 13) and other in-stock prints (Dec 16). The Gingerbread Tin Clicker is called out separately: order by Sat Dec 13, last ship day Wed Dec 17 (Scott, Dec 3). American spelling. The Clock Tower photo is a print file, not the Tin.
+The two-date wording is for personalized prints (Dec 13) and other in-stock prints (Dec 16). The color canister Gingerbread Tin (live title: "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin") is called out separately: order by Sat Dec 13, last ship day Wed Dec 17 (Scott, Dec 3). American spelling. The Clock Tower photo is a print file, not the Tin.
 
 **Cutoff X** — no hashtag (the question is the last line; the Tin exception has to fit). Link in the post:
 
 ```
 Two dates for Christmas.
 
-Personalized: order by Dec 13.
-In-stock: order by Dec 16.
-Gingerbread Tin Clicker: order by Sat Dec 13, last ship Wed Dec 17.
+Personalized: Dec 13. In-stock: Dec 16.
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin: Sat Dec 13, last ship Wed Dec 17.
 
-Battery LED tea light only, never a real flame.
+Battery LED tea light only.
 
 https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
 
@@ -389,7 +387,7 @@ Two dates for Christmas.
 
 Personalized prints: order by Dec 13.
 In-stock prints: order by Dec 16.
-The Gingerbread Tin Clicker: order by Sat Dec 13 for Christmas. Last ship day is Wed Dec 17.
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin: order by Sat Dec 13 for Christmas. Last ship day is Wed Dec 17.
 
 Have a printer? Our village files download instantly.
 
@@ -409,7 +407,7 @@ Two dates for Christmas.
 
 Personalized prints: order by Dec 13.
 In-stock prints: order by Dec 16.
-The Gingerbread Tin Clicker: order by Sat Dec 13 for Christmas. Last ship day is Wed Dec 17.
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin: order by Sat Dec 13 for Christmas. Last ship day is Wed Dec 17.
 
 Have a printer? Our village files download instantly.
 
@@ -438,7 +436,7 @@ What's the smallest detail you've printed clean?
 
 **Pinterest pin copy** (REAL photos, labeled REAL):
 
-- D6-P1 Gingerbread Tin Clicker: "Gingerbread Tin Clicker, REAL photo of our own print. Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17. Processing time is 3 business days. Who gets one this year?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+- D6-P1 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin: "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. REAL photo of our own print. Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17. Processing time is 3 business days. Who gets one this year?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 - D6-P2 Personalized Name Snow Globe: "A name and a year on a Personalized Name Snow Globe ornament. REAL photo of our own print. Order by Dec 13 for Christmas. What name goes on yours?" → `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 
 ## QA pending — not scheduled (Fri Dec 4 to Sun Dec 6)
@@ -447,8 +445,8 @@ Nothing below has a row. Each gets a row only after `QA: passed (Greg)` in STATU
 
 | File | State | Why it waits |
 |---|---|---|
-| `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/final_v3.mp4` | QA: pending, Greg | Requested Dec 2 15:23. v2 is `QA: failed (Greg)`. Its two Tin shots show the colored canister, not the Tin Clicker. |
-| `business/muse_claude/drops/physical_listing_graphics/gingerbread_tin_*_REAL.jpg` (3 files) | QA: pending, Greg; on HOLD | Colored canister photos vs the Tin Clicker on Payhip. |
+| `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/final_v3.mp4` | QA: pending, Greg | Requested Dec 2 15:23. v2 is `QA: failed (Greg)`. Its two Tin shots show the color canister, which is the final product (Scott, Dec 2, 8 PM). No longer held for showing the canister. Still `QA: pending, Greg`. |
+| `business/muse_claude/drops/physical_listing_graphics/gingerbread_tin_*_REAL.jpg` (3 files) | QA: pending, Greg | These show the color canister, which is the final product (Scott, Dec 2, 8 PM). No longer on HOLD for showing the canister. Still `QA: pending, Greg`, so they have no grid row yet. |
 | `business/muse_claude/drops/physical_listing_graphics/snow_globe_name_ornament_*_REAL.jpg` (3 files) | QA: pending, Greg | Requested Dec 2 15:30. |
 | `business/muse_claude/drops/name_ornament_howtos/` (Snow Globe and Openwork Ring, PNG and PDF) | QA: pending, Greg | Requested Dec 2 15:27. |
 | Lights-on windowsill cut (Claude, due Thu Dec 3 12 PM) | QA: pending, Greg; not in the repo yet | If it passes by Thu 6:00 PM, Greg may swap it in as D4-S1 (video beats photo for the X money post). |
@@ -463,7 +461,7 @@ Nothing below has a row. Each gets a row only after `QA: passed (Greg)` in STATU
 ## Wed Dec 2, 2026
 
 
-Cutoff post caption: no standalone final text was in the repo, in Outlook, or on the To-Do Page. Scott approved the dates (Dec 13 personalized / Dec 16 in-stock; Snow Globe and Gingerbread Tin both orderable) and the reel caption in `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/CAPTION.md` (`QA_GREG.md`, Dec 1). STATUS.md and the To-Do Page both call this the approved Christmas cutoff post. Greg wrote the captions below on Dec 2 from that approved wording, added the battery-LED line and per-platform UTM links, cut X to one hashtag, and marked them `QA: passed (Greg)`. Use a REAL photo of an orderable print (Snow Globe or Gingerbread Tin). No render. The captions below are the ones that posted on Dec 2 and are kept as a record. Scott later decided, Dec 3, that the Gingerbread Tin Clicker uses order-by Sat Dec 13 (last ship day Wed Dec 17), not the general in-stock date; do not reuse these Dec 2 captions for a Tin post.
+Cutoff post caption: no standalone final text was in the repo, in Outlook, or on the To-Do Page. Scott approved the dates (Dec 13 personalized / Dec 16 in-stock; Snow Globe and Gingerbread Tin both orderable) and the reel caption in `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/CAPTION.md` (`QA_GREG.md`, Dec 1). STATUS.md and the To-Do Page both call this the approved Christmas cutoff post. Greg wrote the captions below on Dec 2 from that approved wording, added the battery-LED line and per-platform UTM links, cut X to one hashtag, and marked them `QA: passed (Greg)`. Use a REAL photo of an orderable print (Snow Globe or Gingerbread Tin). No render. The captions below are the ones that posted on Dec 2 and are kept as a record. Scott later decided, Dec 3, that the color canister Gingerbread Tin (live title: "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin") uses order-by Sat Dec 13 (last ship day Wed Dec 17), not the general in-stock date; do not reuse these Dec 2 captions for a Tin post. Scott, Dec 2, 8 PM: the color canister is the final product; the white Tin Clicker was a test print and is no longer used.
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
