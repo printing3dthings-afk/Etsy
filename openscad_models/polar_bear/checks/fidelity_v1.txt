@@ -1,0 +1,27 @@
+slicing 4 part(s), 4 filament(s) ...
+271 layers parsed
+  layer 0/271
+  layer 100/271
+  layer 200/271
+
+PRINT FIDELITY  (271 layers, model 25298.7 mm3)
+  dropped (modelled, not printed): 1.06 mm3
+  filled  (printed, not modelled): 0.0 mm3
+  colour  (printed, other filament): 0.02 mm3
+  flagged for review (dropped/filled >= 0.5 mm deep and >= 0.2 wide, colour >= 0.4 mm wide): 0
+       dropped #ECE6DC slot 2     0.228 mm3  z 25.6-28.4 (14 layers)  front at [4.0, -10.9]  0.31 mm wide, 0.35 mm deep
+       dropped #ECE6DC slot 2     0.208 mm3  z 25.8-28.4 (13 layers)  front at [-4.1, -10.9]  0.29 mm wide, 0.32 mm deep
+       dropped #F4F1EA slot 1     0.104 mm3  z 36.6-39.4 (14 layers)  front at [4.5, -10.5]  0.19 mm wide, 0.22 mm deep
+       dropped #F4F1EA slot 1     0.079 mm3  z 36.8-39.2 (12 layers)  front at [-4.2, -10.6]  0.18 mm wide, 0.23 mm deep
+       dropped #ECE6DC slot 2     0.068 mm3  z 34.2-35.6 (7 layers)  front at [-1.8, -14.6]  0.27 mm wide, 0.24 mm deep
+       dropped #ECE6DC slot 2     0.047 mm3  z 24.8-25.0 (1 layers)  front at [-0.0, -11.3]  0.42 mm wide, 0.37 mm deep
+       dropped #ECE6DC slot 2     0.046 mm3  z 25.4-26.0 (3 layers)  front at [-0.0, -11.2]  0.19 mm wide, 0.14 mm deep
+       dropped #F4F1EA slot 1     0.044 mm3  z 36.6-37.6 (5 layers)  front at [-5.6, -10.2]  0.16 mm wide, 0.2 mm deep
+       dropped #ECE6DC slot 2     0.040 mm3  z 25.2-25.4 (1 layers)  front at [-2.5, -11.1]  0.4 mm wide, 0.33 mm deep
+       dropped #ECE6DC slot 2     0.038 mm3  z 34.6-35.6 (5 layers)  front at [2.0, -14.5]  0.17 mm wide, 0.21 mm deep
+       dropped #F4F1EA slot 1     0.027 mm3  z 19.2-19.8 (4 layers)  front at [3.5, -10.7]  0.17 mm wide, 0.21 mm deep
+       dropped #F4F1EA slot 1     0.015 mm3  z 18.2-19.0 (4 layers)  front at [5.8, -10.3]  0.12 mm wide, 0.17 mm deep
+       dropped #C62F3A slot 4     0.015 mm3  z 23.2-26.8 (18 layers)  right at [8.9, -8.3]  0.05 mm wide, 0.13 mm deep
+       dropped #ECE6DC slot 2     0.014 mm3  z 26.0-26.2 (1 layers)  front at [-2.5, -10.9]  0.14 mm wide, 0.12 mm deep
+       dropped #ECE6DC slot 2     0.014 mm3  z 26.0-26.2 (1 layers)  front at [2.5, -10.9]  0.15 mm wide, 0.12 mm deep
+  ... 22 smaller

@@ -1,0 +1,29 @@
+{
+ "plate_gcode": "Metadata/plate_1.gcode",
+ "layers": 271,
+ "support_lines": 0,
+ "pauses": 0,
+ "slots_used": [
+  1,
+  2,
+  3
+ ],
+ "support_g": 0.0,
+ "time": "3h 35m 50s",
+ "filament_g": "48.31,3.44,11.66",
+ "filament_mm": "15939.32,1133.46,3848.21",
+ "paused_at_mm": [],
+ "file": "/home/user/Etsy/openscad_models/polar_bear/gcode/polar_bear_full_colour.gcode.3mf",
+ "quality": "standard",
+ "process": "0.20mm Standard @BBL X1C",
+ "retail_settings": true,
+ "filament": "Bambu PLA Basic @BBL P1S 0.4 nozzle",
+ "slot_colours": [
+  "#F4F1EA",
+  "#24201F",
+  "#C62F3A"
+ ],
+ "brim_mm": null,
+ "bed": "Textured PEI Plate",
+ "supports": "off"
+}

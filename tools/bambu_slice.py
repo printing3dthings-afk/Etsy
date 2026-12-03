@@ -394,7 +394,8 @@ def layout(groups: list[list[tuple[Path, str]]]) -> list[tuple[float, float, flo
 
 
 def build_bambu_3mf(groups: list[list[tuple[Path, str]]], out: Path,
-                    object_settings: dict[int, dict[str, str]] | None = None) -> list[str]:
+                    object_settings: dict[int, dict[str, str]] | None = None,
+                    part_settings: dict[str, dict[str, str]] | None = None) -> list[str]:
     """A 3MF the way Bambu Studio reads multi-part objects: each part its own
     mesh object, each printed object a component object over its parts, and
     Metadata/model_settings.config giving every part its filament slot.
@@ -424,8 +425,11 @@ def build_bambu_3mf(groups: list[list[tuple[Path, str]]], out: Path,
                        f'<triangles>{t}</triangles></mesh></object>')
             part_ids.append(oid)
             name = path.stem
+            # --part-set (2026-12-02): a setting for one part of an object, stored as Bambu
+            # Studio stores a per-part override (the Polar Bear's fuzzy fur and smooth face)
+            mine = "".join(f'<metadata key="{k}" value="{v}"/>' for k, v in (part_settings or {}).get(name, {}).items())
             part_cfg.append(f'<part id="{oid}" subtype="normal_part"><metadata key="name" value="{name}"/>'
-                            f'<metadata key="extruder" value="{slots[colour]}"/></part>')
+                            f'<metadata key="extruder" value="{slots[colour]}"/>{mine}</part>')
         oid += 1
         comps = "".join(f'<component objectid="{p}"/>' for p in part_ids)
         res.append(f'<object id="{oid}" type="model"><components>{comps}</components></object>')
@@ -459,7 +463,8 @@ def slice_parts(groups: list[list[tuple[Path, str]]], out: Path, quality: str = 
                 pause_zs: list[float] | None = None, retail: bool = True, log=print,
                 filament: str = "pla_basic", brim: float | None = None, bed: str = "textured",
                 extra: dict | None = None, object_settings: dict | None = None,
-                slot_filaments: dict | None = None, supports: str | None = None) -> dict:
+                slot_filaments: dict | None = None, supports: str | None = None,
+                part_settings: dict | None = None) -> dict:
     """Slice the given parts for the P1S. Returns the slice's own summary."""
     ensure_installed()
     if supports == "tree":
@@ -469,7 +474,7 @@ def slice_parts(groups: list[list[tuple[Path, str]]], out: Path, quality: str = 
     with tempfile.TemporaryDirectory(prefix="bambu_slice_") as td:
         work = Path(td)
         model = work / "model.3mf"
-        colours = build_bambu_3mf(groups, model, object_settings)
+        colours = build_bambu_3mf(groups, model, object_settings, part_settings)
         settings, filaments = write_profiles(work, quality, colours, retail, filament, brim, bed, extra, slot_filaments)
         outdir = work / "out"
         outdir.mkdir()
@@ -649,6 +654,16 @@ def _object_sets(items: list[str]) -> dict[int, dict[str, str]]:
     return out
 
 
+def _part_sets(items: list[str]) -> dict[str, dict[str, str]]:
+    """--part-set NAME:KEY=VALUE (NAME = the part's file stem), as {NAME: {KEY: VALUE}}."""
+    out: dict[str, dict[str, str]] = {}
+    for it in items:
+        n, _, kv = it.partition(":")
+        k, _, v = kv.partition("=")
+        out.setdefault(n, {})[k] = v
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("parts", nargs="+", help='mesh.stl:#RRGGBB per part; "+" starts a new object')
@@ -666,12 +681,14 @@ def main() -> None:
                     help=f"a different filament in AMS slot N (slots follow the colours' order): {', '.join(FILAMENTS)}")
     ap.add_argument("--object-set", action="append", default=[], metavar="N:KEY=VALUE",
                     help="a setting for object N only (1 = the first, objects split by +)")
+    ap.add_argument("--part-set", action="append", default=[], metavar="NAME:KEY=VALUE",
+                    help="a setting for one part only, by its file stem, e.g. muzzle:fuzzy_skin=none")
     a = ap.parse_args()
     s = slice_parts(parse_parts(a.parts), Path(a.out), a.quality, a.pause_at, retail=not a.bambu_defaults,
                     filament=a.filament, brim=a.brim, bed=a.bed,
                     extra=dict(kv.split("=", 1) for kv in a.set), object_settings=_object_sets(a.object_set),
                     slot_filaments={int(n): k for n, k in (x.split(":", 1) for x in a.slot_filament)},
-                    supports=a.supports)
+                    supports=a.supports, part_settings=_part_sets(a.part_set))
     print(json.dumps(s, indent=1))
     if s["support_lines"] and not a.supports:
         sys.exit(2)

@@ -3,11 +3,11 @@ openscad_models/polar_bear/parts/polar_bear_union.stl
   ok    watertight: closed
   ok    winding: normals agree
   ok    no_floating_geometry: 1 bodies, expected 1
-  ok    min_wall: 1st pct 1.69mm, median 26.13mm (floor 1.2mm); 0.34% below one bead; 17 spans in declared detail, thread or socket regions not counted
+  ok    min_wall: 1st pct 1.27mm, median 26.20mm (floor 1.2mm); 0.35% below one bead; 5 spans in declared detail, thread or socket regions not counted
   ok    no_unsupported_overhang: slicer: 0 support moves, 0 overhang perimeters, 54.2mm printed of 54.2mm
   ok    geometry_survives_slicing: printed height 54.2mm vs modelled 54.2mm
   ok    flat_base: 6.58 cm2 of contact = 55.7% of footprint (floor 5%)
   ok    stable: centre of mass sits over the base
-  note  risk (uncalibrated, never fails the gate): 1.7mm widest unsupported span at z=45.6mm; 263 layer(s) under the 4.0s cooling threshold; 845mm2 on the plate; aspect 1.2
+  note  risk (uncalibrated, never fails the gate): 1.7mm widest unsupported span at z=45.6mm; 264 layer(s) under the 4.0s cooling threshold; 845mm2 on the plate; aspect 1.2
   note  texture (advisory, never fails the gate): rugosity 1.022 -- light relief, at or above the corpus p25
 PRODUCT GATE PASSED
