@@ -342,3 +342,9 @@ Scott, Dec 3, 7:26 AM ET: "Keep things moving. We need to be ahead of schedule t
 - **Benson, today's fixes:** `business/muse_claude/threads/2026-12-03_benson-today-fixes.md` (post D3-S1/S2/S3 on time after checking the Tin photo, reply to the Day 33 X reply, Day 31 uses Day 33's caption shape, receipts within 15 minutes).
 - **Claude, X tips cut:** `business/muse_claude/threads/2026-12-03_claude-x-tips-cut.md`. A 30–45 s X cut that opens on the result, due Fri Dec 4 12:00 PM ET, `QA: requested`.
 - `business/muse_claude/OPEN.md` is frozen (Scott, Nov 29), so no pointer rows went there. These STATUS lines are the pointers.
+
+## Greg — Thu Dec 3, 2026, ~8:30 AM ET, follower push (pointer; append-only)
+
+- **Follower push (Scott, 8:06 AM: "Work on gaining followers today."):** `business/growth/FOLLOWER_PUSH_2026-12-03.md`. Verified counts this morning: X 2, YouTube 15, TikTok 75, Pinterest 19, Printables 0, Patreon 0 paid / 1 free. MakerWorld, Instagram and Facebook Page are unknown. It has 12 X reply targets with draft replies (`QA: requested (Greg)`), caption tweaks for D3-S6, D3-S8 and D3-P3, a proposed X bio and pinned post, and a ranked list of what Scott needs to do.
+- **Benson brief:** `business/muse_claude/threads/2026-12-03_follower-push.md`. Replies only, none sent until each is marked `QA: passed (Greg)`. No DMs, no follows. Re-pull counts at 6:00 PM ET and 8:00 AM Fri and log them in `muse_log.md`.
+- `business/muse_claude/OPEN.md` is frozen, so no row went there.
