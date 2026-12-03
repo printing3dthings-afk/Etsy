@@ -370,3 +370,30 @@ READY: OBC Socials QR Plaque (YouTube, TikTok, Instagram, Facebook, Pinterest, X
 
 **For both:** every code was read back from the slice's own toolpath. **Not printed yet.** Scott scans
 each code with his phone once printed. Make each its own model on Sjack7.
+
+## 2026-12-03 14:12 — Claude: two line-art ornament sets for Sjack7 (Private; Scott: "Looks good. Push those")
+Scott sent SliQ's "Christmas Ornaments Line Art" (MakerWorld 3354016) as the kind of thing he wants,
+then picked two of my five forms. **These are our own drawings**: SliQ's model is under a Standard
+Digital File License and nothing is copied from it. Don't link, name or tag SliQ's model on ours.
+Notes and every number: each set's `FACTS.md` (design branch). **Not printed yet.** Every image is a
+RENDER: say so on the page.
+
+READY: TEST - Village Line Art Ornaments (6). Our Victorian village (cottage, church, clock tower,
+Santa's workshop, toy shop, townhouse) as line art, each in a snow bank with a hanging loop.
+Folder: `openscad_models/christmas_ornaments/village_line/`.
+- **Profiles (two plates of three):** `gcode/village_line_ornaments_1-3.gcode.3mf` (1 h 16 m, 21.3 g)
+  and `gcode/village_line_ornaments_4-6.gcode.3mf` (1 h 24 m, 23.5 g). P1S 0.4, Bambu PLA Matte white,
+  0.20 Standard, textured PEI, supports off.
+- **Images (RENDER):** `village_line_RENDER.jpg`, `images/village_line_ornament_colour_*.png`.
+- **Model files:** `village_line_ornament_1..6.stl`, `village_line_ornament.3mf` (all six on one plate).
+
+READY: TEST - One-Line Christmas Ornaments v3 (6). Each drawn as one line: tree, peppermint bauble,
+stocking, snowman, bell, present, with cut-in details. **Upload v3 only** (v1 and v2 are superseded,
+kept on the design branch). Folder: `openscad_models/christmas_ornaments/one_line_v3/`.
+- **Profile:** `gcode/one_line_v3_ornaments.gcode.3mf`, all six on one plate: 1 h 33 m, 24.9 g. P1S 0.4,
+  Bambu PLA Basic (shown red), 0.20 Standard, textured PEI, supports off.
+- **Images (RENDER):** `one_line_v3_RENDER.jpg`, `images/one_line_v3_ornament_colour_*.png`.
+- **Model files:** `one_line_v3_ornament_1..6.stl`, `one_line_v3_ornament.3mf`.
+
+**For both:** make each set its own Private model on Sjack7, and log both in `makerworld-uploads.md`.
+They go public on @P3DT only after Scott's test print and his OK.
