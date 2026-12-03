@@ -35,7 +35,7 @@ Sizes include the hanging loop. The loop's hole is 4.8 mm across, for a hook or 
   that reason.
 - **Gates:** `product_gate` PASSED on all six (one body each, closed); `part_mesh` OK
   (`logs/gate.txt`, `logs/parts.txt`).
-- **Print fidelity:** 0 flags on all six (`logs/fidelity.txt`).
+- **Print fidelity:** 0 flags on all six, and 0 on the whole plate (`logs/fidelity.txt`, `logs/fidelity_plate.txt`).
 - **Slice:** Bambu Studio itself (`tools/bambu_slice.py`), P1S, 0.4 nozzle, PLA Basic,
   0.20 mm Standard, supports off. **All six on one plate: 1 h 16 m 31 s, 21.14 g, 18 layers, 0
   support lines** (`gcode/one_line_ornaments.gcode.3mf`, `logs/slice_1-6.json`). Shown in red

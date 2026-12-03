@@ -35,7 +35,7 @@ Sizes include the hanging loop. The loop's hole is 4.8 mm across.
 - **Hangs straight:** each loop sits within 0.9 mm of the ornament's balance point. The toy
   shop's loop is on its flagpole, 1.5 mm left of centre, because its tower is on the right.
 - **Gates:** `product_gate` PASSED on all six (one body each, closed); `part_mesh` OK.
-- **Print fidelity:** see `logs/fidelity.txt`.
+- **Print fidelity:** 0 flags on all six, and 0 on the whole plate (`logs/fidelity.txt`, `logs/fidelity_plate.txt`).
 - **Slice:** Bambu Studio itself (`tools/bambu_slice.py`), P1S, 0.4 nozzle, **PLA Matte**
   (the village's white), 0.20 mm Standard, supports off. Six don't fit one plate with the
   slicer's spacing (they need 296 mm front to back), so it's two plates:

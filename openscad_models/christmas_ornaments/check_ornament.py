@@ -84,6 +84,16 @@ def plate_steps(key, steps):
     xml = zipfile.ZipFile(d / f"{S['name']}.3mf").read("3D/3dmodel.model").decode()
     moves = [(float(m.group(1)), float(m.group(2)))
              for m in re.finditer(r'<item objectid="\d+" transform="1 0 0 0 1 0 0 0 1 (\S+) (\S+) 0"', xml)]
+    if not moves:
+        # assemble_3mf now bakes each object's place into its vertices (no item
+        # transform, 2026-12-03, the line-art sets): the move is the object's
+        # corner in the 3MF less its STL's
+        import numpy as np
+        for i, o in enumerate(re.findall(r'<object id="\d+".*?</object>', xml, re.S)):
+            v = np.array(re.findall(r'<vertex x="(\S+)" y="(\S+)" z="\S+"', o), float)
+            first = f"{i + 1}_{S['dparts'][0][0]}" if "dparts" in S else f"{i + 1}"
+            lo = trimesh.load(d / f"{S['name']}_{first}.stl").bounds[0]
+            moves.append((v[:, 0].min() - lo[0], v[:, 1].min() - lo[1]))
     cols = {}
     for i in range(1, S["designs"] + 1):
         parts = [(f"{i}_{p}", c) for p, c in S["dparts"]] if "dparts" in S else [(f"{i}", S["colour"])]
