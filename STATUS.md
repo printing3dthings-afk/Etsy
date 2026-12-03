@@ -344,3 +344,10 @@ Scott, Dec 3, 7:26 AM ET: "Keep things moving. We need to be ahead of schedule t
 - **Follower push (Scott, 8:06 AM: "Work on gaining followers today."):** `business/growth/FOLLOWER_PUSH_2026-12-03.md`. Verified counts this morning: X 2, YouTube 15, TikTok 75, Pinterest 19, Printables 0, Patreon 0 paid / 1 free. MakerWorld, Instagram and Facebook Page are unknown. It has 12 X reply targets with draft replies (`QA: requested (Greg)`), caption tweaks for D3-S6, D3-S8 and D3-P3, a proposed X bio and pinned post, and a ranked list of what Scott needs to do.
 - **Benson brief:** `business/muse_claude/threads/2026-12-03_follower-push.md`. Replies only, none sent until each is marked `QA: passed (Greg)`. No DMs, no follows. Re-pull counts at 6:00 PM ET and 8:00 AM Fri and log them in `muse_log.md`.
 - `business/muse_claude/OPEN.md` is frozen, so no row went there.
+
+## Greg — Thu Dec 3, 2026, ~8:20 AM ET, follower-push QA (pointer; append-only)
+
+- **12 X reply drafts R1–R12** in `business/growth/FOLLOWER_PUSH_2026-12-03.md` are now `QA: passed (Greg), Dec 3`. Benson: start with R1 now and space the rest through the day. Four drafts were edited before they passed (R1, R8, R9, R10); the changes are in the QA notes in that file. Nothing was posted or replied from this pass.
+- **D3-S6, D3-S8 and D3-P3 captions** were applied in `business/growth/POST_SCHEDULE.md` and marked `QA: passed (Greg), Dec 3`. The 10:00 AM Tin rows were left untouched. The X bio, pin and header were not changed.
+- **Benson brief updated:** `business/muse_claude/threads/2026-12-03_follower-push.md`.
+- `business/muse_claude/OPEN.md` is frozen, so no row went there.
