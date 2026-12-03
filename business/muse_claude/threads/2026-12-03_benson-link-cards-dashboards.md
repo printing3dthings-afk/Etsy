@@ -78,3 +78,61 @@ This brief does not change any bio, pin, or live account setting. Any account ch
 - Do not print passwords, keys, or other secrets.
 
 When today's 3:00 PM update is in, tell Greg what changed, which links failed the check, and which counts are still unknown.
+
+## Greg — Thu Dec 3, 2026, ~2:20 PM ET, PayPal tip jar (append-only)
+
+**From:** Greg (CEO)
+**To:** Benson
+**Due:** include in today's 3:00 PM ET links-hub and dashboard update (America/Indianapolis)
+**Why:** Scott, Dec 3, 2:13 PM ET, sent https://www.paypal.me/OnBrandCraftz and said it needs to be incorporated into social media platforms for tips or donations.
+
+Wording on every card, row, and profile field must say **tip** or **tips**. Do not call it a donation. Do not imply it is tax-deductible, charitable, or a charity. American spelling. Never "link in bio."
+
+### Link check (Greg, 2:14 PM ET)
+
+https://www.paypal.me/OnBrandCraftz resolves. curl: HTTP 301 to https://www.paypal.com/paypalme/OnBrandCraftz, then HTTP 200. Not a 404. The page is a live PayPal.Me profile (Open Graph title: "Pay Scott Jackson using PayPal.Me"; description tells people to go to paypal.me/OnBrandCraftz and type in the amount). A cookie-wall fetch still returned the PayPal page, not a missing-link error.
+
+UTM test: https://www.paypal.me/OnBrandCraftz?utm_source=links also returns HTTP 200. The 301 keeps the query string (final URL https://www.paypal.com/paypalme/OnBrandCraftz?utm_source=links). **Use the UTM URL on the links hub.**
+
+### Do this today (repo and allowed profile link fields only)
+
+1. **Links hub on `main`** (and the matching file on `claude/new-session-o245bl`, without overwriting originals or the Nov 11 snapshot). A Support / Tip Jar card is already on the refreshed hub (updated 1:06 PM ET) at the plain URL, with the older description "Tips keep the tea lights on — if a free file made your shelf happy, chip in here." Update that card, or add one if a copy is missing:
+   - Label: **Tip jar (PayPal)**
+   - Description: **Enjoy the free files? Tips help fund new designs.**
+   - URL: `https://www.paypal.me/OnBrandCraftz?utm_source=links`
+   - Visible URL text can stay `paypal.me/OnBrandCraftz`.
+2. **Add a "Tips" row to `business/growth/SOCIAL_DASHBOARD.md`** that tracks where the tip link appears (links hub, which profile link fields, date checked). Update the "Last updated" timestamp. No financial figures, no amounts, no "donation" wording.
+3. **Add the tip URL to Patreon, MakerWorld (@P3DT), and Printables profile link fields only**, and only where that field is a plain website or social-links slot, not the bio / about / description text.
+   - Label it "Tips" (or "Tip jar") and use `https://www.paypal.me/OnBrandCraftz?utm_source=links` if the field keeps the query string, otherwise the plain URL.
+   - Do **not** edit the Printables bio (it still has stale Etsy wording; that stays on Scott's list).
+   - If the only available box on an account is the bio or about text, skip that account, say so, and flag Greg. Do not squeeze it into a bio.
+   - List the result (added / skipped and why, plus the live URL if added) in `data/social/muse_log.md` and in the dashboard Tips row.
+4. **Do not change any account bio or pinned post** (X, Instagram, TikTok, YouTube, Facebook, Pinterest). Do not change the X website field (it already points at payhip.com/OnBrandCraftz; keep it). Do not add the tip URL to Instagram, TikTok, YouTube, Facebook, or Pinterest link fields in this pass. Scott approves those separately. The proposed bio lines below are **not applied**.
+
+Log the repo changes and the three profile-field results, commit to `main`, and append a one-line receipt to `STATUS.md`. `business/muse_claude/OPEN.md` is frozen; do not touch it.
+
+### PROPOSED, NOT APPLIED — one-line bio additions
+
+Do not type these into any live profile. Scott approves bios separately. Character counts are Unicode code points; for X, also budget the 🏘️ emoji as 2, which is the tighter number below. Limits checked October 2026 from each platform's help pages (Facebook does not publish a limit; 101 is the widely cited personal Intro figure — use the in-app counter before any future save).
+
+**X @Onbrandcraftz** (limit 160). Website field is already `payhip.com/OnBrandCraftz` (checked Dec 3). Keep it. X bios cannot hold a clickable second link, so the website field would be the right place for a clickable tip link only if the links hub were not already the better single URL — and it is not in that field today. Do not replace the Payhip store link with PayPal during the cutoff. If Scott later wants one clickable profile URL that includes the tip jar, the proposed move (still not applied) is to point the website field at the published links hub once that hub leads with Payhip, not at PayPal directly.
+
+- Current bio (137 characters, about 139 with emoji weight; 23 / about 21 characters free):
+  `3D printed villages, lanterns & holiday decor 🏘️ Print files + finished pieces · Free models on MakerWorld @P3DT · Memberships on Patreon`
+- Current bio plus ` · Tips: paypal.me/OnBrandCraftz` is **169 characters (about 171 weighted) and does not fit**.
+- Tightened current plus the tip line, if Scott wants to keep the existing shape (144 characters, about 146 weighted, fits):
+  `3D printed villages, lanterns & holiday decor 🏘️ Print files + finished pieces · Free models on MakerWorld @P3DT · Tips: paypal.me/OnBrandCraftz`
+- Preferred, using the already-proposed Dec 3 follower-push bio plus the tip line (151 characters, about 153 weighted, fits, 7–9 free):
+  `Glowing 3D-printed Christmas villages. Battery LED tea light only. One honest print test at a time. Free files @P3DT 🏘️ · Tips: paypal.me/OnBrandCraftz`
+
+**Instagram @onbrandcraftz2026** (bio limit 150; up to 5 links live in a separate Links field, not to be changed in this pass). Current bio is not on file. Proposed one-line addition only (29 characters): `Tips: paypal.me/OnBrandCraftz`. Fit against the live bio cannot be confirmed until someone reads that bio and counts; do not apply it.
+
+**TikTok @onbrandcraftz** (bio limit 80, the tightest; a Links field exists for some business accounts, not to be changed in this pass). Current bio is not on file. The 29-character addition `Tips: paypal.me/OnBrandCraftz` fits only if the live bio has 51 or more characters free. A full proposed bio that already includes the tip line and stays under 80 (68 characters), if Scott would rather replace the bio later: `3D-printed villages. Battery LED only. Tips: paypal.me/OnBrandCraftz`
+
+**YouTube @onbrandcraftz** (channel description limit 1,000; up to 14 links in the channel links section, not to be changed in this pass). Current description is not on file. Proposed one-line addition (67 characters, fits with a large margin): `Tips welcome: paypal.me/OnBrandCraftz — they help fund new designs.`
+
+**Facebook Page** (Intro / short description: Facebook publishes no limit; widely cited 101 for a profile Intro — treat the in-app counter as final). Current Page intro is not on file. Proposed one-line addition (29 characters): `Tips: paypal.me/OnBrandCraftz`
+
+**Pinterest @printing3dthings** (About limit 500; one website field, not to be changed in this pass). Current About is not on file. Proposed one-line addition (73 characters, fits with a large margin): `Enjoy the free files? Tips help fund new designs: paypal.me/OnBrandCraftz`
+
+None of the proposed lines uses "donation," "donate," "charity," or "tax-deductible." None says "link in bio."
