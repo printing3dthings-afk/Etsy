@@ -140,6 +140,308 @@ https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campa
 - D3-P2 Personalized Name Snow Globe: `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 - D3-P3 Gingerbread Cookie Clock Tower: `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
 
+## Next grid — LOCKED Thu Dec 3 morning (Greg) — Fri Dec 4, 2026
+
+Locked early on Thu Dec 3, about 8 AM, instead of the 8:00 PM lock, so Benson can see tomorrow before today's posts go out. Written by Greg. Same rules as the Thursday grid: only rows marked `passed (Greg)` post, no live card, due time = post time, receipts within 15 minutes. Today's (Thu) grid above stays current until Thursday ends.
+
+What is in it and why:
+- **Windowsill hook** (from the Dec 2 nightly research): "windowsill" leads the Clock Tower posts, with the proof line "Tested on a standard battery LED tea light, no supports." The Clock Tower is hollow for a battery tea light and prints with no supports (our own print, logged in `muse_log.md`), so the line is true for it. Use that line only on posts about a village house.
+- **Christmas cutoff reminder for the Gingerbread Tin Clicker** (order by Sat Dec 13 for Christmas delivery; last ship day Wed Dec 17; processing 3 business days; free US shipping by USPS Ground Advantage), the same facts as the live Payhip page.
+- **Facebook Versus Day 31** is the last Day 29–31 reel. Day 29 posted Dec 2 and Day 30 goes out today, so this clears the backlog before the Fri Dec 4 drop date.
+- **Photos:** every photo is a REAL photo of our own print, taken from the live Payhip listing or Benson's own studio photos. Label each one REAL in the copy. Do not use the `drops/physical_listing_graphics/` files (QA pending, Tin set on HOLD). Do not use any render in these rows.
+- **Tin photo check (Benson, before D4-S6 and D4-P2):** the photo must show the Tin Clicker that is on `https://payhip.com/b/2XVBQ`, not the canister. If it does not match, mark the row `BLOCKED: Tin photo mismatch, Greg`.
+- No "link in bio" anywhere. Use `payhip.com/OnBrandCraftz`. Battery LED tea light only. Say "affiliate" or "gifted", never "partner". American spelling. Every caption ends with a question (hashtags go before the closing question).
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D4-S1 | 10:00 AM | 10:30 AM | X | Caption "Clock Tower X" below. REAL lit photo of the Gingerbread Cookie Clock Tower (Benson's studio photo, the one used as the Versus Day 13 hero, or the live `4mKwf` listing photo). Photo, not video. | caption passed (Greg), Dec 3; photo: Benson confirms it is REAL and lit | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D4-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Clock Tower Instagram" below. Same REAL photo. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D4-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Clock Tower Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D4-S4 | 11:30 AM | 12:00 PM | TikTok | Explained Lesson 007 (`video_queue/tbd_explained_lesson007/final.mp4`), TikTok caption "Lesson 007 TikTok" below. IG and Facebook legs are live; TikTok is posting again (Lesson 009 went live there Dec 2). Check the @onbrandcraftz profile first so it is not posted twice. | passed (Scott, Nov 21, "The videos look good."); caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D4-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower. Silent or licensed audio only. REAL lit photo, labeled REAL. Pin copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D4-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: Gingerbread Tin Clicker. Same rules as P1. REAL photo that matches the Payhip listing (Tin photo check above). Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D4-P3 | 12:30 PM | 1:00 PM | Pinterest | Payhip pin 3: Personalized Name Snow Globe. Same rules as P1. REAL photo, a different shot than the Dec 3 pin if one exists. Destination = `https://payhip.com/b/liOdT` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D4-S6 | 1:30 PM | 2:00 PM | X | Caption "Tin cutoff X" below. REAL photo of the Gingerbread Tin Clicker that matches the Payhip listing (Tin photo check above). At least 3 hours after D4-S1. | caption passed (Greg), Dec 3; photo: Benson confirms it matches `2XVBQ` | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D4-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 31 reel (100% scale vs 110% scale; same file as the Nov 29 IG and TikTok legs). Feed check first. Use the Nov 29 IG caption, add a closing question if it has none, and put the tagged Payhip link in the first comment. This clears the Day 29–31 backlog. Do not repost IG, TikTok or X. | already in the Versus series, posted on IG and TikTok Nov 29; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D4-S8 | 5:00 PM | 5:30 PM | X | Explained Lesson 009 (`video_queue/tbd_explained_lesson009/final.mp4`), caption "Lesson 009 X" below. At least 3 hours after D4-S6. One hashtag. Not yet on X. | IG, Facebook and TikTok live Dec 2; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D4-TT2 | — | — | YouTube | Lesson 009 Short and the other YouTube legs. | files ready | — | Benson | BLOCKED: Google 2-step prompt, Scott (needs Scott live in chat) |  |  |
+
+Not on Friday's grid (QA pending, not scheduled): see "QA pending — not scheduled" after the Sunday grid.
+
+### Captions — Fri Dec 4 (QA: passed (Greg), Dec 3)
+
+**Clock Tower X** — one hashtag max (none used). Link in the post:
+
+```
+A windowsill village starts with one lit house.
+
+The Gingerbread Cookie Clock Tower: print file, instant download. REAL photo of our own print.
+
+Tested on a standard battery LED tea light, no supports. Battery LED tea light only, never a real flame.
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Which house would you put on the sill?
+```
+
+**Clock Tower Instagram** — plain URL in the caption; the tagged bio link stays on the profile:
+
+```
+A windowsill village starts with one lit house. 🏠✨
+
+The Gingerbread Cookie Clock Tower: print file, instant download. This is a REAL photo of our own print.
+
+Tested on a standard battery LED tea light, no supports. Battery LED tea light only, never a real flame.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #ChristmasVillage #3DPrinting
+
+Which house would you put on your windowsill?
+```
+
+**Clock Tower Facebook** — tagged link in the post or the first comment:
+
+```
+A windowsill village starts with one lit house.
+
+The Gingerbread Cookie Clock Tower: print file, instant download. This is a REAL photo of our own print.
+
+Tested on a standard battery LED tea light, no supports. Battery LED tea light only, never a real flame.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas #ChristmasVillage #3DPrinting
+
+Which house would you put on your windowsill?
+```
+
+**Tin cutoff X** — link in the post:
+
+```
+Gingerbread Tin Clicker. REAL photo of our own print.
+
+Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17. Processing time: 3 business days. Free US shipping by USPS Ground Advantage.
+
+https://payhip.com/b/2XVBQ?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Who on your list needs a fidget this Christmas?
+```
+
+**Lesson 007 TikTok** (hashtags before the closing question):
+
+```
+Draw 0.3 mm, get 0.4. Here's the 0.2 mm rule every 3D print designer should know 🎓 (measured on the sliced toolpath of our test coupon)
+
+#3dprinting #3dprintingtips
+
+What's the smallest detail you've printed clean?
+```
+
+**Lesson 009 X** — opens on the comparison, one verdict, ends on a question. Link in the post:
+
+```
+All holes closed: 1478 Hz. 5 mm hole open: 1822 Hz. 8 mm hole open: 2125 Hz.
+
+Bigger open hole, higher note. That's why every hole on an ocarina is its own size. (Our test whistle recording; the whistle on screen is a labeled diagram.)
+
+#3DPrinting
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Which hole size would you test next?
+```
+
+**Pinterest pin copy and destinations** (REAL photos, labeled REAL; do not say the ocarina is for sale):
+
+- D4-P1 Cookie Clock Tower: "Windowsill village starter: the Gingerbread Cookie Clock Tower print file, instant download. REAL photo of our own print. Tested on a standard battery LED tea light, no supports. Which house would you put on the sill?" → `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+- D4-P2 Gingerbread Tin Clicker: "Gingerbread Tin Clicker, REAL photo of our own print. Order by Dec 13 for Christmas delivery; last ship day is Dec 17. Who on your list needs one?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+- D4-P3 Personalized Name Snow Globe: "Personalized Name Snow Globe ornament, REAL photo of our own print. Personalized prints: order by Dec 13 for Christmas. Whose name goes on yours?" → `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+
+## Weekend grid — Sat Dec 5, 2026 (DRAFT-LOCKED by Greg, Thu Dec 3)
+
+Written Thu Dec 3 so the weekend is not built at 8 PM Friday. DRAFT-LOCKED means the rows are final unless Greg edits them by Fri 8:00 PM; Benson posts them at the due times. Weekend slots are lighter: 2 X originals, one Instagram, one Facebook post, one Facebook Versus reel, 2 pins. No TikTok row: the remaining TikTok backlog files are not in the repo or are QA pending (see below). Same rules, photos and wording as Friday. The cutoff is 8 days out.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D5-S1 | 10:00 AM | 10:30 AM | X | Caption "Snow Globe X" below. REAL photo of the Personalized Name Snow Globe (a different shot than Dec 2 if one exists). | caption passed (Greg), Dec 3; photo: Benson confirms REAL | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D5-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Snow Globe Instagram" below. Same REAL photo. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D5-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Snow Globe Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D5-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower, a different REAL angle than D4-P1 if one exists. Copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D5-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: Gingerbread Tin Clicker. Tin photo check applies. Copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D5-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 008 (`video_queue/tbd_explained_lesson008/final.mp4`), caption "Lesson 008 X" below. Not yet on X. | IG, Facebook and TikTok live; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D5-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 32 reel (One at a time vs Full plate; same file as the Nov 30 IG and TikTok legs). Feed check first. Use the Nov 30 IG caption, add a closing question if it has none, tagged Payhip link in the first comment. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
+
+### Captions — Sat Dec 5 (QA: passed (Greg), Dec 3)
+
+**Snow Globe X** — link in the post:
+
+```
+Personalized Name Snow Globe ornament. REAL photo of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+https://payhip.com/b/liOdT?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Whose name are you putting on yours?
+```
+
+**Snow Globe Instagram:**
+
+```
+Personalized Name Snow Globe ornament. 🎄 This is a REAL photo of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Whose name are you putting on yours?
+```
+
+**Snow Globe Facebook:**
+
+```
+Personalized Name Snow Globe ornament. This is a REAL photo of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+https://payhip.com/b/liOdT?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Whose name are you putting on yours?
+```
+
+**Lesson 008 X** — opens on the comparison, one verdict, ends on a question. Link in the post:
+
+```
+Our Gingerbread Cottage, sliced three ways in Bambu Studio. 2 walls, 100% infill: 113 g, 3 h 04 m. 5 walls, 20%: 64 g, 2 h 24 m. Ours, 3 walls, 15%: 51 g, 2 h 15 m.
+
+Less than half the plastic of the solid one, about 50 minutes quicker. (Sliced, not printed.)
+
+#3DPrinting
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Do you print solid, or slice it both ways first?
+```
+
+**Pinterest pin copy** (REAL photos, labeled REAL):
+
+- D5-P1 Cookie Clock Tower: "One lit house on the windowsill is where a village starts. Gingerbread Cookie Clock Tower print file, instant download, REAL photo of our own print. Tested on a standard battery LED tea light, no supports. Where would yours sit?" → `https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+- D5-P2 Gingerbread Tin Clicker: "Last ship day for Christmas is Dec 17; order by Sat Dec 13. Gingerbread Tin Clicker, REAL photo of our own print, free US shipping. Who is it for?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+
+## Weekend grid — Sun Dec 6, 2026 (DRAFT-LOCKED by Greg, Thu Dec 3)
+
+Same rules as Saturday. Scott's Sunday REAL filming is not a post row; anything it produces is `QA: requested` for Greg and joins the grid only after it passes. The cutoff is 7 days out.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D6-S1 | 10:00 AM | 10:30 AM | X | Caption "Cutoff X" below (Scott-approved cutoff wording, with a closing question). REAL lit photo of the Cookie Clock Tower, a different shot than D4-S1 if one exists. | caption passed (Greg), Dec 3; wording from the Dec 2 approved post | Scott approved dates + wording Dec 1; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D6-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Cutoff Instagram" below. Same REAL photo. | same | same | Benson | QUEUED |  |  |
+| D6-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Cutoff Facebook" below. Same REAL photo. Feed check first. | same | same | Benson | QUEUED |  |  |
+| D6-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Gingerbread Tin Clicker. Tin photo check applies. Copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D6-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: Personalized Name Snow Globe. Copy below. Destination = `https://payhip.com/b/liOdT` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D6-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 007 (`video_queue/tbd_explained_lesson007/final.mp4`), caption "Lesson 007 X" below. Not yet on X. | IG, Facebook live; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D6-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 33 reel (Standard mode vs Sport mode; same file as the Dec 1 IG and TikTok legs and the Dec 2 X leg). Feed check first. Use the Dec 1 IG caption, add a closing question if it has none, tagged Payhip link in the first comment. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
+
+### Captions — Sun Dec 6 (QA: passed (Greg), Dec 3)
+
+**Cutoff X** — one hashtag. Link in the post:
+
+```
+Two dates for Christmas.
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+Have a printer? Our village files download instantly.
+
+Village houses glow with a battery LED tea light only, never a real flame.
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas
+
+Personalized or in stock: which are you ordering?
+```
+
+**Cutoff Instagram:**
+
+```
+Two dates for Christmas.
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+Have a printer? Our village files download instantly.
+
+Village houses glow with a battery LED tea light only, never a real flame.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #ChristmasGifts #3DPrinting
+
+Personalized or in stock: which are you ordering?
+```
+
+**Cutoff Facebook:**
+
+```
+Two dates for Christmas.
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+Have a printer? Our village files download instantly.
+
+Village houses glow with a battery LED tea light only, never a real flame.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas #ChristmasGifts #3DPrinting
+
+Personalized or in stock: which are you ordering?
+```
+
+**Lesson 007 X** — opens on the comparison, one verdict, ends on a question. Link in the post:
+
+```
+We drew a 0.3 mm groove. It printed 0.4. A 0.1 mm groove took a full layer: 0.2. Grooves that run up the face came out within 0.01 mm.
+
+Run fine detail up the face. (Measured on the sliced toolpath of our test coupon, 0.20 mm layers.)
+
+#3DPrinting
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+What's the smallest detail you've printed clean?
+```
+
+**Pinterest pin copy** (REAL photos, labeled REAL):
+
+- D6-P1 Gingerbread Tin Clicker: "Gingerbread Tin Clicker, REAL photo of our own print. Order by Sat Dec 13 for Christmas delivery. Processing time is 3 business days. Who gets one this year?" → `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+- D6-P2 Personalized Name Snow Globe: "A name and a year on a Personalized Name Snow Globe ornament. REAL photo of our own print. Order by Dec 13 for Christmas. What name goes on yours?" → `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+
+## QA pending — not scheduled (Fri Dec 4 to Sun Dec 6)
+
+Nothing below has a row. Each gets a row only after `QA: passed (Greg)` in STATUS.md.
+
+| File | State | Why it waits |
+|---|---|---|
+| `business/muse_claude/video_queue/tbd_christmas_cutoff_reel/final_v3.mp4` | QA: pending, Greg | Requested Dec 2 15:23. v2 is `QA: failed (Greg)`. Its two Tin shots show the colored canister, not the Tin Clicker. |
+| `business/muse_claude/drops/physical_listing_graphics/gingerbread_tin_*_REAL.jpg` (3 files) | QA: pending, Greg; on HOLD | Colored canister photos vs the Tin Clicker on Payhip. |
+| `business/muse_claude/drops/physical_listing_graphics/snow_globe_name_ornament_*_REAL.jpg` (3 files) | QA: pending, Greg | Requested Dec 2 15:30. |
+| `business/muse_claude/drops/name_ornament_howtos/` (Snow Globe and Openwork Ring, PNG and PDF) | QA: pending, Greg | Requested Dec 2 15:27. |
+| Lights-on windowsill cut (Claude, due Thu Dec 3 12 PM) | QA: pending, Greg; not in the repo yet | If it passes by Thu 6:00 PM, Greg may swap it in as D4-S1 (video beats photo for the X money post). |
+| `business/muse_claude/video_queue/tbd_product_village_night/final.mp4` | QA: pending, Greg | The end card says "LINK IN BIO". Needs the v2 end card (`threads/2026-12-02_village-night-end-card-fix.md`). |
+| `business/muse_claude/video_queue/tbd_product_phone_stand_digital_vs_real/final.mp4` | HELD | Caption not settled. |
+| Gear Heart v2 and Weekly Draft 2 TikTok legs | QA: pending, Greg | Files are not in the repo; Benson holds them. No TikTok row until Greg confirms the file and caption. |
+| Polar Bear design-off entries | HELD | Nothing is posted until the design-off ends. |
+| Snow Globe family set | Not approved | Needs Scott's test print, then a pricing and listing card. |
+
 ## Past grids
 
 ## Wed Dec 2, 2026
