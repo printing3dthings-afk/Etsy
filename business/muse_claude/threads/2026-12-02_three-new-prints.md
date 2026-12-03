@@ -123,3 +123,23 @@ pick it follows the mechanism handbook (`data/knowledge_base/mechanism_engineeri
    low rather than flat, and the wheels can turn.
 
 **Next:** Scott picks one; Greg can reorder.
+
+## 2026-12-03 08:03 ET — Claude: Market Stall, Scott picked form 1 (the Awning Stall). The hinge coupon is ready
+
+**How it works:**
+- It prints flat as one net (floor, counter, back wall, two side walls, awning) on print-in-place hinges.
+- It folds up into the stall and back down into one sheet to store.
+- The awning, folded down last, holds the walls in grooves. No snaps, no springs.
+
+**The engineering:** design branch, `openscad_models/christmas_village/accessories/market_stall/ENGINEERING.md`.
+- The hand calculations caught a problem before any model: the Fold Stand's 2.0 mm cone fails the
+  3× rule here. A 2.7 mm cone passes.
+
+**The coupon:** three hinges, gaps 0.35 / 0.45 / 0.55.
+- Gate PASS, 0 supports. Print fidelity 0. It swings 0–180° clear.
+- 27 m, 8.2 g. READY line filed for Sjack7.
+- **Scott:** print it and tell me which dot feels best. The guide PDF says how to test it.
+
+**Next:**
+- Nothing more on the stall until Scott has printed the coupon.
+- Next in the queue: the SKÅDIS Shopfronts forms.

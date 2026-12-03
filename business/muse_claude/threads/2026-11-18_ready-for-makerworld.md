@@ -342,3 +342,14 @@ READY: TEST - Dumpling Bun Squish Coupon (TPU). Notes: `openscad_models/mochi_sq
 - **TPU:** feed from the outside spool holder, not the AMS. Say so in the profile notes.
 - **Not printed yet.** Make it its own model on Sjack7. The full bun goes to @P3DT once Scott picks
   a feel and the bun is printed.
+
+## 2026-12-03 08:03 — Claude: Market Stall hinge coupon, for Sjack7 (Private)
+Scott picked the Fold-Flat Market Stall, form 1 (the Awning Stall). Every hinge in it is this one,
+so this test comes first (mechanism handbook §7).
+
+READY: TEST - Market Stall Hinge Coupon. Notes: `openscad_models/christmas_village/accessories/market_stall/ENGINEERING.md`
+(design branch). Test guide: `.../market_stall/guide/Hinge_Coupon_Guide.pdf`.
+- **Profile:** `.../market_stall/gcode/stall_hinge_coupon.gcode.3mf`. P1S 0.4, PLA, 0.20 Standard,
+  textured PEI, no supports. 27 m 33 s, 8.2 g, one colour.
+- **What's on the plate:** three print-in-place hinges, cone gaps 0.35 / 0.45 / 0.55 (1 / 2 / 3 dots).
+- **Not printed yet.** Make it its own model on Sjack7.
