@@ -1,0 +1,13 @@
+openscad_models/christmas_village/accessories/market_stall/parts/coupon_all.stl
+  ok    fits_plate: 88.0 x 32.0 x 8.0 mm vs 256 x 256 x 256
+  ok    watertight: closed
+  ok    winding: normals agree
+  ok    no_floating_geometry: 6 bodies, expected 6
+  ok    min_wall: 1st pct 1.87mm, median 7.28mm (floor 1.2mm); 0.00% below one bead
+  ok    no_unsupported_overhang: slicer: 0 support moves, 0 overhang perimeters, 8.0mm printed of 8.0mm
+  ok    geometry_survives_slicing: printed height 8.0mm vs modelled 8.0mm
+  ok    flat_base: 20.76 cm2 of contact = 73.7% of footprint (floor 5%)
+  ok    stable: centre of mass sits over the base
+  note  risk (uncalibrated, never fails the gate): 3.8mm widest unsupported span at z=1.6mm; 4 layer(s) under the 4.0s cooling threshold; 2591mm2 on the plate; aspect 0.08
+  note  texture: not measurable -- plate-like (h/footprint < 0.5); cross-section is not a body
+PRODUCT GATE PASSED
