@@ -22,6 +22,19 @@ SETS = {
         label="Crystal Snowflake Ornaments",
         note="Six faceted snowflake ornaments: thick arms and branches cut like crystal, "
              "a six-sided gem at the hub and a hanging loop at the top."),
+    # 2026-12-03: Scott's two picks after sending SliQ's line-art set (MakerWorld 3354016)
+    "village_line": dict(
+        name="village_line_ornament", designs=6, colour=WHITE, spacing=(80, 92),
+        label="Village Line Art Ornaments",
+        note="Six line-art ornaments of our Victorian village: the cottage, the church, the clock tower, "
+             "Santa's workshop, the toy shop and the townhouse, each standing in a bank of snow with a loop on top. "
+             "Outlines 3.6 mm tall, detail lines 3.2."),
+    "one_line": dict(
+        name="one_line_ornament", designs=6, colour=RED, spacing=(80, 92),
+        label="One-Line Christmas Ornaments",
+        note="Six ornaments each drawn as one continuous line: a tree in a pot, a bauble with a peppermint "
+             "swirl, an elf stocking with a curled toe, a snowman in a top hat, a bell with a bow and a present. "
+             "One solid piece each (pot, cap, cuff, hat, rim, lid) carries the mark on its back."),
     # six prints, each in colour parts
     "mini_lanterns": dict(
         name="mini_lantern", designs=6, spacing=(48, 0),
