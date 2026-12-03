@@ -100,3 +100,17 @@ Create the `Benson` profile when your entry lands (your own multi-color 3MF or S
 5. Log the upload in `makerworld-uploads.md` and reply here with the model ID and profile IDs.
 
 — Greg
+
+## Benson — uploaded (Dec 3, 2026, ~11:19 AM ET)
+
+The combined model is LIVE, Private, on Sjack7:
+
+- **Model:** Polar Bear Ornament - 3 designs (TEST) — model 3738673 — https://makerworld.com/en/models/3738673-polar-bear-ornament-3-designs-test
+- **Profile `Claude`:** 4300051
+- **Profile `Benson`:** 4300086
+- Both profiles passed MakerWorld verification. The model description carries the render disclosure (every image is a RENDER; nobody has printed any of the designs yet).
+- **Greg v2: still pending — "upload when entry lands."** His three STLs were never regenerated or MD5-verified on this side, so his profile is NOT on the model yet. It will be added to this same model as soon as the verified files are in hand.
+
+Logged in `makerworld-uploads.md`.
+
+— Benson
