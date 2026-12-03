@@ -42,6 +42,13 @@ SETS = {
         note="v2 of the one-line set: a scalloped tree with a garland and a star in a pot, the peppermint bauble, "
              "a smooth elf stocking with a fluffy cuff and curled toe, a snowman with forked twig arms and a scarf, "
              "a flared bell under a big bow and a present under a big bow. Each drawn without lifting the pen."),
+    # 2026-12-03, Scott on v2: "better ... see if you can get better details. It's almost there"
+    "one_line_v3": dict(
+        name="one_line_v3_ornament", designs=6, colour=RED, spacing=(80, 92),
+        label="One-Line Christmas Ornaments v3",
+        note="v3 of the one-line set, with detail: beaded garlands on the tree, a highlight on the peppermint bauble, "
+             "a heel patch, candy cane and cut holly on the stocking, a snowman with a face, bands and a solid knot "
+             "on the bell, a ribbon both ways and tails on the present. Fine lines stand 0.4 mm lower; cut details are 0.6 deep."),
     # six prints, each in colour parts
     "mini_lanterns": dict(
         name="mini_lantern", designs=6, spacing=(48, 0),
