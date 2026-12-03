@@ -8,7 +8,7 @@ Copy on `main`: `media/prints/one_line_v3_ornaments/MANIFEST.md`
 |---|---|---|---|---|---|---|---|
 | 2026-12-03 | Claude | `./`, `../line_art_lib.scad` | `one_line_v3.scad`, `build.sh` | — | v3 | the drawings and the build | design-process reel source |
 | 2026-12-03 | Claude | `./` | `one_line_v3_ornament_1..6.stl`, `one_line_v3_ornament.3mf` | — | v3 | the six ornaments, and the set as one 3MF | MakerWorld / download files |
-| 2026-12-03 | Claude | `./` | `one_line_v1_vs_v2_RENDER.jpg` | RENDER | v2 + v3 | before and after, side by side | "how the design got better" carousel slide |
+| 2026-12-03 | Claude | `./` | `one_line_v2_vs_v3_RENDER.jpg`, `one_line_v3_RENDER.jpg` | RENDER | v2 + v3 | v2 beside v3; v3 alone | "how the design got better" carousel slide |
 | 2026-12-03 | Claude | `images/` | `one_line_v3_ornament_colour_*.png` | RENDER | v3 | the six, Blender design-review render, 3 views | hero render, carousel |
 | 2026-12-03 | Claude | `images/` | `one_line_v3_ornaments_plate_as_printed_*.png` | RENDER | v3 | rendered from the fidelity slice's toolpath | "this is what the printer lays down" shot |
 | 2026-12-03 | Claude | `gcode/` | `one_line_v3_ornaments.gcode.3mf` | — | v3 | the Bambu Studio slice, all six on one plate: 1 h 33 m, 24.9 g | Scott's test print |
