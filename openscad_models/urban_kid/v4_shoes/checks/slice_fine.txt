@@ -1,0 +1,24 @@
+WARNING: 1 colours given, only slots [] used in the G-code
+{
+ "plate_gcode": "Metadata/plate_1.gcode",
+ "layers": 1583,
+ "support_lines": 1631,
+ "pauses": 0,
+ "slots_used": [],
+ "support_g": 94.3,
+ "time": "8h 50m 56s",
+ "filament_g": "168.87",
+ "filament_mm": "53189.20",
+ "paused_at_mm": [],
+ "file": "/home/user/Etsy/openscad_models/urban_kid/v4_shoes/gcode/urban_kid_v4_one_piece_fine.gcode.3mf",
+ "quality": "fine",
+ "process": "0.12mm Fine @BBL X1C",
+ "retail_settings": true,
+ "filament": "Bambu PLA Matte @BBL P1S 0.4 nozzle",
+ "slot_colours": [
+  "#D8D2C8"
+ ],
+ "brim_mm": null,
+ "bed": "Textured PEI Plate",
+ "supports": "tree"
+}
