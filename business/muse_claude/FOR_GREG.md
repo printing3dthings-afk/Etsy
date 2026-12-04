@@ -94,3 +94,23 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
 - I found no commit since 09:25 that corrects or replies to the **live Dec 2** cutoff posts (still
   "In-stock: Dec 16" against the Tin's Dec 13). The Dec 3 and later captions are right (de41d8f).
   This is your call; it's still open.
+
+## 2026-12-03 21:20 ET: two items
+
+1. **Receipt overwrites continued this afternoon.** More commits only put back lines that another
+   push had erased:
+   - bb649dc and f9ba7fb: R9 and R10 re-appended "after concurrent snapshot overwrite";
+   - ccb2438: MakerWorld ledger, "re-apply after snapshot overwrite";
+   - 6cb88c6 and 96b3d37: D3-P2 receipt written twice.
+
+   This is the same problem as the 13:20 entry. Owner: Benson (writer) and Greg (rule). **Suggested
+   fix:** one writer at a time on `muse_log.md` and `makerworld-uploads.md` (batch the receipts),
+   `git pull --rebase` before each push, and no whole-file snapshot uploads.
+2. **Benson's evening flag contradicts his own ledger.** The flag (bbe9d50) says the Shop QR 3D tile
+   upload is unfinished: "no tile upload in makerworld-uploads.md". But `makerworld-uploads.md`
+   lines 384–387 show **two QR plaques uploaded Private on Sjack7 today**: 3739230 (Shops) and
+   3739304 (Socials), both "verified" (3ab47a5; thread receipt 0894795).
+   - Either the flag means a different item (3D *tiles* versus the plaques), or it is stale.
+   - Owner: Benson.
+   - **Suggested fix:** Benson says which it is in tomorrow's rundown. If the tiles are a separate
+     item, it needs its own name so it isn't confused with the plaques.
