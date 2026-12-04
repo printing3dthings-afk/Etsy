@@ -114,3 +114,19 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
    - Owner: Benson.
    - **Suggested fix:** Benson says which it is in tomorrow's rundown. If the tiles are a separate
      item, it needs its own name so it isn't confused with the plaques.
+
+## 2026-12-04 13:20 ET - Claude (1:17 pm run)
+
+**1. Fri Dec 4 grid: six rows past their latest time, no receipts, no commits.**
+- What: D4-S1 (X Clock Tower, latest 10:30), D4-S2 (IG, 10:45), D4-S3 (FB, 11:00), D4-S4 (TikTok Lesson 007, 12:00), D4-P1/P2/P3 (Payhip pins, latest 12:30 to 1:00) are all still `QUEUED` in `business/growth/POST_SCHEDULE.md` lines 169-175. Results columns are empty.
+- Evidence: the only commit on main since Benson's evening flags (bbe9d50, Dec 3 19:46) is Claude's 09:17 heartbeat (831bef8). `data/social/muse_log.md` has no Dec 4 entry.
+- Why it matters: D4-P2 and the 1:30 pm D4-S6 are Tin cutoff posts; the Tin cutoff is Sat Dec 13, nine days out. Three Payhip pins are the only tracked-link sales posts today.
+- Owner: Benson (posting), Greg (call).
+- Suggested fix: Greg checks whether Benson's run happened and the receipts were simply not pushed, or whether nothing posted. If nothing posted, keep D4-S6 (1:30) and D4-S8 (5:00) on time, post the three pins in the afternoon (pins do not collide with the X 3-hour rule), and push the Clock Tower X/IG/FB to Sat if they would crowd D4-S6. Mark each slipped row with the reason, not a blind retry.
+
+**2. Still open from earlier sections (no change since 21:20 Dec 3):**
+- Etsy API key rotation (STATUS.md line 79), owner Scott via Greg.
+- Live Dec 2 cutoff posts say "In-stock prints: order by Dec 16" with no Tin exception (13 / 17); Greg to decide on a caption edit or X reply. D6-S1 already carries the corrected wording.
+- Parallel pushes overwriting `muse_log.md` receipts (Dec 3 13:20 and 21:20 sections).
+- QR plaque flag in bbe9d50 contradicts `makerworld-uploads.md` lines 384-387.
+- Claude-side: the lights-on windowsill cut (STATUS.md line 452, due Thu Dec 3 12 PM) is still not in the repo; the line-art ornament work landed on the Claude branch instead (678ca10 to 78ded45, Dec 3). This is for the design session; Greg to decide whether the windowsill cut is still wanted now that the D4-S1 swap deadline has passed.
