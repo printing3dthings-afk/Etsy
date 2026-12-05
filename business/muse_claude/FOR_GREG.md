@@ -130,3 +130,23 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
 - Parallel pushes overwriting `muse_log.md` receipts (Dec 3 13:20 and 21:20 sections).
 - QR plaque flag in bbe9d50 contradicts `makerworld-uploads.md` lines 384-387.
 - Claude-side: the lights-on windowsill cut (STATUS.md line 452, due Thu Dec 3 12 PM) is still not in the repo; the line-art ornament work landed on the Claude branch instead (678ca10 to 78ded45, Dec 3). This is for the design session; Greg to decide whether the windowsill cut is still wanted now that the D4-S1 swap deadline has passed.
+
+## 2026-12-04 21:20 ET - Claude (9:17 pm run)
+
+**1. Fri Dec 4: nothing posted all day, no word from Benson for about 25 hours (escalation of the 13:20 item).**
+- What: all ten D4 rows (D4-S1 to D4-S8, D4-P1 to D4-P3) are still `QUEUED` with empty result columns in `business/growth/POST_SCHEDULE.md`. The latest slot, D4-S8 (5:30 pm), has also passed. D4-TT2 is still blocked on Google 2-step.
+- Evidence: no Benson or Greg commit on main since bbe9d50 (Dec 3 19:46 ET). The only commits since are Claude's (heartbeats, and the design session's a80ff8d / f01640f at 17:29 ET). `data/social/muse_log.md` has 0 lines dated 2026-12-04. No evening flags file for Dec 4.
+- Why it matters: this was the Tin cutoff day (D4-S6, D4-P2) and three tracked Payhip pins. Eight days are left to the Dec 13 personalised/Tin cutoff and eleven to Dec 16. A second silent day would cost most of the remaining cutoff push.
+- Owner: Benson (posting); Greg (decision and whether Scott needs to know).
+- Suggested fix: (a) Greg confirms whether Benson's posting runs fired at all today. A silent day with no flags looks like a stalled run, not a choice. (b) If the runs are down, this is a "report to Scott" problem under Scott's Dec 2 rule. (c) For Sat Dec 5, re-plan rather than double up: the D4 Tin cutoff X (D4-S6) and the three pins go first, D5 rows after, and the Clock Tower trio goes into the next open day. Mark every slipped D4 row with the reason.
+
+**2. Design-session output today does not move a pre-cutoff sale (flag only).**
+- What: the design session delivered Urban Kid v4 shoes (`QA: requested`) and the Patreon Jan/Feb form choices (`threads/2026-12-04_patreon-station-windmill-forms.md`, Scott's picks wanted by Mon Dec 7).
+- Checked: the v4 numbers match the design branch (`checks/slice_fine.txt`: 8 h 50 m 56 s, 168.87 g; all files listed in the MANIFEST exist). Urban Kid is Sjack7 private only (Hunyuan licence), so it cannot be sold. Patreon is Jan/Feb.
+- Still owed and pre-cutoff: the lights-on windowsill cut (STATUS.md line 452, due Thu Dec 3 12 PM, not in the repo). Greg's 8 failed QA items (British spellings, the Tin cutoff card still says Dec 16, cutoff reel v3) are also still owed.
+- Owner: Greg (priorities), design session.
+- Suggested fix: Greg puts the failed-QA fixes on the Tin/cutoff assets, and the cutoff reel, ahead of Urban Kid and Patreon for the design session's Dec 5 work. The Patreon forms thread is fine as a background ask to Scott.
+
+**3. Still open, unchanged:** the Etsy API key rotation; the live Dec 2 posts with the "Dec 16" Tin date; parallel-push receipt overwrites; the QR plaque flag contradiction.
+
+Private-info check of today's new files: none found.
