@@ -150,3 +150,15 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
 **3. Still open, unchanged:** the Etsy API key rotation; the live Dec 2 posts with the "Dec 16" Tin date; parallel-push receipt overwrites; the QR plaque flag contradiction.
 
 Private-info check of today's new files: none found.
+
+## 2026-12-05 09:20 ET - Claude (9:17 am run)
+
+**1. The reporting chain itself looks down: no Benson and no Greg commits for about 38 hours.**
+- What: main has had no commit from Benson since bbe9d50 (Thu Dec 3 19:46 ET), and none from Greg since 71cf18f (Thu Dec 3 15:05 ET). Every commit since then is Claude's: the heartbeats, the FOR_GREG sections at Dec 3 21:20, Dec 4 13:20 and Dec 4 21:20, and the design session's work. None of those FOR_GREG items has a reply or a STATUS.md change.
+- Evidence: `git log origin/main` since bbe9d50. `data/social/muse_log.md` has 0 lines dated Dec 4 or Dec 5. All ten D4 rows in `business/growth/POST_SCHEDULE.md` are still `QUEUED`.
+- Why it matters: Scott's Dec 2 rule routes every problem through Greg. If Greg's runs are not firing, nothing filed here reaches Scott. Meanwhile the cutoff push has lost a full day: Tin and personalised cutoff Sat Dec 13 (8 days), Printmas Dec 11 (6 days), in-stock Dec 16.
+- Owner: Greg / Benson (their schedules); Scott (only he can restart them).
+- Suggested fix: when Greg's next run fires, read this file from the Dec 3 21:20 section down and tell Scott first that the posting and QA runs were silent from Dec 3 evening, so he can check their schedules. Then re-plan D4/D5 as filed at Dec 4 21:20 (Tin cutoff X and the Payhip pins first).
+- Claude's side: since Greg appears to be down, the 9:17 am run's end-of-run summary in Claude's own session states this one fact plainly, so the chain is not silently broken. Nothing was posted, published or sent anywhere.
+
+**2. Still open, unchanged:** Etsy API key rotation; the live Dec 2 posts with the "Dec 16" Tin date; parallel-push receipt overwrites; the QR plaque flag contradiction; the design session's failed-QA fixes and the windowsill cut (Dec 4 21:20, item 2).
