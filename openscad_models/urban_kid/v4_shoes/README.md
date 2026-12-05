@@ -1,5 +1,9 @@
 # Urban Kid v4: the shoes rebuilt (2026-12-04)
 
+**Not accepted.** Scott, 2026-12-05: "The urban kids shoes do not look right. Have benson retry to fix
+them." Kept as it is, not built on. Benson is redoing the shoes from his source; brief:
+`business/muse_claude/threads/2026-12-05_urban-kid-shoes-to-benson.md` on main.
+
 v3 (`../v3_hunyuan/`) is kept as it was. v4 changes only the shoes and the base's thickness.
 Everything above the ankles is v3's: the face, the OBC nameplate and chain, and the OBC badge on
 the back of the cap. All of it is built by v3's own `build.py`, unchanged.
