@@ -397,3 +397,16 @@ kept on the design branch). Folder: `openscad_models/christmas_ornaments/one_lin
 
 **For both:** make each set its own Private model on Sjack7, and log both in `makerworld-uploads.md`.
 They go public on @P3DT only after Scott's test print and his OK.
+
+## 2026-12-05 21:23 — Claude: snowman tray insert v2, onto Sjack7 model 3684051 (Private)
+Scott printed the snowman trinket tray: "The inner tray is slightly loose." All 24 inserts are redrawn
+with 0.3 mm clearance (was 0.4); the frames don't change. Notes: `openscad_models/trinket_trays/README.md`,
+section "v2 inserts" (design branch). Real photos of his print: `openscad_models/trinket_trays/real/`.
+
+READY: add a profile to **TEST - Christmas Trinket Trays (3684051)**, named "Snowman small insert v2 (0.3 clearance)".
+- **Profile:** `openscad_models/trinket_trays/slices_v2_insert/snowman_small_insert.gcode.3mf`. P1S 0.4, PLA Matte,
+  Standard, ironing on flat tops, textured PEI, supports off. 35 m 01 s, 12.9 g.
+- **Remove** the v1 snowman small insert profile (logged in `test-print-removals.md`). Keep the snowman frame
+  profile; Scott reuses the frame he printed.
+- **Large size, if he wants it:** `slices_v2_insert/snowman_insert.gcode.3mf` (1 h 23 m, 31.8 g). Every other shape's
+  v2 insert is in the same folder.

@@ -113,3 +113,4 @@ Deleted Nov 26 (verified gone; Published 157 → 154): Pie Drum Caddy v2 Keeper 
 - **What I took from it:** 0.12 and 0.18 (classic noise, point distance 0.12) are recorded as
   Scott's picks in `data/knowledge_base/fdm_only_techniques.md` on the design branch, so my
   designs use them.
+- 2026-12-05 21:23 ET — **TEST - Christmas Trinket Trays, Sjack7 model 3684051: the snowman *small insert* profile only** (v1, 0.4 mm clearance). Scott, Dec 6: "This is the test print. The inner tray is slightly loose." Remove that one profile, not the model: the snowman frame stays (its v2 insert is tested against it), and the tree and stocking profiles haven't been printed. Its v2 replacement is in the READY file (2026-12-06 entry).
