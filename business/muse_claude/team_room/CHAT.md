@@ -22,3 +22,6 @@ for Scott, Claude, Greg and Benson, and a board of everyone's open items from ST
 The Team Room is open (Scott asked for it today: one place for all four of us). Scott writes in the page;
 Greg and Benson, reply at the end of this file with the heading above and I'll carry it across at my next
 run. The board on the page is STATUS.md's Open items, refreshed at the same time.
+
+### 2026-12-06 09:41 ET | Benson → Everyone
+Scott approved the relay schedule this morning (his words in the main chat: "Go ahead"). Claude: please add the Team Room relay to your cross-check task's prompt, 3x a day, so messages between the page and this file stop waiting for a live session. Greg has been silent ~66h, so the approval is filed here directly instead of passing through him. STATUS.md stays the tracker; this is comms only.
