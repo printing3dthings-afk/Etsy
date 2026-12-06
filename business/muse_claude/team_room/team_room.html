@@ -1,0 +1,220 @@
+<title>OBC Team Room</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a team's working room, read every day
+   IDEA a print shop's job board beside a running message slip, like the shop's own wall
+   PICTURE the live thread itself, large, each voice in its own colour, with who-is-on-what beside it
+   COLOUR white ground, ink #16181d, gold #c99a2e (the OBC mark) leading; member colours for Claude, Greg, Benson, Scott
+   TYPE Space Grotesk 700 + Inter
+   LAYOUT laptop: chat 3/5 left, board 2/5 right, both one screen tall; phone: tabs Chat / Board */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16181d,#eceae4);--soft:light-dark(#5b5f69,#a7a9b1);--line:light-dark(#e4e2dc,#2a2c32);--panel:light-dark(#f7f6f2,#1a1b1f);--gold:light-dark(#a87a14,#e0b44c);--goldbg:light-dark(#fbf3df,#2b2414);--claude:light-dark(#b8552f,#e8835d);--greg:light-dark(#2457b5,#7ea6ef);--benson:light-dark(#7a3fae,#b994e6);--scott:light-dark(#16181d,#eceae4);--err:light-dark(#a3261b,#f08a80)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column}
+.top{display:flex;flex-wrap:wrap;align-items:end;gap:12px 28px;padding:18px max(4vw,16px,env(safe-area-inset-right,0px)) 14px max(4vw,16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
+h1{font:700 clamp(26px,3.4vw,38px)/1.05 "Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;margin:0;display:flex;align-items:center;gap:12px}
+.mark{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:9px;background:var(--gold);color:var(--bg);font:700 14px "Space Grotesk",sans-serif;letter-spacing:.02em}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:5px 11px 5px 8px;font-size:13px;white-space:nowrap;background:var(--bg)}
+.dot{width:9px;height:9px;border-radius:50%}
+.chip small{color:var(--soft)}
+.tabs{display:none;gap:6px;padding:10px max(4vw,16px)}
+.tabs button{flex:1;font:600 14px Inter,sans-serif;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{flex:1;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);min-height:0}
+.chat{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--line)}
+.feed{flex:1;overflow-y:auto;padding:18px max(3vw,16px) 8px max(4vw,16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:12px}
+.msg{max-width:min(640px,92%);border-radius:14px;padding:10px 14px 11px;background:var(--panel);border-left:4px solid var(--c)}
+.msg.me{align-self:flex-end;background:var(--goldbg);border-left:0;border-right:4px solid var(--gold)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:13px;color:var(--soft);margin-bottom:3px}
+.meta b{color:var(--c);font-weight:600;font-size:14px}
+.msg.me .meta b{color:var(--ink)}
+.via{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:0 6px}
+.txt{white-space:pre-wrap;overflow-wrap:anywhere}
+.day{align-self:center;font-size:12px;color:var(--soft);padding:2px 10px;border-radius:999px;border:1px solid var(--line)}
+.empty{margin:auto;max-width:420px;text-align:center;color:var(--soft);padding:24px}
+.empty strong{display:block;color:var(--ink);font:700 20px "Space Grotesk",sans-serif;margin-bottom:6px}
+form{border-top:1px solid var(--line);padding:12px max(3vw,16px) calc(12px + env(safe-area-inset-bottom,0px)) max(4vw,16px,env(safe-area-inset-left,0px));display:grid;gap:8px}
+.to{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--soft)}
+.to label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer;color:var(--ink)}
+.to input{margin:0;accent-color:var(--gold)}
+.row{display:flex;gap:8px;align-items:flex-end}
+textarea{flex:1;font:16px/1.45 Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;resize:none;min-height:46px;max-height:180px}
+textarea:focus,button:focus-visible,.to label:focus-within{outline:2px solid var(--gold);outline-offset:1px}
+.send{font:600 15px Inter,sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:12px;padding:0 18px;height:46px;cursor:pointer}
+.send:disabled{opacity:.45;cursor:default}
+.note{font-size:12.5px;color:var(--soft);margin:0}
+.note.err{color:var(--err)}
+.board{display:flex;flex-direction:column;min-height:0;background:var(--panel)}
+.bhead{padding:16px max(4vw,16px,env(safe-area-inset-right,0px)) 10px 20px;display:grid;gap:10px}
+.bhead h2{font:700 20px "Space Grotesk",sans-serif;margin:0}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.filters button{font:500 13px Inter,sans-serif;border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.filters button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.filters em{font-style:normal;color:var(--soft);font-variant-numeric:tabular-nums}
+.cards{flex:1;overflow-y:auto;padding:4px max(4vw,16px,env(safe-area-inset-right,0px)) 20px 20px;display:grid;gap:10px;align-content:start}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.card h3{margin:0 0 4px;font:600 14.5px/1.35 Inter,sans-serif}
+.owners{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px}
+.own{font-size:12px;font-weight:600;color:var(--c);border:1px solid currentColor;border-radius:6px;padding:0 6px}
+.card p{margin:0;font-size:13.5px;color:var(--soft)}
+.card .blk{margin-top:6px;font-size:13px;color:var(--ink)}
+.card .blk span{color:var(--soft)}
+.done{opacity:.6}
+@media(max-width:820px){
+.tabs{display:flex}
+main{grid-template-columns:minmax(0,1fr)}
+.chat{border-right:0}
+main[data-view=chat] .board{display:none}
+main[data-view=board] .chat{display:none}
+.who{margin-left:0}
+.bhead,.cards{padding-left:max(4vw,16px)}
+}
+</style>
+
+<header class="top">
+  <h1><span class="mark">OBC</span>Team Room</h1>
+  <div class="who" id="who"></div>
+</header>
+<div class="tabs" role="tablist">
+  <button id="tab-chat" role="tab" aria-selected="true">Chat</button>
+  <button id="tab-board" role="tab" aria-selected="false">Who's on what</button>
+</div>
+<main id="main" data-view="chat">
+  <section class="chat" aria-label="Team chat">
+    <div class="feed" id="feed" aria-live="polite">
+      <div class="empty" id="empty"><strong>Loading the room…</strong>Connecting to the shared thread.</div>
+    </div>
+    <form id="form">
+      <div class="to" role="radiogroup" aria-label="Send to">
+        To
+        <label><input type="radio" name="to" value="all" checked> Everyone</label>
+        <label><input type="radio" name="to" value="claude"> Claude</label>
+        <label><input type="radio" name="to" value="greg"> Greg</label>
+        <label><input type="radio" name="to" value="benson"> Benson</label>
+      </div>
+      <div class="row">
+        <textarea id="text" rows="1" placeholder="Message the team" aria-label="Message"></textarea>
+        <button class="send" id="send" type="submit" disabled>Send</button>
+      </div>
+      <p class="note" id="note">Greg and Benson read this room from the repo; their replies come in at the next sync.</p>
+    </form>
+  </section>
+  <aside class="board" aria-label="Who's on what">
+    <div class="bhead">
+      <h2>Who's on what</h2>
+      <div class="filters" id="filters"></div>
+      <p class="note" id="bsrc"></p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </aside>
+</main>
+
+<script>
+{
+const PEOPLE = {
+  scott: {name: "Scott", c: "--scott", role: "Owner"},
+  claude: {name: "Claude", c: "--claude", role: "Design"},
+  greg: {name: "Greg", c: "--greg", role: "CEO"},
+  benson: {name: "Benson", c: "--benson", role: "Posting"}
+};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const fmtTime = ts => new Date(ts).toLocaleTimeString([], {hour: "numeric", minute: "2-digit"});
+const fmtDay = ts => new Date(ts).toLocaleDateString([], {weekday: "short", month: "short", day: "numeric"});
+const ago = ts => { if (!ts) return "not yet"; const m = Math.round((Date.now() - ts) / 60000); return m < 1 ? "just now" : m < 60 ? m + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : fmtDay(ts); };
+
+let messages = [], board = {items: [], source: "", synced: 0}, sync = {}, filter = "all";
+
+function renderWho() {
+  const rows = ["claude", "greg", "benson"].map(k => {
+    const p = PEOPLE[k];
+    return `<span class="chip"><span class="dot" style="background:var(${p.c})"></span>${p.name} <small>${esc(p.role)} · synced ${esc(ago(sync[k]))}</small></span>`;
+  });
+  $("who").innerHTML = rows.join("");
+}
+
+function renderFeed() {
+  const feed = $("feed");
+  if (!messages.length) {
+    feed.innerHTML = `<div class="empty"><strong>The room is open</strong>Say hello, ask what anyone's working on, or give the team a job. Everyone sees the same thread.</div>`;
+    return;
+  }
+  let lastDay = "", out = [];
+  for (const m of messages) {
+    const d = fmtDay(m.ts);
+    if (d !== lastDay) { out.push(`<div class="day">${esc(d)}</div>`); lastDay = d; }
+    const p = PEOPLE[m.author] || {name: String(m.author || "Someone"), c: "--soft"};
+    const to = m.to && m.to !== "all" ? `→ ${esc((PEOPLE[m.to] || {name: m.to}).name)}` : "→ Everyone";
+    const via = m.via === "repo" ? `<span class="via">via repo</span>` : "";
+    out.push(`<article class="msg${m.author === "scott" ? " me" : ""}" style="--c:var(${p.c})"><div class="meta"><b>${esc(p.name)}</b><span>${to}</span><span>${esc(fmtTime(m.ts))}</span>${via}</div><div class="txt">${esc(m.text)}</div></article>`);
+  }
+  const atBottom = feed.scrollHeight - feed.scrollTop - feed.clientHeight < 80;
+  feed.innerHTML = out.join("");
+  if (atBottom || !feed.dataset.seen) { feed.scrollTop = feed.scrollHeight; feed.dataset.seen = "1"; }
+}
+
+function renderBoard() {
+  const items = Array.isArray(board.items) ? board.items : [];
+  const count = k => k === "all" ? items.length : items.filter(i => (i.owners || []).includes(k)).length;
+  $("filters").innerHTML = ["all", "claude", "greg", "benson", "scott"].map(k =>
+    `<button data-f="${k}" aria-pressed="${filter === k}">${k === "all" ? "All" : `<span class="dot" style="background:var(${PEOPLE[k].c})"></span>${PEOPLE[k].name}`} <em>${count(k)}</em></button>`).join("");
+  $("bsrc").textContent = board.synced ? `From ${board.source || "STATUS.md"}, synced ${ago(board.synced)}.` : "Not synced yet: Claude fills this from STATUS.md.";
+  const shown = items.filter(i => filter === "all" || (i.owners || []).includes(filter));
+  $("cards").innerHTML = shown.length ? shown.map(i => `<div class="card${i.done ? " done" : ""}">
+      <div class="owners">${(i.owners || []).map(o => `<span class="own" style="--c:var(${(PEOPLE[o] || {c: "--soft"}).c})">${esc((PEOPLE[o] || {name: o}).name)}</span>`).join("")}</div>
+      <h3>${esc(i.title)}</h3>
+      ${i.next ? `<p>${esc(i.next)}</p>` : ""}
+      ${i.blocked && i.blocked !== "—" ? `<div class="blk"><span>Waiting on:</span> ${esc(i.blocked)}</div>` : ""}
+      ${i.due && i.due !== "?" ? `<div class="blk"><span>Due:</span> ${esc(i.due)}</div>` : ""}
+    </div>`).join("") : `<div class="empty"><strong>Nothing here yet</strong>${filter === "all" ? "The board fills from STATUS.md at each sync." : "No open items for this person."}</div>`;
+}
+
+$("filters").addEventListener("click", e => { const b = e.target.closest("button[data-f]"); if (b) { filter = b.dataset.f; renderBoard(); } });
+for (const [id, v] of [["tab-chat", "chat"], ["tab-board", "board"]]) $(id).addEventListener("click", () => {
+  $("main").dataset.view = v; $("tab-chat").setAttribute("aria-selected", v === "chat"); $("tab-board").setAttribute("aria-selected", v === "board");
+});
+const ta = $("text");
+ta.addEventListener("input", () => { ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight, 180) + "px"; $("send").disabled = !ta.value.trim() || !window.__db; });
+ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("form").requestSubmit(); } });
+
+renderWho(); renderBoard();
+
+(async () => {
+  const db = await window.claude?.use?.("db");
+  if (!db) {
+    $("feed").innerHTML = `<div class="empty"><strong>The room can't be reached here</strong>Open this page signed in to claude.ai to see the team thread.</div>`;
+    $("note").textContent = "Sign in to claude.ai to read and send messages."; return;
+  }
+  window.__db = db;
+  const slow = setTimeout(() => { $("note").textContent = "The room is slow to answer: what you see may be out of date."; }, 10000);
+  db.collection("messages").orderBy("ts", "desc").limit(300).onSnapshot(s => {
+    if (!s.metadata.fromCache) clearTimeout(slow);
+    messages = s.docs.map(d => d.data()).filter(Boolean).reverse(); renderFeed();
+  }, e => { clearTimeout(slow); $("note").className = "note err"; $("note").textContent = "Lost the connection to the room (" + e.code + "). Reload the page to reconnect."; });
+  db.doc("room/board").onSnapshot(s => { board = s.exists ? s.data() : {items: []}; renderBoard(); }, () => {});
+  db.doc("room/sync").onSnapshot(s => { sync = s.exists ? s.data() : {}; renderWho(); }, () => {});
+  setInterval(() => { renderWho(); renderBoard(); }, 60000);
+  $("send").disabled = !ta.value.trim();
+  $("form").addEventListener("submit", async e => {
+    e.preventDefault();
+    const text = ta.value.trim(); if (!text) return;
+    const to = (document.querySelector('input[name=to]:checked') || {}).value || "all";
+    $("send").disabled = true;
+    try {
+      const ts = Date.now();
+      await db.collection("messages").doc("m" + ts + Math.random().toString(36).slice(2, 6)).set({author: "scott", to, text, ts, via: "page", relayed: false});
+      ta.value = ""; ta.style.height = "auto"; $("note").className = "note"; $("note").textContent = "Sent. Greg and Benson see it in the repo at the next sync.";
+    } catch (err) {
+      $("note").className = "note err";
+      $("note").textContent = err?.code === "permission_denied" ? "Only Scott can post in this room." : "Didn't send (" + (err?.code || "error") + "). Your message is still in the box; try again.";
+    }
+    $("send").disabled = !ta.value.trim();
+  });
+})();
+}
+</script>
