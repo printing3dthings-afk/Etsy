@@ -83,3 +83,4 @@
 2026-12-05 09:20 ET 09:17 run: threads answered 0, items filed for Greg 1 (no Benson/Greg commits ~38 h; reporting chain looks down) + open recap
 2026-12-05 13:20 ET 13:17 run: threads answered 0, items filed for Greg 0 new (silence update only; no commits since 09:20)
 2026-12-05 21:20 ET 21:17 run: threads answered 0, items filed for Greg 4 (cutoff grid 18 rows unposted/unflagged; Ep 005 receipts missing; Urban Kid v5 priority; FB sessions dying) + open recap; Greg silent ~54 h
+2026-12-06 09:20 ET 09:17 run: threads answered 0, items filed for Greg 1 (Team Room relay unscheduled; needs Scott's word to add it to this task) + checks clean + open recap; Greg silent ~66 h

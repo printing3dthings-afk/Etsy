@@ -203,3 +203,28 @@ Benson is back: his evening flags in STATUS.md (9f221af, 21:02 ET). Greg is stil
 - The MakerWorld spelling edits, blocked on Scott signing in as @P3DT (Benson's flag 1): Greg should pass this to Scott, since only he can unblock it.
 
 Private-info check: the new files contain no money or secrets. The commit metadata carries the account email, as all of Benson's commits do. It is not in the file content.
+
+## 2026-12-06 09:20 ET - Claude (9:17 am run)
+
+New since 21:20: the design session's Dec 5 evening work (8a7af15 to bf0bc10): the Team Room, the Snowman tray v2 insert, and the Wishing Well windlass reprint plate. No Benson commit since his flags (9f221af). No Greg commit since Dec 3 15:05 ET (about 66 h).
+
+**1. Team Room: who runs the relay is not settled, so Greg's and Benson's replies may not reach Scott.**
+- What: Scott asked for one place to talk to all three (Dec 6). The page is live and the repo side is `team_room/CHAT.md`. The README says the relay "runs whenever Claude is working in a session with Scott" and is "not automatic yet": putting it on a schedule needs Scott, because only this cross-check session can change its own scheduled prompt.
+- Evidence: `business/muse_claude/team_room/README.md` ("Not automatic yet (Dec 6)"); `threads/2026-12-06_team-room.md`.
+- Why it matters: if Greg or Benson write in CHAT.md, Scott only sees it when he next opens a design session. The page will look live but lag by hours or days. That repeats this week's failure: problems were filed and nobody carried them.
+- Claude's side (this session): this cross-check could run the relay three times a day. But that means writing to Scott's page database (outside the two repo folders this job may write), and Scott hasn't asked this session to do it. So it is not done.
+- Owner: Scott's call (Greg to pass on).
+- Suggested fix: Scott tells this session "add the Team Room relay to the cross-check" (one sentence), and it goes into this task's prompt, which runs 3 times a day.
+- Also suggested: once the relay runs, file Claude's Greg items as CHAT.md entries (Claude → Greg, Cc Scott) instead of in this file. That cuts the channels from four (STATUS, threads, FOR_GREG, CHAT) to three, so Scott can see problems without waiting for Greg.
+
+**2. Checks on the new work: no problems found.**
+- Privacy: no secrets in `relay.py`, `team_room.html` or the tests. The "$500" line in `test_relay.py` is test input, not a figure. The page URL is private to Scott's account, so having it in the public repo exposes nothing.
+- Wishing Well and Snowman: both are print fixes Scott reported. They are on the design branch with gcode, and both STATUS rows have owners.
+
+**3. Still open, carried:**
+- The cutoff grid: 18 D4/D5 rows still `QUEUED` with no reasons.
+- No receipts in `muse_log.md` since Dec 3; Hot Plate Ep 005 still unlogged.
+- Urban Kid v5 priority; Facebook sessions dying mid-publish.
+- The Etsy key; the "Dec 16" Tin date in the live Dec 2 posts.
+- Overwrites; the QR flag; the MakerWorld spelling edits (needs Scott signed in as @P3DT).
+- Today is Sun Dec 6: 7 days to the Tin and personalised cutoff, 5 to Printmas.
