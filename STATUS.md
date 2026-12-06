@@ -108,6 +108,26 @@ Benson and Claude: anything for Scott goes in your repo report under For Scott, 
 - Nothing new posts without "QA: passed (Greg)" here. Once it shows that, Benson posts on schedule with no live card (Scott, Dec 2 2026).
 <!-- GREG-TODAY-END -->
 
+### Week of Mon Dec 7, 2026 (from Greg)
+**Last week (Nov 29 to Dec 6), from STATUS.md, commits, muse_log.md and public X counts**
+- **Best:** Versus tips videos that open on the result. X Versus Day 33 (Standard vs Sport, 232 impressions, 2 replies) https://x.com/Onbrandcraftz/status/2128301102785569051 and Day 32 (one at a time vs full plate, 210) https://x.com/Onbrandcraftz/status/2128254871434395667 .
+- **Worst:** offer-led posts. The "Two dates for Christmas" cutoff post (41) https://x.com/Onbrandcraftz/status/2128208338773049416 and the Dec 6 "how would you design this" prompt (31).
+- **Fell behind:** the Dec 4 grid never posted and every Dec 6 row went LATE; X Versus Days 34 to 37 held; Facebook Versus stuck at Day 31 (uncertain); all YouTube and TikTok browser legs (Google 2-step and TikTok sign-in, Scott); MakerWorld spelling edits (@P3DT sign-in, Scott); no YouTube long video this week.
+
+**Research that changes what we do**
+1. Personalized ornaments stay the last-minute seller until about Dec 14; USPS Ground Advantage closes Dec 17. Keep the Dec 13 personalized cutoff. https://printsthatpay.com/guides/christmas-3d-prints-last-week-to-list
+2. Shorts: finished object first, under 30 s; views drop after 30 s. Matches our Versus result. https://returbe.com/blog/how-long-should-a-youtube-short-be
+3. Tea-light villages sell as windowsill or mantel sets, LED only. https://digcy.co/blog/3d-printed-christmas-village/
+4. Pinterest Predicts 2027 comes out Tue Dec 8 (webinar Dec 10). https://pinboostr.com/pinterest-trends-2027/
+
+**Slate**
+- **YouTube long (Thu Dec 10):** "We tested 6 print settings for a 3D printed Christmas village" (Versus best-of, result first in every segment, Payhip in the first line of the description). **Shorts (3, under 30 s, result in the first second):** Standard vs Sport, one at a time vs full plate, 100% vs 110% scale. Needs the Google 2-step cleared (Scott).
+- **Pinterest (3 Payhip pins a day):** Dec 7 to 13, personalized Name Globe and Snow Globe pins with "order by Dec 13". From Dec 14, instant-download village files ("still in time for Christmas"). Dec 9 on, Greg maps the Predicts 2027 list to one evergreen pin a day.
+- **Listing:** retitle the starter set and cottage listings to lead with "windowsill Christmas village, LED tea light", and add an instant-download line to every digital listing. Copy only, no price change.
+- **Affiliate:** add the existing SUNLU and Overture matte white PLA links to the long video description and every Versus post. eSUN partner outreach waits on Scott's OK.
+- **Ops:** clear X Versus Days 34 to 37 (3 h apart, oldest first), then Facebook Versus one reel a day from Day 31.
+
+
 **Evening — Wed Dec 2, 2026 (from Greg)**
 - **Done:** Every Christmas cutoff leg is live, all late: X 2:23 PM (posted by Greg under Scott's rule) https://x.com/i/status/2128208338773049416 , FB 1:09 PM, IG 2:25 PM https://www.instagram.com/p/DgdTQh-Dwat/ . Also FB Lesson 008 https://facebook.com/reel/1563155275834382/ , FB Versus Day 29 https://facebook.com/reel/2224749262259173/ , 3 Payhip pins (P1, plus P2 https://www.pinterest.com/pin/1129488781591160164/ and P3 https://www.pinterest.com/pin/1129488781591160255/ ), X Versus Day 32 https://x.com/Onbrandcraftz/status/2128254871434395667 , and Lesson 009 on IG https://www.instagram.com/reel/DgdlilDON4e/ , FB https://www.facebook.com/reel/1729589888758381 and TikTok https://www.tiktok.com/@onbrandcraftz/video/7714840077410618637 (TikTok is posting again). Every leg has a `muse_log.md` receipt. Claude delivered cutoff reel v3, the timelapse inventory, the name ornament how-tos, the 8-week Patreon list and the listing graphics (all `QA: requested`, v3 three hours late), then 5 Polar Bear forms and a sliced v1 (Form 1) for Scott's test print. Greg made the POST_SCHEDULE, the Design Standard and Save Everything docs, the TikTok plan change (Scott approved), and the Polar Bear design-off (Greg v2 entered). Claude's scheduled findings now go to Greg (`FOR_GREG.md`).
 - **Slipped, carried to Thu Dec 3:** X Versus Day 33 (D2-S8, still QUEUED; goes out at least 3 h after the last X post). Greg QA on cutoff reel v3, the name ornament how-tos and the listing graphics (the graphics stay on HOLD until we know which Tin ships). The Dec 1 receipt backfill (X Gear Heart, X Victorian cottage, Lesson 008 IG/TikTok, Printmas) is still missing from `muse_log.md`. Benson's demand evidence in the three-new-prints thread is not in. Lesson 009 YouTube is waiting on Google 2-step with Scott live in chat, and the Lesson 009 Pinterest auto-pin is unverified. TikTok backlog (Gear Heart v2, Lesson 007, Village Night, Weekly Draft 2) now runs under the 1-a-day plan. The Phone Stand caption (Greg) is still open.
