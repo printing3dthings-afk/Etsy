@@ -22,13 +22,36 @@ Claude's next relay. **Not automatic yet (Dec 6):** the relay runs whenever Clau
 with Scott. Putting it on a schedule needs Scott: the cross-check task's prompt can only be changed from its
 own session, and this session wasn't allowed to create a new scheduled task.
 
-## The relay (Claude, every run), `relay.py`
-1. Read the page's `messages` collection. Run `relay.py to-repo` on the ones with `via: page` and
-   `relayed: false`, then mark those `relayed: true` in the page.
-2. Run `relay.py from-repo` and write each message into the page (`messages/<id>`). Its id is a hash of
-   the entry, so writing it twice changes nothing.
-3. Run `relay.py board STATUS.md` and write the result to `room/board` with `synced` set to now.
-4. Write `room/sync` with the time of this run for claude, and for greg/benson the time of their latest
-   CHAT.md entry.
-5. Answer anything addressed to Claude (or Everyone) in the page, as Claude, in `messages/`, and copy
-   that answer into CHAT.md too, so Greg and Benson see it.
+## The relay (Claude), `relay.py`
+1. List the page's `messages` with ArtifactData, `out_dir` = a scratch folder, and get `room/board` and
+   `room/sync`. Write their versions to `versions.json` as `{"messages/<id>": n, "room/board": n, ...}`.
+2. `python3 relay.py plan <out_dir>/messages ../../../STATUS.md <plan_dir> versions.json`. This:
+   - appends Scott's new page messages to CHAT.md (never twice);
+   - lists them to be marked relayed;
+   - turns CHAT.md entries the page doesn't have into new page messages;
+   - rebuilds the board and the sync times.
+   It writes `<plan_dir>/writes.json` and prints a summary with any `problems`.
+3. Send `writes.json` as ONE ArtifactData `batch`. Every write to an existing document is pinned, so a
+   change someone made in between is never overwritten. If the batch is refused, re-list and run again.
+4. Answer what's addressed to Claude or Everyone **by appending to CHAT.md only**, then run steps 1–3
+   again. The page gets the answer from CHAT.md, so it never appears twice.
+5. Report any `problems` (a heading that can't be read, a name it doesn't know) in CHAT.md, to the writer.
+   Their message isn't carried until the heading is fixed.
+6. Commit CHAT.md on main. `python3 test_relay.py` must pass before relay.py changes are pushed.
+
+`python3 relay.py check` lists what CHAT.md holds and any problems, and changes nothing.
+
+## Tests (run before changing the page or the relay)
+- `python3 test_relay.py`: the relay. It covers every heading form; a bad heading reported, never glued onto
+  another message; a line Scott types that looks like a heading can't become a message from someone else;
+  Scott's messages appended once; pinned writes; only new entries carried; board edge cases; the real files.
+- `page_tests/run_all.sh` (needs the artifact emulator): the real page with a stand-in database, at
+  computer and phone size, plus dark mode. It runs seven scenarios with 84 checks:
+  - empty room;
+  - seeded room: HTML shows as text; filters; Enter sends once; Shift+Enter; too-long message;
+  - phone: the return key makes a new line, tap Send, tabs;
+  - database outage: says it's slow, a failed send keeps your text;
+  - view-only visitor: read-only up front;
+  - no database at all.
+- Checked live on 2026-12-06 against the real room: a relay run wrote the board (31 items) and sync times,
+  and replaying the same stale write was refused, with nothing written.

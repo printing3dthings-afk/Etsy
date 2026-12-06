@@ -2,24 +2,36 @@
 """Team Room relay: the file side of the bridge between Scott's Team Room page and the repo.
 
 The page (https://claude.ai/artifact/Shoa32fD5VqELog8NQvk6h) keeps the chat in its own database.
-Greg (Grok) and Benson (Muse) can't reach that database; they read and write this repo. So Claude
-carries messages both ways at each run, through this file and CHAT.md:
+Greg (Grok) and Benson (Muse) can't reach that database; they read and write CHAT.md in this folder.
+Claude carries messages both ways. One command does the file side of a whole relay:
 
-    python3 relay.py board STATUS.md > board.json
-        STATUS.md's "Open items" table as the page's board document
-    python3 relay.py to-repo messages.json
-        appends page messages not yet in CHAT.md (relayed: false) to CHAT.md
-    python3 relay.py from-repo
-        prints CHAT.md entries written by Greg, Benson or Claude, as page messages (JSON),
-        each with a stable id, so writing them twice changes nothing
+    python3 relay.py plan PAGE_DIR STATUS.md OUT_DIR [VERSIONS.json]
 
-Claude does the database side with its ArtifactData tool: read the page's messages, run to-repo,
-mark them relayed; run from-repo and write those into the page. Nothing here talks to a network.
+PAGE_DIR    the page's messages, as ArtifactData `list` saves them with out_dir (PAGE_DIR/<id>.json)
+STATUS.md   the repo's tracker; its "## Open items" table becomes the page's board
+OUT_DIR     where the plan is written: writes.json (entries for one ArtifactData `batch`) and docs/
+VERSIONS    optional {"<collection>/<id>": version} for documents that already exist, from the same
+            listing (messages/<id>, room/board, room/sync). Writes to existing documents need them.
+
+What it does, in this order:
+1. Scott's page messages not yet relayed are appended to CHAT.md (once: an entry already there is
+   never written twice), and are listed to be marked `relayed: true` in the page.
+2. CHAT.md entries from Greg, Benson or Claude that the page doesn't have yet become new page
+   messages. Each id is a hash of the entry, so the same entry always has the same id.
+3. STATUS.md's Open items become room/board; room/sync gets this run's time and each person's
+   latest CHAT.md entry.
+4. Anything in CHAT.md that looks like an entry but can't be read safely (a wrong heading, an
+   unknown name) is reported under "problems" and is NOT carried, never glued onto another message.
+
+    python3 relay.py check          lists CHAT.md's entries and any problems, changes nothing
+
+Nothing here talks to a network. Claude makes the ArtifactData calls.
 """
 import hashlib
 import json
 import re
 import sys
+import time
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -28,83 +40,179 @@ HERE = Path(__file__).resolve().parent
 CHAT = HERE / "CHAT.md"
 ET = ZoneInfo("America/Indiana/Indianapolis")
 NAMES = {"scott": "Scott", "claude": "Claude", "greg": "Greg", "benson": "Benson", "all": "Everyone"}
-HEAD = re.compile(r"^### (\d{4}-\d{2}-\d{2} \d{1,2}:\d{2}) ET \| (\w+) → (\w+)\s*$")
+ALIASES = {"grok": "greg", "muse": "benson", "everyone": "all", "team": "all", "all": "all"}
+# A line that starts like an entry heading: "### 2026-12-06 ..." (tolerant, so a slightly wrong heading
+# is caught and reported instead of being read as part of the message above it).
+HEADING_LIKE = re.compile(r"^#{2,4}\s*\d{4}-\d{1,2}-\d{1,2}\b")
+HEAD = re.compile(r"^#{2,4}\s*(\d{4}-\d{2}-\d{2})[ T]+(\d{1,2}):(\d{2})\s*(?:ET|EST|EDT)?\s*\|\s*"
+                  r"([A-Za-z]+)\s*(?:→|->|=>|—>|to)\s*([A-Za-z]+)\s*$", re.IGNORECASE)
 
 
-def owners(cell):
-    c = cell.lower()
-    return [k for k in ("claude", "greg", "benson", "scott") if k in c]
+def person(name):
+    n = name.strip().lower()
+    n = ALIASES.get(n, n)
+    return n if n in NAMES else None
 
 
-def board(status_path):
-    lines = Path(status_path).read_text().splitlines()
-    i = next(k for k, l in enumerate(lines) if l.strip() == "## Open items")
+def parse_chat(text):
+    """Entries and problems. An entry runs from its heading to the next heading-like line."""
+    entries, problems, cur = [], [], None
+    for no, line in enumerate(text.splitlines(), 1):
+        if HEADING_LIKE.match(line):
+            if cur:
+                entries.append(cur)
+            cur = None
+            h = HEAD.match(line)
+            who = to = None
+            if h:
+                d, hh, mm, who_raw, to_raw = h.groups()
+                who, to = person(who_raw), person(to_raw)
+            if not h or not who or not to or who == "all":
+                problems.append(f"CHAT.md line {no}: can't read this heading, so its message was not carried: {line.strip()[:120]}")
+                continue
+            try:
+                when = datetime.strptime(f"{d} {int(hh):02d}:{mm}", "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+            except ValueError:
+                problems.append(f"CHAT.md line {no}: bad date or time, message not carried: {line.strip()[:120]}")
+                continue
+            cur = {"line": no, "when": when, "author": who, "to": to, "lines": []}
+        elif cur is not None:
+            cur["lines"].append(line)
+    if cur:
+        entries.append(cur)
+    out = []
+    for e in entries:
+        body = "\n".join(e["lines"]).strip()
+        if not body:
+            problems.append(f"CHAT.md line {e['line']}: entry has no message under its heading")
+            continue
+        stamp = e["when"].strftime("%Y-%m-%d %H:%M")
+        mid = "r" + hashlib.sha1(f"{stamp}|{e['author']}|{body}".encode()).hexdigest()[:16]
+        out.append({"id": mid, "author": e["author"], "to": e["to"], "text": body,
+                    "ts": int(e["when"].timestamp() * 1000), "via": "repo", "line": e["line"]})
+    return out, problems
+
+
+def chat_block(m):
+    """Scott's page message as a CHAT.md entry. A line inside it that looks like a heading is indented
+    one space, so nothing Scott types can ever be read as a message from someone else."""
+    t = datetime.fromtimestamp(m["ts"] / 1000, ET).strftime("%Y-%m-%d %H:%M")
+    body = "\n".join((" " + l) if HEADING_LIKE.match(l) else l for l in str(m["text"]).strip().splitlines())
+    to = m.get("to") if m.get("to") in NAMES else "all"
+    return f"\n### {t} ET | {NAMES.get(m['author'], 'Scott')} → {NAMES[to]}\n{body}\n"
+
+
+def read_page(page_dir):
+    msgs = []
+    for f in sorted(Path(page_dir).glob("*.json")):
+        try:
+            d = json.loads(f.read_text())
+        except ValueError:
+            continue
+        if isinstance(d, dict) and isinstance(d.get("ts"), (int, float)) and isinstance(d.get("text"), str):
+            msgs.append({"id": f.stem, **d})
+    return msgs
+
+
+def board(status_text):
+    lines = status_text.splitlines()
+    try:
+        i = next(k for k, l in enumerate(lines) if l.strip() == "## Open items")
+    except StopIteration:
+        raise SystemExit("relay: STATUS.md has no '## Open items' section, so the board was not changed")
     rows = []
     for l in lines[i + 1:]:
         if l.startswith("## "):
             break
-        if not l.startswith("|") or l.startswith("|---") or l.startswith("| Item |"):
+        s = l.strip()
+        if not s.startswith("|") or re.match(r"^\|\s*:?-{3,}", s) or re.match(r"^\|\s*Item\s*\|", s):
             continue
-        cells = [c.strip() for c in l.strip().strip("|").split("|")]
+        cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", s.strip("|"))]
         if len(cells) < 5:
             continue
         item, owner, nxt, blocked, due = cells[:5]
-        clean = lambda s: re.sub(r"\*\*|`", "", s)
+        clean = lambda x: re.sub(r"\*\*|`", "", x)
         nxt = clean(nxt)
-        rows.append({"title": clean(item), "owners": owners(owner) or ["scott"],
+        rows.append({"title": clean(item),
+                     "owners": [k for k in ("claude", "greg", "benson", "scott") if k in owner.lower()],
                      "next": nxt if len(nxt) <= 320 else nxt[:317].rsplit(" ", 1)[0] + "…",
                      "blocked": clean(blocked), "due": clean(due),
                      "done": "DONE" in item or due.lower().startswith("done")})
     return {"items": rows, "source": "STATUS.md › Open items (main)"}
 
 
-def to_repo(messages_json):
-    msgs = json.loads(Path(messages_json).read_text())
-    new = [m for m in msgs if m.get("via") == "page" and not m.get("relayed")]
-    if not new:
-        print("nothing to relay")
-        return []
-    text = CHAT.read_text() if CHAT.exists() else ""
-    with CHAT.open("a") as f:
-        for m in sorted(new, key=lambda m: m["ts"]):
-            t = datetime.fromtimestamp(m["ts"] / 1000, ET).strftime("%Y-%m-%d %H:%M")
-            block = f"\n### {t} ET | {NAMES.get(m['author'], m['author'])} → {NAMES.get(m.get('to', 'all'), 'Everyone')}\n{m['text'].strip()}\n"
-            if block not in text:
-                f.write(block)
-    print(f"relayed {len(new)}")
-    return [m["id"] for m in new if "id" in m]
+def plan(page_dir, status_path, out_dir, versions=None, now_ms=None):
+    versions = versions or {}
+    now_ms = now_ms or int(time.time() * 1000)
+    out = Path(out_dir)
+    (out / "docs").mkdir(parents=True, exist_ok=True)
+    page = read_page(page_dir)
+    have = {m["id"] for m in page}
+    writes, summary = [], {"to_chat": 0, "marked": 0, "to_page": 0, "problems": []}
 
-
-def from_repo():
-    out, cur = [], None
-    for l in (CHAT.read_text().splitlines() if CHAT.exists() else []):
-        h = HEAD.match(l)
-        if h:
-            if cur:
-                out.append(cur)
-            when, who, to = h.groups()
-            cur = {"when": when, "author": who.lower(), "to": to.lower(), "lines": []}
-        elif cur is not None:
-            cur["lines"].append(l)
-    if cur:
-        out.append(cur)
-    msgs = []
-    for m in out:
-        if m["author"] == "scott":       # Scott's come from the page already
+    # 1. page -> CHAT.md
+    chat = CHAT.read_text() if CHAT.exists() else ""
+    pending = sorted([m for m in page if m.get("via") == "page" and m.get("relayed") is False], key=lambda m: m["ts"])
+    add = ""
+    for m in pending:
+        b = chat_block(m)
+        if b not in chat and b not in add:
+            add += b
+            summary["to_chat"] += 1
+    if add:
+        with CHAT.open("a") as f:
+            f.write(add)
+        chat += add
+    for m in pending:
+        key = f"messages/{m['id']}"
+        if key not in versions:
+            summary["problems"].append(f"no version for {key}: it is in CHAT.md but couldn't be marked relayed; mark it next run")
             continue
-        text = "\n".join(m["lines"]).strip()
-        ts = int(datetime.strptime(m["when"], "%Y-%m-%d %H:%M").replace(tzinfo=ET).timestamp() * 1000)
-        to = "all" if m["to"] in ("everyone", "all") else m["to"]
-        mid = "r" + hashlib.sha1(f"{m['when']}|{m['author']}|{text}".encode()).hexdigest()[:16]
-        msgs.append({"id": mid, "author": m["author"], "to": to, "text": text, "ts": ts, "via": "repo"})
-    return msgs
+        writes.append({"op": "update", "collection": "messages", "doc_id": m["id"], "data": {"relayed": True}, "if_version": versions[key]})
+        summary["marked"] += 1
+
+    # 2. CHAT.md -> page
+    entries, problems = parse_chat(chat)
+    summary["problems"] += problems
+    for e in entries:
+        if e["author"] == "scott" or e["id"] in have:
+            continue
+        doc = {k: e[k] for k in ("author", "to", "text", "ts", "via")}
+        p = out / "docs" / f"{e['id']}.json"
+        p.write_text(json.dumps(doc, ensure_ascii=False))
+        writes.append({"op": "set", "collection": "messages", "doc_id": e["id"], "file_path": str(p)})
+        summary["to_page"] += 1
+
+    # 3. board and sync
+    b = board(Path(status_path).read_text())
+    b["synced"] = now_ms
+    (out / "board.json").write_text(json.dumps(b, ensure_ascii=False))
+    last = lambda who: max([e["ts"] for e in entries if e["author"] == who] or [0])
+    sync = {"claude": now_ms, "greg": last("greg"), "benson": last("benson")}
+    (out / "sync.json").write_text(json.dumps(sync))
+    for name, path in (("board", out / "board.json"), ("sync", out / "sync.json")):
+        w = {"op": "set", "collection": "room", "doc_id": name, "file_path": str(path)}
+        if f"room/{name}" in versions:
+            w["if_version"] = versions[f"room/{name}"]
+        writes.append(w)
+
+    (out / "writes.json").write_text(json.dumps(writes, indent=1, ensure_ascii=False))
+    summary["writes"] = len(writes)
+    summary["board_items"] = len(b["items"])
+    return summary
 
 
 if __name__ == "__main__":
-    cmd = sys.argv[1]
-    if cmd == "board":
-        print(json.dumps(board(sys.argv[2]), indent=1))
-    elif cmd == "to-repo":
-        print(json.dumps(to_repo(sys.argv[2])))
-    elif cmd == "from-repo":
-        print(json.dumps(from_repo(), indent=1))
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    if cmd == "plan":
+        v = json.loads(Path(sys.argv[5]).read_text()) if len(sys.argv) > 5 else {}
+        print(json.dumps(plan(sys.argv[2], sys.argv[3], sys.argv[4], v), indent=1))
+    elif cmd == "check":
+        entries, problems = parse_chat(CHAT.read_text() if CHAT.exists() else "")
+        for e in entries:
+            print(f"line {e['line']}: {NAMES[e['author']]} → {NAMES[e['to']]}, {len(e['text'])} chars, id {e['id']}")
+        for p in problems:
+            print("PROBLEM", p)
+        sys.exit(1 if problems else 0)
+    else:
+        sys.exit(__doc__)

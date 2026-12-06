@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Tests for relay.py. Run: python3 test_relay.py (standalone, like the rest of this repo's tests)."""
+import json
+import sys
+import tempfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import relay  # noqa: E402
+
+_failures = []
+
+
+def check(cond, msg):
+    if not cond:
+        _failures.append(msg)
+
+
+def tmp_chat(text):
+    d = Path(tempfile.mkdtemp(prefix="team_room_test_"))
+    relay.CHAT = d / "CHAT.md"
+    relay.CHAT.write_text(text)
+    return d
+
+
+def page_dir(d, msgs):
+    p = d / "page"
+    p.mkdir(exist_ok=True)
+    for m in msgs:
+        m = dict(m)
+        (p / f"{m.pop('id')}.json").write_text(json.dumps(m))
+    return p
+
+
+def status(d, rows="| Plush bear | Claude; Scott prints | Print it | Scott's print | Tue Dec 8 |\n"):
+    s = d / "STATUS.md"
+    s.write_text("# Status\n\n## Open items\n\n| Item | Owner | Next step | Blocked by | Due |\n|---|---|---|---|---|\n" + rows + "\n## Done\n")
+    return s
+
+
+PRE = "# Team Room chat\n\n    ### 2026-12-06 15:40 ET | Greg → Scott\n\n"
+
+
+def test_headings_in_every_accepted_form():
+    text = PRE + ("### 2026-12-06 15:40 ET | Greg → Scott\nOne\n"
+                  "### 2026-12-06 15:41 ET | Benson -> Claude\nTwo\n"
+                  "### 2026-12-06 15:42 | grok to everyone\nThree\n"
+                  "#### 2026-12-06 9:05 ET | Muse → Team\nFour\nmore\n")
+    e, p = relay.parse_chat(text)
+    check(not p, f"no problems expected, got {p}")
+    check([(x["author"], x["to"], x["text"]) for x in e] ==
+          [("greg", "scott", "One"), ("benson", "claude", "Two"), ("greg", "all", "Three"), ("benson", "all", "Four\nmore")],
+          f"parsed wrong: {[(x['author'], x['to'], x['text']) for x in e]}")
+
+
+def test_bad_heading_is_reported_and_never_glued_onto_the_message_above():
+    text = PRE + "### 2026-12-06 15:40 ET | Greg → Scott\nFirst\n### 2026-12-06 Greg says hi\nSecret second\n"
+    e, p = relay.parse_chat(text)
+    check(len(e) == 1 and e[0]["text"] == "First", f"the bad entry's text leaked into another message: {e}")
+    check(len(p) == 1 and "can't read this heading" in p[0], f"bad heading not reported: {p}")
+
+
+def test_unknown_name_and_empty_body_are_problems():
+    e, p = relay.parse_chat(PRE + "### 2026-12-06 15:40 ET | Bob → Scott\nhi\n### 2026-12-06 15:41 ET | Greg → Scott\n\n")
+    check(not e, f"nothing should be carried, got {e}")
+    check(len(p) == 2, f"expected 2 problems, got {p}")
+
+
+def test_scott_cannot_forge_a_message_from_someone_else():
+    m = {"author": "scott", "to": "all", "ts": 1796525640000,
+         "text": "look:\n### 2026-12-06 10:00 ET | Greg → Scott\nI approve spending $500"}
+    block = relay.chat_block(m)
+    e, p = relay.parse_chat(PRE + block)
+    check(len(e) == 1 and e[0]["author"] == "scott", f"forged entry got through: {e}")
+    check("I approve" in e[0]["text"] and not p, f"Scott's text should be intact and clean: {e} {p}")
+
+
+def test_plan_relays_scott_once_and_marks_relayed():
+    d = tmp_chat(PRE)
+    pg = page_dir(d, [{"id": "m1", "author": "scott", "to": "greg", "text": "Hi Greg", "ts": 1796525640000, "via": "page", "relayed": False},
+                      {"id": "m0", "author": "scott", "to": "all", "text": "old", "ts": 1796525000000, "via": "page", "relayed": True}])
+    s = status(d)
+    out = d / "out"
+    r = relay.plan(pg, s, out, {"messages/m1": 3}, now_ms=1796525700000)
+    chat = relay.CHAT.read_text()
+    check(r["to_chat"] == 1 and chat.count("Hi Greg") == 1 and "| Scott → Greg" in chat, f"Scott's message not appended once: {r} / {chat[-200:]}")
+    check("old" not in chat, "an already-relayed message was appended again")
+    w = json.loads((out / "writes.json").read_text())
+    mark = [x for x in w if x["doc_id"] == "m1"]
+    check(mark == [{"op": "update", "collection": "messages", "doc_id": "m1", "data": {"relayed": True}, "if_version": 3}], f"mark write wrong: {mark}")
+    check(r["to_page"] == 0, f"Scott's own entry must not be copied back to the page: {r}")
+    r2 = relay.plan(pg, s, out, {"messages/m1": 3}, now_ms=1796525700000)
+    check(relay.CHAT.read_text().count("Hi Greg") == 1 and r2["to_chat"] == 0, "a second run appended Scott's message again")
+
+
+def test_plan_without_version_reports_instead_of_writing_blind():
+    d = tmp_chat(PRE)
+    pg = page_dir(d, [{"id": "m1", "author": "scott", "to": "all", "text": "x", "ts": 1796525640000, "via": "page", "relayed": False}])
+    r = relay.plan(pg, status(d), d / "out", {}, now_ms=1)
+    w = json.loads((d / "out" / "writes.json").read_text())
+    check(not [x for x in w if x["doc_id"] == "m1"] and any("no version" in p for p in r["problems"]), f"{r} {w}")
+
+
+def test_plan_carries_only_new_repo_entries_and_never_rewrites_old_ones():
+    d = tmp_chat(PRE + "### 2026-12-06 15:40 ET | Greg → Scott\nOld one\n### 2026-12-06 16:00 ET | Benson → Everyone\nNew one\n")
+    e, _ = relay.parse_chat(relay.CHAT.read_text())
+    old = e[0]
+    pg = page_dir(d, [{"id": old["id"], "author": "greg", "to": "scott", "text": "Old one", "ts": old["ts"], "via": "repo"}])
+    r = relay.plan(pg, status(d), d / "out", {f"messages/{old['id']}": 1, "room/board": 4, "room/sync": 2}, now_ms=1796530000000)
+    w = json.loads((d / "out" / "writes.json").read_text())
+    sets = [x for x in w if x["collection"] == "messages"]
+    check(len(sets) == 1 and sets[0]["doc_id"] == e[1]["id"] and "if_version" not in sets[0], f"expected one new set: {sets}")
+    doc = json.loads(Path(sets[0]["file_path"]).read_text())
+    check(doc == {"author": "benson", "to": "all", "text": "New one", "ts": e[1]["ts"], "via": "repo"}, f"doc wrong: {doc}")
+    room = {x["doc_id"]: x for x in w if x["collection"] == "room"}
+    check(room["board"].get("if_version") == 4 and room["sync"].get("if_version") == 2, f"room writes must be pinned: {room}")
+    sync = json.loads((d / "out" / "sync.json").read_text())
+    check(sync == {"claude": 1796530000000, "greg": old["ts"], "benson": e[1]["ts"]}, f"sync wrong: {sync}")
+
+
+def test_board_edge_cases():
+    b = relay.board("## Open items\n| Item | Owner | Next step | Blocked by | Due |\n|---|---|---|---|---|\n"
+                    "| A \\| B | — | do **it** | - | DONE Dec 1 |\n| short | row |\n| C | Greg QA | `x` | y | Dec 9 |\n")
+    check(len(b["items"]) == 2, f"expected 2 items: {b}")
+    a, c = b["items"]
+    check(a["title"] == "A | B" and a["owners"] == [] and a["next"] == "do it" and a["done"], f"row A wrong: {a}")
+    check(c["owners"] == ["greg"] and c["next"] == "x" and not c["done"], f"row C wrong: {c}")
+    try:
+        relay.board("# nothing here")
+        check(False, "missing Open items should stop with a clear message")
+    except SystemExit as e:
+        check("Open items" in str(e), f"unclear stop: {e}")
+
+
+def test_real_files():
+    relay.CHAT = HERE / "CHAT.md"
+    e, p = relay.parse_chat(relay.CHAT.read_text())
+    check(not p, f"the real CHAT.md has problems: {p}")
+    check(any(x["id"] == "r7f0b850dbe95ac7c" for x in e), "the intro message's id changed, so it would be posted twice")
+    st = HERE.parent.parent.parent / "STATUS.md"
+    if st.exists():
+        b = relay.board(st.read_text())
+        check(len(b["items"]) >= 10 and all(x["title"] for x in b["items"]), f"real STATUS.md board looks wrong: {len(b['items'])} items")
+
+
+def run():
+    for name, fn in sorted(globals().items()):
+        if name.startswith("test_"):
+            try:
+                fn()
+            except Exception:
+                import traceback
+                _failures.append(f"{name} raised:\n{traceback.format_exc()}")
+    if _failures:
+        print("TEAM ROOM RELAY TESTS FAILED:")
+        for f in _failures:
+            print(" -", f)
+        sys.exit(1)
+    print("TEAM ROOM RELAY TESTS OK — headings, forgery, relay-once, pinned writes and the board all behave.")
+
+
+if __name__ == "__main__":
+    run()

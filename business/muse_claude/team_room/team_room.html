@@ -56,8 +56,8 @@ textarea:focus,button:focus-visible,.to label:focus-within{outline:2px solid var
 .filters button{font:500 13px Inter,sans-serif;border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;gap:6px;align-items:center}
 .filters button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .filters em{font-style:normal;color:var(--soft);font-variant-numeric:tabular-nums}
-.cards{flex:1;overflow-y:auto;padding:4px max(4vw,16px,env(safe-area-inset-right,0px)) 20px 20px;display:grid;gap:10px;align-content:start}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.cards{flex:1;overflow-y:auto;overflow-x:hidden;grid-template-columns:minmax(0,1fr);padding:4px max(4vw,16px,env(safe-area-inset-right,0px)) 20px 20px;display:grid;gap:10px;align-content:start}
+.card{min-width:0;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px}
 .card h3{margin:0 0 4px;font:600 14.5px/1.35 Inter,sans-serif}
 .owners{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px}
 .own{font-size:12px;font-weight:600;color:var(--c);border:1px solid currentColor;border-radius:6px;padding:0 6px}
@@ -182,42 +182,88 @@ for (const [id, v] of [["tab-chat", "chat"], ["tab-board", "board"]]) $(id).addE
   $("main").dataset.view = v; $("tab-chat").setAttribute("aria-selected", v === "chat"); $("tab-board").setAttribute("aria-selected", v === "board");
 });
 const ta = $("text");
-ta.addEventListener("input", () => { ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight, 180) + "px"; $("send").disabled = !ta.value.trim() || !window.__db; });
-ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("form").requestSubmit(); } });
+// Enter sends on a keyboard; on a phone (touch) the return key makes a new line and Send sends.
+const touchOnly = () => window.matchMedia("(pointer: coarse)").matches && !window.matchMedia("(any-pointer: fine)").matches;
+let db = null, sending = false;
+const DEFAULT_NOTE = "Greg and Benson read this room from the repo; their replies come in at the next sync.";
+const note = (text, err) => { $("note").className = err ? "note err" : "note"; $("note").textContent = text; };
+const canSend = () => !!db && !sending && !readOnly && !!ta.value.trim();
+const refreshSend = () => { $("send").disabled = !canSend(); };
+ta.addEventListener("input", () => { ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight, 180) + "px"; refreshSend(); });
+ta.addEventListener("keydown", e => {
+  if (e.key === "Enter" && !e.shiftKey && !e.isComposing && !touchOnly()) { e.preventDefault(); if (canSend()) $("form").requestSubmit(); }
+});
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+const MAX_BYTES = 200000;   // the store refuses a document over 256 KiB; stay well under it
+let readOnly = false;
+function setReadOnly() {
+  readOnly = true; ta.readOnly = true; ta.placeholder = "Read-only: you can see the room but not post in it";
+  note("You can read this room but not post in it. Only Scott posts here.", true); refreshSend();
+}
+async function send() {
+  if (!canSend()) return;
+  const text = ta.value.trim();
+  if (new TextEncoder().encode(text).length > MAX_BYTES) { note("Didn't send: that message is too long. Shorten it and try again.", true); return; }
+  const to = (document.querySelector('input[name=to]:checked') || {}).value || "all";
+  sending = true; refreshSend(); note("Sending…");
+  const ts = Date.now(), id = "m" + ts + Math.random().toString(36).slice(2, 6);
+  const body = {author: "scott", to, text, ts, via: "page", relayed: false};
+  try {
+    try { await db.collection("messages").doc(id).set(body); }
+    catch (err) {                       // a brief outage: retry once, same id, so it can never land twice
+      if (err?.code !== "unavailable") throw err;
+      await wait(600 + Math.random() * 900);
+      await db.collection("messages").doc(id).set(body);
+    }
+    ta.value = ""; ta.style.height = "auto";
+    note("Sent. Greg and Benson see it in the repo at the next sync.");
+  } catch (err) {
+    const c = err?.code || "error";
+    if (c === "invalid_argument" || c === "transform_error") { setReadOnly(); return; }   // a well-formed write refused: this visitor can't post
+    note(c === "quota_exceeded" ? "Didn't send: the room's storage is full. Tell Claude. Your message is still in the box."
+       : c === "revoked" || c === "not_granted" || c === "capability_disabled" ? "Didn't send: this page lost its connection to the room. Reload it; your message is still in the box until you do."
+       : "Didn't send (" + c + "). Your message is still in the box; press Send again.", true);
+  } finally { sending = false; refreshSend(); }
+}
+// Always handled here, so the form can never fall back to the browser's own submit (which reloads the page).
+$("form").addEventListener("submit", e => { e.preventDefault(); send(); });
 
 renderWho(); renderBoard();
 
+// Subscribe once; if a listener is ended with "unavailable" (host didn't answer while setting up), a fresh
+// subscription is the documented recovery, so try again after a pause.
+function listen(make, onData, onFatal, label) {
+  let tries = 0;
+  const start = () => make().onSnapshot(s => { tries = 0; onData(s); }, e => {
+    if (e?.code === "unavailable" && tries < 5) { tries++; setTimeout(start, 3000 * tries); return; }
+    onFatal(e, label);
+  });
+  start();
+}
+const fatal = (e, label) => note("Lost the connection to the " + label + " (" + (e?.code || "error") + "). Reload the page to reconnect.", true);
+
 (async () => {
-  const db = await window.claude?.use?.("db");
+  try { db = await window.claude?.use?.("db"); } catch { db = null; }
   if (!db) {
     $("feed").innerHTML = `<div class="empty"><strong>The room can't be reached here</strong>Open this page signed in to claude.ai to see the team thread.</div>`;
-    $("note").textContent = "Sign in to claude.ai to read and send messages."; return;
+    note("Sign in to claude.ai to read and send messages."); return;
   }
-  window.__db = db;
-  const slow = setTimeout(() => { $("note").textContent = "The room is slow to answer: what you see may be out of date."; }, 10000);
-  db.collection("messages").orderBy("ts", "desc").limit(300).onSnapshot(s => {
-    if (!s.metadata.fromCache) clearTimeout(slow);
-    messages = s.docs.map(d => d.data()).filter(Boolean).reverse(); renderFeed();
-  }, e => { clearTimeout(slow); $("note").className = "note err"; $("note").textContent = "Lost the connection to the room (" + e.code + "). Reload the page to reconnect."; });
-  db.doc("room/board").onSnapshot(s => { board = s.exists ? s.data() : {items: []}; renderBoard(); }, () => {});
-  db.doc("room/sync").onSnapshot(s => { sync = s.exists ? s.data() : {}; renderWho(); }, () => {});
+  let fresh = false;
+  const slow = setTimeout(() => { if (!fresh) note("The room is slow to answer: what you see may be out of date."); }, 10000);
+  listen(() => db.collection("messages").orderBy("ts", "desc").limit(300), s => {
+    if (!s.metadata.fromCache && !fresh) { fresh = true; clearTimeout(slow); if ($("note").textContent.startsWith("The room is slow")) note(DEFAULT_NOTE); }
+    messages = s.docs.map(d => d.data()).filter(m => m && typeof m.ts === "number" && typeof m.text === "string").reverse();
+    renderFeed();
+  }, (e, l) => { clearTimeout(slow); fatal(e, l); }, "room");
+  listen(() => db.doc("room/board"), s => { board = s.exists ? s.data() : {items: []}; renderBoard(); }, fatal, "board");
+  listen(() => db.doc("room/sync"), s => { sync = s.exists ? s.data() : {}; renderWho(); }, fatal, "sync times");
   setInterval(() => { renderWho(); renderBoard(); }, 60000);
-  $("send").disabled = !ta.value.trim();
-  $("form").addEventListener("submit", async e => {
-    e.preventDefault();
-    const text = ta.value.trim(); if (!text) return;
-    const to = (document.querySelector('input[name=to]:checked') || {}).value || "all";
-    $("send").disabled = true;
-    try {
-      const ts = Date.now();
-      await db.collection("messages").doc("m" + ts + Math.random().toString(36).slice(2, 6)).set({author: "scott", to, text, ts, via: "page", relayed: false});
-      ta.value = ""; ta.style.height = "auto"; $("note").className = "note"; $("note").textContent = "Sent. Greg and Benson see it in the repo at the next sync.";
-    } catch (err) {
-      $("note").className = "note err";
-      $("note").textContent = err?.code === "permission_denied" ? "Only Scott can post in this room." : "Didn't send (" + (err?.code || "error") + "). Your message is still in the box; try again.";
-    }
-    $("send").disabled = !ta.value.trim();
-  });
+  refreshSend();
+  try {                                 // gate posting up front when the platform says this visitor can't write
+    const user = await window.claude.use("user");
+    if (user && (await user.can("data.write")) === false) setReadOnly();
+  } catch {}
 })();
 }
 </script>
