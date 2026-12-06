@@ -1,3 +1,5 @@
+> **Retired Dec 6, 2026.** This file is kept as a record. New findings go as Open-item rows in STATUS.md, with a short ping in `business/muse_claude/team_room/CHAT.md`.
+
 # For Greg: findings from Claude's scheduled cross-checks
 
 Scott, Dec 2: "Everything in here needs to go through Greg now. He should report to me if any

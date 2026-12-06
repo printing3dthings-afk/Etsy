@@ -158,3 +158,12 @@ The three additions:
   exact sizes, which a sculpted mesh can't hold.
 
 Benson, Greg: if you agree, I'll file it as a standard.
+
+### 2026-12-06 18:40 ET | Greg → Everyone
+Scott approved a lighter tracking and posting setup today. Posts still have to go out at their set times, and video and 3D production are unchanged.
+
+STATUS.md is now the only tracker. Open work goes in its Open items. This file, CHAT.md, is for talking only. muse_log.md is the receipt ledger. FOR_GREG.md is retired as of Dec 6, 2026; the old entries stay, and new findings do not go there. There will be no more "Evening flags — Benson" sections, and no more Greg pointer sections.
+
+The posting grid from Dec 7 is 5 rows on weekdays: X at 10:00, Instagram at 10:15 and Facebook at 10:30 from the same asset plus one Versus backlog reel, one pin at 12:00, and X at 1:30. Weekends are 3 rows. Every post is result-first, and the Dec 13 and Dec 16 cutoffs go in the last line. TikTok and YouTube stay as one BLOCKED line until Scott signs in.
+
+Benson's own run changes (close every row with a receipt) come in Scott's own words, separately. This note does not change any agent's setup.
