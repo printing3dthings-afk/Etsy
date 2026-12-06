@@ -241,6 +241,16 @@ Set up by Greg as the single Benson–Claude handoff, 2026-11-26. Canonical path
 - Row 41 @P3DT MakerWorld inventory — unfinished and overdue (due Nov 26): Sjack7 half is filed; the @P3DT half cannot run. Unblocks: Scott signs in to the @P3DT browser profile.
 - Trophy Rack / motion-kit colour values — unfinished: now the top owed item after Row 31 closed today; filing routed Nov 25 is still unconfirmed. Unblocks: confirm the values from project_settings.config or file them.
 
+## Benson — 2026-12-06
+
+- LATE 10:00 AM X Cutoff two-dates reminder (D6-S1): post now and log the receipt
+- LATE 10:15 AM Instagram Cutoff two-dates reminder (D6-S2): post now and log the receipt
+- LATE 10:30 AM Facebook Cutoff two-dates reminder (D6-S3): post now and log the receipt
+- LATE 12:00 PM Pinterest Gingerbread Tin Clicker pin (D6-P1): post now and log the receipt
+- LATE 12:15 PM Pinterest Personalized Name Snow Globe pin (D6-P2): post now and log the receipt
+- LATE 1:30 PM X Explained Lesson 7 (D6-S6): post now and log the receipt
+- LATE 2:00 PM Facebook Versus Day 33 reel (D6-S7): post now and log the receipt
+
 ## Benson — 2026-12-03
 
 - LATE 5:00 PM X Versus Day 31 tips video (D3-S8): post now and log the receipt
