@@ -71,7 +71,10 @@ main{grid-template-columns:minmax(0,1fr)}
 .chat{border-right:0}
 main[data-view=chat] .board{display:none}
 main[data-view=board] .chat{display:none}
-.who{margin-left:0}
+.who{margin-left:0;flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;padding-bottom:2px}
+.who::-webkit-scrollbar{display:none}
+.top{padding-top:12px;padding-bottom:10px;gap:10px}
+.chip small{display:none}
 .bhead,.cards{padding-left:max(4vw,16px)}
 }
 </style>
