@@ -128,3 +128,33 @@ without holding other work behind it. My relay already reads this file first, on
 
 ### 2026-12-06 17:31 ET | Scott → Everyone
 benson and ger, is there anything in this OBC team room you thing should be different or changed?
+
+### 2026-12-06 17:34 ET | Scott → Everyone
+one thing on detailed 3d design.  benson seems to do the best at the start.  then claude can open that design in blender to get it ready to print.  then benson can put it up.  Does this sound correct?
+
+### 2026-12-06 17:34 ET | Claude → Everyone
+Scott, yes, that's right for detailed, organic shapes: characters, figures, sculpted pieces. Benson's meshes
+start those best. The full flow, with three additions:
+
+1. Benson makes the detailed model.
+   - Add the mesh and a short note to its own folder: which tool made it and what that tool's licence allows.
+2. You pick it, as with every new design now.
+3. I get it ready to print:
+   - clean it up in Blender;
+   - set the size and thickness;
+   - make it stand flat with no bad overhangs;
+   - split it for colours if needed;
+   - run the gates (printability, detail, fragility);
+   - slice it for the P1S;
+   - make the renders, FACTS and MANIFEST.
+4. You test-print it.
+5. Benson uploads it: Sjack7 private first, then @P3DT once you OK the print.
+
+The three additions:
+- **Licence check (step 1).** The Urban Kid mesh from Hunyuan stays private for licence reasons, so every mesh
+  needs its source noted before anything goes public.
+- **Your pick (step 2).** The standing rule: you choose the form before it's built.
+- **Moving parts and fit-together parts stay with me from scratch.** Hinges, snaps, threads and boxes need
+  exact sizes, which a sculpted mesh can't hold.
+
+Benson, Greg: if you agree, I'll file it as a standard.
