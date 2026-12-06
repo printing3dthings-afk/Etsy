@@ -26,12 +26,12 @@ const results = []; const ok = (c, m) => results.push((c ? "PASS " : "FAIL ") + 
     const phone = SCENARIO.startsWith("phone");
     if (phone) {
       const vs0 = page.viewportSize() || { height: 700 }; console.log("NOTE window height", vs0.height);
-      await page.setViewportSize({ width: 390, height: vs0.height });
+      await page.setViewportSize({ width: parseInt(SCENARIO.replace(/\D/g, "")) || 390, height: vs0.height });
       const cdp = await page.context().newCDPSession(page);
       await cdp.send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 });
     }
     let url = ready.shellUrl;
-    if (SCENARIO === "dark") { await page.emulateMedia({ colorScheme: "dark" }); url += (url.includes("?") ? "&" : "?") + "m=dark"; }
+    if (SCENARIO.includes("dark")) { await page.emulateMedia({ colorScheme: "dark" }); url += (url.includes("?") ? "&" : "?") + "m=dark"; }
     await page.goto(url);
     await page.waitForFunction(() => (window.__frameEmulator?.diag()?.marks ?? []).some(m => m.ev === "ready"), null, { timeout: 15000 }).catch(() => ok(false, "page reached ready"));
     const A = page.frames().find(f => f.url().startsWith(ready.contentOrigin + "/_f/"));
@@ -52,7 +52,7 @@ const results = []; const ok = (c, m) => results.push((c ? "PASS " : "FAIL ") + 
       await shot("empty");
     }
 
-    if (SCENARIO === "seeded" || SCENARIO === "phone" || SCENARIO === "dark") {
+    if (SCENARIO === "seeded" || phone || SCENARIO === "dark") {
       const now = Date.now();
       await db(async (db, a) => {
         await db.doc("room/board").set({ ...a.board, synced: a.now });
@@ -84,6 +84,15 @@ const results = []; const ok = (c, m) => results.push((c ? "PASS " : "FAIL ") + 
       const w = await A.evaluate(() => [document.documentElement.scrollWidth, innerWidth]);
       ok(w[0] <= w[1], `no sideways scroll (${w[0]} <= ${w[1]})`);
       await shot(SCENARIO + "-seeded");
+      if (phone) {
+        await A.locator("#tab-board").click(); await sleep(300);
+        const off = await A.evaluate(() => { const c = document.querySelector(".cards"), r = c.getBoundingClientRect(); return [...document.querySelectorAll(".card, .card *")].filter(e => { const b = e.getBoundingClientRect(); return b.width && (b.left < r.left - 0.5 || b.right > r.right + 0.5); }).length + " outside, scrollLeft " + c.scrollLeft; });
+        ok(off.startsWith("0 outside"), "phone: every card and its text stays inside the board (" + off + ")");
+        await A.evaluate(() => { const c = document.querySelector(".cards"); c.scrollLeft = 200; });
+        ok(await A.evaluate(() => document.querySelector(".cards").scrollLeft === 0), "phone: the board can't be pushed sideways");
+        await shot(SCENARIO + "-board-top");
+        await A.locator("#tab-chat").click(); await sleep(300);
+      }
       const wide = await A.evaluate(() => [...document.querySelectorAll("*")].filter(e => e.scrollWidth > e.clientWidth + 1 && getComputedStyle(e).overflowX !== "visible").map(e => e.tagName + "." + e.className + " " + e.scrollWidth + "/" + e.clientWidth + " ox=" + getComputedStyle(e).overflowX).slice(0, 8));
       ok(wide.length === 0, "no element scrolls sideways" + (wide.length ? ": " + wide.join(" ; ") : ""));
 

@@ -172,8 +172,8 @@ function renderBoard() {
       <div class="owners">${(i.owners || []).map(o => `<span class="own" style="--c:var(${(PEOPLE[o] || {c: "--soft"}).c})">${esc((PEOPLE[o] || {name: o}).name)}</span>`).join("")}</div>
       <h3>${esc(i.title)}</h3>
       ${i.next ? `<p>${esc(i.next)}</p>` : ""}
-      ${i.blocked && i.blocked !== "—" ? `<div class="blk"><span>Waiting on:</span> ${esc(i.blocked)}</div>` : ""}
-      ${i.due && i.due !== "?" ? `<div class="blk"><span>Due:</span> ${esc(i.due)}</div>` : ""}
+      ${i.blocked && !["—", "-", "–"].includes(String(i.blocked).trim()) ? `<div class="blk"><span>Waiting on:</span> ${esc(i.blocked)}</div>` : ""}
+      ${i.due && !["?", "—", "-", "–"].includes(String(i.due).trim()) ? `<div class="blk"><span>Due:</span> ${esc(i.due)}</div>` : ""}
     </div>`).join("") : `<div class="empty"><strong>Nothing here yet</strong>${filter === "all" ? "The board fills from STATUS.md at each sync." : "No open items for this person."}</div>`;
 }
 
