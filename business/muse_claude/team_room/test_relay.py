@@ -50,7 +50,7 @@ def test_headings_in_every_accepted_form():
     e, p = relay.parse_chat(text)
     check(not p, f"no problems expected, got {p}")
     check([(x["author"], x["to"], x["text"]) for x in e] ==
-          [("greg", "scott", "One"), ("benson", "claude", "Two"), ("greg", "all", "Three"), ("benson", "all", "Four\nmore")],
+          [("greg", "scott", "One"), ("benson", "claude", "Two"), ("greg", "all", "Three"), ("benson", "all", "Four more")],
           f"parsed wrong: {[(x['author'], x['to'], x['text']) for x in e]}")
 
 
@@ -142,6 +142,32 @@ def test_real_files():
     if st.exists():
         b = relay.board(st.read_text())
         check(len(b["items"]) >= 10 and all(x["title"] for x in b["items"]), f"real STATUS.md board looks wrong: {len(b['items'])} items")
+
+
+def test_reflow_joins_wrapped_lines_but_keeps_structure():
+    body = "The room is open. Scott writes in the page;\nGreg and Benson reply here.\n\n- one\n- two\n  indented\n> quote"
+    want = "The room is open. Scott writes in the page; Greg and Benson reply here.\n\n- one\n- two\n  indented\n> quote"
+    got = relay.reflow(body)
+    check(got == want, f"reflow wrong: {got!r}")
+    e, _ = relay.parse_chat(PRE + "### 2026-12-06 15:40 ET | Greg → Scott\nline one\nline two\n")
+    check(e[0]["text"] == "line one line two", f"parsed text not reflowed: {e[0]['text']!r}")
+
+
+def test_existing_message_text_is_corrected_in_place_and_id_kept():
+    d = tmp_chat(PRE + "### 2026-12-06 15:40 ET | Greg → Scott\nline one\nline two\n")
+    e, _ = relay.parse_chat(relay.CHAT.read_text())
+    pg = page_dir(d, [{"id": e[0]["id"], "author": "greg", "to": "scott", "text": "line one\nline two", "ts": e[0]["ts"], "via": "repo"}])
+    relay.plan(pg, status(d), d / "out", {f"messages/{e[0]['id']}": 5}, now_ms=1)
+    w = [x for x in json.loads((d / "out" / "writes.json").read_text()) if x["collection"] == "messages"]
+    check(w == [{"op": "update", "collection": "messages", "doc_id": e[0]["id"], "data": {"text": "line one line two"}, "if_version": 5}], f"expected one pinned text update: {w}")
+
+
+def test_row_with_an_extra_cell_keeps_waiting_on_and_due_in_place():
+    b = relay.board("## Open items\n| Item | Owner | Next step | Blocked by | Due |\n|---|---|---|---|---|\n"
+                    "| T | Claude | first part | stray history " + "x " * 200 + "| Benson's upload | today |\n")
+    i = b["items"][0]
+    check(i["blocked"] == "Benson's upload" and i["due"] == "today", f"columns shifted: {i['blocked'][:40]!r} / {i['due']!r}")
+    check(i["next"].startswith("first part stray history") and len(i["next"]) <= 320, f"next wrong: {len(i['next'])}")
 
 
 def run():

@@ -88,9 +88,27 @@ def parse_chat(text):
             continue
         stamp = e["when"].strftime("%Y-%m-%d %H:%M")
         mid = "r" + hashlib.sha1(f"{stamp}|{e['author']}|{body}".encode()).hexdigest()[:16]
-        out.append({"id": mid, "author": e["author"], "to": e["to"], "text": body,
+        out.append({"id": mid, "author": e["author"], "to": e["to"], "text": reflow(body),
                     "ts": int(e["when"].timestamp() * 1000), "via": "repo", "line": e["line"]})
     return out, problems
+
+
+LIST_LINE = re.compile(r"^\s*(?:[-*+>]|\d+[.)])\s")
+
+
+def reflow(body):
+    """CHAT.md is wrapped at about 110 characters to read well in a file; in the page those breaks land
+    mid-sentence. Join a paragraph's lines into one, keeping blank lines, list items, quotes and indented
+    lines as they are."""
+    out = []
+    for line in body.split("\n"):
+        prev = out[-1] if out else None
+        if (prev and line.strip() and not LIST_LINE.match(line) and not line.startswith((" ", "\t"))
+                and not prev.endswith("  ") and prev.strip()):
+            out[-1] = prev.rstrip() + " " + line.strip()
+        else:
+            out.append(line)
+    return "\n".join(out)
 
 
 def chat_block(m):
@@ -130,13 +148,14 @@ def board(status_text):
         cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", s.strip("|"))]
         if len(cells) < 5:
             continue
-        item, owner, nxt, blocked, due = cells[:5]
+        # A row with a stray extra cell keeps its last two as Blocked by / Due and the middle as Next step.
+        item, owner, nxt, blocked, due = cells[0], cells[1], " ".join(cells[2:-2]), cells[-2], cells[-1]
         clean = lambda x: re.sub(r"\*\*|`", "", x)
-        nxt = clean(nxt)
-        rows.append({"title": clean(item),
+        short = lambda x, n: x if len(x) <= n else x[:n - 3].rsplit(" ", 1)[0] + "…"
+        rows.append({"title": short(clean(item), 160),
                      "owners": [k for k in ("claude", "greg", "benson", "scott") if k in owner.lower()],
-                     "next": nxt if len(nxt) <= 320 else nxt[:317].rsplit(" ", 1)[0] + "…",
-                     "blocked": clean(blocked), "due": clean(due),
+                     "next": short(clean(nxt), 320),
+                     "blocked": short(clean(blocked), 160), "due": short(clean(due), 80),
                      "done": "DONE" in item or due.lower().startswith("done")})
     return {"items": rows, "source": "STATUS.md › Open items (main)"}
 
@@ -174,8 +193,16 @@ def plan(page_dir, status_path, out_dir, versions=None, now_ms=None):
     # 2. CHAT.md -> page
     entries, problems = parse_chat(chat)
     summary["problems"] += problems
+    on_page = {m["id"]: m for m in page}
     for e in entries:
-        if e["author"] == "scott" or e["id"] in have:
+        if e["author"] == "scott":
+            continue
+        if e["id"] in have:            # already there: only bring its text up to date (e.g. reflowed)
+            key = f"messages/{e['id']}"
+            if on_page[e["id"]].get("text") != e["text"] and key in versions:
+                writes.append({"op": "update", "collection": "messages", "doc_id": e["id"],
+                               "data": {"text": e["text"]}, "if_version": versions[key]})
+                summary["updated"] = summary.get("updated", 0) + 1
             continue
         doc = {k: e[k] for k in ("author", "to", "text", "ts", "via")}
         p = out / "docs" / f"{e['id']}.json"
