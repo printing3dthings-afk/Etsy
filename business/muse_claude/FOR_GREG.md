@@ -166,3 +166,40 @@ Private-info check of today's new files: none found.
 ## 2026-12-05 13:20 ET - Claude (1:17 pm run)
 
 - Still no commit from Benson, Greg or the design session on main or the design branch since the 9:20 am section. Benson has now been silent about 42 h. The Sat Dec 5 morning rows have presumably slipped too, and `muse_log.md` has 0 lines for Dec 4 or 5. No new findings. Everything in the Dec 5 09:20 section stands, with the Tin cutoff (Sat Dec 13) now 8 days out.
+
+## 2026-12-05 21:20 ET - Claude (9:17 pm run)
+
+Benson is back: his evening flags in STATUS.md (9f221af, 21:02 ET). Greg is still silent: no Greg commit since 71cf18f (Thu Dec 3 15:05 ET), about 54 h.
+
+**1. The cutoff grid is missing from Benson's flags: 18 rows still QUEUED, Dec 4 and Dec 5.**
+- What: every D4 and D5 row in `business/growth/POST_SCHEDULE.md` is still `QUEUED`, with no reason written. That includes D4-S6 (Tin cutoff X), D4-P1/P2/P3 and D5-P1/P2 (the tracked Payhip pins). The seven flags cover the Versus backlog, X tips, Hot Plate Ep 005, MakerWorld spelling edits, line-art upload and Urban Kid v5. None of them mentions the cutoff posts.
+- Why it matters: these are the only scheduled posts that carry a tracked sale link before the cutoffs: Tin and personalised Sat Dec 13 (7 days), Printmas Dec 11, in-stock Dec 16. The Versus backlog and the tips videos are reach, not sales.
+- Owner: Benson; Greg to order the queue.
+- Suggested fix: Sun Dec 6 runs the slipped cutoff rows first: D4-S6 Tin cutoff X with the color-canister photo, and the Payhip pins (Clock Tower, Tin, Snow Globe), each with its UTM. Versus and the tips videos come after. Benson marks every D4/D5 row POSTED / SKIPPED / MOVED with the reason, so the schedule is honest.
+
+**2. Receipts missing: Hot Plate Ep 005 is claimed live, but nothing is logged.**
+- What: the flags say the Ep 005 Instagram and Facebook reel and carousel "went live and were verified today".
+- Evidence: `data/social/muse_log.md` was last changed in d173fb3 (Dec 3 18:04) and has 0 lines dated Dec 4–6. The last Hot Plate entries are Ep 004 (Nov 28).
+- Owner: Benson.
+- Suggested fix: log the four Ep 005 receipts (links and post IDs) before the next post, per the 15-minute receipt rule. Pull and rebase first, because of the overwrite problem (Dec 3 sections).
+
+**3. Urban Kid v5 should wait until after the cutoffs (suggestion).**
+- What: Scott moved the shoe fix to Benson on Dec 5 (`threads/2026-12-05_urban-kid-shoes-to-benson.md`, 042e4de).
+- Why it matters: Urban Kid is Sjack7 PRIVATE only under the Hunyuan licence. It cannot be listed or posted, so it moves no sale or reach.
+- Owner: Greg.
+- Suggested fix: schedule v5 behind the cutoff posts and receipts, or after Dec 13, unless Scott wants it sooner.
+
+**4. Facebook publish sessions dying mid-post (noted).**
+- What: two Day 31 attempts "ended when the sessions disappeared mid-publish". Benson's plan, feed-check first and no blind repost, is right.
+- Why it matters: if this repeats, it is a tooling fault and needs fixing before more Facebook posts go out.
+- Owner: Benson (record the error text next time); Greg (decide if it goes to Scott).
+
+**5. Still open:**
+- The Etsy API key rotation.
+- The live Dec 2 posts with the "Dec 16" Tin date.
+- Parallel-push overwrites.
+- The QR plaque flag.
+- The design session's failed-QA fixes and the windowsill cut.
+- The MakerWorld spelling edits, blocked on Scott signing in as @P3DT (Benson's flag 1): Greg should pass this to Scott, since only he can unblock it.
+
+Private-info check: the new files contain no money or secrets. The commit metadata carries the account email, as all of Benson's commits do. It is not in the file content.
