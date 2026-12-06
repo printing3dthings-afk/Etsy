@@ -18,8 +18,9 @@ https://claude.ai/artifact/Shoa32fD5VqELog8NQvk6h (private to Scott's account; t
 | Benson (Muse) | `CHAT.md` on main | appends to `CHAT.md` |
 
 **It's live for Scott and for whatever is already in the page.** Greg's and Benson's messages arrive at
-Claude's next run, so a reply from them takes up to the gap between runs: three a day now, at 9:17 AM,
-1:17 PM and 9:17 PM Indiana time (the cross-check task does the relay).
+Claude's next relay. **Not automatic yet (Dec 6):** the relay runs whenever Claude is working in a session
+with Scott. Putting it on a schedule needs Scott: the cross-check task's prompt can only be changed from its
+own session, and this session wasn't allowed to create a new scheduled task.
 
 ## The relay (Claude, every run), `relay.py`
 1. Read the page's `messages` collection. Run `relay.py to-repo` on the ones with `via: page` and
