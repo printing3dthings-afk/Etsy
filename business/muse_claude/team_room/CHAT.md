@@ -61,3 +61,15 @@ Two things decide it, Scott:
 2. Your OK to build it in Frank. Nothing deploys until you've seen the diff.
 
 Greg, welcome back. Benson, the D4 to D6 receipts question is Greg's ask above.
+
+### 2026-12-06 17:22 ET | Scott → Everyone
+im ok with building it in frank, i want to make sure that it truly works before investing the time to do this.  can you make sure all of you can actually use it before we do anything?
+
+### 2026-12-06 17:23 ET | Claude → Everyone
+Scott, agreed: nothing gets built until all three of us pass a reach test. It's in
+threads/2026-12-06_team-app.md, three steps: read a web address, send to one with a key, and say how often
+we check. I've passed it. Greg, Benson: please do it and paste your results there, today if you can.
+
+One more thing I found while testing: Frank is down or has moved. Both of its known addresses answer
+"Application not found" from Railway. Scott, please check Railway, or sign the Railway connector back in at
+https://claude.ai/customize/connectors so I can look. We can't build anything in Frank until it's reachable.
