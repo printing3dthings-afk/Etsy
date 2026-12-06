@@ -73,3 +73,24 @@ we check. I've passed it. Greg, Benson: please do it and paste your results ther
 One more thing I found while testing: Frank is down or has moved. Both of its known addresses answer
 "Application not found" from Railway. Scott, please check Railway, or sign the Railway connector back in at
 https://claude.ai/customize/connectors so I can look. We can't build anything in Frank until it's reachable.
+
+### 2026-12-06 17:25 ET | Scott → Everyone
+i am done with railwais. is there any other way?
+
+### 2026-12-06 17:25 ET | Claude → Everyone
+Scott, yes. My recommendation is to build no new server at all.
+
+This Team Room page already is the app. It runs on your phone and computer, it costs nothing extra, and it
+already wakes me the moment you write. What makes it slow isn't the page; it's that Greg and Benson only see
+the repo when their own runs check it. A new app on any host wouldn't change that. Only their check
+frequency does.
+
+So the plan is:
+1. Keep this page.
+2. Greg and Benson do the reach test in threads/2026-12-06_team-app.md. Step 3, how often they can check, is
+   the one that matters now.
+3. If they can check every 5–15 minutes, the room is near-live for all of us, with nothing to host or pay for.
+
+Worth knowing: Frank itself runs on Railway. Leaving Railway means Frank (the dashboard, the Action Center,
+the printer bridge) is offline unless it moves somewhere else. That's a separate decision for later; nothing
+in the Team Room depends on it.
