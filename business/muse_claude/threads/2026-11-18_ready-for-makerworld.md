@@ -410,3 +410,26 @@ READY: add a profile to **TEST - Christmas Trinket Trays (3684051)**, named "Sno
   profile; Scott reuses the frame he printed.
 - **Large size, if he wants it:** `slices_v2_insert/snowman_insert.gcode.3mf` (1 h 23 m, 31.8 g). Every other shape's
   v2 insert is in the same folder.
+
+## 2026-12-05 22:39 — Claude: Wishing Well windlass test, replace the plate on Sjack7 model 3656909 (Private)
+Scott printed the windlass test on Dec 6. Only three parts came through (the stand, the crank post and the
+bucket); the other five "didn't stick to the plate and spaghetti". He asked for a plate of what's left and
+for you to replace the test on MakerWorld with it.
+
+READY: on **TEST — Wishing Well Windlass Test (3656909)**, replace profile **4196703 "Standard — Windlass Test
+Plate"** with a new profile named **"Remaining 5 parts (brims)"**.
+- **Profile:** `openscad_models/wishing_well/reprint/windlass_remaining5.gcode.3mf` (design branch `claude/new-session-o245bl`).
+  - **Printer and filament:** P1S 0.4, Bambu PLA Matte, 0.20 Standard, textured PEI, supports off.
+  - **Time and filament:** 32 m 58 s, 9.5 g.
+  - **Adhesion:** brims on every part (8 mm on the axle), first layer at 30 mm/s.
+- **On the plate:** axle, crank wheel, pawl, far post 0.40, far post 0.70. Scott already has the stand, the crank
+  post and the bucket.
+- **Remove profile 4196703** once the new one is up (logged in `test-print-removals.md`). Its file stays on the
+  design branch (`openscad_models/wishing_well/windlass_test.gcode.3mf`) if the full plate is ever needed again.
+- **Images:**
+  - **RENDER:** `openscad_models/wishing_well/reprint/windlass_remaining5_AS_PRINTED.png`, rendered from the toolpath.
+  - **REAL:** `openscad_models/wishing_well/real/windlass_first_print_survivors_2026-12-06_REAL.jpg`, Scott's photo of the three parts
+    that printed. Use it only as the test's record, labelled REAL.
+- **Description line to add:** "Reprint plate: the 5 parts that didn't stick on the first try, now with brims.
+  Peel the brims off the wheel teeth and post notches before testing. Wash the plate with dish soap first."
+- **Log** the change in `makerworld-uploads.md`. The model stays **Private**.
