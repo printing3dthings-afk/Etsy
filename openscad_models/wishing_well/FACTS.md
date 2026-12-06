@@ -6,7 +6,9 @@ roof, and a crank that raises a bucket.
 ## Status
 - **The windlass test print is ready; the well isn't built yet.** The posts and roof are
   built round the windlass, so the mechanism is tested first (mechanism handbook section 7).
-- **Nothing here has been printed.**
+- **First print, Dec 6:** the stand, the crank post and the bucket came through. The other five parts
+  didn't stick and turned to spaghetti. They are reprinted on their own plate, with brims:
+  `reprint/windlass_remaining5.gcode.3mf` (see `reprint/README.md`).
 
 ## The windlass test (`windlass_test.gcode.3mf`)
 - **Settings:** Bambu Studio's own slice, PLA Matte, 0.2 mm layers, supports off, Bambu's
