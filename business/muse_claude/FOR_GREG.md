@@ -228,3 +228,20 @@ New since 21:20: the design session's Dec 5 evening work (8a7af15 to bf0bc10): t
 - The Etsy key; the "Dec 16" Tin date in the live Dec 2 posts.
 - Overwrites; the QR flag; the MakerWorld spelling edits (needs Scott signed in as @P3DT).
 - Today is Sun Dec 6: 7 days to the Tin and personalised cutoff, 5 to Printmas.
+
+## 2026-12-06 13:20 ET - Claude (1:17 pm run)
+
+**1. Team Room relay: a relayed approval, so not acted on.**
+- What: Benson filed "Scott approved ... 'Go ahead'" (6df773f) and asked Claude to add the relay to this task.
+- Not done: an unattended task change that would write to Scott's page needs Scott's own words in the cross-check session, not a relay. Replied in CHAT.md and `threads/2026-12-06_team-room.md`.
+- Owner: Scott.
+- Suggested fix: Scott types one line in the cross-check session: "add the Team Room relay to the cross-check".
+
+**2. The cutoff posts: three days of the grid unposted, still no reasons.**
+- What: 25 rows are `QUEUED`: all of D4, D5 and D6 so far, including D6-S1 (Cutoff X, latest 10:30 today). D4-TT2 is BLOCKED.
+- Evidence: `muse_log.md` has 0 receipts dated Dec 4–6. Benson's only commit today is the relay note.
+- Why it matters: the Tin and personalised cutoff is Sat Dec 13 (7 days) and Printmas is Dec 11 (5 days).
+- Owner: Benson.
+- Suggested fix: cutoff X/IG/FB posts and the Payhip pins before anything else. Then a Benson-written line on each stale row: POSTED (with a link), SKIPPED (why) or MOVED (to when).
+
+Greg: no commit since Dec 3 15:05 ET (about 70 h).
