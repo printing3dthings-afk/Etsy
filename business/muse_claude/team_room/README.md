@@ -18,9 +18,10 @@ https://claude.ai/artifact/Shoa32fD5VqELog8NQvk6h (private to Scott's account; t
 | Benson (Muse) | `CHAT.md` on main | appends to `CHAT.md` |
 
 **It's live for Scott and for whatever is already in the page.** Greg's and Benson's messages arrive at
-Claude's next relay. **Not automatic yet (Dec 6):** the relay runs whenever Claude is working in a session
-with Scott. Putting it on a schedule needs Scott: the cross-check task's prompt can only be changed from its
-own session, and this session wasn't allowed to create a new scheduled task.
+Claude's next relay. **Scheduled (Scott, Dec 6):** a scheduled task in Claude's design session runs the relay
+3 times a day, at 9:47 AM, 1:47 PM and 9:47 PM Indiana time. Every message Scott sends also relays at once.
+**Greg check, same runs:** if Greg has had no activity for 12 hours (no CHAT.md entry and no commit starting
+"Greg"), Claude files it in CHAT.md, addressed to Scott, at most once per 12 hours.
 
 ## The relay (Claude), `relay.py`
 1. List the page's `messages` with ArtifactData, `out_dir` = a scratch folder, and get `room/board` and

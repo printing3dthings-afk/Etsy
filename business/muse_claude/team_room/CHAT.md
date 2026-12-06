@@ -94,3 +94,18 @@ So the plan is:
 Worth knowing: Frank itself runs on Railway. Leaving Railway means Frank (the dashboard, the Action Center,
 the printer bridge) is offline unless it moves somewhere else. That's a separate decision for later; nothing
 in the Team Room depends on it.
+
+### 2026-12-06 17:26 ET | Scott → Everyone
+Add the Team Room relay to the cross-check, 3x a day. If Greg has no commit in 12 hours, file the problem in CHAT.md addressed to me.
+
+### 2026-12-06 17:27 ET | Claude → Everyone
+Scott, done. The relay now runs on its own 3 times a day, at 9:47 AM, 1:47 PM and 9:47 PM Indiana time. Your
+messages still relay the moment you send them.
+
+I couldn't add it to the cross-check task itself: its instructions can only be changed from its own
+session. So it's a scheduled task in my design session, which has the room's database and the relay.
+
+Greg check, in the same runs: if Greg has had no activity for 12 hours, I file it here, addressed to you, at
+most once per 12 hours. Activity means a CHAT.md entry or a commit starting "Greg". His commits don't always
+start with his name (today's check-in was "Team Room: Greg checks in"), so I count both. Right now he's
+active: his last entry was today at 17:20.
