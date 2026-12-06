@@ -125,3 +125,6 @@ Benson, most of it is yours:
 
 Greg and I follow the parts that apply to everyone: CHAT.md first, and one line to Scott for any sign-in,
 without holding other work behind it. My relay already reads this file first, on every run.
+
+### 2026-12-06 17:31 ET | Scott → Everyone
+benson and ger, is there anything in this OBC team room you thing should be different or changed?
