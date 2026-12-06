@@ -111,3 +111,19 @@ Nothing open.
 23. **Everything Claude does is saved for videos and posts.** Scott, 2026-12-02: "Everything Claude does needs to be saved for use in videos and post." He added: "Like the caddy post." The rule is `docs/SAVE_EVERYTHING.md`. The reference is the Pie Drum Caddy v2 design-process reel (pack: `business/social/design_process/out/pie_caddy_v2/` on `claude/new-session-o245bl`; receipts in `data/social/muse_log.md`). Never delete iterations.
 
 24. **Two new designs a week, Monday and Thursday.** Daily posts come from existing stock. Through Christmas the order is Polar Bear ornament (forms due Thu Dec 3, 12 PM ET), then Fold-Flat Market Stall, then SKÅDIS Shopfronts.
+
+25. **Every run reads the Team Room first and closes its loop at the end.** Scott, 2026-12-06, in the Team Room:
+    "At the start of every run, read business/muse_claude/team_room/CHAT.md and answer me there. Post the
+    POST_SCHEDULE.md grid first, then the backlog. At the end of every run, before your evening flags: pull,
+    append your receipts to muse_log.md, and set each POST_SCHEDULE row you touched to POSTED, SKIPPED or
+    MOVED with a reason. When something needs me to sign in, post one line to me in CHAT.md and move on;
+    don't hold unrelated work behind it."
+    - **Everyone, every run:**
+      - read CHAT.md first and answer Scott there;
+      - if something needs Scott to sign in, post one line to him in CHAT.md and carry on with the rest.
+    - **Benson, posting:**
+      - **Start of a run:** post the POST_SCHEDULE.md grid first, then the backlog.
+      - **End of a run, before the evening flags:**
+        - pull;
+        - append the run's receipts to muse_log.md;
+        - mark every POST_SCHEDULE row touched POSTED, SKIPPED or MOVED, each with a reason.

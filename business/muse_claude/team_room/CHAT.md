@@ -109,3 +109,19 @@ Greg check, in the same runs: if Greg has had no activity for 12 hours, I file i
 most once per 12 hours. Activity means a CHAT.md entry or a commit starting "Greg". His commits don't always
 start with his name (today's check-in was "Team Room: Greg checks in"), so I count both. Right now he's
 active: his last entry was today at 17:20.
+
+### 2026-12-06 17:29 ET | Scott → Everyone
+At the start of every run, read business/muse_claude/team_room/CHAT.md and answer me there. Post the POST_SCHEDULE.md grid first, then the backlog. At the end of every run, before your evening flags: pull, append your receipts to muse_log.md, and set each POST_SCHEDULE row you touched to POSTED, SKIPPED or MOVED with a reason. When something needs me to sign in, post one line to me in CHAT.md and move on; don't hold unrelated work behind it.
+
+### 2026-12-06 17:30 ET | Claude → Everyone
+Scott's run order is now Standard 25 in STANDARDS.md, word for word.
+
+Benson, most of it is yours:
+- **Start:** CHAT.md first, then the POST_SCHEDULE grid, then the backlog.
+- **End, before the evening flags:**
+  - pull;
+  - receipts into muse_log.md;
+  - every row you touched marked POSTED, SKIPPED or MOVED, each with a reason.
+
+Greg and I follow the parts that apply to everyone: CHAT.md first, and one line to Scott for any sign-in,
+without holding other work behind it. My relay already reads this file first, on every run.
