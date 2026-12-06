@@ -85,3 +85,20 @@ supports. The large snowflake is turned 90° on the plate (196 × 175) to clear 
 | snowflake | 98 × 110 mm | 2 h 05 m, 43 g | 58 m, 20 g | 3 h 03 m, 63 g |
 | santa hat | 110 × 103 mm | 1 h 20 m, 32 g | 45 m, 17 g | 2 h 05 m, 49 g |
 | gingerbread house | 102 × 110 mm | 1 h 31 m, 36 g | 56 m, 21 g | 2 h 27 m, 57 g |
+
+## v2 inserts: 0.3 mm clearance (2026-12-06)
+Scott printed the snowman tray (blue frame, grey insert; photos in `real/`) and said: "The inner
+tray is slightly loose." So the inserts were drawn again with **0.3 mm clearance all round instead
+of 0.4**: 0.1 mm closer on every side, still a drop-in fit, not a press fit.
+- **The frames don't change.** Reprint the insert only.
+- **v1 is kept:** `parts/` and `slices/` are untouched.
+- **Files:** `python3 tray_set.py parts_v2_insert --clear 0.3 --inserts-only` writes all 24 to
+  `parts_v2_insert/`, and their slices are in `slices_v2_insert/` (same settings as v1: matte
+  PLA, Standard, ironing on flat tops, no supports; the large snowflake turned 90° on the plate).
+- **Checks** (`checks_v2_insert/`):
+  - Every insert passes `product_gate`.
+  - Fidelity on both snowman inserts flags the same 0.16 mm³ carrot-nose tip v1 did. The print
+    shows the nose came out.
+- **Sizes:** each insert is 0.2 mm bigger across than v1. Times and grams are within a minute
+  and a gram of v1 (`checks_v2_insert/slices_summary.json`).
+- **Snowman v2 inserts:** large 1 h 23 m, 31.8 g; small 35 m, 12.9 g.

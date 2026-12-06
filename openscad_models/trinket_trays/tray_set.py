@@ -41,6 +41,8 @@ FRAME_H = 14.0      # the frame's rim above the bed
 INSERT_WALL = 1.6   # four beads
 INSERT_H = 11.6     # the insert's rim sits FRAME_H - FLOOR - INSERT_H = 0.8 below the frame's
 CLEAR = 0.4         # round the insert: a drop-in fit, not a press fit (vertical walls print ~0.1 big)
+# v2 inserts use --clear 0.3: Scott's snowman print (2026-12-06), "The inner tray is slightly
+# loose". 0.1 less all round; the frames don't change, so only the insert is reprinted
 RIPPLE_A = 2.0      # the ripples stand this far out
 RIPPLE_W = 9.0      # about this long each, adjusted so a whole number fits round the outline
 RES = 0.25          # sampling along the outline, mm
@@ -339,7 +341,12 @@ def main():
     ap.add_argument("out")
     ap.add_argument("--only")
     ap.add_argument("--size", choices=["large", "small", "both"], default="both")
+    ap.add_argument("--clear", type=float, help="the insert's clearance all round (default %(default)s: CLEAR)")
+    ap.add_argument("--inserts-only", action="store_true", help="write the inserts only (a new fit, same frames)")
     a = ap.parse_args()
+    if a.clear is not None:
+        global CLEAR
+        CLEAR = a.clear
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     sp = out / "summary.json"
@@ -351,7 +358,8 @@ def main():
             cav, det, scoop_r = sized(cav0, det0, size)
             frame, insert, frame_out = tray_parts(cav, det, scoop_r)
             stem = name.replace(" ", "_") + ("" if size == "large" else "_small")
-            frame.export(out / f"{stem}_frame.stl")
+            if not a.inserts_only:
+                frame.export(out / f"{stem}_frame.stl")
             insert.export(out / f"{stem}_insert.stl")
             mnx, mny, mxx, mxy = frame_out.bounds
             summary[stem] = {"frame_mm": [round(mxx - mnx, 1), round(mxy - mny, 1), FRAME_H],
@@ -359,7 +367,8 @@ def main():
                              "frame_watertight": bool(frame.is_watertight), "insert_watertight": bool(insert.is_watertight),
                              "frame_bodies": len(frame.split(only_watertight=False)),
                              "insert_bodies": len(insert.split(only_watertight=False)),
-                             "frame_cm3": round(frame.volume / 1000, 1), "insert_cm3": round(insert.volume / 1000, 1)}
+                             "frame_cm3": round(frame.volume / 1000, 1), "insert_cm3": round(insert.volume / 1000, 1),
+                             "clear_mm": CLEAR}
             print(stem, summary[stem], flush=True)
     sp.write_text(json.dumps(summary, indent=1))
 

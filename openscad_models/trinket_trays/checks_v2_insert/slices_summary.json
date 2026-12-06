@@ -1,0 +1,98 @@
+{
+ "bauble": [
+  "1h 58m 4s",
+  45.3
+ ],
+ "bauble_small": [
+  "53m 43s",
+  20.26
+ ],
+ "bell": [
+  "1h 29m 16s",
+  34.11
+ ],
+ "bell_small": [
+  "47m 54s",
+  17.95
+ ],
+ "gift_box": [
+  "1h 47m 41s",
+  41.35
+ ],
+ "gift_box_small": [
+  "1h 2m 45s",
+  23.65
+ ],
+ "gingerbread_house": [
+  "1h 55m 16s",
+  43.99
+ ],
+ "gingerbread_house_small": [
+  "56m 59s",
+  21.4
+ ],
+ "gingerbread": [
+  "1h 52m 10s",
+  43.07
+ ],
+ "gingerbread_small": [
+  "48m 44s",
+  18.09
+ ],
+ "mitten": [
+  "1h 42m 37s",
+  39.29
+ ],
+ "mitten_small": [
+  "52m 46s",
+  20.0
+ ],
+ "santa_hat": [
+  "1h 29m 15s",
+  34.63
+ ],
+ "santa_hat_small": [
+  "45m 43s",
+  17.24
+ ],
+ "snowflake": [
+  "2h 17m 59s",
+  53.12
+ ],
+ "snowflake_small": [
+  "57m 50s",
+  20.41
+ ],
+ "snowman": [
+  "1h 23m 26s",
+  31.77
+ ],
+ "snowman_small": [
+  "35m 1s",
+  12.88
+ ],
+ "star": [
+  "1h 25m 41s",
+  32.63
+ ],
+ "star_small": [
+  "47m 22s",
+  17.71
+ ],
+ "stocking": [
+  "1h 25m 25s",
+  32.98
+ ],
+ "stocking_small": [
+  "42m 35s",
+  16.13
+ ],
+ "tree": [
+  "1h 14m 28s",
+  27.94
+ ],
+ "tree_small": [
+  "41m 19s",
+  14.98
+ ]
+}

@@ -1,0 +1,458 @@
+{
+ "star": {
+  "frame_mm": [
+   154.4,
+   147.9,
+   14.0
+  ],
+  "insert_mm": [
+   143.5,
+   137.3,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 49.3,
+  "insert_cm3": 25.3,
+  "clear_mm": 0.3
+ },
+ "star_small": {
+  "frame_mm": [
+   109.7,
+   105.4,
+   14.0
+  ],
+  "insert_mm": [
+   99.0,
+   94.7,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 30.6,
+  "insert_cm3": 13.7,
+  "clear_mm": 0.3
+ },
+ "tree": {
+  "frame_mm": [
+   131.3,
+   156.3,
+   14.0
+  ],
+  "insert_mm": [
+   120.8,
+   145.5,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 44.6,
+  "insert_cm3": 21.7,
+  "clear_mm": 0.3
+ },
+ "tree_small": {
+  "frame_mm": [
+   92.7,
+   109.9,
+   14.0
+  ],
+  "insert_mm": [
+   82.2,
+   99.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 27.5,
+  "insert_cm3": 11.6,
+  "clear_mm": 0.3
+ },
+ "mitten": {
+  "frame_mm": [
+   135.1,
+   158.4,
+   14.0
+  ],
+  "insert_mm": [
+   124.4,
+   147.4,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 55.1,
+  "insert_cm3": 30.6,
+  "clear_mm": 0.3
+ },
+ "mitten_small": {
+  "frame_mm": [
+   94.5,
+   110.0,
+   14.0
+  ],
+  "insert_mm": [
+   83.5,
+   99.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 32.4,
+  "insert_cm3": 15.6,
+  "clear_mm": 0.3
+ },
+ "bauble": {
+  "frame_mm": [
+   154.3,
+   168.4,
+   14.0
+  ],
+  "insert_mm": [
+   143.4,
+   157.4,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 58.7,
+  "insert_cm3": 34.9,
+  "clear_mm": 0.3
+ },
+ "bauble_small": {
+  "frame_mm": [
+   101.1,
+   109.9,
+   14.0
+  ],
+  "insert_mm": [
+   90.2,
+   99.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 30.9,
+  "insert_cm3": 15.6,
+  "clear_mm": 0.3
+ },
+ "bell": {
+  "frame_mm": [
+   152.0,
+   156.2,
+   14.0
+  ],
+  "insert_mm": [
+   141.3,
+   145.4,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 50.0,
+  "insert_cm3": 26.5,
+  "clear_mm": 0.3
+ },
+ "bell_small": {
+  "frame_mm": [
+   106.3,
+   109.9,
+   14.0
+  ],
+  "insert_mm": [
+   96.2,
+   99.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 30.2,
+  "insert_cm3": 13.9,
+  "clear_mm": 0.3
+ },
+ "gingerbread": {
+  "frame_mm": [
+   173.2,
+   179.6,
+   14.0
+  ],
+  "insert_mm": [
+   162.8,
+   169.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 67.0,
+  "insert_cm3": 33.4,
+  "clear_mm": 0.3
+ },
+ "gingerbread_small": {
+  "frame_mm": [
+   106.2,
+   110.0,
+   14.0
+  ],
+  "insert_mm": [
+   95.4,
+   99.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 34.0,
+  "insert_cm3": 14.0,
+  "clear_mm": 0.3
+ },
+ "snowman": {
+  "frame_mm": [
+   102.2,
+   182.4,
+   14.0
+  ],
+  "insert_mm": [
+   91.4,
+   171.4,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 47.8,
+  "insert_cm3": 24.6,
+  "clear_mm": 0.3
+ },
+ "snowman_small": {
+  "frame_mm": [
+   63.4,
+   109.9,
+   14.0
+  ],
+  "insert_mm": [
+   52.7,
+   99.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 23.7,
+  "insert_cm3": 10.0,
+  "clear_mm": 0.3
+ },
+ "stocking": {
+  "frame_mm": [
+   123.3,
+   163.4,
+   14.0
+  ],
+  "insert_mm": [
+   112.4,
+   152.4,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 49.7,
+  "insert_cm3": 25.5,
+  "clear_mm": 0.3
+ },
+ "stocking_small": {
+  "frame_mm": [
+   83.7,
+   110.0,
+   14.0
+  ],
+  "insert_mm": [
+   73.0,
+   99.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 28.4,
+  "insert_cm3": 12.5,
+  "clear_mm": 0.3
+ },
+ "gift_box": {
+  "frame_mm": [
+   130.4,
+   148.3,
+   14.0
+  ],
+  "insert_mm": [
+   119.4,
+   137.4,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 56.8,
+  "insert_cm3": 31.9,
+  "clear_mm": 0.3
+ },
+ "gift_box_small": {
+  "frame_mm": [
+   97.0,
+   110.0,
+   14.0
+  ],
+  "insert_mm": [
+   86.0,
+   99.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 36.4,
+  "insert_cm3": 18.3,
+  "clear_mm": 0.3
+ },
+ "snowflake": {
+  "frame_mm": [
+   174.7,
+   196.3,
+   14.0
+  ],
+  "insert_mm": [
+   164.0,
+   185.4,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 92.8,
+  "insert_cm3": 41.3,
+  "clear_mm": 0.3
+ },
+ "snowflake_small": {
+  "frame_mm": [
+   98.4,
+   109.6,
+   14.0
+  ],
+  "insert_mm": [
+   87.5,
+   99.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 43.4,
+  "insert_cm3": 15.9,
+  "clear_mm": 0.3
+ },
+ "santa_hat": {
+  "frame_mm": [
+   162.4,
+   152.3,
+   14.0
+  ],
+  "insert_mm": [
+   151.4,
+   141.4,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 53.4,
+  "insert_cm3": 26.8,
+  "clear_mm": 0.3
+ },
+ "santa_hat_small": {
+  "frame_mm": [
+   109.8,
+   103.3,
+   14.0
+  ],
+  "insert_mm": [
+   99.0,
+   92.4,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 31.1,
+  "insert_cm3": 13.3,
+  "clear_mm": 0.3
+ },
+ "gingerbread_house": {
+  "frame_mm": [
+   150.6,
+   162.4,
+   14.0
+  ],
+  "insert_mm": [
+   140.1,
+   151.4,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 60.9,
+  "insert_cm3": 34.0,
+  "clear_mm": 0.3
+ },
+ "gingerbread_house_small": {
+  "frame_mm": [
+   101.8,
+   110.0,
+   14.0
+  ],
+  "insert_mm": [
+   91.6,
+   99.0,
+   11.6
+  ],
+  "frame_watertight": true,
+  "insert_watertight": true,
+  "frame_bodies": 1,
+  "insert_bodies": 1,
+  "frame_cm3": 34.4,
+  "insert_cm3": 16.6,
+  "clear_mm": 0.3
+ }
+}
