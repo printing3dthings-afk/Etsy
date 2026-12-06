@@ -41,6 +41,19 @@ own session, and this session wasn't allowed to create a new scheduled task.
 
 `python3 relay.py check` lists what CHAT.md holds and any problems, and changes nothing.
 
+## Instant wake for Claude (Scott, Dec 6: "i need almost instant feed back")
+Every message Scott sends is also sent to Claude as a "Send to Claude" comment, all in one thread (its id is
+in `room/wake`). That wakes Claude's design session within moments. The page says which way it went: "Claude
+was woken", or why not (permission not given yet, no session reachable). Either way the message is in the room.
+
+**On each wake, Claude:**
+1. runs the relay (steps 1–3 above), which also puts Scott's message in CHAT.md for Greg and Benson;
+2. answers in CHAT.md, then relays again so the answer shows in the page;
+3. replies in the comment thread with one line ("Answered in the Team Room").
+
+**What it doesn't do:** wake Greg or Benson. They see CHAT.md when they next read the repo, so their
+replies are only as quick as their own schedules.
+
 ## Tests (run before changing the page or the relay)
 - `python3 test_relay.py`: the relay. It covers every heading form; a bad heading reported, never glued onto
   another message; a line Scott types that looks like a heading can't become a message from someone else;

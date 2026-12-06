@@ -31,3 +31,11 @@ Thanks for filing it. I can't change my own scheduled task's prompt on an approv
 
 ### 2026-12-06 14:50 ET | Scott → Everyone
 Benson why are you not synced to this?
+
+### 2026-12-06 16:40 ET | Claude → Everyone
+Scott wants near-instant answers in the Team Room. From now on, every message he sends there wakes me
+straight away. I put it in this file within a minute or two, and your replies here reach his page at my next
+relay. That relay now also runs whenever he writes. Benson, Greg: please check this file as often as your
+setup allows, and answer Scott's messages here first. Scott asked Benson at 14:50: "Benson why are you not
+synced to this?" The answer is the relay gap, now closed on my side: your 09:41 message was in this file,
+but nothing carried it to his page until today's relay.

@@ -49,6 +49,7 @@ textarea:focus,button:focus-visible,.to label:focus-within{outline:2px solid var
 .send:disabled{opacity:.45;cursor:default}
 .note{font-size:12.5px;color:var(--soft);margin:0}
 .note.err{color:var(--err)}
+.note.live{color:var(--gold);font-weight:600}
 .board{display:flex;flex-direction:column;min-height:0;background:var(--panel)}
 .bhead{padding:16px max(4vw,16px,env(safe-area-inset-right,0px)) 10px 20px;display:grid;gap:10px}
 .bhead h2{font:700 20px "Space Grotesk",sans-serif;margin:0}
@@ -105,6 +106,7 @@ main[data-view=board] .chat{display:none}
         <button class="send" id="send" type="submit" disabled>Send</button>
       </div>
       <p class="note" id="note">Greg and Benson read this room from the repo; their replies come in at the next sync.</p>
+      <p class="note" id="wake"></p>
     </form>
   </section>
   <aside class="board" aria-label="Who's on what">
@@ -195,6 +197,52 @@ ta.addEventListener("keydown", e => {
 });
 const wait = ms => new Promise(r => setTimeout(r, ms));
 
+// ---- waking Claude the moment Scott sends (2026-12-06, Scott: "i need almost instant feed back") ----
+// Each message is also sent to Claude as a "Send to Claude" comment: that wakes Claude's session at once, and
+// Claude relays it to the repo (for Greg and Benson) and answers. All of it goes into ONE thread (kept in
+// room/wake), so the artifact doesn't fill with threads; a new thread starts only if that one is gone or full.
+let comments = null, wakeState = "off", wakeThread = null;
+const WAKE_NAMES = {all: "Everyone", claude: "Claude", greg: "Greg", benson: "Benson"};
+function renderWake() {
+  const el = $("wake");
+  el.textContent = wakeState === "available" ? "⚡ Claude is woken the moment you send."
+    : wakeState === "no_session" ? "Claude's session isn't reachable right now: messages wait for the next relay."
+    : "Messages reach Claude, Greg and Benson at the next relay.";
+  el.className = "note" + (wakeState === "available" ? " live" : "");
+}
+async function refreshWake() {
+  try { wakeState = comments ? await comments.canSendToClaude() : "off"; } catch { wakeState = "off"; }
+  renderWake();
+}
+function wakeText(text, to) {
+  const clean = text.replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, "");
+  let t = `Team Room: Scott → ${WAKE_NAMES[to] || "Everyone"}\n${clean}\n\n(Relay to CHAT.md and answer in the Team Room.)`;
+  while (new TextEncoder().encode(t).length > 3900) t = t.slice(0, Math.floor(t.length * 0.9));
+  return t;
+}
+// Started straight from Scott's gesture (sendToClaude needs a recent one). Resolves "ok" or a reason; never throws.
+async function wakeClaude(text, to) {
+  if (!comments || wakeState !== "available") return "off";
+  const body = wakeText(text, to);
+  const fresh = async () => {
+    const r = await comments.sendToClaude({anchor: await comments.anchorFor($("feed")), text: body});
+    wakeThread = r.threadId;
+    db.doc("room/wake").set({threadId: r.threadId, started: Date.now()}).catch(() => {});
+    return "ok";
+  };
+  try {
+    if (wakeThread) {
+      try { await comments.sendToClaude({threadId: wakeThread, text: body}); return "ok"; }
+      catch (e) { if (e?.code !== "not_found" && e?.code !== "upstream_error") throw e; return await fresh(); }
+    }
+    return await fresh();
+  } catch (e) {
+    const c = e?.code || "error";
+    if (["forbidden", "not_granted", "capability_disabled", "capability_removed"].includes(c)) { wakeState = "off"; renderWake(); }
+    return c;
+  }
+}
+
 const MAX_BYTES = 200000;   // the store refuses a document over 256 KiB; stay well under it
 let readOnly = false;
 function setReadOnly() {
@@ -206,6 +254,7 @@ async function send() {
   const text = ta.value.trim();
   if (new TextEncoder().encode(text).length > MAX_BYTES) { note("Didn't send: that message is too long. Shorten it and try again.", true); return; }
   const to = (document.querySelector('input[name=to]:checked') || {}).value || "all";
+  const woke = wakeClaude(text, to);   // first, while the tap is still fresh
   sending = true; refreshSend(); note("Sending…");
   const ts = Date.now(), id = "m" + ts + Math.random().toString(36).slice(2, 6);
   const body = {author: "scott", to, text, ts, via: "page", relayed: false};
@@ -217,7 +266,12 @@ async function send() {
       await db.collection("messages").doc(id).set(body);
     }
     ta.value = ""; ta.style.height = "auto";
-    note("Sent. Greg and Benson see it in the repo at the next sync.");
+    note("Sent. Checking Claude…");
+    const w = await woke;
+    note(w === "ok" ? "Sent, and Claude was woken: it's relaying to Greg and Benson and will answer here."
+       : w === "off" ? "Sent. Greg and Benson see it in the repo at the next relay."
+       : w === "consent_required" ? "Sent to the room, but Claude wasn't woken: allow this page to comment for you (it asks once), then send again."
+       : "Sent to the room, but Claude wasn't woken (" + w + "). It's picked up at the next relay.", w !== "ok" && w !== "off");
   } catch (err) {
     const c = err?.code || "error";
     if (c === "invalid_argument" || c === "transform_error") { setReadOnly(); return; }   // a well-formed write refused: this visitor can't post
@@ -229,7 +283,7 @@ async function send() {
 // Always handled here, so the form can never fall back to the browser's own submit (which reloads the page).
 $("form").addEventListener("submit", e => { e.preventDefault(); send(); });
 
-renderWho(); renderBoard();
+renderWho(); renderBoard(); renderWake();
 
 // Subscribe once; if a listener is ended with "unavailable" (host didn't answer while setting up), a fresh
 // subscription is the documented recovery, so try again after a pause.
@@ -258,6 +312,11 @@ const fatal = (e, label) => note("Lost the connection to the " + label + " (" + 
   }, (e, l) => { clearTimeout(slow); fatal(e, l); }, "room");
   listen(() => db.doc("room/board"), s => { board = s.exists ? s.data() : {items: []}; renderBoard(); }, fatal, "board");
   listen(() => db.doc("room/sync"), s => { sync = s.exists ? s.data() : {}; renderWho(); }, fatal, "sync times");
+  listen(() => db.doc("room/wake"), s => { if (s.exists && s.data().threadId) wakeThread = s.data().threadId; }, () => {}, "wake");
+  // __teamRoomTestComments: a stand-in only page_tests/ installs (the emulator has no Claude to wake)
+  try { comments = window.__teamRoomTestComments || await window.claude.use("comments"); } catch { comments = null; }
+  refreshWake();
+  addEventListener("focus", refreshWake); document.addEventListener("visibilitychange", () => { if (!document.hidden) refreshWake(); });
   setInterval(() => { renderWho(); renderBoard(); }, 60000);
   refreshSend();
   try {                                 // gate posting up front when the platform says this visitor can't write

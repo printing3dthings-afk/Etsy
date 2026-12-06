@@ -30,6 +30,21 @@ const results = []; const ok = (c, m) => results.push((c ? "PASS " : "FAIL ") + 
       const cdp = await page.context().newCDPSession(page);
       await cdp.send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 });
     }
+    if (SCENARIO.startsWith("wake") && SCENARIO !== "wakeoff") await page.addInitScript(mode => {
+      if (!location.pathname.startsWith("/_f/")) return;
+      const calls = [], fail = { first: mode === "wakeconsent" ? "consent_required" : mode === "wakeclaude" ? "claude_unavailable" : null };
+      window.__wakeCalls = calls;
+      window.__teamRoomTestComments = {
+        canSendToClaude: async () => "available",
+        anchorFor: async el => ({ path: "x", x: 0, y: 0 }),
+        sendToClaude: async t => {
+          calls.push(t);
+          if (fail.first) { const c = fail.first; throw { code: c, message: c }; }
+          if (t.threadId && mode === "wakegone") { fail.gone = true; throw { code: "not_found", message: "gone" }; }
+          return { threadId: t.threadId || "thread-" + calls.length, commentId: "c" + calls.length };
+        },
+      };
+    }, SCENARIO);
     let url = ready.shellUrl;
     if (SCENARIO.includes("dark")) { await page.emulateMedia({ colorScheme: "dark" }); url += (url.includes("?") ? "&" : "?") + "m=dark"; }
     await page.goto(url);
@@ -44,6 +59,33 @@ const results = []; const ok = (c, m) => results.push((c ? "PASS " : "FAIL ") + 
     const allMsgs = () => db(async db => (await db.collection("messages").get()).docs.map(d => ({ id: d.id, ...d.data() })));
     await sleep(1500);
 
+    if (SCENARIO.startsWith("wake")) {
+      await sleep(1500);
+      const line = await txt("#wake");
+      ok(SCENARIO === "wakeoff" ? line.includes("next relay") : line.includes("woken the moment"), "wake line: " + line);
+      if (SCENARIO === "wakegone") await db(async db => db.doc("room/wake").set({ threadId: "old-thread" }));
+      await sleep(500);
+      await A.locator("#text").fill("Benson, are you there?");
+      await A.locator("label:has(input[value=benson])").click();
+      await A.locator("#send").click(); await sleep(2500);
+      const ms = (await allMsgs()).filter(m => m.text === "Benson, are you there?");
+      ok(ms.length === 1 && ms[0].to === "benson", "the message is in the room once, to Benson");
+      const n = await txt("#note"), calls = await A.evaluate(() => window.__wakeCalls || []);
+      if (SCENARIO === "wake") {
+        ok(n.includes("Claude was woken"), "note says Claude was woken: " + n);
+        ok(calls.length === 1 && calls[0].anchor && calls[0].text.startsWith("Team Room: Scott → Benson\nBenson, are you there?"), "first wake opens a thread with the message: " + JSON.stringify(calls[0]).slice(0, 120));
+        const t1 = await db(async db => (await db.doc("room/wake").get()).data()?.threadId);
+        ok(t1 === "thread-1", "the thread id is kept in room/wake: " + t1);
+        await A.locator("#text").fill("second"); await A.locator("#send").click(); await sleep(2000);
+        const c2 = await A.evaluate(() => window.__wakeCalls);
+        ok(c2.length === 2 && c2[1].threadId === "thread-1" && !c2[1].anchor, "a second message replies in the same thread");
+      }
+      if (SCENARIO === "wakegone") ok(calls.length === 2 && calls[0].threadId === "old-thread" && calls[1].anchor && n.includes("Claude was woken"), "a gone thread is replaced by a new one, and Claude is still woken: " + n);
+      if (SCENARIO === "wakeconsent") ok(n.includes("wasn't woken") && n.includes("allow this page"), "declined permission: told plainly, message still in the room: " + n);
+      if (SCENARIO === "wakeclaude") ok(n.includes("wasn't woken (claude_unavailable)"), "Claude unavailable: told plainly: " + n);
+      if (SCENARIO === "wakeoff") ok(n.startsWith("Sent. Greg and Benson see it"), "without comments it still sends: " + n);
+      await shot(SCENARIO);
+    }
     if (SCENARIO === "empty") {
       ok((await txt("#feed")).includes("The room is open"), "empty room shows the welcome state");
       ok((await txt("#cards")).includes("Nothing here yet"), "empty board shows its empty state");
