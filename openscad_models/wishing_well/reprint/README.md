@@ -35,4 +35,6 @@ changed; only the plate and how it sticks did.
 area. Finger oil is the most common reason PLA lets go of a textured plate, and here even the wheel and
 posts came loose, though they have plenty of contact.
 
+**Scott's photo of what came through:** `../real/windlass_first_print_survivors_2026-12-06_REAL.jpg`.
+
 **Viewer:** job `wishing_well_windlass_remaining5`, still `data/plate_stills/wishing_well_windlass_remaining5.jpg`.
