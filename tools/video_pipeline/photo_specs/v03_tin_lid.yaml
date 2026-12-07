@@ -1,13 +1,15 @@
 # V03 "The lid comes off" (VIDEO_SLATE_2026-12-07.md). REAL photos of our own print. Slot: Fri Dec 11.
+# Only colored canister photos (05–08). No white test prints (01, 02, 03, 04 are the unpainted set).
 slug: v03_tin_lid
 label: REAL
 music: deck_the_halls
+rules:
+  no_white_test_prints: true
 shots:
-  - {image: ../assets/real/gingerbread_tin/05-photo-canister-1.jpg, seconds: 3.0, text: "THE LID COMES OFF."}
-  - {image: ../assets/real/gingerbread_tin/06-photo-canister-2.jpg, seconds: 2.5, text: "Gingerbread Tin Clicker"}
-  - {image: ../assets/real/gingerbread_tin/02-photo-lid-and-base.jpg, seconds: 2.5, text: "Lid and base"}
-  - {image: ../assets/real/gingerbread_tin/03-photo-switch-mount-underside.jpg, seconds: 2.0, text: "The clicker underneath"}
-  - {image: ../assets/real/gingerbread_tin/07-photo-canister-3.jpg, seconds: 2.0}
+  - {image: ../assets/real/gingerbread_tin/05-photo-canister-1.jpg, seconds: 2.2, text: "THE LID COMES OFF.", hook: true, zoom: [0.94, 1.04]}
+  - {image: ../assets/real/gingerbread_tin/06-photo-canister-2.jpg, seconds: 2.0, text: "Gingerbread Tin Clicker", zoom: [0.96, 1.06]}
+  - {image: ../assets/real/gingerbread_tin/07-photo-canister-3.jpg, seconds: 1.8, crop: [0.12, 0.16, 0.88, 0.84], crop_end: [0.18, 0.20, 0.92, 0.86]}
+  - {image: ../assets/real/gingerbread_tin/08-photo-canister-4.jpg, seconds: 1.6, zoom: [1.00, 1.10]}
 end:
-  seconds: 3
+  seconds: 2.0
   lines: ["Which one goes under your tree?", "OnBrandCraftz on Payhip", "Order the Tin by Dec 13"]
