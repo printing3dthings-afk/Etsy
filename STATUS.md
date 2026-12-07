@@ -512,3 +512,7 @@ Unfinished: the daily launch watch routine (Greg setting up); the Dec 10 Print Y
 - `prusa_indx_shipping/`
 - `creality_ces_2027/`
 - `esun_2_85mm_tpu/`
+
+## Greg — Mon Dec 7, 2026, ~8:28 AM ET, D8-H3C QA fail on media (append-only)
+
+Greg QA on D8-H3C: **FAIL on media.** The Haunted Town (Halloween) Post Office photo is off-theme for a Christmas-cutoff post and is not to be used. Fixes now in `business/growth/POST_SCHEDULE.md`: (1) D8-H3C-X / IG / FB moved to Tue Dec 8 at **4:30 / 4:45 / 5:00 PM ET** so the X post keeps a 3-hour gap after D8-S6 (1:30 PM). D8-S6 and D8-FB2 were not moved. (2) Media is the Clock Tower light-up animation from the render pipeline (RENDER on every frame): `/workspace/obc-renders/clock_tower_lightup.mp4` when it lands, or `business/muse_claude/video_queue/tbd_render_clock_tower_lightup/` (folder is present; MP4s are not in yet). Captions now say "Video: RENDER of our Clock Tower design." Rows marked `QA: pending (Greg), media due from render queue`. Benson does not post until `QA: passed (Greg)`.

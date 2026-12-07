@@ -647,10 +647,10 @@ Same 5-row weekday shape. Cutoff dates stay the last line. Check the X timeline 
 | D8-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "D8 Snow Globe Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
 | D8-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin (moved from D6-P1). REAL color-canister photo matching Payhip photos 05–08: `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy: `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Do not use the white test print. Copy "D8 Tin pin" below. Destination = `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin` | copy passed (Greg), Dec 3 (title + photo correction) | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D8-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 009 (`business/muse_claude/video_queue/tbd_explained_lesson009/final.mp4`), caption "D8 Lesson 009 X" below. Already live on Instagram, Facebook and TikTok Dec 2; not yet on X (checked Dec 6 evening and again Dec 7 morning). At least 3 hours after D8-S1. | IG, Facebook and TikTok live Dec 2; caption passed (Greg), Dec 3 and Dec 6 catch-up | standing rule Dec 2 | Benson | QUEUED |  |  |
-| D8-H3C-X | 2:00 PM | 2:30 PM | X | Caption "D8 H3C X" below (from `business/growth/launch_response/h3c_swaptek_multicolor_villages/POST_SET.md`). REAL photo: `business/muse_claude/real_photos/haunted_town_post_office/haunted_town__post_office__real__photos__painted_lit_front_2026-10-08.jpg` (box original: `/workspace/obc-catchup/real/haunted_town__post_office__photos__painted_lit_front_2026-10-08.webp`). This is our own painted Haunted Town Post Office, lit, Oct 8, 2026. Battery LED tea light only. Do not call it a Clock Tower or a render. Thread replies 1-5 are in the same POST_SET.md; post the thread after the main post. 1:30 PM was already taken by D8-S6, so this uses 2:00 PM. Flag for Greg: this is only 30 minutes after D8-S6 (another X original), which breaks the 3-hour rule. Do not displace D8-S6. | caption QA: pending (Greg); photo is REAL | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
+| D8-H3C-X | 4:30 PM | 5:00 PM | X | Caption "D8 H3C X" below (from `business/growth/launch_response/h3c_swaptek_multicolor_villages/POST_SET.md`). Media: Clock Tower light-up animation (RENDER), due from the render queue. Use `/workspace/obc-renders/clock_tower_lightup.mp4` when it lands, or `business/muse_claude/video_queue/tbd_render_clock_tower_lightup/` (folder is there; `final.mp4` / `square_1080.mp4` not in yet). Every frame must carry a RENDER label. Moved from 2:00 PM so it keeps a 3-hour gap after D8-S6 (1:30 PM). Do not displace D8-S6 or D8-FB2. Thread replies are in POST_SET.md. | QA: pending (Greg), media due from render queue | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
 | D8-FB2 | 2:00 PM | 2:30 PM | Facebook | Extra reel (one a day): Versus Day 33 (Standard vs Sport; same file as the Dec 1 IG and TikTok legs and the Dec 2 X leg). Feed check first; do not repost if it is already live. Use the Dec 1 IG caption, add a closing question if it has none, then the last line "Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16." Tagged Payhip link (utm_content=reel) in the first comment. No blind retry. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
-| D8-H3C-IG | 2:15 PM | 2:45 PM | Instagram | Caption "D8 H3C Instagram" below. Same REAL Post Office photo as D8-H3C-X. Check the feed first. | caption QA: pending (Greg); photo is REAL | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
-| D8-H3C-FB | 2:30 PM | 3:00 PM | Facebook | Caption "D8 H3C Facebook" below. Same REAL Post Office photo. Feed check first. This is after D8-FB2 (2:00 PM Versus Day 33), not instead of it. | caption QA: pending (Greg); photo is REAL | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
+| D8-H3C-IG | 4:45 PM | 5:15 PM | Instagram | Caption "D8 H3C Instagram" below. Same Clock Tower RENDER video as D8-H3C-X. Check the feed first. | QA: pending (Greg), media due from render queue | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
+| D8-H3C-FB | 5:00 PM | 5:30 PM | Facebook | Caption "D8 H3C Facebook" below. Same Clock Tower RENDER video. Feed check first. This is after D8-FB2 (2:00 PM Versus Day 33), not instead of it. | QA: pending (Greg), media due from render queue | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
 | D8-TT | — | — | TikTok, YouTube | All remaining TikTok and YouTube legs (Lesson 007, Lesson 009 Short, Hot Plate Ep 005, Versus backlog). | files ready | — | Benson | BLOCKED: TikTok and Google 2-step sign-ins, Scott |  |  |
 
 ### Captions — Tue Dec 8 (QA: passed (Greg))
@@ -716,21 +716,23 @@ Order by: personalized + Tin Dec 13, in-stock Dec 16.
 
 ### Added Mon Dec 7, ~8:25 AM ET (Greg) — H3C catch-up, QA: pending (Greg)
 
-1:30 PM on Tue Dec 8 was already taken by D8-S6 (Lesson 009 X), so these rows use 2:00 / 2:15 / 2:30 PM. Existing D8 rows were not moved. Flag: D8-H3C-X sits 30 minutes after D8-S6, which breaks the standing 3-hour gap between X originals; Greg to confirm or move the H3C trio later the same day (4:30 PM would restore the gap). Do not post until `QA: passed (Greg)`.
+Moved to 4:30 / 4:45 / 5:00 PM ET so D8-H3C-X keeps a 3-hour gap after D8-S6 (1:30 PM Lesson 009 X). Greg QA failed the 2:00 PM media (Haunted Town Post Office is off-theme for a Christmas-cutoff post). Media is now the Clock Tower light-up animation, RENDER, due from the render queue (`/workspace/obc-renders/clock_tower_lightup.mp4` or `business/muse_claude/video_queue/tbd_render_clock_tower_lightup/`). Existing morning and 1:30/2:00 rows were not moved. Do not post until `QA: passed (Greg)`.
 
 **D8 H3C X:**
 
 ```
 Bambu's H3C (Nov 3) swaps materials in as little as 6 seconds, nine tools loaded.
 
-Roofs, snow and windows mean many color changes. Any printer: dark-to-light needs bigger flushes (Bambu wiki).
+Roofs, snow and windows: dark-to-light needs bigger flushes (Bambu wiki).
+
+Video: RENDER of our Clock Tower design.
 
 Which color change wastes most for you?
 
 Personalized: Dec 13. In-stock: Dec 16.
 ```
 
-Photo: REAL, `business/muse_claude/real_photos/haunted_town_post_office/haunted_town__post_office__real__photos__painted_lit_front_2026-10-08.jpg`. Thread is in `business/growth/launch_response/h3c_swaptek_multicolor_villages/POST_SET.md`.
+Video: RENDER, Clock Tower light-up from the render queue (path in the D8-H3C-X row). Thread is in `business/growth/launch_response/h3c_swaptek_multicolor_villages/POST_SET.md`.
 
 **D8 H3C Instagram:**
 
@@ -744,7 +746,8 @@ You do not need a tool changer to waste less. Three habits from Bambu's own wiki
 - Try a flush multiplier of 0.8 to 0.9, then test print to check the colors.
 - Rotate the part so color changes sit low. Bambu's example went from 14.76 g to 9.05 g of prime tower.
 
-Photo: REAL, our own Haunted Town Post Office, lit with a battery LED tea light only.
+Video: RENDER of our Clock Tower design.
+Battery LED tea light only.
 Sources: Bambu Lab (H3C page and wiki), CNC Kitchen H3C review.
 
 Which color change wastes the most for you?
@@ -766,7 +769,8 @@ Why we care: a lit village house is walls, roof, snow and window panes, and ever
 
 You do not need a tool changer to waste less. Bambu's wiki says dark-to-light changes need bigger flushes than light-to-dark, a flush multiplier of 0.8 to 0.9 is worth testing, and rotating the part so color changes sit low cut one example's prime tower from 14.76 g to 9.05 g.
 
-Photo: REAL, our own Haunted Town Post Office, lit with a battery LED tea light only.
+Video: RENDER of our Clock Tower design.
+Battery LED tea light only.
 Sources: https://bambulab.com/en-us/h3c , https://wiki.bambulab.com/en/software/bambu-studio/reduce-wasting-during-filament-change , https://www.cnckitchen.com/blog/bambu-lab-h3c-review
 
 Which color change wastes the most for you?
