@@ -174,18 +174,22 @@ def key(obj, path, frame, value, idx=-1):
         obj.keyframe_insert(path, frame=frame)
 
 H0, B0, T0, L0 = ph["hook"], ph["build"], ph["turntable"], ph["lightup"]
+# lightup: true  -> tea-light village pieces: lights dim, battery-LED glow comes on.
+# lightup: false -> everything else: a lit hero/reveal beat (full light, slow push-in). Never a flame.
+LIGHTUP = job.get("lightup", True)
 front = math.radians(job.get("front_yaw", 0))
 # yaw (turntable) on root z
 key(root, "rotation_euler", H0, front + math.radians(-18), 2)
 key(root, "rotation_euler", B0 - 1, front + math.radians(8), 2)
 key(root, "rotation_euler", B0, front + math.radians(-35), 2)
 key(root, "rotation_euler", T0, front + math.radians(25), 2)
-if job.get("lightup_spin", True):
+if job.get("lightup_spin", True) and LIGHTUP:
     key(root, "rotation_euler", L0, front + math.radians(25 + 360), 2)
     key(root, "rotation_euler", F_END, front + math.radians(360 + 360 + 0), 2)
-else:  # flat pieces: land on the front for the light-up, then a gentle sway
-    key(root, "rotation_euler", L0, front + math.radians(360), 2)
-    key(root, "rotation_euler", F_END, front + math.radians(360 + 10), 2)
+else:  # flat pieces and reveals: land on the front, then a gentle sway
+    l0 = 360 if not job.get("lightup_spin", True) else 25 + 360  # same as the turntable always ended
+    key(root, "rotation_euler", L0, front + math.radians(l0), 2)
+    key(root, "rotation_euler", F_END, front + math.radians(l0 + job.get("reveal_sway", 12)), 2)
 # lightup: ease the last turn to land on the front
 for fc in root.animation_data.action.fcurves:
     for kp in fc.keyframe_points:
@@ -224,39 +228,60 @@ for cut in cut_nodes:
             kp.interpolation = "CONSTANT"
         fcu.keyframe_points[2].interpolation = "LINEAR"
 
-# hotend: a stylized nozzle that circles at the cut height during the build
+# hotend: a stylized nozzle that rides over the layer being printed.
+# The tip sits a hair ABOVE the current layer top and follows the real outline of the layer
+# (taken from the model's own vertices at that height). Everything above the cut is invisible,
+# so the nozzle body can never intersect printed geometry.
 noz = None
 if job.get("hotend", True):
-    hs = max(1.0, min(size.x, size.y) / 0.05)
-    bpy.ops.mesh.primitive_cone_add(vertices=24, radius1=0.0035 * hs, radius2=0.0006 * hs, depth=0.006 * hs, location=(0, 0, 0))
-    tip = bpy.context.object; tip.rotation_euler = (math.pi, 0, 0)
-    bpy.ops.mesh.primitive_cube_add(size=0.014 * hs, location=(0, 0, 0.010))
-    blk = bpy.context.object; blk.scale = (1.0, 0.8, 0.7)
-    for o in (tip, blk):
-        mm = bpy.data.materials.new("nozzle"); mm.use_nodes = True
+    import numpy as np
+    hs = min(1.7, max(0.8, min(size.x, size.y) / 0.06))
+    clr = 0.0007 * hs  # apex clearance above the layer top
+    def mk(prim, name, col, metal, rough, **kw):
+        getattr(bpy.ops.mesh, prim)(**kw)
+        o = bpy.context.object; o.name = name
+        mm = bpy.data.materials.new(name); mm.use_nodes = True
         b = mm.node_tree.nodes["Principled BSDF"]
-        b.inputs["Base Color"].default_value = hex_rgb("#C9A227") if o is tip else hex_rgb("#2B2D31")
-        b.inputs["Metallic"].default_value = 1.0 if o is tip else 0.2
-        b.inputs["Roughness"].default_value = 0.3
-        o.data.materials.append(mm)
+        b.inputs["Base Color"].default_value = hex_rgb(col); b.inputs["Metallic"].default_value = metal; b.inputs["Roughness"].default_value = rough
+        o.data.materials.append(mm); return o
+    tip = mk("primitive_cone_add", "noz_tip", "#C9A227", 1.0, 0.3, vertices=24, radius1=0.0022 * hs, radius2=0.0004 * hs, depth=0.0035 * hs)
+    tip.rotation_euler = (math.pi, 0, 0); tip.location = (0, 0, 0.00175 * hs)
+    blk = mk("primitive_cube_add", "noz_block", "#2B2D31", 0.2, 0.3, size=0.0075 * hs)
+    blk.scale = (1.0, 1.0, 1.0); blk.location = (0, 0, 0.0035 * hs + 0.0045 * hs)
+    rod = mk("primitive_cylinder_add", "noz_rod", "#2B2D31", 0.2, 0.4, vertices=16, radius=0.0016 * hs, depth=0.07 * hs)
+    rod.location = (0, 0, 0.0035 * hs + 0.009 * hs + 0.035 * hs)
     noz = bpy.data.objects.new("hotend", None); scn.collection.objects.link(noz)
-    tip.parent = noz; blk.parent = noz
-    tip.location = (0, 0, 0.003 * hs); blk.location = (0, 0, 0.0115 * hs)
-    # hidden outside the build
-    rad = job.get("hotend_radius_frac", 0.40) * min(size.x, size.y)
+    for o in (tip, blk, rod):
+        o.parent = noz
+    # printed vertices in print coordinates (meters), all parts
+    def _verts(ob):
+        a = np.empty(len(ob.data.vertices) * 3); ob.data.vertices.foreach_get("co", a); return a.reshape(-1, 3)
+    V = np.concatenate([_verts(ob) for ob in objs])
+    cxy = V[:, :2].mean(axis=0)
+    ang = np.arctan2(V[:, 1] - cxy[1], V[:, 0] - cxy[0])
     n = build_end - B0
+    last_xy = None
     for f in range(B0, build_end + 1, 2):
         t = (f - B0) / max(1, n)
+        zc = (z0 - 0.0002) + t * (z1 - z0 + 0.0008)  # the layer top, same ramp as the cut
+        band = np.abs(V[:, 2] - zc) < 0.0016 * hs
+        if band.sum() < 8:  # fall back to the nearest layers
+            band = np.abs(V[:, 2] - zc) <= np.sort(np.abs(V[:, 2] - zc))[min(len(V) - 1, 200)]
+        P = V[band]; A = ang[band]
         a = t * math.pi * 2 * 7
-        z = (z0 + t * (z1 - z0)) - ctr.z
-        if flat_build:
-            pos = Vector((rad * math.cos(a), rad * math.sin(a), z + ph_h_print / 2))
-        else:
-            pos = Vector((rad * math.cos(a), rad * math.sin(a), z - dmin.z + hover))
-        noz.location = pos; noz.keyframe_insert("location", frame=f)
-    for o in (noz, tip, blk):
+        d = np.abs((A - a + math.pi) % (2 * math.pi) - math.pi)
+        sel = np.argsort(d)[:max(6, min(60, len(d) // 20))]
+        x, y = P[sel, 0].mean(), P[sel, 1].mean()
+        if last_xy is not None:  # keep the path smooth
+            x = 0.5 * x + 0.5 * last_xy[0]; y = 0.5 * y + 0.5 * last_xy[1]
+        last_xy = (x, y)
+        scn.frame_set(f)
+        wp = lift.matrix_world @ Vector((x - ctr.x, y - ctr.y, zc - ctr.z))
+        noz.location = (wp.x, wp.y, wp.z + clr); noz.keyframe_insert("location", frame=f)
+    for o in (noz, tip, blk, rod):
         for f, hide in ((1, True), (B0, False), (build_end + 1, True)):
             o.hide_render = hide; o.keyframe_insert("hide_render", frame=f)
+    scn.frame_set(1)
 
 # ---------- world, floor, backdrop ----------
 world = bpy.data.worlds.new("w"); scn.world = world; world.use_nodes = True
@@ -317,7 +342,11 @@ else:
     cam_at(B0, dist * 1.02, elev + math.radians(10)); cam_at(T0 - 1, dist * 0.94, elev + math.radians(6))
 cam_at(T0 + (0 if not flat_build else int(0.6 * fps) + 1), dist * 1.0, elev)
 cam_at(L0, dist * 0.97, elev)
-cam_at(F_END, dist * 0.86, elev * 0.9)
+if LIGHTUP:
+    cam_at(F_END, dist * 0.86, elev * 0.9)
+else:  # reveal: slow push-in on the hero detail (name, lid ...)
+    cam_at(F_END, dist * job.get("reveal_dist", 0.70), elev * job.get("reveal_elev", 0.8),
+           lz=hover + dh * job.get("reveal_look", job.get("look_height", 0.48)))
 for fcu in cam.animation_data.action.fcurves:
     for kp in fcu.keyframe_points:
         kp.interpolation = "SINE"; kp.easing = "EASE_IN_OUT"
@@ -398,9 +427,12 @@ light_state(H0, nightv, glow_on)
 light_state(B0 - 1, nightv, glow_on)
 light_state(B0, day, 0)
 light_state(L0 + int(0.3 * fps), day, 0)
-light_state(L0 + int(1.3 * fps), nightv, 0)  # lights go down first
-light_state(L0 + int(1.3 * fps) + 2, nightv, glow_on * 0.15)  # click
-light_state(L0 + int(2.2 * fps), nightv, glow_on)  # warm up like an LED tea light
+if LIGHTUP:
+    light_state(L0 + int(1.3 * fps), nightv, 0)  # lights go down first
+    light_state(L0 + int(1.3 * fps) + 2, nightv, glow_on * 0.15)  # click
+    light_state(L0 + int(2.2 * fps), nightv, glow_on)  # warm up like an LED tea light
+else:
+    light_state(F_END, day, 0)  # reveal: stays in full light
 for idb in (key_l, fill_l, rim_l, gl):
     for fcu in idb.animation_data.action.fcurves:
         for kp in fcu.keyframe_points:

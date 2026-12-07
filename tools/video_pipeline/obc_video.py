@@ -19,6 +19,7 @@ from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "pipeline"))
 import mesh_io, overlay, music  # noqa: E402
+import safezone as sz  # noqa: E402,F811
 
 BLENDER = os.environ.get("BLENDER", shutil.which("blender") or "/opt/blender-4.2.5-linux-x64/blender")
 DEFAULT_TIMES = dict(hook=1.6, build=5.6, turntable=5.0, lightup=4.6, end=4.6)
@@ -91,7 +92,7 @@ def run_blender(job, logf):
         raise SystemExit(f"Blender failed, see {logf}")
 
 
-def caption_at(spec, ph, f, fps):
+def caption_at(spec, ph, f, fps, fade=3):
     """Return (text, alpha, rise) for the phase caption at frame f."""
     caps = spec.get("captions", {})
     order = ["build", "turntable", "lightup"]
@@ -102,9 +103,9 @@ def caption_at(spec, ph, f, fps):
             seg = (b - a) / len(items)
             j = min(len(items) - 1, int((f - a) / seg))
             s0 = a + j * seg; s1 = s0 + seg
-            fin = (f - s0) / (0.25 * fps); fout = (s1 - f) / (0.2 * fps)
+            fin = (f - s0 + 1) / fade; fout = (s1 - f) / fade
             al = max(0, min(1, fin, fout))
-            return items[j], al, (1 - overlay.ease(fin)) * 30
+            return items[j], al, (1 - overlay.ease(fin)) * RISE
     return None, 0, 0
 
 
@@ -121,22 +122,72 @@ def load_frame(p):
     return Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
 
 
+import safezone as sz  # noqa: E402
+
+RISE = 30  # px a caption slides while it fades in; counted in the safe-zone box
+
+
+def _bands(fmt):
+    """Text bands as fractions of frame height. Vertical follows the Shorts safe zone
+    (15-65% from the top; nothing in the top 10% or bottom 20%)."""
+    if fmt == "vertical":
+        return dict(hook=(0.20, 0.42), cap=(0.48, 0.65), q=(0.20, 0.40), cta=(0.42, 0.50), cut=(0.52, 0.65), tag_y=sz.TAG_Y_FRAC)
+    return dict(hook=(0.14, 0.34), cap=(0.68, 0.90), q=(0.14, 0.40), cta=(0.46, 0.56), cut=(0.60, 0.80), tag_y=0.04)
+
+
+def _check(name, y0, y1, H, fmt):
+    if fmt == "vertical":
+        sz.assert_safe(name, y0, y1, H)
+    elif y0 < 0.03 * H or y1 > 0.97 * H:
+        raise SystemExit(f"safe-zone fail ({fmt}): {name} at {y0 / H:.0%}-{y1 / H:.0%}")
+
+
+def _place(name, text, mk, start, lo, max_w, band, H, fmt, box_pad=0, rise=0, **kw):
+    """Fit `text` into `band` (including its plate and slide), assert it is safe, return a layout dict."""
+    top_ext = box_pad * 0.6; bot_ext = box_pad * 0.4 + rise
+    eff = (band[0] + top_ext / H, band[1] - bot_ext / H)
+    fnt, lines, size = sz.fit_font(mk, text, start, lo, max_w, eff, H)
+    bh, _ = sz.measure(lines, fnt)
+    cy = sz.cy_in_band(bh, eff, H)
+    y0, y1 = sz.box_for(cy, bh); y0 -= top_ext; y1 += bot_ext
+    _check(name, y0, y1, H, fmt)
+    return dict(fnt=fnt, lines=lines, cy=int(cy), box_pad=box_pad)
+
+
+def build_layout(spec, ph, fmt, W, H, sc):
+    F = overlay.font; B = _bands(fmt)
+    L = {}
+    L["hook"] = _place("hook", spec["hook"], lambda z: F("Montserrat-ExtraBold.ttf", z), 90 * sc, 54 * sc, W - 200, B["hook"], H, fmt)
+    caps = spec.get("captions", {})
+    for k in ("build", "turntable", "lightup"):
+        items = caps.get(k) or []
+        for it in (items if isinstance(items, list) else [items]):
+            L[("cap", it)] = _place("caption", it, lambda z: F("Poppins-Bold.ttf", z), 60 * sc, 38 * sc, W - 200, B["cap"], H, fmt,
+                                    box_pad=int(34 * sc), rise=RISE)
+    L["q"] = _place("question", spec["question"], lambda z: F("Montserrat-ExtraBold.ttf", z), 92 * sc, 52 * sc, W - 150, B["q"], H, fmt, rise=40)
+    L["cta"] = _place("cta", spec.get("cta", "OnBrandCraftz on Payhip"), lambda z: F("Poppins-Bold.ttf", z), 58 * sc, 36 * sc, W - 160, B["cta"], H, fmt)
+    if spec.get("cutoff"):
+        L["cut"] = _place("cutoff", spec["cutoff"], lambda z: F("Poppins-Bold.ttf", z), 46 * sc, 30 * sc, W - 160, B["cut"], H, fmt, box_pad=int(26 * sc))
+    return L
+
+
 def compose(spec, ph, frames_dir, out_dir, fmt, fps, crop_y0=None, only=None):
     W, H = (1080, 1920) if fmt == "vertical" else (1080, 1080)
     sc = 1.0 if fmt == "vertical" else 0.70
     F = overlay.font
-    f_hook = F("Montserrat-ExtraBold.ttf", int(90 * sc))
-    f_cap = F("Poppins-Bold.ttf", int(60 * sc))
     f_pill = F("Montserrat-ExtraBold.ttf", int(34 * sc))
     f_brand = F("Poppins-Bold.ttf", int(32 * sc))
-    f_q = F("Montserrat-ExtraBold.ttf", int(92 * sc))
-    f_cta = F("Poppins-Bold.ttf", int(58 * sc))
-    f_cut = F("Poppins-Bold.ttf", int(46 * sc))
+    B = _bands(fmt)
+    L = build_layout(spec, ph, fmt, W, H, sc)  # fails the build here if any text box leaves the safe zone
+    tag_y = int(B["tag_y"] * H)
+    for nm, txt, fnt in (("tag", "RENDER", f_pill), ("tag", "OnBrandCraftz", f_brand)):
+        y0, y1 = sz.pill_box(txt, fnt, 0, tag_y)
+        _check(nm, y0, y1, H, fmt)
     snow = overlay.Snow(W, H, n=150 if fmt == "vertical" else 110, seed=hash(spec["slug"]) % 1000)
     os.makedirs(out_dir, exist_ok=True)
     last = None
     endbg = None
-    draw0 = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    FADE = 3  # frames: captions are pure white, so they only fade in and out for a moment (a long fade reads as gray on dark frames)
     for f in range(1, ph["total"] + 1):
         t = (f - 1) / fps
         if only and f not in only:
@@ -156,36 +207,31 @@ def compose(spec, ph, frames_dir, out_dir, fmt, fps, crop_y0=None, only=None):
             im = endbg.resize((int(W * k), int(H * k)), Image.BILINEAR)
             img = im.crop(((im.width - W) // 2, (im.height - H) // 2, (im.width - W) // 2 + W, (im.height - H) // 2 + H))
         img = snow.draw(img, t, 0.55 if ph["build"] <= f < ph["turntable"] else 1.0)
-        # RENDER label on every frame + brand
-        img = overlay.pill(img, "RENDER", f_pill, int(56 * sc), int((150 if fmt == "vertical" else 44) * sc), fg=(255, 255, 255), bg=(200, 40, 50, 225))
-        img = overlay.pill(img, "OnBrandCraftz", f_brand, W - int(56 * sc), int((152 if fmt == "vertical" else 46) * sc), anchor="rt", bg=(18, 18, 22, 150))
-        # hook text: arrives after the picture (0.25 s), holds through the hook
-        if f < ph["build"]:
-            p = (t - 0.25) / 0.35
+        # RENDER label on every frame + brand, inside the safe band
+        img = overlay.pill(img, "RENDER", f_pill, int(56 * sc), tag_y, fg=(255, 255, 255), bg=(200, 40, 50, 235))
+        img = overlay.pill(img, "OnBrandCraftz", f_brand, W - int(56 * sc), tag_y, anchor="rt", bg=(18, 18, 22, 190))
+        if f < ph["build"]:  # hook: arrives after the picture (0.25 s)
+            p = (t - 0.25) / 0.12
             if p > 0:
-                lines = overlay.wrap(spec["hook"], f_hook, W - 200, draw0)
-                cy = int(H * (0.165 if fmt == "vertical" else 0.135))
-                img = overlay.text_block(img, lines, f_hook, cy, alpha=min(1, p), rise=(1 - overlay.ease(p)) * 40)
+                h = L["hook"]
+                img = overlay.text_block(img, h["lines"], h["fnt"], h["cy"], alpha=min(1, p), rise=(1 - overlay.ease(p)) * 20)
         elif f < ph["end"]:
-            txt, al, rise = caption_at(spec, ph, f, fps)
+            txt, al, rise = caption_at(spec, ph, f, fps, fade=FADE)
             if txt:
-                lines = overlay.wrap(txt, f_cap, W - 200, draw0)
-                cy = int(H * (0.80 if fmt == "vertical" else 0.86))
-                img = overlay.text_block(img, lines, f_cap, cy, alpha=al, rise=rise,
-                                         box=dict(pad=int(34 * sc), fill=(14, 16, 28, 170), r=int(30 * sc)))
+                c = L[("cap", txt)]
+                img = overlay.text_block(img, c["lines"], c["fnt"], c["cy"], alpha=al, rise=rise,
+                                         box=dict(pad=c["box_pad"], fill=(10, 12, 22, 205), r=int(30 * sc)))
         else:
             te = (f - ph["end"]) / fps
-            q = overlay.wrap(spec["question"], f_q, W - 150, draw0)
-            img = overlay.text_block(img, q, f_q, int(H * (0.40 if fmt == "vertical" else 0.36)), alpha=min(1, te / 0.4), rise=(1 - overlay.ease(te / 0.4)) * 40)
-            p2 = (te - 0.7) / 0.4
-            if p2 > 0:
-                img = overlay.text_block(img, [spec.get("cta", "OnBrandCraftz on Payhip")], f_cta, int(H * (0.60 if fmt == "vertical" else 0.64)),
-                                         fill=(255, 205, 120), alpha=min(1, p2))
-            p3 = (te - 1.2) / 0.4
-            if p3 > 0 and spec.get("cutoff"):
-                lines = overlay.wrap(spec["cutoff"], f_cut, W - 160, draw0)
-                img = overlay.text_block(img, lines, f_cut, int(H * (0.69 if fmt == "vertical" else 0.76)), alpha=min(1, p3),
-                                         box=dict(pad=int(26 * sc), fill=(150, 30, 40, 200), r=int(24 * sc)))
+            q = L["q"]
+            img = overlay.text_block(img, q["lines"], q["fnt"], q["cy"], alpha=min(1, te / 0.15), rise=(1 - overlay.ease(te / 0.25)) * 40)
+            if te > 0.7:
+                c = L["cta"]
+                img = overlay.text_block(img, c["lines"], c["fnt"], c["cy"], fill=(255, 205, 120), alpha=min(1, (te - 0.7) / 0.15))
+            if te > 1.2 and "cut" in L:
+                c = L["cut"]
+                img = overlay.text_block(img, c["lines"], c["fnt"], c["cy"], alpha=min(1, (te - 1.2) / 0.15),
+                                         box=dict(pad=c["box_pad"], fill=(150, 30, 40, 225), r=int(24 * sc)))
         img.convert("RGB").save(os.path.join(out_dir, f"c_{f:04d}.jpg"), quality=94)
 
 
@@ -225,7 +271,8 @@ def make(spec_path, preview=False, frames=None, samples=None, reuse=False):
     job = dict(parts=parts, frames_dir=frames_dir, width=int(1440 * res_scale), height=int(1920 * res_scale), fps=fps,
                phases=dict(hook=ph["hook"], build=ph["build"], turntable=ph["turntable"], lightup=ph["lightup"], end=ph["end_render"]),
                frame_start=1, frame_end=ph["end_render"], bg_day=bg_day, bg_night=bg_night,
-               samples=samples or sc.get("samples", 12), **{k: v for k, v in sc.items() if k not in ("samples", "render_scale")})
+               samples=samples or sc.get("samples", 12), lightup=spec.get("lightup", True),
+               **{k: v for k, v in sc.items() if k not in ("samples", "render_scale")})
     if preview or frames:
         fr = frames or [ph["hook"] + 10, ph["build"] + int((ph["turntable"] - ph["build"]) * 0.5), ph["turntable"] + 20,
                         ph["lightup"] + int(0.8 * fps), ph["end_render"]]
@@ -262,7 +309,11 @@ def make(spec_path, preview=False, frames=None, samples=None, reuse=False):
     # music + sound design
     total_s = ph["total"] / fps
     wav = os.path.join(work, "music.wav")
-    hits = [("whoosh", (ph["build"] - 1) / fps - 0.15), ("click", (ph["lightup"] + int(1.3 * fps) + 2) / fps), ("chime", (ph["end"] - 1) / fps)]
+    hits = [("whoosh", (ph["build"] - 1) / fps - 0.15), ("chime", (ph["end"] - 1) / fps)]
+    if spec.get("lightup", True):  # the LED click only on tea-light pieces
+        hits.insert(1, ("click", (ph["lightup"] + int(1.3 * fps) + 2) / fps))
+    else:
+        hits.insert(1, ("chime", ph["lightup"] / fps + 0.3))
     title = music.render(spec.get("music", "jingle_bells"), total_s, wav, hits=hits)
     out_root = resolve(spec.get("output_dir", os.path.join(HERE, "finished", slug)), base)
     os.makedirs(out_root, exist_ok=True)
