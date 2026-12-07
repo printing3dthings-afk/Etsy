@@ -1,0 +1,13 @@
+# V03 "The lid comes off" (VIDEO_SLATE_2026-12-07.md). REAL photos of our own print. Slot: Fri Dec 11.
+slug: v03_tin_lid
+label: REAL
+music: deck_the_halls
+shots:
+  - {image: ../assets/real/gingerbread_tin/05-photo-canister-1.jpg, seconds: 3.0, text: "THE LID COMES OFF."}
+  - {image: ../assets/real/gingerbread_tin/06-photo-canister-2.jpg, seconds: 2.5, text: "Gingerbread Tin Clicker"}
+  - {image: ../assets/real/gingerbread_tin/02-photo-lid-and-base.jpg, seconds: 2.5, text: "Lid and base"}
+  - {image: ../assets/real/gingerbread_tin/03-photo-switch-mount-underside.jpg, seconds: 2.0, text: "The clicker underneath"}
+  - {image: ../assets/real/gingerbread_tin/07-photo-canister-3.jpg, seconds: 2.0}
+end:
+  seconds: 3
+  lines: ["Which one goes under your tree?", "OnBrandCraftz on Payhip", "Order the Tin by Dec 13"]

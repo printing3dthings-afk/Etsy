@@ -1,0 +1,11 @@
+# V04 "Your name. Our print." (VIDEO_SLATE_2026-12-07.md). REAL photos of our own print. Slot: Tue Dec 8.
+slug: v04_name_snow_globe
+label: REAL
+music: jingle_bells
+shots:
+  - {image: ../assets/real/name_globe/01_front_jesse_2026.jpg, seconds: 3.5, text: "YOUR NAME.\nOUR PRINT."}
+  - {image: ../assets/real/name_globe/02_front_angle.jpg, seconds: 3.5, text: "Any name, plus the year"}
+  - {image: ../assets/real/name_globe/03_back_obc_mark.jpg, seconds: 3.0, text: "Our mark on the back"}
+end:
+  seconds: 4
+  lines: ["Which name goes on yours?", "OnBrandCraftz on Payhip", "Personalized: order by Dec 13"]

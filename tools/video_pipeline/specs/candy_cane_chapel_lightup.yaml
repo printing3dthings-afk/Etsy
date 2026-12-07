@@ -1,0 +1,39 @@
+# Gingerbread Candy Cane Chapel (RENDER): one light fills tower and nave.
+# Facts only from GINGERBREAD_CANDY_CANE_CHAPEL_PRINTING.md (design branch).
+slug: render_candy_cane_chapel_lightup
+title: Gingerbread Candy Cane Chapel
+product_link: https://payhip.com/b/yLDma
+model:
+  files:
+    - ../models/christmas_village/gingerbread/candy_cane_chapel/gingerbread_candy_cane_chapel_body.stl
+    - ../models/christmas_village/gingerbread/candy_cane_chapel/gingerbread_candy_cane_chapel_roof.stl
+    - ../models/christmas_village/gingerbread/candy_cane_chapel/gingerbread_candy_cane_chapel_trim.stl
+    - ../models/christmas_village/gingerbread/candy_cane_chapel/gingerbread_candy_cane_chapel_accent.stl
+  colors: {body: "#C68642", roof: "#5A3825", trim: "#F7F3EE", accent: "#D7263D"}
+  finishes:
+    trim: {translucent: 0.55, emit_when_lit: 0.25, finish: satin}
+    body: {translucent: 0.05}
+glow: interior
+hook: "One tea light. Two rooms glow."
+captions:
+  build: ["Printed layer by layer", "No supports. Not one."]
+  turntable: ["The tower opens into the nave", "Every window is glazed"]
+  lightup: ["One battery LED lights both", "The white tower glows striped"]
+question: "Chapel or clock tower first?"
+cta: "OnBrandCraftz on Payhip"
+cutoff: "Print file: free on Payhip"
+music: silent_night
+seed: 29
+scene:
+  front_yaw: 0
+  camera_elevation: 12
+  fill: 0.48
+  look_height: 0.42
+  led_height_frac: 0.10
+  glow_energy: 10
+  samples: 20
+notes: |
+  Facts: tower opens into the nave through a pointed doorway so one light fills both; tower walls are white
+  and glow with the stripes dark on them; every window glazed; supports off (0 support moves);
+  68.0 x 83.8 x 132.3 mm (tall: check framing in the preview stills). Battery LED tea light only.
+  Payhip check (Greg, 2026-12-07, live page): standalone listing is live and free at https://payhip.com/b/yLDma (InStock, free download).

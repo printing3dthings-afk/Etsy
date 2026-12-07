@@ -1,0 +1,39 @@
+# Gingerbread Cocoa Cafe (RENDER): windows drawn on, wall glows through.
+# Facts only from GINGERBREAD_COCOA_CAFE_PRINTING.md (design branch, v1 files).
+slug: render_cocoa_cafe_lightup
+title: Gingerbread Cocoa Cafe
+product_link: https://payhip.com/b/p52Lh
+model:
+  files:
+    - ../models/christmas_village/gingerbread/cocoa_cafe/gingerbread_cocoa_cafe_body.stl
+    - ../models/christmas_village/gingerbread/cocoa_cafe/gingerbread_cocoa_cafe_roof.stl
+    - ../models/christmas_village/gingerbread/cocoa_cafe/gingerbread_cocoa_cafe_trim.stl
+    - ../models/christmas_village/gingerbread/cocoa_cafe/gingerbread_cocoa_cafe_accent.stl
+  colors: {body: "#C68642", roof: "#5A3825", trim: "#F7F3EE", accent: "#D7263D"}
+  finishes:
+    trim: {translucent: 0.6, emit_when_lit: 0.3, finish: satin}
+    body: {translucent: 0.05}
+glow: interior
+hook: "A cocoa mug you can light up."
+captions:
+  build: ["The mug wall is 1.68 mm of white", "No supports, standing up"]
+  turntable: ["The mug windows are drawn, not cut", "The cafe windows are glazed"]
+  lightup: ["Thin white wall: it all glows", "Battery LED tea light only"]
+question: "Would you print the mug or the cafe first?"
+cta: "OnBrandCraftz on Payhip"
+cutoff: "In the Starter Village bundle"
+music: deck_the_halls
+seed: 31
+scene:
+  front_yaw: 0
+  camera_elevation: 12
+  fill: 0.48
+  look_height: 0.42
+  led_height_frac: 0.12
+  glow_energy: 10
+  samples: 20
+notes: |
+  Facts: mug windows drawn in red on the white, not cut; mug wall 1.68 mm of white glows all round;
+  cafe windows glazed; cafe opens into the mug so one light fills both; supports off; 0.2 mm layers;
+  single-filament slice 2 h 9 m, 46.1 g at 3 walls / 15% infill. Battery LED tea light only.
+  Payhip check (Greg, 2026-12-07, live pages): no standalone Cocoa Cafe listing was opened. The Cafe is named as an included building on the live Starter Christmas Village 3MF Bundle (https://payhip.com/b/p52Lh, InStock). End card and captions may point at that bundle, not at a single-file Cafe listing.
