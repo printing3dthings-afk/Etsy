@@ -1,0 +1,37 @@
+# Gingerbread Cookie Clock Tower: tea-light village house, light-up reveal.
+slug: render_clock_tower_lightup
+title: Gingerbread Cookie Clock Tower (print file)
+product_link: https://payhip.com/b/4mKwf
+model:
+  files:
+    - ../models/christmas_village/gingerbread/cookie_clock_tower/gingerbread_cookie_clock_tower_body.stl
+    - ../models/christmas_village/gingerbread/cookie_clock_tower/gingerbread_cookie_clock_tower_roof.stl
+    - ../models/christmas_village/gingerbread/cookie_clock_tower/gingerbread_cookie_clock_tower_trim.stl
+    - ../models/christmas_village/gingerbread/cookie_clock_tower/gingerbread_cookie_clock_tower_accent.stl
+  # colors from GINGERBREAD_COOKIE_CLOCK_TOWER_PRINTING.md
+  colors: {body: "#C68642", roof: "#5A3825", trim: "#F7F3EE", accent: "#D7263D"}
+  finishes:
+    trim: {translucent: 0.55, emit_when_lit: 0.25, finish: satin}
+    body: {translucent: 0.05}
+glow: interior
+hook: "Lit by a battery LED. No flame."
+captions:
+  build: ["Printed layer by layer, 0.2 mm at a time", "No supports. Not one."]
+  turntable: ["Every window is glazed", "The clock face glows too"]
+  lightup: ["Drop in a battery LED tea light", "Warm glow. Zero flame."]
+question: "Which house goes on your windowsill?"
+cta: "OnBrandCraftz on Payhip"
+cutoff: "Print file: instant download"
+music: deck_the_halls
+seed: 11
+scene:
+  front_yaw: 0
+  camera_elevation: 12
+  fill: 0.48
+  look_height: 0.42
+  led_height_frac: 0.12
+  glow_energy: 10
+  samples: 20
+notes: |
+  Facts (GINGERBREAD_COOKIE_CLOCK_TOWER_PRINTING.md, design branch): 0.2 mm layers, supports off
+  (0 support moves), every window glazed incl. the clock face, hollow lantern for a battery LED tea light.
