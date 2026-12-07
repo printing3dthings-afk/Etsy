@@ -1,0 +1,17 @@
+videos:
+- spec: specs/clock_tower_lightup.yaml
+  status: rendered
+  rendered_at: 2026-12-07 09:55 EST
+  render_seconds: 988
+- spec: specs/name_snow_globe.yaml
+  status: todo
+- spec: specs/gingerbread_tin.yaml
+  status: todo
+- spec: specs/lesson010_glazed_windows.yaml
+  status: todo
+- spec: specs/gingerbread_cottage_lightup.yaml
+  status: todo
+- spec: specs/candy_cane_chapel_lightup.yaml
+  status: todo
+- spec: specs/cocoa_cafe_lightup.yaml
+  status: todo
