@@ -1,0 +1,456 @@
+1
+00:00:00,500 --> 00:00:05,637
+This is a personalized name snow globe ornament, printed on our own 3D printer.
+
+2
+00:00:07,000 --> 00:00:09,024
+And this is our Gingerbread Tin.
+
+3
+00:00:09,524 --> 00:00:13,789
+Both are real prints, and if you want one under the tree this year,
+
+4
+00:00:13,789 --> 00:00:15,254
+order by December 13th.
+
+5
+00:00:16,600 --> 00:00:20,642
+Today we'll show you how each one is made, what can go wrong along the way,
+
+6
+00:00:20,642 --> 00:00:22,313
+and the dates you need to know.
+
+7
+00:00:22,813 --> 00:00:24,415
+Every shot is labeled.
+
+8
+00:00:24,415 --> 00:00:27,837
+Real means footage or photos of our own prints.
+
+9
+00:00:27,837 --> 00:00:31,259
+Render means a 3D animation of the design file.
+
+10
+00:00:31,259 --> 00:00:33,662
+And stock means licensed footage.
+
+11
+00:00:35,000 --> 00:00:36,085
+First, the dates.
+
+12
+00:00:36,585 --> 00:00:41,343
+Personalized prints, like the name snow globe, and the Gingerbread Tin:
+
+13
+00:00:41,343 --> 00:00:42,884
+order by December 13th.
+
+14
+00:00:43,384 --> 00:00:45,048
+Other in-stock prints:
+
+15
+00:00:45,048 --> 00:00:46,786
+order by December 16th.
+
+16
+00:00:46,786 --> 00:00:49,432
+Our last ship day is December 17th.
+
+17
+00:00:49,932 --> 00:00:54,804
+And our village files are a digital download, so those arrive instantly, any day.
+
+18
+00:00:56,167 --> 00:00:57,869
+Let's start with the snow globe.
+
+19
+00:00:58,369 --> 00:01:02,959
+Every one carries a name and the year, raised on the base.
+
+20
+00:01:02,959 --> 00:01:05,096
+This one says Jessee, 2026.
+
+21
+00:01:06,433 --> 00:01:09,341
+Here's the design file as a 3D animation.
+
+22
+00:01:09,841 --> 00:01:14,002
+It prints flat, in three colors, on a single plate, with no supports.
+
+23
+00:01:14,502 --> 00:01:19,866
+The colors on this render are the design file's sample, so yours can look different.
+
+24
+00:01:19,866 --> 00:01:24,592
+The name stands up 0.8 millimeters from the base, so it catches the light.
+
+25
+00:01:25,933 --> 00:01:27,615
+Personalizing it is simple.
+
+26
+00:01:27,615 --> 00:01:32,847
+You send us the name, we set it in the design file, the slicer turns it into layers,
+
+27
+00:01:32,847 --> 00:01:34,716
+and the printer does the rest.
+
+28
+00:01:36,067 --> 00:01:39,753
+On the back, our O B C mark is engraved into the print,
+
+29
+00:01:39,753 --> 00:01:42,501
+so you'll always know where it came from.
+
+30
+00:01:43,867 --> 00:01:47,318
+Pick a name for a kid, a grandparent, or a first Christmas.
+
+31
+00:01:47,818 --> 00:01:51,396
+Personalized prints need to be ordered by December 13th.
+
+32
+00:01:52,733 --> 00:01:54,145
+A few tips when you order.
+
+33
+00:01:54,645 --> 00:01:59,279
+Type the name exactly the way you want it to appear, and double-check the spelling.
+
+34
+00:01:59,279 --> 00:02:01,233
+Tell us the year you want under it.
+
+35
+00:02:01,733 --> 00:02:05,554
+And if you're buying for a whole family, order one for each name,
+
+36
+00:02:05,554 --> 00:02:08,141
+so every ornament on the tree has its owner.
+
+37
+00:02:09,500 --> 00:02:11,204
+Next, the Gingerbread Tin.
+
+38
+00:02:11,704 --> 00:02:15,684
+The lid has a gingerbread man on top, and the lid is the clicker.
+
+39
+00:02:15,684 --> 00:02:17,643
+Press the cookie, and it clicks.
+
+40
+00:02:19,000 --> 00:02:22,692
+The lid screws on, and the canister is made to hold things:
+
+41
+00:02:22,692 --> 00:02:24,695
+cookies, candy, or a small gift.
+
+42
+00:02:26,033 --> 00:02:27,563
+The fun part is the lid.
+
+43
+00:02:27,563 --> 00:02:30,366
+The gingerbread cookie on top is the button.
+
+44
+00:02:30,866 --> 00:02:35,230
+Every press gives a little click, so it's as much fun to hold as it is to open.
+
+45
+00:02:36,567 --> 00:02:38,678
+Here's the plan next to the real thing.
+
+46
+00:02:39,178 --> 00:02:43,338
+Panels marked digital are a toolpath simulation from our slicer.
+
+47
+00:02:43,338 --> 00:02:48,017
+Panels marked real are the timelapse from the camera inside our printer.
+
+48
+00:02:48,517 --> 00:02:50,959
+And at the end, photos of the finished tin.
+
+49
+00:02:52,300 --> 00:02:56,772
+The tin is printed in four colors, with snowflakes all the way around the wall.
+
+50
+00:02:58,133 --> 00:02:59,410
+Like the snow globe,
+
+51
+00:02:59,410 --> 00:03:03,750
+order the Gingerbread Tin by December 13th to have it for Christmas.
+
+52
+00:03:05,100 --> 00:03:05,925
+Why the 13th?
+
+53
+00:03:05,925 --> 00:03:09,034
+Each of these prints spends hours on the printer.
+
+54
+00:03:09,534 --> 00:03:14,163
+Then we check it, pack it, and hand it to the carrier, and the carrier needs time too.
+
+55
+00:03:14,663 --> 00:03:18,074
+Ordering by the 13th gives every step room to breathe,
+
+56
+00:03:18,074 --> 00:03:20,475
+so your gift arrives before Christmas.
+
+57
+00:03:21,833 --> 00:03:22,951
+So who gets what?
+
+58
+00:03:22,951 --> 00:03:24,332
+Here are a few ideas.
+
+59
+00:03:24,832 --> 00:03:26,389
+Need a stocking stuffer?
+
+60
+00:03:26,389 --> 00:03:31,127
+The name snow globe ornament is small, personal, and made for one person.
+
+61
+00:03:32,467 --> 00:03:36,640
+Know someone who bakes, or someone who can't stay out of the cookie jar?
+
+62
+00:03:36,640 --> 00:03:39,654
+Fill the Gingerbread Tin with treats and wrap it up.
+
+63
+00:03:40,1000 --> 00:03:43,405
+Shopping for someone with a 3D printer?
+
+64
+00:03:43,405 --> 00:03:48,462
+Our village files are a digital download, so they can start printing the same day.
+
+65
+00:03:49,800 --> 00:03:51,315
+And for the whole family:
+
+66
+00:03:51,315 --> 00:03:54,831
+a snow globe for every name, hanging together on the tree.
+
+67
+00:03:56,167 --> 00:03:58,763
+Here's what a print looks like from inside the machine.
+
+68
+00:03:59,263 --> 00:04:02,722
+This is a Santa's sack, printed in a shiny gold.
+
+69
+00:04:02,722 --> 00:04:08,847
+The model is the Crackable Mystery Santa's Sack by SlowPrints, shared under C C zero.
+
+70
+00:04:08,847 --> 00:04:10,433
+Thank you, SlowPrints.
+
+71
+00:04:10,933 --> 00:04:13,207
+The camera takes one picture per layer,
+
+72
+00:04:13,207 --> 00:04:16,180
+so hours of printing become a few seconds of video.
+
+73
+00:04:16,680 --> 00:04:21,608
+Watch it grow, one thin layer at a time, until the finished sack sits on the plate.
+
+74
+00:04:22,967 --> 00:04:24,444
+Not every print makes it.
+
+75
+00:04:24,944 --> 00:04:26,936
+This is one of our own test prints.
+
+76
+00:04:26,936 --> 00:04:30,237
+Partway through, the print stops building where it should,
+
+77
+00:04:30,237 --> 00:04:33,082
+and the printer keeps laying plastic into the air.
+
+78
+00:04:33,582 --> 00:04:35,140
+Makers call that spaghetti.
+
+79
+00:04:35,140 --> 00:04:36,524
+We don't hide our fails.
+
+80
+00:04:36,524 --> 00:04:38,659
+We keep them, and we learn from them.
+
+81
+00:04:40,000 --> 00:04:41,610
+That's why we run test prints.
+
+82
+00:04:42,110 --> 00:04:44,634
+These little boxes are an infill sampler:
+
+83
+00:04:44,634 --> 00:04:47,959
+the same box with a different pattern inside each one,
+
+84
+00:04:47,959 --> 00:04:50,175
+so we can compare them side by side.
+
+85
+00:04:51,533 --> 00:04:56,152
+And these cups test fuzzy skin, a slicer setting that gives a print a rough,
+
+86
+00:04:56,152 --> 00:04:57,185
+textured surface.
+
+87
+00:04:57,685 --> 00:05:01,656
+Small tests like these are how a design earns its place on the shelf.
+
+88
+00:05:03,000 --> 00:05:04,001
+Now the village.
+
+89
+00:05:04,501 --> 00:05:07,676
+These houses are our Christmas village designs,
+
+90
+00:05:07,676 --> 00:05:10,647
+shown as a 3D animation of the design files.
+
+91
+00:05:11,147 --> 00:05:14,466
+Each house sits over a battery LED tea light.
+
+92
+00:05:14,466 --> 00:05:17,195
+Battery LED only, never a real flame.
+
+93
+00:05:18,533 --> 00:05:20,142
+This is the Clock Tower.
+
+94
+00:05:20,142 --> 00:05:25,505
+It's a hollow lantern with an open base, so a battery LED tea light goes inside.
+
+95
+00:05:26,005 --> 00:05:29,776
+Every window is glazed, and the clock face glows too.
+
+96
+00:05:29,776 --> 00:05:33,547
+It prints with no supports, at 0.2 millimeter layers.
+
+97
+00:05:34,900 --> 00:05:36,188
+Lighting it is easy.
+
+98
+00:05:36,188 --> 00:05:41,082
+Switch on a battery LED tea light, set it down, and place the house over it.
+
+99
+00:05:41,582 --> 00:05:44,419
+The light glows out through the windows.
+
+100
+00:05:44,419 --> 00:05:45,625
+Battery LED only.
+
+101
+00:05:45,625 --> 00:05:46,689
+No flame, ever.
+
+102
+00:05:48,033 --> 00:05:53,461
+The village files are a digital download for your own printer, so they arrive instantly,
+
+103
+00:05:53,461 --> 00:05:54,817
+even on Christmas Eve.
+
+104
+00:05:55,317 --> 00:05:59,558
+Set a few houses on a shelf near the tree, and you've got a whole little town.
+
+105
+00:06:00,900 --> 00:06:02,566
+So, the dates one more time.
+
+106
+00:06:03,066 --> 00:06:06,406
+Personalized prints and the Gingerbread Tin:
+
+107
+00:06:06,406 --> 00:06:08,152
+order by December 13th.
+
+108
+00:06:08,152 --> 00:06:09,822
+Other in-stock prints:
+
+109
+00:06:09,822 --> 00:06:10,885
+December 16th.
+
+110
+00:06:10,885 --> 00:06:11,947
+Village files:
+
+111
+00:06:11,947 --> 00:06:13,465
+any time, instantly.
+
+112
+00:06:13,965 --> 00:06:17,361
+Everything is at payhip dot com slash OnBrandCraftz.
+
+113
+00:06:17,861 --> 00:06:19,433
+And tell us in the comments:
+
+114
+00:06:19,433 --> 00:06:21,735
+whose name would you put on a snow globe?
+
