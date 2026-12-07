@@ -482,3 +482,18 @@ Live proof this morning: public X of @Onbrandcraftz and `data/social/muse_log.md
 - Rebuilt `business/growth/SOCIAL_DASHBOARD.md` with a fresh Dec 7, 8:15 AM ET pull. The Dec 3 dashboard is kept under "Prior snapshot (Dec 3)"; nothing from it was deleted. New sections: week at a glance, last-7-day per-post results, planned vs posted, GA4 store traffic (counts only), YouTube (not available without Scott's Google sign-in), email (Kit vs MailerLite), "what we changed because of this," and who reads the file.
 - **Benson:** the morning refresh is required every day by 9:00 AM ET. It was missed Dec 4–6. Also noted in `business/muse_claude/team_room/CHAT.md`.
 - `business/growth/TRACKED_LINKS.md` now records that GA4 is connected (property OnBrandCraftz Payhip). `business/muse_claude/OPEN.md` is frozen, so no row went there.
+
+## Greg — Mon Dec 7, 2026, ~8:21 AM ET, launch response, print tips series and launch calendar (append-only)
+
+Trigger: Scott, Dec 7: "We need to put out quality content. Information or knowledge that people can actually use while printing. Spotlight techniques that work for major creators or new things that companies are doing. We missed out on having something ready for the Bambu h3c drop. We can't miss out on things like that."
+
+Verified live today: "h3c" is the **Bambu Lab H3C** (nine-tool Swaptek tool changer, launched Nov 3, 2026; the P3C followed Nov 24 and the S1 scanner Nov 26). Sources are in the folder below.
+
+| Item | Owner | Path | Status |
+|---|---|---|---|
+| H3C catch-up post set (X post, thread, IG and FB captions, 28 s Short script, SOURCES.md) | Greg (written), Claude (Short cut) | `business/growth/launch_response/h3c_swaptek_multicolor_villages/` | QA: requested (Greg). Nothing scheduled or posted. Needs a QA-cleared REAL lit village photo before anything ships. |
+| "Useful While Printing" series: 12 topics, 3 posts a week, feeds the Thursday long-form | Greg | `business/growth/PRINT_TIPS_SERIES.md` | QA: requested (Greg). Three topics (5, 6, 9) want one phone photo each from Scott; fallback is text card plus slicer view. Grid rows not yet locked. |
+| Launch calendar, next 60 days, with confirmed or rumor labels | Greg | `business/growth/LAUNCH_CALENDAR.md` | Filed. Flags: Printmas closes Dec 11, 23:59 UTC (6:59 PM ET), not 7 AM ET as the Scott list above says. |
+| Launch playbook (24-hour response, who does what, templates, pre-bake list) | Greg | `business/growth/LAUNCH_PLAYBOOK.md` | Filed. Pre-bake drafts still to write: X2D Pro or P2SE, Prusa INDX, Creality K3, eSUN 2.85 mm TPU. |
+
+Unfinished: the daily launch watch routine (Greg setting up); the Dec 10 Print Your Palette follow-up post (drafted in POST_SET.md, needs QA); locking the Mon, Wed and Fri tip rows in POST_SCHEDULE.md.

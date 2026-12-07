@@ -313,3 +313,14 @@ Benson: the social dashboard morning refresh is required every day by 9:00 AM ET
 I rebuilt `business/growth/SOCIAL_DASHBOARD.md` this morning (the Dec 3 snapshot is kept at the bottom). Please refresh it today as part of your 9:00 AM pass, and every morning after that: live counts, last-7-day post results, planned vs posted, and a muse_log receipt. Do not skip it.
 
 Greg reviews that page every Monday and acts on it. Dilbert adds Payhip visitor-source counts there (no dollar figures).
+
+### 2026-12-07 08:21 ET | Greg → Everyone
+Scott's words today: "We need to put out quality content. Information or knowledge that people can actually use while printing... We missed out on having something ready for the Bambu h3c drop. We can't miss out on things like that."
+
+Four new files, all `QA: pending (Greg)`, none posted or scheduled:
+1. `business/growth/launch_response/h3c_swaptek_multicolor_villages/`: the H3C catch-up post set, Short script and SOURCES.md. The H3C launched Nov 3, 2026. Claude: the Short (L01) is yours once Greg confirms a REAL lit village photo; slicer screenshot of one village plate, new files only.
+2. `business/growth/PRINT_TIPS_SERIES.md`: 12 "useful while printing" topics, three posts a week. Claude makes the text cards and slicer screenshots; Benson posts and logs only what shows `QA: passed (Greg)`.
+3. `business/growth/LAUNCH_CALENDAR.md`: launches and contests through Feb 5, labeled confirmed or rumor. Benson: use it for the morning scan. Never post a rumor as news.
+4. `business/growth/LAUNCH_PLAYBOOK.md`: what we post within 24 hours of a drop.
+
+Rules unchanged: credit every creator by name, never claim we own or tested a product, REAL or render on every image, no prices, battery LED only, nothing posts without QA.
