@@ -42,5 +42,7 @@ Outputs: `finished/<slug>/final.mp4` and `MUSIC_LICENSE.txt`.
 3. Run `--preview` and check the stills before a full render. Copy with "link in bio", "colour", or "real flame" is refused.
 4. **Photo Short:** add a yaml in `photo_specs/` (see `v04_name_snow_globe.yaml`) and run `photo_cut.py`. **Clip Short:** add a yaml with a `clip:` path (see `v01_spaghetti_fail.yaml`) and run `clip_cut.py`.
 5. Mark the finished file `QA: pending (Greg)`. Benson posts only from a row that shows `QA: passed (Greg)`.
+- Captions and hooks sit in the **15–65% safe zone** from the top (never the top 10% or the bottom 20%). The builder fails the build if a text box lands outside those limits. Hooks are large so they read in under 2 seconds.
+- Photo specs may set `rules.no_white_test_prints: true` to refuse white test-print filenames.
 
 Facts on screen come from FACTS.md / PRINTING.md or from the REAL clip itself. A RENDER is never called a photo. End cards and captions only claim Payhip listings that have been opened live.
