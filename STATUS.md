@@ -474,3 +474,7 @@ Benson: X bio updated to Scott's approved text (tip line in, Patreon out), websi
 - Versus Day 38 (Monotonic vs Rectilinear) — unfinished: the Instagram reel failed twice via the CLI today (HTTP 500, feed-verified absent, owed the website route), and the Facebook, TikTok and X legs were left pending and not posted. Unblocks: parent website route for Instagram, then Facebook / TikTok / X in order with X spacing.
 - muse_log receipts for Dec 4-6 — unfinished: Greg asked for them today; no receipts filed for Dec 4-6 and the cutoff-grid rows still show QUEUED. Unblocks: Benson files the receipts and updates the row statuses (POSTED / SKIPPED / MOVED), cutoff posts first.
 - X engagement reply drafts (Run 8, today) — unfinished: 4 drafts written today, none posted, awaiting Greg's approval. Unblocks: Greg approves by number (or substitutes wording), then Benson posts and logs them.
+
+## Greg — Mon Dec 7, 2026, ~7:40 AM ET, posting catch-up (append-only)
+
+Live proof this morning: public X of @Onbrandcraftz and `data/social/muse_log.md`. No original grid posts after Thu Dec 3. No muse_log receipts dated Dec 4–7. Today's locked five-row grid in `business/growth/POST_SCHEDULE.md` is unchanged. Tue Dec 8 and Wed Dec 9 grids were appended (Snow Globe trio, Tin pin, Lesson 009 X, Versus Day 33 Facebook; then the "Two dates" Tin cutoff trio and Lesson 008 X). Clock Tower morning posts need a confirmed REAL lit photo; fallback is the Tin cutoff captions. A Team Room note to Benson is in `business/muse_claude/team_room/CHAT.md`. Nothing was posted from this run.

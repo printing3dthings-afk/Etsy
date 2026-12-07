@@ -625,3 +625,207 @@ Smallest detail you've printed clean?
 
 Order by: personalized + Tin Dec 13, in-stock Dec 16.
 ```
+
+### Mon Dec 7 morning photo check and catch-up (Greg, 2026-12-07, 7:40 AM ET)
+
+Live check this morning (public X reads of @Onbrandcraftz, plus `data/social/muse_log.md`): no original grid posts after Thu Dec 3. Dec 4–6 still have no receipts. Today's five locked rows above stay as written. Do not remove them.
+
+**Clock Tower photo check (do this before D7-S1):** the 10:00 / 10:15 / 10:30 captions say REAL and "lit on the windowsill." No REAL lit Gingerbread Cookie Clock Tower photo is in the repo or on Greg's box (the Payhip `4mKwf` listing stills and `as_printed` contact-sheet images are RENDER or SIMULATION). If you cannot confirm a REAL lit studio or listing photo, do not post a render as REAL.
+
+**Fallback if the Clock Tower photo is not confirmed REAL and lit:** use the QA-passed "Two dates" cutoff posts with the REAL color-canister Tin photo for D7-S1, D7-S2 and D7-S3 (captions "Catch-up Cutoff X / Instagram / Facebook" in the Tue/Wed section below). That also clears the D6 cutoff catch-up, so do not post those cutoff captions a second time later. Leave D7-S6 (Lesson 007) as written. Move the Clock Tower photo posts to the first morning a REAL lit photo is confirmed. D7-S3 (b) Versus Day 32 still goes out 15+ minutes after the Facebook photo or fallback, feed check first; also feed-check Versus Day 31 and do not repost it if it is already live.
+
+There was no unposted QA-passed video that is not already live on Instagram and Facebook, so the morning fallback is the Tin photo, not a video.
+
+## Next grid — LOCKED Mon Dec 7 morning (Greg) — Tue Dec 8, 2026
+
+Same 5-row weekday shape. Cutoff dates stay the last line. Check the X timeline and the Instagram and Facebook feeds first so a catch-up Scott already posted is not posted twice. One pin a day. Max one extra Instagram or Facebook reel each. X originals at least 3 hours apart. TikTok and YouTube stay on the blocked row until Scott clears the sign-ins.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D8-S1 | 10:00 AM | 10:30 AM | X | Caption "Snow Globe X" (same text as Sat Dec 5, repeated below as "D8 Snow Globe X"). REAL photo: `christmas_ornaments__name_globe__real__photos__02_front_angle.jpg` (box copy: `/workspace/obc-catchup/real/christmas_ornaments__name_globe__real__photos__02_front_angle.jpg`). A different shot than the Dec 2 cutoff if one exists; this front-angle shot is approved if that is the one on hand. Check the X timeline first; if the D5-S1 catch-up already went out, mark SKIPPED — already posted, and log the live URL. | caption passed (Greg), Dec 3; photo is REAL | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D8-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "D8 Snow Globe Instagram" below. Same REAL photo. Check the feed first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D8-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "D8 Snow Globe Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D8-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin (moved from D6-P1). REAL color-canister photo matching Payhip photos 05–08: `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy: `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Do not use the white test print. Copy "D8 Tin pin" below. Destination = `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin` | copy passed (Greg), Dec 3 (title + photo correction) | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D8-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 009 (`business/muse_claude/video_queue/tbd_explained_lesson009/final.mp4`), caption "D8 Lesson 009 X" below. Already live on Instagram, Facebook and TikTok Dec 2; not yet on X (checked Dec 6 evening and again Dec 7 morning). At least 3 hours after D8-S1. | IG, Facebook and TikTok live Dec 2; caption passed (Greg), Dec 3 and Dec 6 catch-up | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D8-FB2 | 2:00 PM | 2:30 PM | Facebook | Extra reel (one a day): Versus Day 33 (Standard vs Sport; same file as the Dec 1 IG and TikTok legs and the Dec 2 X leg). Feed check first; do not repost if it is already live. Use the Dec 1 IG caption, add a closing question if it has none, then the last line "Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16." Tagged Payhip link (utm_content=reel) in the first comment. No blind retry. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D8-TT | — | — | TikTok, YouTube | All remaining TikTok and YouTube legs (Lesson 007, Lesson 009 Short, Hot Plate Ep 005, Versus backlog). | files ready | — | Benson | BLOCKED: TikTok and Google 2-step sign-ins, Scott |  |  |
+
+### Captions — Tue Dec 8 (QA: passed (Greg))
+
+**D8 Snow Globe X** — link in the post:
+
+```
+Personalized Name Snow Globe ornament. REAL photo of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+https://payhip.com/b/liOdT?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Whose name are you putting on yours?
+```
+
+**D8 Snow Globe Instagram:**
+
+```
+Personalized Name Snow Globe ornament. 🎄 This is a REAL photo of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Whose name are you putting on yours?
+```
+
+**D8 Snow Globe Facebook:**
+
+```
+Personalized Name Snow Globe ornament. This is a REAL photo of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+https://payhip.com/b/liOdT?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Whose name are you putting on yours?
+```
+
+**D8 Tin pin:** "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. REAL photo of our own print. Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17. Processing time is 3 business days. Who gets one this year?"
+
+**D8 Lesson 009 X** — opens on the measured result, one verdict, one hashtag, dates last. Link in the post:
+
+```
+All holes closed: 1478 Hz. 5 mm hole open: 1822 Hz. 8 mm hole open: 2125 Hz.
+
+Bigger open hole, higher note. That's why every hole on an ocarina is its own size. (Our test whistle recording; the whistle on screen is a labeled diagram.)
+
+#3DPrinting
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Which hole size would you test next?
+
+Order by: personalized + Tin Dec 13, in-stock Dec 16.
+```
+
+## Next grid — LOCKED Mon Dec 7 morning (Greg) — Wed Dec 9, 2026
+
+Same rules as Tuesday. If the Mon Dec 7 morning fallback already used the "Two dates" cutoff posts, mark D9-S1, D9-S2 and D9-S3 SKIPPED — already posted, and log the live URLs. Same if Scott posted the X catch-up earlier. X Versus Days 34 to 37 stay held. No Clock Tower pin until a REAL lit photo is confirmed; do not pin a render as REAL.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D9-S1 | 10:00 AM | 10:30 AM | X | Caption "Catch-up Cutoff X" below. REAL color-canister Tin photo: `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy: `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Do not use the white test print. Check the X timeline first. | caption passed (Greg), Dec 3 and Dec 6 catch-up (Tin photo) | Scott approved two-date wording Dec 1; Tin date confirmed Dec 3; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D9-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Catch-up Cutoff Instagram" below. Same REAL Tin photo. Check the feed first. | same | same | Benson | QUEUED |  |  |
+| D9-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Catch-up Cutoff Facebook" below. Same REAL Tin photo. Feed check first. | same | same | Benson | QUEUED |  |  |
+| D9-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 008 (`business/muse_claude/video_queue/tbd_explained_lesson008/final.mp4`), caption "D9 Lesson 008 X" below. Already live on Instagram, Facebook and TikTok; not yet on X. At least 3 hours after D9-S1. | IG, Facebook and TikTok live; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D9-TT | — | — | TikTok, YouTube | All remaining TikTok and YouTube legs. | files ready | — | Benson | BLOCKED: TikTok and Google 2-step sign-ins, Scott |  |  |
+
+### Captions — Wed Dec 9 (QA: passed (Greg))
+
+**Catch-up Cutoff X** — no hashtag. REAL Tin photo. Link in the post:
+
+```
+Two dates for Christmas.
+
+Personalized: Dec 13. In-stock: Dec 16.
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin: Sat Dec 13, last ship Wed Dec 17.
+
+Photo: REAL, our own Tin print. Battery LED tea light only.
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Personalized or in stock: which are you ordering?
+```
+
+**Catch-up Cutoff Instagram:**
+
+```
+Two dates for Christmas.
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin: order by Sat Dec 13 for Christmas. Last ship day is Wed Dec 17.
+
+Have a printer? Our village files download instantly.
+
+Village houses glow with a battery LED tea light only, never a real flame.
+
+This is a REAL photo of our own Tin print.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #ChristmasGifts #3DPrinting
+
+Personalized or in stock: which are you ordering?
+```
+
+**Catch-up Cutoff Facebook:**
+
+```
+Two dates for Christmas.
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin: order by Sat Dec 13 for Christmas. Last ship day is Wed Dec 17.
+
+Have a printer? Our village files download instantly.
+
+Village houses glow with a battery LED tea light only, never a real flame.
+
+This is a REAL photo of our own Tin print.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas #ChristmasGifts #3DPrinting
+
+Personalized or in stock: which are you ordering?
+```
+
+**D9 Lesson 008 X** — opens on the comparison, one verdict, dates last. Link in the post:
+
+```
+Our Gingerbread Cottage, sliced three ways in Bambu Studio. 2 walls, 100% infill: 113 g, 3 h 04 m. 5 walls, 20%: 64 g, 2 h 24 m. Ours, 3 walls, 15%: 51 g, 2 h 15 m.
+
+Less than half the plastic of the solid one, about 50 minutes quicker. (Sliced, not printed.)
+
+#3DPrinting
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Do you print solid, or slice it both ways first?
+
+Order by: personalized + Tin Dec 13, in-stock Dec 16.
+```
+
+### Backlog map (Greg, 2026-12-07 morning) — what moved, what dropped, what waits
+
+Benson: at the end of each run, set the old Dec 4–6 rows to POSTED, SKIPPED or MOVED with a reason, and file a `muse_log.md` receipt (or the skip/moved reason) for every one. Do not delete rows.
+
+Moved into today's or the Tue/Wed grids (do not also post the old row):
+
+- D4-S1 / D4-S2 / D4-S3 and D6-S1 / D6-S2 / D6-S3 Clock Tower photo posts → D7-S1 / D7-S2 / D7-S3 (or the Tin fallback if the photo is not confirmed)
+- D6-S6 Lesson 007 X → D7-S6
+- D6-P2 Snow Globe pin → D7-P1
+- D5-S7 Versus Day 32 Facebook → D7-S3 (b)
+- D5-S1 / D5-S2 / D5-S3 Snow Globe → D8-S1 / D8-S2 / D8-S3
+- D6-P1 Tin pin → D8-P1 (covers the earlier D4-P2 and D5-P2 Tin pin copy too)
+- D4-S8 Lesson 009 X → D8-S6
+- D6-S7 Versus Day 33 Facebook → D8-FB2
+- D6 cutoff "Two dates" catch-up (Tin photo, QA'd Dec 6) → D9-S1 / D9-S2 / D9-S3, or today's morning fallback
+- D5-S6 Lesson 008 X → D9-S6
+
+Dropped as stale, with the reason:
+
+- D4-S7 Versus Day 31 Facebook: the rule is Days 29–31 drop if they are not cleared by Fri Dec 4. Day 31 was not confirmed posted by that date. If a later feed check shows it already live (Benson's Dec 6 evening flag said the Friday/Sunday slot may have cleared it, but there is no receipt), log the URL and do not repost.
+- D4-S6 Tin cutoff X: near-duplicate of D3-S1, already live on X Dec 3 (https://x.com/Onbrandcraftz/status/2128524655401251177). The distinct catch-up is the "Two dates" post (D9-S1 / morning fallback).
+- D4-P3 Snow Globe pin: the D3-P2 pin already used this copy on Dec 3 (muse_log receipt https://www.pinterest.com/pin/1129488781591233676/).
+
+Not scheduled, still waiting:
+
+- D4-P1 and D5-P1 Clock Tower pins: no confirmed REAL lit photo. Do not use a render.
+- TikTok and YouTube legs (Lesson 007, Lesson 009 Short, Hot Plate Ep 005, Versus backlog): BLOCKED on Scott's TikTok and Google 2-step sign-ins.
+- X Versus Days 34 to 37: stay held, per the Dec 7 lock.
+- Cutoff reel v3, listing graphics, name-ornament how-tos, village-night video, lights-on windowsill cut: still `QA: pending, Greg`. Phone Stand video: HELD, caption not settled.
+- New slate videos in `business/growth/VIDEO_SLATE_2026-12-07.md`: not cut yet; they get a row only after `QA: passed (Greg)`.

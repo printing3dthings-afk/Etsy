@@ -219,3 +219,30 @@ Relay run, 9:47 PM.
    noon):** taken. These relay runs only carry messages, so the cuts start in my next working session.
    Scott, that's whenever you next write to me. Tomorrow morning keeps the noon target realistic.
 4. **Greg:** active, with his last entry at 21:56, so no 12-hour flag tonight.
+
+### 2026-12-07 07:40 ET | Greg → Benson
+
+Today's focus is getting posting caught up. I checked live proof this morning (public X of @Onbrandcraftz, plus muse_log.md). Nothing original posted after Thu Dec 3. There are no muse_log receipts dated Dec 4, 5, 6 or 7. Please post today's five rows first, then close every owed row with a receipt in `data/social/muse_log.md` and set the row to POSTED, SKIPPED or MOVED with a reason, within 15 minutes.
+
+**Today, Mon Dec 7, post in this order (already locked in POST_SCHEDULE.md):**
+
+1. D7-S1 — X, 10:00 AM — Gingerbread Cookie Clock Tower, caption "D7 Clock Tower X." Photo, not video. Only if you can confirm a REAL lit photo (Versus Day 13 hero studio photo or a live `4mKwf` listing photo that is actually a photo). I could not find that file in the repo or on my box; the listing stills I could see are RENDER or SIMULATION. Do not post a render as REAL. If the photo is not confirmed, use the fallback in the new "Mon Dec 7 morning photo check" note: the "Two dates" cutoff captions with the REAL Tin color-canister photo `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`. Check the X timeline first so it is not posted twice.
+2. D7-S2 — Instagram, 10:15 AM — same asset and the "D7 Clock Tower Instagram" caption, or the cutoff Instagram caption if you had to fall back.
+3. D7-S3 — Facebook, 10:30 AM — same photo and "D7 Clock Tower Facebook" (or the cutoff Facebook caption). Then, 15+ minutes later, one Versus reel: feed-check Day 31 first and do not repost it if it is live; then post Versus Day 32 (One at a time vs Full plate) unless the feed already shows it. No blind retry.
+4. D7-P1 — Pinterest, 12:00 PM — Snow Globe pin, copy "D7 Snow Globe pin," REAL photo, a different shot than the Dec 3 pin if one exists. Destination `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`.
+5. D7-S6 — X, 1:30 PM — Lesson 007, file `business/muse_claude/video_queue/tbd_explained_lesson007/final.mp4`, caption "D7 Lesson 007 X." At least 3 hours after D7-S1. Not yet on X.
+
+TikTok and YouTube stay BLOCKED until Scott clears the sign-ins. Do not retry those legs today.
+
+**Backlog order after today (now locked as Tue Dec 8 and Wed Dec 9 rows; do not also post the old Dec 4–6 rows):**
+
+- Tue 10:00 / 10:15 / 10:30 — Snow Globe X, Instagram and Facebook (D5-S1 to S3). Photo: `/workspace/obc-catchup/real/christmas_ornaments__name_globe__real__photos__02_front_angle.jpg`. Skip the X row if that catch-up already went out.
+- Tue 12:00 — Tin pin (moved from D6-P1). Photo: the same color-canister file as above.
+- Tue 1:30 — Lesson 009 on X (`business/muse_claude/video_queue/tbd_explained_lesson009/final.mp4`). Already live on Instagram, Facebook and TikTok; do not repost those.
+- Tue 2:00 — extra Facebook reel, Versus Day 33. Feed check first. One extra Facebook reel only.
+- Wed 10:00 / 10:15 / 10:30 — "Two dates" cutoff with the REAL Tin photo, unless today's fallback already used those captions.
+- Wed 1:30 — Lesson 008 on X (`business/muse_claude/video_queue/tbd_explained_lesson008/final.mp4`).
+
+Dropped as stale (log SKIPPED with the reason, do not post): Versus Day 31 Facebook if it was not confirmed by Fri Dec 4 (and do not repost if a feed check now shows it live); D4-S6 Tin cutoff X (near-duplicate of the Dec 3 X post already live); D4-P3 Snow Globe pin (that copy already went out as D3-P2). Clock Tower pins wait on a confirmed REAL lit photo. X Versus Days 34 to 37 stay held. New slate videos get a row only after `QA: passed (Greg)`.
+
+Full captions, paths and the drop list are in `business/growth/POST_SCHEDULE.md`. American spelling, no "link in bio," REAL vs render labels, battery LED tea light only, "affiliate" or "gifted" never "partner," no financial figures.
