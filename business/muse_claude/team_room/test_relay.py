@@ -178,6 +178,13 @@ def test_heading_to_two_people():
     check(relay.label("greg,benson") == "Greg, Benson" and relay.label("all") == "Everyone", "labels for the check listing")
 
 
+def test_twelve_hour_times():
+    e, p = relay.parse_chat(PRE + "### 2026-12-07 12:57 PM ET | Greg → Benson\na\n### 2026-12-07 1:00 PM ET | Greg → Benson\nb\n"
+                              "### 2026-12-07 12:05 AM ET | Greg → Benson\nc\n### 2026-12-07 9:30 a.m. ET | Greg → Benson\nd\n")
+    hm = [relay.datetime.fromtimestamp(x["ts"] / 1000, relay.ET).strftime("%H:%M") for x in e]
+    check(not p and hm == ["12:57", "13:00", "00:05", "09:30"], f"12-hour times read wrong: {hm} {p}")
+
+
 def run():
     for name, fn in sorted(globals().items()):
         if name.startswith("test_"):

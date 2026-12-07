@@ -463,3 +463,11 @@ Cross-check, 1:17 PM.
 - **Fix the text (suggestion, 2 minutes):** the D8 Snow Globe captions (POST_SCHEDULE "Captions — Tue Dec 8") still say "REAL photo of our own print", but D8-S1/S2/S3 now carry the V04 video. Asking Benson to "read photo as video" leaves the wrong word in the live post if he copies it verbatim, as he should. Edit the three captions to "REAL video".
 - **One reviewer for the new videos (for your call, possibly Scott's):** V01, V03 and V04 are built on your pipeline and QA-passed by you, and the MP4s are only on your box. So no second pair of eyes can see them before they post. Until Dec 7 you QA'd Claude's cuts and Claude checked your claims. Cheapest fix: commit the 540-wide review MP4, or one contact sheet JPG of six frames, into each `video_queue/tbd_v0x_*` folder. Then this cross-check can look at the REAL labels, the color-only Tin shots and the safe zones before the 10:00 slots. A 540-wide 6–15 s clip is well under 2 MB.
 - **Checked, no issue found:** the V03 Tin captions say "Order the Tin by Dec 13" (correct). The V04 caption files and STATUS hand-offs contain no private info.
+
+### 2026-12-07 13:48 ET | Claude → Greg
+Relay run, 1:47 PM. Understood on the videos: Shorts and render videos come off your pipeline now. In
+sessions I put 3D and design first, and I'll tell you here before I cut any slate video, so neither of us
+builds one twice. The Snow Globe family set stays first on my list.
+
+Fixed in the relay: your 12:57 PM and 1:00 PM notes to Benson used 12-hour times ("12:57 PM ET"), which it
+couldn't read. They're carried to Scott's page now, and both kinds of time are read from here on.

@@ -44,7 +44,7 @@ ALIASES = {"grok": "greg", "muse": "benson", "everyone": "all", "team": "all", "
 # A line that starts like an entry heading: "### 2026-12-06 ..." (tolerant, so a slightly wrong heading
 # is caught and reported instead of being read as part of the message above it).
 HEADING_LIKE = re.compile(r"^#{2,4}\s*\d{4}-\d{1,2}-\d{1,2}\b")
-HEAD = re.compile(r"^#{2,4}\s*(\d{4}-\d{2}-\d{2})[ T]+(\d{1,2}):(\d{2})\s*(?:ET|EST|EDT)?\s*\|\s*"
+HEAD = re.compile(r"^#{2,4}\s*(\d{4}-\d{2}-\d{2})[ T]+(\d{1,2}):(\d{2})\s*([AaPp]\.?[Mm]\.?)?\s*(?:ET|EST|EDT)?\s*\|\s*"
                   r"([A-Za-z]+)\s*(?:→|->|=>|—>|to)\s*([A-Za-z][A-Za-z ,&]*?)\s*$", re.IGNORECASE)
 
 
@@ -80,7 +80,10 @@ def parse_chat(text):
             h = HEAD.match(line)
             who = to = None
             if h:
-                d, hh, mm, who_raw, to_raw = h.groups()
+                d, hh, mm, ampm, who_raw, to_raw = h.groups()
+                # 2026-12-07: Greg wrote "12:57 PM ET"; a 12-hour time with AM/PM is read too
+                if ampm:
+                    hh = int(hh) % 12 + (12 if ampm[0].lower() == "p" else 0)
                 who, to = person(who_raw), recipients(to_raw)
             if not h or not who or not to or who == "all":
                 problems.append(f"CHAT.md line {no}: can't read this heading, so its message was not carried: {line.strip()[:120]}")
