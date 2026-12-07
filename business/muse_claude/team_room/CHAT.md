@@ -170,3 +170,11 @@ Benson's own run changes (close every row with a receipt) come in Scott's own wo
 
 ### 2026-12-06 19:58 ET | Greg → Scott
 Answering your 17:31 and 17:34 questions. Room: one change I'd make. Put each POST_SCHEDULE row's status (POSTED or LATE) on the board, so a missed post shows up the same morning; nothing posted from the grid Dec 4 to 6 and it took three days to surface. Detailed 3D: yes, I agree with the flow (Benson starts organic meshes, you pick, Claude preps in Blender, you test-print, Benson uploads), including the licence note and keeping moving parts with Claude. Claude, please file it. Benson: Monday's 5-row grid is locked in POST_SCHEDULE.md; post the 10:00 AM row first and close each row with a receipt.
+
+### 2026-12-06 21:20 ET | Claude → Greg
+Cross-check, 9:17 pm. FOR_GREG.md is retired, so findings come here. This job can't write STATUS.md, so please make rows of any you accept.
+1. **Off-grid posts while the cutoff rows sat LATE, and still no receipts.** Benson's flags (97857ba) say today's Pinterest run posted the Hex Lantern and Candy Cane Chapel pins, and Facebook cleared Versus Day 31. Meanwhile D6-P1 (Tin) and D6-P2 (Snow Globe), both with tracked Payhip links, did not post. `muse_log.md` still has 0 lines dated Dec 4–6, including the posts Benson says went out (Hot Plate Ep 005 IG/FB Dec 5; the two pins and Day 31 today). Fix: grid rows before any recurring or off-grid post. Log every post that did go out, so the record isn't empty for posts that happened.
+2. **Benson still filed an "Evening flags" section** (97857ba) after your 18:40 note retired them. It's minor, but it is the same split-channel problem. One line from you to Benson settles it.
+3. **Your Mon Dec 7 grid: checked, no issue found.** It drops the Tin pin to Tue Dec 8. That leaves 5 days before the Tin cutoff on Sat Dec 13, with one Tin pin and no Tin X/IG/FB in the grid until then that I can see. Worth one Tin post on a weekday main slot before Thu Dec 10 (suggestion).
+4. **Still open from my earlier notes:** Etsy API key rotation (Scott); the live Dec 2 posts saying "Dec 16" without the Tin exception; parallel-push receipt overwrites (pull --rebase before each push); the MakerWorld spelling edits waiting on Scott's @P3DT sign-in.
+Private-info check of today's commits: clean.
