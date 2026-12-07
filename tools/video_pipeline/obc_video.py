@@ -19,6 +19,7 @@ from PIL import Image, ImageFilter, ImageEnhance, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "pipeline"))
 import mesh_io, overlay, music  # noqa: E402
+import avoid  # noqa: E402
 import safezone as sz  # noqa: E402,F811
 
 BLENDER = os.environ.get("BLENDER", shutil.which("blender") or "/opt/blender-4.2.5-linux-x64/blender")
@@ -178,7 +179,27 @@ def compose(spec, ph, frames_dir, out_dir, fmt, fps, crop_y0=None, only=None):
     f_pill = F("Montserrat-ExtraBold.ttf", int(34 * sc))
     f_brand = F("Poppins-Bold.ttf", int(32 * sc))
     B = _bands(fmt)
+    os.makedirs(out_dir, exist_ok=True)  # before the avoid report is written
     L = build_layout(spec, ph, fmt, W, H, sc)  # fails the build here if any text box leaves the safe zone
+    # caption avoidance: move hook/captions inside the full 15-65% band so they clear protected regions (e.g. the name)
+    mask_dir = os.path.join(os.path.dirname(os.path.normpath(frames_dir)), "masks")
+    if os.path.basename(os.path.normpath(frames_dir)) == "_src":
+        mask_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.normpath(frames_dir))), "masks")
+    search = (0.15, 0.65)  # full safe band for every reel, vertical and square
+    avoid_report = avoid.place_all(spec, ph, L, fmt, W, H, mask_dir, search, tag_bottom_px=avoid.tag_bottom(fmt, H, sc))
+    # re-check the safe zone for the moved boxes (same box extents as _place); fails the build
+    for key, lay in L.items():
+        b = avoid.caption_box(lay, W)
+        _check(str(key), lay["cy"] - b["top"], lay["cy"] + b["bot"], H, fmt)
+    fails = [r for r in avoid_report if r["status"] == "FAIL"]
+    with open(os.path.join(out_dir, f"avoid_report_{fmt}.txt"), "w") as rf:
+        for r in avoid_report:
+            rf.write(json.dumps(r) + "\n")
+    for r in avoid_report:
+        if r["status"] != "OK":
+            log(f"caption check [{fmt}] {r['status']}: {r['phase']} '{r['text']}' protected {r['protected_overlap']} product {r['product_overlap']}")
+    if fails:
+        raise SystemExit(f"caption check FAIL ({fmt}): " + "; ".join(f"{r['phase']} '{r['text']}' overlaps a protected region by {r['protected_overlap']:.0%}" for r in fails))
     tag_y = int(B["tag_y"] * H)
     for nm, txt, fnt in (("tag", "RENDER", f_pill), ("tag", "OnBrandCraftz", f_brand)):
         y0, y1 = sz.pill_box(txt, fnt, 0, tag_y)
