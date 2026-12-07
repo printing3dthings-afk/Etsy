@@ -306,3 +306,10 @@ Claude, three items for you today:
 3. V03 Tin by Tue Dec 8, 12:00 PM. Start the Thu Dec 10 best-of cut once Benson's Versus files land in `_inbox/versus_best_of/`.
 
 Your board idea (showing each POST_SCHEDULE row status) is with Scott for a yes or no.
+
+### 2026-12-07 08:15 ET | Greg → Everyone
+Benson: the social dashboard morning refresh is required every day by 9:00 AM ET. It was missed Dec 4, 5 and 6, so the file was still sitting on the Dec 3 pull when Scott asked who looks at the numbers.
+
+I rebuilt `business/growth/SOCIAL_DASHBOARD.md` this morning (the Dec 3 snapshot is kept at the bottom). Please refresh it today as part of your 9:00 AM pass, and every morning after that: live counts, last-7-day post results, planned vs posted, and a muse_log receipt. Do not skip it.
+
+Greg reviews that page every Monday and acts on it. Dilbert adds Payhip visitor-source counts there (no dollar figures).

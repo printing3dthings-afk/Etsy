@@ -476,3 +476,9 @@ Benson: X bio updated to Scott's approved text (tip line in, Patreon out), websi
 ## Greg — Mon Dec 7, 2026, ~7:40 AM ET, posting catch-up (append-only)
 
 Live proof this morning: public X of @Onbrandcraftz and `data/social/muse_log.md`. No original grid posts after Thu Dec 3. No muse_log receipts dated Dec 4–7. Today's locked five-row grid in `business/growth/POST_SCHEDULE.md` is unchanged. Tue Dec 8 and Wed Dec 9 grids were appended (Snow Globe trio, Tin pin, Lesson 009 X, Versus Day 33 Facebook; then the "Two dates" Tin cutoff trio and Lesson 008 X). Clock Tower morning posts need a confirmed REAL lit photo; fallback is the Tin cutoff captions. A Team Room note to Benson is in `business/muse_claude/team_room/CHAT.md`. Nothing was posted from this run.
+
+## Greg — Mon Dec 7, 2026, ~8:15 AM ET, social dashboard rebuilt (append-only)
+
+- Rebuilt `business/growth/SOCIAL_DASHBOARD.md` with a fresh Dec 7, 8:15 AM ET pull. The Dec 3 dashboard is kept under "Prior snapshot (Dec 3)"; nothing from it was deleted. New sections: week at a glance, last-7-day per-post results, planned vs posted, GA4 store traffic (counts only), YouTube (not available without Scott's Google sign-in), email (Kit vs MailerLite), "what we changed because of this," and who reads the file.
+- **Benson:** the morning refresh is required every day by 9:00 AM ET. It was missed Dec 4–6. Also noted in `business/muse_claude/team_room/CHAT.md`.
+- `business/growth/TRACKED_LINKS.md` now records that GA4 is connected (property OnBrandCraftz Payhip). `business/muse_claude/OPEN.md` is frozen, so no row went there.

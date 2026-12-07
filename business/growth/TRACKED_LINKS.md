@@ -5,10 +5,10 @@ Written by Greg, Dec 1, 2026 (America/Indianapolis). Applies from today. This fi
 ## What Payhip actually reports (checked Dec 1, 2026)
 
 - **Payhip's own Analytics > Visitor Sources** shows the referring *website* (Google, Facebook, Pinterest, Direct and so on). Per Payhip's help page, sites that hide their referrer are counted as **Direct**. It does **not** show UTM campaign values. Source: https://help.payhip.com/article/110-visitor-sources
-- **UTM values (source, medium, campaign, content) are only visible in Google Analytics 4**, connected in Payhip under Account > Settings > Advanced Settings > Google Analytics. Source: https://help.payhip.com/article/93-google-analytics . Whether GA4 is connected to our store is **unknown**. Connecting it is an account change, so it needs Scott's yes first.
+- **UTM values (source, medium, campaign, content) are only visible in Google Analytics 4**, connected in Payhip under Account > Settings > Advanced Settings > Google Analytics. Source: https://help.payhip.com/article/93-google-analytics . **Update, Dec 7, 2026 (Greg):** GA4 **is connected**. The property is **OnBrandCraftz Payhip**, with a Payhip Store web stream pointed at https://payhip.com/OnBrandCraftz, created Dec 2, 2026. Campaign reports belong in `business/growth/SOCIAL_DASHBOARD.md` (counts only, no dollar figures).
 - Checked Dec 1 about 1:50 PM ET: a Payhip product page opens normally with `?utm_source=...` parameters added, so tagged links are safe to post. What Payhip's native reports do with those parameters was **not** verified, and the docs say native reports ignore them.
 
-**Consequence:** tagged links are free and harmless, but until GA4 is connected, the real click numbers come from each platform's own stats, and Payhip's Visitor Sources is only a cross-check. Do not claim a tagged link "proves" a sale.
+**Consequence:** tagged links are free and harmless. GA4 is now the place to read UTM source, medium, and campaign. Payhip's Visitor Sources (referrer sites only) stays a cross-check, and each platform's own click stats still matter. Do not claim a tagged link "proves" a sale.
 
 ## The scheme
 
@@ -52,9 +52,9 @@ Examples:
 ## How we read it (weekly, Mondays; first read Dec 7)
 1. Platform stats for link clicks where exposed (YouTube Studio, Pinterest outbound clicks, Facebook insights). Benson reads these, Greg collects them in the Monday scorecard.
 2. Payhip Analytics > Visitor Sources and views/sales by product (counts only; no dollar figures in shared files). Dilbert reads this.
-3. GA4 campaign report, only if Scott approves connecting GA4.
+3. GA4 campaign report on property OnBrandCraftz Payhip (connected). Greg reads this on Mondays into the social dashboard / scorecard. As of Dec 7, Facebook `christmas-cutoff` tagged sessions appear; X, Instagram, TikTok, and YouTube UTM links are not showing up yet.
 4. Compare trends, not single posts: a lift in Direct or a named referrer in the day after a post is a clue, not proof.
 
 ## Open items
-- Scott: yes or no on connecting GA4 to Payhip (account change).
-- Dilbert: confirm what Payhip's dashboard shows in Visitor Sources after the first tagged posts and report it back here.
+- Scott: GA4 connection — **done**. Property OnBrandCraftz Payhip is live (confirmed Greg, Dec 7). No further yes needed for the connection itself.
+- Dilbert: confirm what Payhip's dashboard shows in Visitor Sources after the first tagged posts and report the counts (no dollar figures) in `business/growth/SOCIAL_DASHBOARD.md`.
