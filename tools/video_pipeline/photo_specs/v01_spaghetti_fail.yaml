@@ -1,0 +1,16 @@
+# V01 "7 seconds. One big mess." (VIDEO_SLATE_2026-12-07.md).
+# The source clip on the design branch is 3.0 s (72 frames at 24 fps, 1280x720), not 7.25 s.
+# Played at its real length, never sped or slowed. REAL footage of our own test print. Slot: Wed Dec 9.
+slug: v01_spaghetti_fail
+label: REAL
+music: silent_night
+clip: ../assets/real/spaghetti/failed_blue_spaghetti_2026-11-21.mp4
+hook:
+  seconds: 1.2
+  text: "THIS IS WHAT A\nFAILED PRINT\nLOOKS LIKE."
+hold:
+  seconds: 2.5
+  text: "WE KEEP THE FAILS."
+end:
+  seconds: 3.5
+  lines: ["What's the worst print you've lost?", "OnBrandCraftz on Payhip", "This was our own test print."]

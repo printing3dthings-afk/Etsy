@@ -524,3 +524,7 @@ Scott, Dec 7: "We need to get a long form video for YouTube once a week." Standi
 ## Greg — Mon Dec 7, 2026, ~12:30 PM ET, root cause and fixes (append-only)
 
 Root causes and the changes are in `business/ops/ROOT_CAUSE_2026-12-07.md`: Greg's 70-hour gap (Dec 3 to Dec 6), Benson's off-grid posts with no receipts and his own X holds, Claude producing only in Scott's sessions, and photo- or sign-in-blocked rows counted as due. Videos now come from Greg's own pipeline (Scott, Dec 7). Briefs to Benson and Claude are in `business/muse_claude/team_room/CHAT.md`. V04 Name Snow Globe: built, `QA: pending (Greg)`. Nothing was posted from this run.
+
+## Greg — Mon Dec 7, 2026, ~12:40 PM ET, grid trim (append-only)
+
+Photo-blocked Clock Tower rows from Fri Dec 4 and Sat Dec 5 (D4-S1, D4-S2, D4-S3, D4-P1, D5-P1) are now SKIPPED in `business/growth/POST_SCHEDULE.md` (stale; still no confirmed REAL lit photo). TikTok and YouTube sign-in rows (D2-TT1, D3-TT1, D4-TT2, D7-TT, D8-TT, D9-TT) are listed in a new BLOCKED-ON-SIGN-IN section and no longer count toward the day's grid. Nothing was posted from this run.

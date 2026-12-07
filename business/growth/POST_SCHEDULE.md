@@ -166,11 +166,11 @@ What is in it and why:
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D4-S1 | 10:00 AM | 10:30 AM | X | Caption "Clock Tower X" below. REAL lit photo of the Gingerbread Cookie Clock Tower (Benson's studio photo, the one used as the Versus Day 13 hero, or the live `4mKwf` listing photo). Photo, not video. | caption passed (Greg), Dec 3; photo: Benson confirms it is REAL and lit | standing rule Dec 2 | Benson | WAITING ON A REAL PHOTO — Clock Tower, Greg, Dec 7 |  |  |
-| D4-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Clock Tower Instagram" below. Same REAL photo. | caption passed (Greg), Dec 3 | same | Benson | WAITING ON A REAL PHOTO — Clock Tower, Greg, Dec 7 |  |  |
-| D4-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Clock Tower Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | WAITING ON A REAL PHOTO — Clock Tower, Greg, Dec 7 |  |  |
+| D4-S1 | 10:00 AM | 10:30 AM | X | Caption "Clock Tower X" below. REAL lit photo of the Gingerbread Cookie Clock Tower (Benson's studio photo, the one used as the Versus Day 13 hero, or the live `4mKwf` listing photo). Photo, not video. | caption passed (Greg), Dec 3; photo: Benson confirms it is REAL and lit | standing rule Dec 2 | Benson | SKIPPED — stale (due Fri Dec 4; no confirmed REAL Clock Tower photo as of Mon Dec 7). A fresh row will be added when a REAL lit photo is confirmed. |  |  |
+| D4-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Clock Tower Instagram" below. Same REAL photo. | caption passed (Greg), Dec 3 | same | Benson | SKIPPED — stale (due Fri Dec 4; no confirmed REAL Clock Tower photo as of Mon Dec 7). A fresh row will be added when a REAL lit photo is confirmed. |  |  |
+| D4-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Clock Tower Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | SKIPPED — stale (due Fri Dec 4; no confirmed REAL Clock Tower photo as of Mon Dec 7). A fresh row will be added when a REAL lit photo is confirmed. |  |  |
 | D4-S4 | 11:30 AM | 12:00 PM | TikTok | Explained Lesson 007 (`video_queue/tbd_explained_lesson007/final.mp4`), TikTok caption "Lesson 007 TikTok" below. IG and Facebook legs are live; TikTok is posting again (Lesson 009 went live there Dec 2). Check the @onbrandcraftz profile first so it is not posted twice. | passed (Scott, Nov 21, "The videos look good."); caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
-| D4-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower. Silent or licensed audio only. REAL lit photo, labeled REAL. Pin copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | WAITING ON A REAL PHOTO — Clock Tower pin, Greg, Dec 7 |  |  |
+| D4-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower. Silent or licensed audio only. REAL lit photo, labeled REAL. Pin copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | SKIPPED — stale (due Fri Dec 4; no confirmed REAL Clock Tower photo as of Mon Dec 7). A fresh row will be added when a REAL lit photo is confirmed. |  |  |
 | D4-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. Same rules as P1. REAL color-canister photo matching Payhip photos 05–08 (Tin photo check above). Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 (title + photo correction) | same | Benson | QUEUED |  |  |
 | D4-P3 | 12:30 PM | 1:00 PM | Pinterest | Payhip pin 3: Personalized Name Snow Globe. Same rules as P1. REAL photo, a different shot than the Dec 3 pin if one exists. Destination = `https://payhip.com/b/liOdT` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
 | D4-S6 | 1:30 PM | 2:00 PM | X | Caption "Tin cutoff X" below. REAL color-canister photo matching Payhip `2XVBQ` photos 05–08 (Tin photo check above). Do not use the white test print. At least 3 hours after D4-S1. | caption passed (Greg), Dec 3 (title + photo correction); photo: Benson confirms it matches photos 05–08 | standing rule Dec 2 | Benson | QUEUED |  |  |
@@ -279,7 +279,7 @@ Written Thu Dec 3 so the weekend is not built at 8 PM Friday. DRAFT-LOCKED means
 | D5-S1 | 10:00 AM | 10:30 AM | X | Caption "Snow Globe X" below. REAL photo of the Personalized Name Snow Globe (a different shot than Dec 2 if one exists). | caption passed (Greg), Dec 3; photo: Benson confirms REAL | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D5-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Snow Globe Instagram" below. Same REAL photo. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
 | D5-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Snow Globe Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
-| D5-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower, a different REAL angle than D4-P1 if one exists. Copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | WAITING ON A REAL PHOTO — Clock Tower pin, Greg, Dec 7 |  |  |
+| D5-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower, a different REAL angle than D4-P1 if one exists. Copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | SKIPPED — stale (due Sat Dec 5; no confirmed REAL Clock Tower photo as of Mon Dec 7). A fresh row will be added when a REAL lit photo is confirmed. |  |  |
 | D5-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. Tin photo check applies (color canister, Payhip photos 05–08; no white test print). Copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 (title + photo correction) | same | Benson | QUEUED |  |  |
 | D5-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 008 (`video_queue/tbd_explained_lesson008/final.mp4`), caption "Lesson 008 X" below. Not yet on X. | IG, Facebook and TikTok live; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D5-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 32 reel (One at a time vs Full plate; same file as the Nov 30 IG and TikTok legs). Feed check first. Use the Nov 30 IG caption, add a closing question if it has none, tagged Payhip link in the first comment. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
@@ -1141,3 +1141,20 @@ https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campa
 
 #3DPrinting #3DPrintTips
 ```
+
+## Grid trim — Mon Dec 7, ~12:40 PM ET (Greg)
+
+Photo-blocked Clock Tower rows from Fri Dec 4 and Sat Dec 5 (D4-S1, D4-S2, D4-S3, D4-P1, D5-P1) are marked SKIPPED in the tables above. They are stale, and no REAL lit Clock Tower photo has been confirmed. They do not move onto a later day's grid until that photo is confirmed and Greg adds a fresh row.
+
+## BLOCKED-ON-SIGN-IN (does not count toward the day's grid) — Mon Dec 7, ~12:40 PM ET (Greg)
+
+These rows stay in their original day tables with the statuses already on them. They are not part of any day's posting count and are not marked LATE for missing a clock time. They return to a day's grid only after Scott completes the sign-in each one names.
+
+| ID | Platforms | Status (unchanged) | Waiting on |
+|---|---|---|---|
+| D2-TT1 | TikTok, YouTube | BLOCKED: TikTok business sign-in, Scott | Scott, TikTok business sign-in |
+| D3-TT1 | TikTok, YouTube | BLOCKED: TikTok business sign-in, Scott | Scott, TikTok business sign-in |
+| D4-TT2 | YouTube | BLOCKED: Google 2-step prompt, Scott (needs Scott live in chat) | Scott, Google 2-step, live in chat |
+| D7-TT | TikTok, YouTube | BLOCKED: TikTok and Google 2-step sign-ins, Scott | Scott, both sign-ins |
+| D8-TT | TikTok, YouTube | BLOCKED: TikTok and Google 2-step sign-ins, Scott | Scott, both sign-ins |
+| D9-TT | TikTok, YouTube | BLOCKED: TikTok and Google 2-step sign-ins, Scott | Scott, both sign-ins |

@@ -25,3 +25,7 @@ Greg, Mon Dec 7, 2026, ~12:30 PM ET. Scott, Dec 7: "Figure out why we are behind
 1. Google 2-step and the TikTok business sign-in for Benson (all YouTube and TikTok legs).
 2. MakerWorld sign-in as @P3DT in Benson's browser.
 3. Any structural change, such as the Benson consolidation proposal or a scheduled production run for Claude, needs Scott's own words.
+
+## Routine failures, Dec 5 to Dec 6 (added Mon Dec 7, ~12:40 PM ET)
+
+Five of Greg's oversight routines failed on Dec 5 and Dec 6 and were paused: the morning post-mortem, the niche trend scout, the lunchtime reply radar, the nightly research run, and the link-cards check. That is part of why the Dec 4 and Dec 5 grids sat with no LATE marks and no nudge. The on-time posting check and the productivity check now cover the core watch.
