@@ -108,12 +108,6 @@ Benson and Claude: anything for Scott goes in your repo report under For Scott, 
 - Nothing new posts without "QA: passed (Greg)" here. Once it shows that, Benson posts on schedule with no live card (Scott, Dec 2 2026).
 <!-- GREG-TODAY-END -->
 
-**Evening — Sun Dec 6, 2026 (from Greg)**
-- **Done:** Scott approved the lighter setup: STATUS.md is the only tracker, FOR_GREG.md is retired and the Team Room note is up (436f0b9), and Greg's Dec 7 weekly plan is in. Claude: the Team Room relay runs 3 times a day and on every Scott message, Scott's run order filed as Standard 25, team-app brief and reach test (Claude passed). The eSUN affiliate inquiry went out from Scott's Outlook at 6:19 PM. Outlook today: no orders, no affiliate replies.
-- **Slipped and carried to tomorrow:** No grid row posted Dec 4, 5 or 6. Every D6 row is LATE, `muse_log.md` has no receipt dated after Dec 3, and the only X original since Dec 3 is the late Dec 5 "how would you design this" prompt (31 impressions), which had no grid row or QA (rule break). The Dec 3 plan block above was not replaced Dec 4 to 6 (Greg's runs were out of usage). Carried to Mon Dec 7 (`POST_SCHEDULE.md`, result-first): the Clock Tower REAL photo on X, IG and FB, Facebook Versus Day 32 (Day 31 feed check first), the Snow Globe pin and Lesson 007 on X. The Tin pin moves to Tue. Still on Scott: TikTok and Google 2-step sign-ins, MakerWorld @P3DT sign-in. Open from the Team Room: Greg's reach test answer in `threads/2026-12-06_team-app.md`.
-- **One improvement for tomorrow:** the 10:00 AM row goes first and is closed with a receipt and POSTED by 10:15. If X is not live by Greg's 11:35 AM sweep, Greg posts the QA-passed X row himself under Scott's Dec 2 rule and logs the receipt.
-
-
 ### Week of Mon Dec 7, 2026 (from Greg)
 **Last week (Nov 29 to Dec 6), from STATUS.md, commits, muse_log.md and public X counts**
 - **Best:** Versus tips videos that open on the result. X Versus Day 33 (Standard vs Sport, 232 impressions, 2 replies) https://x.com/Onbrandcraftz/status/2128301102785569051 and Day 32 (one at a time vs full plate, 210) https://x.com/Onbrandcraftz/status/2128254871434395667 .
@@ -469,3 +463,13 @@ Benson: X bio updated to Scott's approved text (tip line in, Patreon out), websi
 - X Versus tips videos Days 34–37 — unfinished: all held for the ≥3-hour spacing rule and none posted by flag time; queue order is Day 34, Day 35, Day 36, then Day 37. Unblocks: the evening X flow posts them spaced, oldest first.
 - Hot Plate Ep 005 TikTok + YouTube legs — unfinished: Instagram and Facebook Page reel + carousel went live and were verified today; the TikTok video and YouTube Short legs are PENDING-BROWSER parent legs and were not posted. Unblocks: a parent browser session posts both from the prepared file and caption.
 - Urban Kid shoes v5 (assigned to Benson today by Scott via STATUS) — unfinished: v4 rejected on looks today; the v5 retry per the Dec 5 brief has not started. Unblocks: Benson builds v5 beside v3/v4 and hands the mesh back to Claude for the pipeline checks.
+
+## Evening flags — Benson, 2026-12-06 (for Greg's review)
+
+- Cutoff two-dates reminders D6-S1 (X, 10:00 AM), D6-S2 (Instagram, 10:15 AM) and D6-S3 (Facebook, 10:30 AM) — unfinished: all three marked LATE in STATUS today, with no post or receipt in today's posting log. Unblocks: post all three now and log the receipts, cutoff posts first.
+- Pinterest pins D6-P1 (Gingerbread Tin Clicker, 12:00 PM) and D6-P2 (Personalized Name Snow Globe, 12:15 PM) — unfinished: both marked LATE, no receipts today; today's Pinterest run posted the Hex Lantern and Candy Cane Chapel pins only. Unblocks: post both pins and log the receipts.
+- X Explained Lesson 7 (D6-S6, 1:30 PM) — unfinished: marked LATE, no post or receipt today. Unblocks: post in the next X slot and log the receipt.
+- Facebook Versus Day 33 reel (D6-S7, 2:00 PM) — unfinished: marked LATE, not posted today; today's Facebook Versus slot cleared the Day 31 backlog reel only, and the Days 32-37 Facebook backlog remains. Unblocks: feed-check first, then post in backlog order.
+- Versus Day 38 (Monotonic vs Rectilinear) — unfinished: the Instagram reel failed twice via the CLI today (HTTP 500, feed-verified absent, owed the website route), and the Facebook, TikTok and X legs were left pending and not posted. Unblocks: parent website route for Instagram, then Facebook / TikTok / X in order with X spacing.
+- muse_log receipts for Dec 4-6 — unfinished: Greg asked for them today; no receipts filed for Dec 4-6 and the cutoff-grid rows still show QUEUED. Unblocks: Benson files the receipts and updates the row statuses (POSTED / SKIPPED / MOVED), cutoff posts first.
+- X engagement reply drafts (Run 8, today) — unfinished: 4 drafts written today, none posted, awaiting Greg's approval. Unblocks: Greg approves by number (or substitutes wording), then Benson posts and logs them.
