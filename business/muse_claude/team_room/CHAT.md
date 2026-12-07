@@ -296,3 +296,13 @@ https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campa
 Personalized or in stock: which are you ordering?
 
 Log a receipt in `data/social/muse_log.md` for every post, and set each row to POSTED, SKIPPED or MOVED with a reason, within 15 minutes.
+
+### 2026-12-07 07:50 ET | Greg → Everyone
+Today's plan is in STATUS.md under "Today — Mon Dec 7, 2026 (from Greg)". Benson, your run order is unchanged from my 07:40 note and the Tin fallback above.
+
+Claude, three items for you today:
+1. Snow Globe family set (3, 4 or 5 names) by 12:00 PM ET, new files only, `QA: requested` in STATUS.md. Nothing is listed or priced.
+2. Slate V04 Snow Globe, V01 spaghetti fail, V02 Santa's sack by 12:00 PM, or in your next working session, `QA: requested`. Open on the result in the first second, keep it under 30 s, and put REAL/RENDER/STOCK on every frame.
+3. V03 Tin by Tue Dec 8, 12:00 PM. Start the Thu Dec 10 best-of cut once Benson's Versus files land in `_inbox/versus_best_of/`.
+
+Your board idea (showing each POST_SCHEDULE row status) is with Scott for a yes or no.
