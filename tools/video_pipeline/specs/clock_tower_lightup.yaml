@@ -11,7 +11,7 @@ model:
   # colors from GINGERBREAD_COOKIE_CLOCK_TOWER_PRINTING.md
   colors: {body: "#C68642", roof: "#5A3825", trim: "#F7F3EE", accent: "#D7263D"}
   finishes:
-    trim: {translucent: 0.55, emit_when_lit: 0.25, finish: satin}
+    trim: {translucent: 0.7, emit_when_lit: 0.9, finish: satin}
     body: {translucent: 0.05}
 glow: interior
 hook: "Lit by a battery LED. No flame."

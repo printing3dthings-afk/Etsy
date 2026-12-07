@@ -11,7 +11,7 @@ model:
     - ../models/christmas_village/victorian/cottage/victorian_cottage_accent.stl
   colors: {body: "#A8483A", roof: "#2E3440", trim: "#F4F1EA", accent: "#2F6B45"}
   finishes:
-    trim: {translucent: 0.55, emit_when_lit: 0.25, finish: satin}
+    trim: {translucent: 0.7, emit_when_lit: 0.9, finish: satin}
     body: {translucent: 0.05}
 glow: interior
 hook: "Every window glazed. Zero supports."

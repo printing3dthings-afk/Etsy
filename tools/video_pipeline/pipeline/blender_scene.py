@@ -78,14 +78,14 @@ def make_mat(name, p):
     tr = p.get("translucent", 0.0)
     if tr > 0:
         tl = N.new("ShaderNodeBsdfTranslucent")
-        tl.inputs["Color"].default_value = hex_rgb(p["color"])
+        tl.inputs["Color"].default_value = hex_rgb(job.get("pane_tint", "#FF9040")) if p.get("emit_when_lit", 0) > 0 else hex_rgb(p["color"])  # light through glazing is warm
         mix = N.new("ShaderNodeMixShader"); mix.inputs[0].default_value = tr
         L.new(bsdf.outputs[0], mix.inputs[1]); L.new(tl.outputs[0], mix.inputs[2])
         shader = mix
     em = p.get("emit_when_lit", 0.0)  # e.g. glazed panes: a little self-glow when the LED is on
     if em > 0:
         es = N.new("ShaderNodeEmission")
-        es.inputs["Color"].default_value = hex_rgb(job.get("glow_color", "#FFB061"))
+        es.inputs["Color"].default_value = hex_rgb(job.get("pane_color", "#FF7410"))  # lit glazing reads warm orange, not white
         es.inputs["Strength"].default_value = 0.0
         add = N.new("ShaderNodeAddShader")
         L.new(shader.outputs[0], add.inputs[0]); L.new(es.outputs[0], add.inputs[1])
@@ -395,10 +395,11 @@ rim_l = area("rim", (k * 0.6, k * 2.8, k * 2.0), 0, (1.0, 0.75, 0.45), k * 1.2)
 # energies scale with distance^2 (1 m reference)
 ks = (k / 0.07) ** 2
 day = dict(key=2.4 * ks, fill=0.8 * ks, rim=2.2 * ks, world=0.07)
-nightv = dict(key=0.35 * ks, fill=0.12 * ks, rim=1.6 * ks, world=0.02)
+nightv = dict(key=0.35 * ks, fill=0.12 * ks, rim=1.6 * ks, world=0.02)  # dusk teaser (the hook)
+dark = dict(key=0.30 * ks, fill=0.10 * ks, rim=0.28 * ks, world=0.010)  # lights out: 12-13% of day (key 2.4, fill 0.8, rim 2.2)
 
 glow_mode = job.get("glow", "interior")
-gl = bpy.data.lights.new("led", "POINT"); gl.color = tuple(hex_rgb(job.get("glow_color", "#FFB061"))[:3])
+gl = bpy.data.lights.new("led", "POINT"); gl.color = tuple(hex_rgb(job.get("glow_color", "#FFA957"))[:3])
 gl.shadow_soft_size = 0.006
 glo = bpy.data.objects.new("led", gl); scn.collection.objects.link(glo)
 if glow_mode == "interior":
@@ -416,8 +417,10 @@ def light_state(f, s, glow):
     fill_l.energy = s["fill"]; fill_l.keyframe_insert("energy", frame=f)
     rim_l.energy = s["rim"]; rim_l.keyframe_insert("energy", frame=f)
     wb.inputs["Strength"].default_value = s["world"]; wb.inputs["Strength"].keyframe_insert("default_value", frame=f)
-    night.outputs[0].default_value = 1.0 if s is nightv else 0.0
+    night.outputs[0].default_value = 1.0 if s is not day else 0.0
     night.outputs[0].keyframe_insert("default_value", frame=f)
+    em.inputs["Strength"].default_value = 0.35 if s is dark else (0.85 if s is nightv else 1.0)  # room behind goes dim too
+    em.inputs["Strength"].keyframe_insert("default_value", frame=f)
     gl.energy = glow; gl.keyframe_insert("energy", frame=f)
     for kind, es, amt in mats:
         es.inputs["Strength"].default_value = amt * (glow / glow_on if glow_on else 0)
@@ -428,9 +431,10 @@ light_state(B0 - 1, nightv, glow_on)
 light_state(B0, day, 0)
 light_state(L0 + int(0.3 * fps), day, 0)
 if LIGHTUP:
-    light_state(L0 + int(1.3 * fps), nightv, 0)  # lights go down first
-    light_state(L0 + int(1.3 * fps) + 2, nightv, glow_on * 0.15)  # click
-    light_state(L0 + int(2.2 * fps), nightv, glow_on)  # warm up like an LED tea light
+    light_state(L0 + int(0.8 * fps), dark, 0)  # lights go down to ~12% over 0.5 s
+    light_state(L0 + int(1.0 * fps), dark, glow_on * 0.2)  # click: the LED comes on
+    light_state(L0 + int(1.8 * fps), dark, glow_on)  # warm up like an LED tea light, then HOLD to the end card
+    light_state(F_END, dark, glow_on)  # explicit hold: no key after this, nothing can drift back to daylight
 else:
     light_state(F_END, day, 0)  # reveal: stays in full light
 for idb in (key_l, fill_l, rim_l, gl):
