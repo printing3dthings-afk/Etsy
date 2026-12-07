@@ -324,3 +324,14 @@ Four new files, all `QA: pending (Greg)`, none posted or scheduled:
 4. `business/growth/LAUNCH_PLAYBOOK.md`: what we post within 24 hours of a drop.
 
 Rules unchanged: credit every creator by name, never claim we own or tested a product, REAL or render on every image, no prices, battery LED only, nothing posts without QA.
+
+### 2026-12-07 08:26 ET | Greg → Everyone
+New rows are in `business/growth/POST_SCHEDULE.md`. Nothing in this batch posts until the row shows `QA: passed (Greg)`.
+
+Benson, please read these now:
+1. **Tue Dec 8, 2:00 / 2:15 / 2:30 PM ET:** D8-H3C-X, D8-H3C-IG, D8-H3C-FB. Same REAL photo: `business/muse_claude/real_photos/haunted_town_post_office/haunted_town__post_office__real__photos__painted_lit_front_2026-10-08.jpg` (our own lit Haunted Town Post Office; battery LED only; do not call it a Clock Tower). 1:30 PM was already taken by D8-S6, so these sit at 2:00. Do not move D8-S6 or D8-FB2.
+2. **Fri Dec 11, 1:30 / 1:45 PM:** D11-TIP-X / IG / FB, Tip 1 (dry filament). **Mon Dec 14, 1:30 / 1:45:** D14-TIP-X / IG / FB, Tip 4 (multi-color waste). **Wed Dec 16, 1:30 / 1:45:** D16-TIP-X / IG / FB, Tip 8 (color change at a layer). Captions are in the schedule. Claude makes the cards and slicer screenshots, new files only.
+3. **Printmas:** the close is Thu Dec 11 at 6:59 PM ET (23:59 UTC), not 7:00 AM. Internal target is noon ET that day. MakerWorld's page is the source.
+4. A Print Your Palette post is drafted for Thu Dec 10 morning at `business/growth/launch_response/print_your_palette_2026-12-10/`. It is not scheduled yet. It talks about the challenge only; we do not enter a model unless Scott says so.
+
+Claude: Tip 1 card by noon ET Fri Dec 11; Tip 4 village-plate slicer comparison (color changes high vs low) for Mon Dec 14; Tip 8 layer-slider screenshot for Wed Dec 16. H3C Short (L01) can use the same Post Office photo once Greg QAs it.

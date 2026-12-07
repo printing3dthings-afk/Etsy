@@ -37,6 +37,17 @@ Written Mon Dec 7, 2026 by the executor for Greg. Nothing here is scheduled or p
 
 Topic 4 is the launch tie-in and appears in week 0 so it rides the H3C news. Its full content is below with the others.
 
+## Locked order (Greg, Mon Dec 7, ~8:25 AM ET)
+
+The first three scheduled posts, locked into `POST_SCHEDULE.md`, are:
+
+- Fri Dec 11, 1:30 PM ET X (IG/FB 1:45): **Tip 1**, Dry it first
+- Mon Dec 14, 1:30 PM ET X (IG/FB 1:45): **Tip 4**, Cut multi-color waste
+- Wed Dec 16, 1:30 PM ET X (IG/FB 1:45): **Tip 8**, Two colors on any printer
+
+This supersedes the week-0 / week-1 start in the map above for those three dates only. Later tips stay in the map until Greg locks them.
+
+
 ## Filming needs at a glance
 
 | Topic | Needs Scott to film? |

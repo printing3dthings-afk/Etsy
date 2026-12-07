@@ -497,3 +497,18 @@ Verified live today: "h3c" is the **Bambu Lab H3C** (nine-tool Swaptek tool chan
 | Launch playbook (24-hour response, who does what, templates, pre-bake list) | Greg | `business/growth/LAUNCH_PLAYBOOK.md` | Filed. Pre-bake drafts still to write: X2D Pro or P2SE, Prusa INDX, Creality K3, eSUN 2.85 mm TPU. |
 
 Unfinished: the daily launch watch routine (Greg setting up); the Dec 10 Print Your Palette follow-up post (drafted in POST_SET.md, needs QA); locking the Mon, Wed and Fri tip rows in POST_SCHEDULE.md.
+
+## Greg — Mon Dec 7, 2026, ~8:25 AM ET, Printmas time correction, tip rows, H3C photo and pre-bakes (append-only)
+
+**Printmas deadline correction (do not edit the earlier Scott-list line):** MakerWorld's Printmas 2026 page is authoritative. Entries close **Thu Dec 11 at 6:59 PM ET (23:59 UTC)**, not 7:00 AM ET. Internal target for our third entry (and any remaining work) is **noon ET Thu Dec 11**. Source: https://makerworld.com/en/contests/173 and https://makerstats.io/makerworld-contests/.
+
+**H3C catch-up photo and schedule:** a REAL lit village photo was found and paired. Path: `business/muse_claude/real_photos/haunted_town_post_office/haunted_town__post_office__real__photos__painted_lit_front_2026-10-08.jpg` (box original: `/workspace/obc-catchup/real/haunted_town__post_office__photos__painted_lit_front_2026-10-08.webp`). It is our own painted Haunted Town Post Office, lit, Oct 8, 2026, battery LED tea light. Scheduled as D8-H3C-X / IG / FB on Tue Dec 8 at 2:00 / 2:15 / 2:30 PM ET, because 1:30 PM was already taken by D8-S6 (Lesson 009 X). Existing D8 rows were not moved. Flag: D8-H3C-X is only 30 minutes after D8-S6, which breaks the 3-hour gap between X originals; confirm or move the H3C trio later the same day. Captions remain `QA: pending (Greg)`; Benson does not post them until they show `QA: passed (Greg)`.
+
+**Tip series rows locked** in `business/growth/POST_SCHEDULE.md` (1:30 PM X, 1:45 PM IG/FB, same asset): Fri Dec 11 = Tip 1 (Dry it first); Mon Dec 14 = Tip 4 (Cut multi-color waste); Wed Dec 16 = Tip 8 (Two colors on any printer). Rest of those days' grids still to be locked. All `QA: pending (Greg)`.
+
+**Pre-bakes filed** (all `QA: pending (Greg)`), under `business/growth/launch_response/`:
+- `print_your_palette_2026-12-10/` — day-of post for Thu Dec 10 morning, verified against https://campaign.makerworld.com/p3cmodel/. Talks about the challenge only; we are not entering unless Scott approves.
+- `bambu_x2d_pro_p2se_rumor/` — fill-in draft, labeled RUMOR, do not post as-is.
+- `prusa_indx_shipping/`
+- `creality_ces_2027/`
+- `esun_2_85mm_tpu/`

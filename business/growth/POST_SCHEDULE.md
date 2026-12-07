@@ -647,7 +647,10 @@ Same 5-row weekday shape. Cutoff dates stay the last line. Check the X timeline 
 | D8-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "D8 Snow Globe Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
 | D8-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin (moved from D6-P1). REAL color-canister photo matching Payhip photos 05–08: `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy: `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Do not use the white test print. Copy "D8 Tin pin" below. Destination = `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin` | copy passed (Greg), Dec 3 (title + photo correction) | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D8-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 009 (`business/muse_claude/video_queue/tbd_explained_lesson009/final.mp4`), caption "D8 Lesson 009 X" below. Already live on Instagram, Facebook and TikTok Dec 2; not yet on X (checked Dec 6 evening and again Dec 7 morning). At least 3 hours after D8-S1. | IG, Facebook and TikTok live Dec 2; caption passed (Greg), Dec 3 and Dec 6 catch-up | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D8-H3C-X | 2:00 PM | 2:30 PM | X | Caption "D8 H3C X" below (from `business/growth/launch_response/h3c_swaptek_multicolor_villages/POST_SET.md`). REAL photo: `business/muse_claude/real_photos/haunted_town_post_office/haunted_town__post_office__real__photos__painted_lit_front_2026-10-08.jpg` (box original: `/workspace/obc-catchup/real/haunted_town__post_office__photos__painted_lit_front_2026-10-08.webp`). This is our own painted Haunted Town Post Office, lit, Oct 8, 2026. Battery LED tea light only. Do not call it a Clock Tower or a render. Thread replies 1-5 are in the same POST_SET.md; post the thread after the main post. 1:30 PM was already taken by D8-S6, so this uses 2:00 PM. Flag for Greg: this is only 30 minutes after D8-S6 (another X original), which breaks the 3-hour rule. Do not displace D8-S6. | caption QA: pending (Greg); photo is REAL | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
 | D8-FB2 | 2:00 PM | 2:30 PM | Facebook | Extra reel (one a day): Versus Day 33 (Standard vs Sport; same file as the Dec 1 IG and TikTok legs and the Dec 2 X leg). Feed check first; do not repost if it is already live. Use the Dec 1 IG caption, add a closing question if it has none, then the last line "Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16." Tagged Payhip link (utm_content=reel) in the first comment. No blind retry. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D8-H3C-IG | 2:15 PM | 2:45 PM | Instagram | Caption "D8 H3C Instagram" below. Same REAL Post Office photo as D8-H3C-X. Check the feed first. | caption QA: pending (Greg); photo is REAL | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
+| D8-H3C-FB | 2:30 PM | 3:00 PM | Facebook | Caption "D8 H3C Facebook" below. Same REAL Post Office photo. Feed check first. This is after D8-FB2 (2:00 PM Versus Day 33), not instead of it. | caption QA: pending (Greg); photo is REAL | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
 | D8-TT | — | — | TikTok, YouTube | All remaining TikTok and YouTube legs (Lesson 007, Lesson 009 Short, Hot Plate Ep 005, Versus backlog). | files ready | — | Benson | BLOCKED: TikTok and Google 2-step sign-ins, Scott |  |  |
 
 ### Captions — Tue Dec 8 (QA: passed (Greg))
@@ -708,6 +711,72 @@ https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=chr
 Which hole size would you test next?
 
 Order by: personalized + Tin Dec 13, in-stock Dec 16.
+```
+
+
+### Added Mon Dec 7, ~8:25 AM ET (Greg) — H3C catch-up, QA: pending (Greg)
+
+1:30 PM on Tue Dec 8 was already taken by D8-S6 (Lesson 009 X), so these rows use 2:00 / 2:15 / 2:30 PM. Existing D8 rows were not moved. Flag: D8-H3C-X sits 30 minutes after D8-S6, which breaks the standing 3-hour gap between X originals; Greg to confirm or move the H3C trio later the same day (4:30 PM would restore the gap). Do not post until `QA: passed (Greg)`.
+
+**D8 H3C X:**
+
+```
+Bambu's H3C (Nov 3) swaps materials in as little as 6 seconds, nine tools loaded.
+
+Roofs, snow and windows mean many color changes. Any printer: dark-to-light needs bigger flushes (Bambu wiki).
+
+Which color change wastes most for you?
+
+Personalized: Dec 13. In-stock: Dec 16.
+```
+
+Photo: REAL, `business/muse_claude/real_photos/haunted_town_post_office/haunted_town__post_office__real__photos__painted_lit_front_2026-10-08.jpg`. Thread is in `business/growth/launch_response/h3c_swaptek_multicolor_villages/POST_SET.md`.
+
+**D8 H3C Instagram:**
+
+```
+Bambu Lab's new H3C (launched Nov 3) can switch materials in as little as 6 seconds, because nine tools stay loaded and pre-heated. That is Bambu's own claim. CNC Kitchen measured 6 to 7 seconds in real prints, and about 40 seconds on last year's H2C.
+
+Why we care: a lit village house is walls, roof, snow and window panes. Every color boundary is a color change, and every change costs time and filament.
+
+You do not need a tool changer to waste less. Three habits from Bambu's own wiki:
+- Dark-to-light changes need bigger flushes than light-to-dark, so plan the color order.
+- Try a flush multiplier of 0.8 to 0.9, then test print to check the colors.
+- Rotate the part so color changes sit low. Bambu's example went from 14.76 g to 9.05 g of prime tower.
+
+Photo: REAL, our own Haunted Town Post Office, lit with a battery LED tea light only.
+Sources: Bambu Lab (H3C page and wiki), CNC Kitchen H3C review.
+
+Which color change wastes the most for you?
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+payhip.com/OnBrandCraftz
+
+#3DPrinting #MultiColor #Bambulab
+```
+
+**D8 H3C Facebook:**
+
+```
+Bambu Lab's new H3C (launched Nov 3) can switch materials in as little as 6 seconds, because nine tools stay loaded and pre-heated. That is Bambu's own claim. CNC Kitchen measured 6 to 7 seconds in real prints, and about 40 seconds on last year's H2C.
+
+Why we care: a lit village house is walls, roof, snow and window panes, and every color boundary is a color change.
+
+You do not need a tool changer to waste less. Bambu's wiki says dark-to-light changes need bigger flushes than light-to-dark, a flush multiplier of 0.8 to 0.9 is worth testing, and rotating the part so color changes sit low cut one example's prime tower from 14.76 g to 9.05 g.
+
+Photo: REAL, our own Haunted Town Post Office, lit with a battery LED tea light only.
+Sources: https://bambulab.com/en-us/h3c , https://wiki.bambulab.com/en/software/bambu-studio/reduce-wasting-during-filament-change , https://www.cnckitchen.com/blog/bambu-lab-h3c-review
+
+Which color change wastes the most for you?
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrinting #MultiColor #Bambulab
 ```
 
 ## Next grid — LOCKED Mon Dec 7 morning (Greg) — Wed Dec 9, 2026
@@ -880,4 +949,191 @@ https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campa
 #3DPrintedChristmas #ChristmasGifts #3DPrinting
 
 Personalized or in stock: which are you ordering?
+```
+
+
+## Tip series rows — LOCKED Mon Dec 7 (Greg) — Fri Dec 11, Mon Dec 14, Wed Dec 16
+
+These are the first three "Useful While Printing" posts from `business/growth/PRINT_TIPS_SERIES.md`. They occupy the 1:30 PM X slot (IG and Facebook, same asset, at 1:45 PM). They do not replace a morning trio or a pin; the rest of each day's grid is still to be locked. If a later lock already takes 1:30 PM that day, move the tip trio to 2:00 / 2:15 PM and leave the earlier row in place.
+
+Do not post until the row shows `QA: passed (Greg)`. Full tip content, sources and caveats are in PRINT_TIPS_SERIES.md. Media for these first three is text cards and slicer screenshots (Claude); none of them require a Scott photo.
+
+### Fri Dec 11, 2026 — Tip 1, Dry it first
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D11-TIP-X | 1:30 PM | 2:00 PM | X | Caption "D11 Tip 1 X" below. Text card from Tip 1 in `business/growth/PRINT_TIPS_SERIES.md` (credit Bambu Lab Wiki on the card). If Claude has not delivered a card by noon ET, post the caption as a text post and log why. | caption QA: pending (Greg) | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
+| D11-TIP-IG | 1:45 PM | 2:15 PM | Instagram | Caption "D11 Tip 1 Instagram" below. Same card. | caption QA: pending (Greg) | pending QA | Benson | QUEUED |  |  |
+| D11-TIP-FB | 1:45 PM | 2:15 PM | Facebook | Caption "D11 Tip 1 Facebook" below. Same card. | caption QA: pending (Greg) | pending QA | Benson | QUEUED |  |  |
+
+**D11 Tip 1 X:**
+
+```
+Wet filament pops, strings and weakens prints. Bambu's wiki: PLA 50 C for 8 h, PETG 60-65 C for 8 h in an oven (Bambu filament, others vary). Dry before anything that has to look right, like a lit village house. Do you dry before every print?
+
+Personalized: Dec 13. In-stock: Dec 16.
+```
+
+**D11 Tip 1 Instagram:**
+
+```
+Wet filament pops, strings and weakens prints.
+
+Bambu's wiki (for Bambu filament; other brands vary): PLA Basic and Matte at 50 C for 8 hours, PETG at 60 to 65 C for 8 hours, in a convection oven. Dry before anything that has to look or fit right, like a lit village house.
+
+Symptoms they list: popping at the nozzle, bubbles, more stringing, rough surfaces, holes, weaker layers.
+
+Photo or card: CARD, source named: Bambu Lab Wiki, Filament Drying Recommendations.
+wiki.bambulab.com/en/filament-acc/filament/dry-filament
+
+Do you dry before every print?
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+payhip.com/OnBrandCraftz
+
+#3DPrinting #3DPrintTips
+```
+
+**D11 Tip 1 Facebook:**
+
+```
+Wet filament pops, strings and weakens prints.
+
+Bambu's wiki (for Bambu filament; other brands vary): PLA Basic and Matte at 50 C for 8 hours, PETG at 60 to 65 C for 8 hours, in a convection oven. Dry before anything that has to look or fit right, like a lit village house.
+
+Symptoms they list: popping at the nozzle, bubbles, more stringing, rough surfaces, holes, weaker layers.
+
+Card: source named, Bambu Lab Wiki, Filament Drying Recommendations.
+https://wiki.bambulab.com/en/filament-acc/filament/dry-filament
+
+Do you dry before every print?
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=tip-1
+
+#3DPrinting #3DPrintTips
+```
+
+### Mon Dec 14, 2026 — Tip 4, Cut multi-color waste
+
+From Dec 14, the last line is the Dec 16 in-stock date only (the Dec 13 personalized date has passed).
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D14-TIP-X | 1:30 PM | 2:00 PM | X | Caption "D14 Tip 4 X" below. Slicer screenshot or text card from Tip 4 in PRINT_TIPS_SERIES.md (credit Bambu Lab Wiki). Claude: a current village-plate slice comparing color changes high vs low is the preferred image, labeled SLICER. | caption QA: pending (Greg) | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
+| D14-TIP-IG | 1:45 PM | 2:15 PM | Instagram | Caption "D14 Tip 4 Instagram" below. Same asset. | caption QA: pending (Greg) | pending QA | Benson | QUEUED |  |  |
+| D14-TIP-FB | 1:45 PM | 2:15 PM | Facebook | Caption "D14 Tip 4 Facebook" below. Same asset. | caption QA: pending (Greg) | pending QA | Benson | QUEUED |  |  |
+
+**D14 Tip 4 X:**
+
+```
+Multi-color waste tip from Bambu's wiki: rotate the part so color changes sit low. Their example: prime tower 14.76 g down to 9.05 g. Also try a 0.8-0.9 flush multiplier, then test print. Villages are all color changes, so this is our favorite. Have you tried it?
+
+In-stock: Dec 16.
+```
+
+**D14 Tip 4 Instagram:**
+
+```
+Multi-color waste tip from Bambu's wiki: rotate the part so color changes sit low. In their example the prime tower dropped from 14.76 g to 9.05 g.
+
+Also worth testing: a flush multiplier of 0.8 to 0.9 (then print a test, because too low shows as discolored layers), and putting identical parts on one plate so they share the waste. Dark-to-light changes need bigger flushes than light-to-dark.
+
+Villages are a stack of color changes, so this is our favorite of their habits.
+
+Image: SLICER or CARD, source named: Bambu Lab Wiki, Reduce Waste during Filament Change.
+wiki.bambulab.com/en/software/bambu-studio/reduce-wasting-during-filament-change
+
+Have you tried it?
+
+In-stock prints: order by Dec 16.
+
+payhip.com/OnBrandCraftz
+
+#3DPrinting #MultiColor #3DPrintTips
+```
+
+**D14 Tip 4 Facebook:**
+
+```
+Multi-color waste tip from Bambu's wiki: rotate the part so color changes sit low. In their example the prime tower dropped from 14.76 g to 9.05 g.
+
+Also worth testing: a flush multiplier of 0.8 to 0.9 (then print a test, because too low shows as discolored layers), and putting identical parts on one plate so they share the waste. Dark-to-light changes need bigger flushes than light-to-dark.
+
+Villages are a stack of color changes, so this is our favorite of their habits.
+
+Image: SLICER or CARD, source named: Bambu Lab Wiki, Reduce Waste during Filament Change.
+https://wiki.bambulab.com/en/software/bambu-studio/reduce-wasting-during-filament-change
+
+Have you tried it?
+
+In-stock prints: order by Dec 16.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=tip-4
+
+#3DPrinting #MultiColor #3DPrintTips
+```
+
+### Wed Dec 16, 2026 — Tip 8, Two colors on any printer
+
+Last line is still the Dec 16 in-stock date only. After Dec 16, follow the post-cutoff closing-line rule in `VIDEO_SLATE_2026-12-07.md`.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D16-TIP-X | 1:30 PM | 2:00 PM | X | Caption "D16 Tip 8 X" below. Slicer screenshot of a color-change on the layer slider (our own roof or snow-globe model) plus CARD, from Tip 8 in PRINT_TIPS_SERIES.md (credit Prusa Knowledge Base). | caption QA: pending (Greg) | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
+| D16-TIP-IG | 1:45 PM | 2:15 PM | Instagram | Caption "D16 Tip 8 Instagram" below. Same asset. | caption QA: pending (Greg) | pending QA | Benson | QUEUED |  |  |
+| D16-TIP-FB | 1:45 PM | 2:15 PM | Facebook | Caption "D16 Tip 8 Facebook" below. Same asset. | caption QA: pending (Greg) | pending QA | Benson | QUEUED |  |  |
+
+**D16 Tip 8 X:**
+
+```
+No AMS? Two-color prints still work: slice, drag the layer slider to where the new color starts, add a color change, swap filament when it pauses. Same material type for both. From Prusa's knowledge base. What would you stripe first?
+
+In-stock: Dec 16.
+```
+
+**D16 Tip 8 Instagram:**
+
+```
+No AMS? Two-color prints still work.
+
+From Prusa's knowledge base: slice normally, drag the layer slider to the first layer of the new color, add a color change, and swap filament when the printer pauses. Use the same material type for both colors (PLA with PLA). Not compatible with sequential printing.
+
+Bambu Studio has its own color-change control on the layer slider; use the label you see on screen.
+
+Image: SLICER or CARD, source named: Prusa Knowledge Base, Color change.
+help.prusa3d.com/article/color-change_1687
+
+What would you stripe first?
+
+In-stock prints: order by Dec 16.
+
+payhip.com/OnBrandCraftz
+
+#3DPrinting #3DPrintTips
+```
+
+**D16 Tip 8 Facebook:**
+
+```
+No AMS? Two-color prints still work.
+
+From Prusa's knowledge base: slice normally, drag the layer slider to the first layer of the new color, add a color change, and swap filament when the printer pauses. Use the same material type for both colors (PLA with PLA). Not compatible with sequential printing.
+
+Bambu Studio has its own color-change control on the layer slider; use the label you see on screen.
+
+Image: SLICER or CARD, source named: Prusa Knowledge Base, Color change.
+https://help.prusa3d.com/article/color-change_1687
+
+What would you stripe first?
+
+In-stock prints: order by Dec 16.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=tip-8
+
+#3DPrinting #3DPrintTips
 ```
