@@ -1,18 +1,24 @@
 # V01 spaghetti fail (VIDEO_SLATE_2026-12-07.md).
-# Source clip is 3.0 s (72 frames at 24 fps, 1280x720). Play it once at real speed, then
-# hold the last frame with a slow push-in. No pre-roll, no repeats. Target 6–7 s total.
-# REAL footage of our own test print. Slot: Wed Dec 9.
+# Source clip is 3.000 s (72 frames at 24 fps, 1280x720). There is no baked-in
+# duplicated loop; the toolhead reverses in the timelapse, with a jarring
+# leftward jump around 2.1–2.2 s. Trim to the first 2.00 s so that jump is not
+# in the Short. Play the window once at real speed, freeze the last frame, then
+# a very slow push-in (max 1.04) so the bed lines do not crawl under the hold
+# caption or the end card. No pre-roll, no repeats. Target 6–7 s total.
+# REAL footage of our own test print. Not yet handed to Benson (QA pending).
 slug: v01_spaghetti_fail
 label: REAL
 music: silent_night
 clip: ../assets/real/spaghetti/failed_blue_spaghetti_2026-11-21.mp4
+clip_end: 2.00
 hook:
   seconds: 1.8
   text: "THIS IS WHAT A\nFAILED PRINT\nLOOKS LIKE."
 hold:
-  seconds: 1.7
+  seconds: 2.5
+  freeze: 0.6
   text: "WE KEEP THE FAILS."
-  push_in: 1.12
+  push_in: 1.04
 end:
   seconds: 1.5
   lines: ["What's the worst print you've lost?", "OnBrandCraftz on Payhip", "This was our own test print."]
