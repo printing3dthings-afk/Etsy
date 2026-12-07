@@ -1,0 +1,37 @@
+# Personalized Name Snow Globe ornament ("Olivia 2026" sample name in the file).
+slug: render_name_snow_globe
+title: Personalized Name Snow Globe ornament
+product_link: https://payhip.com/b/liOdT
+model:
+  files:
+    - ../models/christmas_ornaments/name_globe/name_globe_frame.stl
+    - ../models/christmas_ornaments/name_globe/name_globe_glass.stl
+    - ../models/christmas_ornaments/name_globe/name_globe_snow.stl
+  # colors from name_globe FACTS.md / NAME_GLOBE_PRINTING.md
+  colors: {frame: "#C62F3A", glass: "#2F4B7C", snow: "#F4F1EA"}
+  finishes:
+    snow: {translucent: 0.2}
+glow: backlight
+hook: "Your name. Printed in snow."
+captions:
+  build: ["Printed flat, 3 colors, one plate", "The name is raised 0.8 mm"]
+  turntable: ["Any name, plus the year", "Our mark is on the back"]
+  lightup: ["Hang it on the tree", "Every branch, a different name"]
+question: "Which name goes on yours?"
+cta: "OnBrandCraftz on Payhip"
+cutoff: "Personalized: order by Dec 13"
+music: jingle_bells
+seed: 5
+scene:
+  display_rotation: [90, 0, 0]
+  build_pose: flat
+  lightup_spin: false
+  hover_mm: 18
+  camera_elevation: 8
+  fill: 0.46
+  look_height: 0.45
+  glow_energy: 3
+  hotend_radius_frac: 0.30
+notes: |
+  Facts: name_globe FACTS.md (design branch): 3 colors, name raised 0.8 mm, OBC mark engraved on the back,
+  1 h 4 m / three-color slice. Sample name "Olivia 2026" is the file default (name_globe.scad).

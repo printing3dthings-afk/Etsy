@@ -1,0 +1,39 @@
+# 3D Printing, Explained 010 lead reel (RENDER): why our windows print with no supports.
+# Facts only from VICTORIAN_COTTAGE_PRINTING.md (design branch claude/new-session-o245bl).
+slug: render_lesson010_glazed_windows
+title: "Why our windows need no supports | 3D Printing, Explained 010"
+product_link: https://payhip.com/b/Y8nxg
+model:
+  files:
+    - ../models/christmas_village/victorian/cottage/victorian_cottage_body.stl
+    - ../models/christmas_village/victorian/cottage/victorian_cottage_roof.stl
+    - ../models/christmas_village/victorian/cottage/victorian_cottage_trim.stl
+    - ../models/christmas_village/victorian/cottage/victorian_cottage_accent.stl
+  colors: {body: "#A8483A", roof: "#2E3440", trim: "#F4F1EA", accent: "#2F6B45"}
+  finishes:
+    trim: {translucent: 0.55, emit_when_lit: 0.25, finish: satin}
+    body: {translucent: 0.05}
+glow: interior
+hook: "Every window glazed. Zero supports."
+captions:
+  build: ["Each window gets a pane first", "The bars stand on the pane"]
+  turntable: ["Supports off: 0 support moves", "0.2 mm layers, printed standing up"]
+  lightup: ["The pane is what glows", "Battery LED tea light only"]
+question: "Do you glaze your windows or leave them open?"
+cta: "OnBrandCraftz on Payhip"
+cutoff: "Victorian Cottage file: instant download"
+music: silent_night
+seed: 21
+scene:
+  front_yaw: 0
+  camera_elevation: 12
+  fill: 0.48
+  look_height: 0.42
+  led_height_frac: 0.12
+  glow_energy: 10
+  samples: 20
+notes: |
+  Lesson 010 lead reel (Monday scorecard call: Explained lessons lead, YouTube Short same day).
+  Facts: every window has its pane and its bars stand on the pane; supports off, slicer reports
+  0 support moves and 0 overhang perimeters; 0.2 mm layers; print standing up as in the file;
+  hollow lantern lit by a battery LED tea light. 67.0 x 67.0 x 95.4 mm. RENDER on every frame.

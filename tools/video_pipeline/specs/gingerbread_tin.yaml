@@ -1,0 +1,35 @@
+# Gingerbread Tin (color canister, the live Payhip product). Assembled: canister + screw lid + cookie clicker.
+slug: render_gingerbread_tin
+title: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin
+product_link: https://payhip.com/b/2XVBQ
+model:
+  files:
+    - ../models/clickers/gingerbread_tin/gingerbread_tin_canister.3mf
+  # extruders: 1 red tin, 2 gold snow/icing, 3 green holly, 4 brown cookie (matches REAL photos 05-08)
+  colors: {"extruder:1": "#C8242C", "extruder:2": "#E2B23C", "extruder:3": "#2E8B45", "extruder:4": "#7A4A2A"}
+  finishes:
+    snow: {finish: silk}
+    icing: {finish: silk}
+  objects:
+    lid_closed: {translate: [-68.0, 0, 35.8]}
+    cookie: {translate: [-127.3987, 0, 55.0]}
+glow: backlight
+hook: "The lid is the clicker."
+captions:
+  build: ["Printed in 4 colors", "The lid screws on"]
+  turntable: ["Snowflakes all the way around", "Press the cookie: click"]
+  lightup: ["Fill it with cookies or treats", "A gift that keeps clicking"]
+question: "Who on your list needs one?"
+cta: "OnBrandCraftz on Payhip"
+cutoff: "Order by Dec 13 for Christmas"
+music: silent_night
+seed: 9
+scene:
+  camera_elevation: 18
+  fill: 0.44
+  look_height: 0.45
+  glow_energy: 14
+  hotend_radius_frac: 0.42
+notes: |
+  Facts: gingerbread_tin_canister.scad (screw-on lid, Scott 2026-11-03), model_settings.config (4 extruders),
+  POST_SCHEDULE.md (Tin order-by Sat Dec 13, Scott Dec 3). Colors match REAL photos 05-08 (red tin, gold snow).

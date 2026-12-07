@@ -1,0 +1,39 @@
+# Gingerbread Cottage (RENDER): light-up reveal with the slicer facts.
+# Facts only from GINGERBREAD_COTTAGE_PRINTING.md (design branch).
+slug: render_gingerbread_cottage_lightup
+title: Gingerbread Cottage
+product_link: https://payhip.com/OnBrandCraftz
+model:
+  files:
+    - ../models/christmas_village/gingerbread/cottage/gingerbread_cottage_body.stl
+    - ../models/christmas_village/gingerbread/cottage/gingerbread_cottage_roof.stl
+    - ../models/christmas_village/gingerbread/cottage/gingerbread_cottage_trim.stl
+    - ../models/christmas_village/gingerbread/cottage/gingerbread_cottage_accent.stl
+  colors: {body: "#C68642", roof: "#5A3825", trim: "#F7F3EE", accent: "#D7263D"}
+  finishes:
+    trim: {translucent: 0.55, emit_when_lit: 0.25, finish: satin}
+    body: {translucent: 0.05}
+glow: interior
+hook: "51 grams. One warm glow."
+captions:
+  build: ["3 walls, 15% infill", "No supports, standing up"]
+  turntable: ["Four peppermint windows", "Each one glazed"]
+  lightup: ["Drop in a battery LED tea light", "Warm glow. Zero flame."]
+question: "Gingerbread or Victorian on your shelf?"
+cta: "OnBrandCraftz on Payhip"
+cutoff: "Designed and printed by OnBrandCraftz"
+music: jingle_bells
+seed: 23
+scene:
+  front_yaw: 0
+  camera_elevation: 12
+  fill: 0.48
+  look_height: 0.42
+  led_height_frac: 0.12
+  glow_energy: 10
+  samples: 20
+notes: |
+  Facts: single-filament slice 2 h 13 m, 51.2 g at 3 walls / 15% infill (Scott's settings, 2026-11-12);
+  0.2 mm layers; supports off (0 support moves); four round peppermint windows, glazed; battery LED tea light.
+  Listing check before posting: if this house is not on Payhip, keep the end card as is (no product claim).
+  Payhip check (Greg, 2026-12-07): shop About on https://payhip.com/OnBrandCraftz names the Gingerbread Cottage as one of the free files "free here." A standalone product URL was not opened in this check, so the end card stays shop-level (OnBrandCraftz on Payhip) and does not claim a product link or a price.
