@@ -31,4 +31,4 @@ passed cone hinge geometry where it fits. Nothing posted, nothing priced.
 
 ## Scott's pick (2026-12-07, filed by Benson)
 - **January — Victorian Railway Station: Form 2, Long platform halt.** Long, low single-storey building under a deep canopy with a fretted wooden valance, a ticket window, benches and a clock hanging from the canopy.
-- February — Gingerbread Windmill: pick pending (forms presented to Scott Dec 7).
+- **February — Gingerbread Windmill: Form 1, Tower mill** (picked by Scott Dec 7). Round, tapering gingerbread tower with icing dripping at each floor, under a frosted dome cap, and four lattice sails striped like candy canes. Sails turn by hand on a printed pin (mechanism rules per the thread apply).
