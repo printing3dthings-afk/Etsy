@@ -23,6 +23,11 @@ cta: "OnBrandCraftz on Payhip"
 cutoff: "Personalized: order by Dec 13"
 music: jingle_bells
 seed: 5
+# Protected: the base carries the raised name and year. Captions must never cover it.
+# Box = fractions of the product's bounding box in each frame: [x0, y0, x1, y1].
+protect_regions:
+  - name: name and year on the base
+    box: [0.0, 0.66, 1.0, 1.0]
 scene:
   display_rotation: [90, 0, 0]
   build_pose: flat
