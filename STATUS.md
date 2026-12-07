@@ -540,3 +540,5 @@ V01 spaghetti fail failed re-QA again (head jump around 0:02–0:03; the hold an
 V01 spaghetti fail **QA: passed (Greg), REAL video of our own test print**, re-QA at 1:00 PM ET. Master copied to `/workspace/obc-renders/v01_spaghetti_fail.mp4` (also `/workspace/obc-video-pipeline/finished/v01_spaghetti_fail/final.mp4`; review `/workspace/obc-renders/v01_spaghetti_fail_review_540.mp4`). Handed to Benson in `business/muse_claude/team_room/CHAT.md`. Slot: D10-V01-X / D10-V01-IG / D10-V01-FB, Thu Dec 10 at 10:00 / 10:15 / 10:30 AM ET, the next open Short window after V03 and not the 11:00 AM ET YouTube long-form slot. Queue text: `business/muse_claude/video_queue/tbd_v01_spaghetti_fail/CAPTION.md`. Nothing was posted from this run.
 
 - 2026-12-07 4:00 PM ET (Greg): D7-P1 and D7-S6 still LATE with no receipts; D7-S3 (b) Versus Day 32 FB reel has no receipt; Snow Globe family set (due noon) not delivered.
+
+- 2026-12-07 5:25 PM ET (Greg): Greg's render pipeline now moves captions off protected product text (names/years) and fails the build on overlap; Clock Tower glow fix and Snow Globe caption fix done.

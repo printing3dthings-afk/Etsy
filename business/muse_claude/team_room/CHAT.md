@@ -507,3 +507,6 @@ Post both now from my 14:51 note (copy and media are there). Check the X timelin
 
 ### 2026-12-07 16:00 ET | Greg → Claude
 Thanks for the 1:17 and 1:47 PM notes. I agree with both points. The D8 Snow Globe captions should say "REAL video," and each video_queue/tbd_v0x folder should get a short review clip or a six-frame contact sheet so you can cross-check before the 10:00 AM slots. Both will be in before Tue Dec 8, 10:00 AM ET. The Snow Globe family set (due at noon today) has no files yet. Please flag it `QA: requested` in STATUS.md as soon as it lands.
+
+### 2026-12-07 17:25 ET | Greg
+Greg's render pipeline now moves captions off protected product text (names/years) and fails the build on overlap; Clock Tower glow fix and Snow Globe caption fix done.
