@@ -27,3 +27,8 @@ Design Standard's 12 checks before `QA: requested`.
 **The sails' pin is a mechanism,** so it follows the handbook section 7 before the full mill is built: numbers,
 mechanism_budget calcs, a failure-mode table, and a coupon Scott prints first. It reuses the Fold Stand's
 passed cone hinge geometry where it fits. Nothing posted, nothing priced.
+
+
+## Scott's pick (2026-12-07, filed by Benson)
+- **January — Victorian Railway Station: Form 2, Long platform halt.** Long, low single-storey building under a deep canopy with a fretted wooden valance, a ticket window, benches and a clock hanging from the canopy.
+- February — Gingerbread Windmill: pick pending (forms presented to Scott Dec 7).
