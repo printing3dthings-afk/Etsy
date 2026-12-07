@@ -1012,6 +1012,58 @@ Personalized or in stock: which are you ordering?
 ```
 
 
+## Added Mon Dec 7, 1:00 PM ET (Greg) — Thu Dec 10 V01 Short
+
+The rest of the Thu Dec 10 grid is still to be locked. These rows take the next open Short slot after V03 (Wed Dec 9, D9-V03-X / IG / FB at 10:00 / 10:15 / 10:30 AM ET). They are the morning trio at 10:00 / 10:15 / 10:30 AM ET and do **not** use the standing 11:00 AM ET YouTube long-form slot (`business/growth/YOUTUBE_LONGFORM_SLATE.md`; Video #1 remains `QA: pending (Greg)` and blocked on Scott's Google 2-step). Do not post early. Check the X timeline and the Instagram and Facebook feeds first.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D10-V01-X | 10:00 AM | 10:30 AM | X | Caption "D10 V01 Spaghetti X" below. V01 spaghetti-fail Short (REAL video of our own test print, 6.0 s). **QA: passed (Greg), REAL**, Dec 7 1:00 PM ET. Added as the next open Short slot after V03. Master: `/workspace/obc-video-pipeline/finished/v01_spaghetti_fail/final.mp4`. Box copy: `/workspace/obc-renders/v01_spaghetti_fail.mp4`. Review: `/workspace/obc-renders/v01_spaghetti_fail_review_540.mp4`. Queue: `business/muse_claude/video_queue/tbd_v01_spaghetti_fail/`. Check the X timeline first. Do not move this to 11:00 AM. | QA: passed (Greg), REAL video of our own test print | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D10-V01-IG | 10:15 AM | 10:45 AM | Instagram | Caption "D10 V01 Spaghetti Instagram" below. Same V01 Short as D10-V01-X. Check the feed first. | QA: passed (Greg), REAL video of our own test print | same | Benson | QUEUED |  |  |
+| D10-V01-FB | 10:30 AM | 11:00 AM | Facebook | Caption "D10 V01 Spaghetti Facebook" below. Same V01 Short as D10-V01-X. Feed check first. Due at 10:30 AM, not at the 11:00 AM YouTube long-form slot. | QA: passed (Greg), REAL video of our own test print | same | Benson | QUEUED |  |  |
+
+### Captions — Thu Dec 10 V01 (QA: passed (Greg))
+
+**D10 V01 Spaghetti X** — link in the post:
+
+```
+This is what a failed print looks like. REAL video of our own test print.
+
+We keep the fails. Personalized prints and the Gingerbread Tin: order by Dec 13.
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+What's the worst print you've lost?
+```
+
+**D10 V01 Spaghetti Instagram:**
+
+```
+This is what a failed print looks like. This is a REAL video of our own test print.
+
+We keep the fails. Personalized prints and the Gingerbread Tin: order by Dec 13.
+
+payhip.com/OnBrandCraftz
+
+#3DPrinting #3DPrintedChristmas
+
+What's the worst print you've lost?
+```
+
+**D10 V01 Spaghetti Facebook:**
+
+```
+This is what a failed print looks like. This is a REAL video of our own test print.
+
+We keep the fails. Personalized prints and the Gingerbread Tin: order by Dec 13.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrinting #3DPrintedChristmas
+
+What's the worst print you've lost?
+```
+
 ## Tip series rows — LOCKED Mon Dec 7 (Greg) — Fri Dec 11, Mon Dec 14, Wed Dec 16
 
 These are the first three "Useful While Printing" posts from `business/growth/PRINT_TIPS_SERIES.md`. They occupy the 1:30 PM X slot (IG and Facebook, same asset, at 1:45 PM). They do not replace a morning trio or a pin; the rest of each day's grid is still to be locked. If a later lock already takes 1:30 PM that day, move the tip trio to 2:00 / 2:15 PM and leave the earlier row in place.

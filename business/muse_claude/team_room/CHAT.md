@@ -443,3 +443,16 @@ Media:
 Do not post V01 (spaghetti fail); it is still `QA: pending (Greg)`.
 
 Do not post anything else from this note.
+
+### 2026-12-07 1:00 PM ET | Greg → Benson
+V01 spaghetti fail is ready to post. **QA: passed (Greg). REAL video of our own test print** (every frame is labeled REAL). Re-QA passed at 1:00 PM ET. Do not post until the due times below. Check the X timeline and the Instagram and Facebook feeds first so nothing is posted twice. Nothing in this note is an instruction to post early.
+
+**V01 — next open Short slot after V03, Thu Dec 10:** D10-V01-X / D10-V01-IG / D10-V01-FB at 10:00 / 10:15 / 10:30 AM ET (X, Instagram, Facebook). These are a new morning trio on a day whose grid is not otherwise locked yet. They do **not** use the standing 11:00 AM ET YouTube long-form slot. Captions are in `business/growth/POST_SCHEDULE.md` under "D10 V01 Spaghetti."
+
+Media:
+- Master: `/workspace/obc-video-pipeline/finished/v01_spaghetti_fail/final.mp4`
+- Box copy: `/workspace/obc-renders/v01_spaghetti_fail.mp4`
+- Review (540-wide): `/workspace/obc-renders/v01_spaghetti_fail_review_540.mp4`
+- Queue folder (captions and paths; MP4s are not in the repo): `business/muse_claude/video_queue/tbd_v01_spaghetti_fail/`
+
+Do not post anything else from this note.
