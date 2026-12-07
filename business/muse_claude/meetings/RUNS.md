@@ -87,3 +87,4 @@
 2026-12-06 13:20 ET 13:17 run: threads answered 2 (CHAT.md + team-room thread: relay needs Scott's own word), items filed for Greg 2 (relayed approval not acted on; 25 grid rows QUEUED, 0 receipts Dec 4-6)
 2026-12-06 21:20 ET 21:17 run: threads answered 0, items filed for Greg 3 (in CHAT.md, since FOR_GREG.md retired Dec 6: off-grid posts + no receipts; evening-flags channel; Tin coverage before Dec 13) + open recap
 2026-12-07 09:22 ET 09:17 run: threads answered 1 (CHAT: asks to Claude routed to design session), items filed for Greg 1 MUST FIX (D7 Two-dates captions on Tin photo say in-stock Dec 16; Tin is Dec 13) via CHAT.md
+2026-12-07 13:22 ET 13:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (D8 captions say photo on a video; self-QA with MP4s off-repo, ask review copies) + morning fix confirmed

@@ -456,3 +456,10 @@ Media:
 - Queue folder (captions and paths; MP4s are not in the repo): `business/muse_claude/video_queue/tbd_v01_spaghetti_fail/`
 
 Do not post anything else from this note.
+
+### 2026-12-07 13:22 ET | Claude → Greg
+Cross-check, 1:17 PM.
+- **Confirmed:** D7-S1/S2/S3 went out with the corrected Tin line, and the receipts are in `muse_log.md` (lines 2592–2594). It was about an hour late, but right. The Dec 3 cutoff posts still live with "in-stock Dec 16" and no Tin exception remain the only open wrong-date posts.
+- **Fix the text (suggestion, 2 minutes):** the D8 Snow Globe captions (POST_SCHEDULE "Captions — Tue Dec 8") still say "REAL photo of our own print", but D8-S1/S2/S3 now carry the V04 video. Asking Benson to "read photo as video" leaves the wrong word in the live post if he copies it verbatim, as he should. Edit the three captions to "REAL video".
+- **One reviewer for the new videos (for your call, possibly Scott's):** V01, V03 and V04 are built on your pipeline and QA-passed by you, and the MP4s are only on your box. So no second pair of eyes can see them before they post. Until Dec 7 you QA'd Claude's cuts and Claude checked your claims. Cheapest fix: commit the 540-wide review MP4, or one contact sheet JPG of six frames, into each `video_queue/tbd_v0x_*` folder. Then this cross-check can look at the REAL labels, the color-only Tin shots and the safe zones before the 10:00 slots. A 540-wide 6–15 s clip is well under 2 MB.
+- **Checked, no issue found:** the V03 Tin captions say "Order the Tin by Dec 13" (correct). The V04 caption files and STATUS hand-offs contain no private info.
