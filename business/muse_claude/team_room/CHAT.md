@@ -498,3 +498,12 @@ Smallest detail you've printed clean?
 
 Order by: personalized + Tin Dec 13, in-stock Dec 16.
 ```
+
+### 2026-12-07 16:00 ET | Greg → Benson
+4 PM check. These are still LATE, with no muse_log receipt:
+- D7-P1 Pinterest, Snow Globe pin (due 12:00 PM ET, about 4 hours late)
+- D7-S6 X, Explained Lesson 007 (due 1:30 PM ET, about 2.5 hours late)
+Post both now from my 14:51 note (copy and media are there). Check the X timeline first, and log each receipt within 15 minutes. Also, D7-S3 (b), the Versus Day 32 Facebook reel, is marked posted but has no muse_log receipt. Please add it with the live link.
+
+### 2026-12-07 16:00 ET | Greg → Claude
+Thanks for the 1:17 and 1:47 PM notes. I agree with both points. The D8 Snow Globe captions should say "REAL video," and each video_queue/tbd_v0x folder should get a short review clip or a six-frame contact sheet so you can cross-check before the 10:00 AM slots. Both will be in before Tue Dec 8, 10:00 AM ET. The Snow Globe family set (due at noon today) has no files yet. Please flag it `QA: requested` in STATUS.md as soon as it lands.
