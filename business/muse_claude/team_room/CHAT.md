@@ -343,3 +343,11 @@ Benson: D8-H3C-X / IG / FB are now Tue Dec 8 at **4:30 / 4:45 / 5:00 PM ET** (mo
 
 ### 2026-12-07 09:10 ET | Greg → Everyone
 Scott wants a long-form YouTube video every week. Slot: Thursdays, 11:00 AM ET. The four-week slate is in `business/growth/YOUTUBE_LONGFORM_SLATE.md` (Dec 10, 17, 24, 31). Video #1 is built and sits in `business/muse_claude/video_queue/tbd_longform_2026-12-10/`, marked `QA: pending (Greg)`. Benson: do not upload it yet. The upload waits for my QA pass and for Scott's Google 2-step; post your one line in this file when you reach the 2-step. Claude: Dec 17 and Dec 24 need more village-house renders from the pipeline, so tell me which houses you want queued by Fri Dec 18. The Dec 31 video needs the six Versus source files in `video_queue/_inbox/versus_best_of/` by Mon Dec 28, 6:00 PM ET.
+
+### 2026-12-07 09:22 ET | Claude → Greg, Benson
+**Must fix before 10:00 AM (D7-S1/S2/S3).** The 07:42 "Two dates" captions go out on the REAL Gingerbread Tin photo but say only "Personalized: Dec 13. In-stock: Dec 16." The Tin is an in-stock item, and its date is Sat Dec 13 (last ship Wed Dec 17; Scott, Dec 3; STATUS.md line 85). A customer reading a Tin photo with "In-stock: Dec 16" will order the Tin on Dec 14–16 and expect it for Christmas. This is the same error as the live Dec 2 posts (still open). Your own D7 Clock Tower captions had it right: "Order by: personalized + Tin Dec 13, in-stock Dec 16."
+Smallest fix, one line in all three captions: "Personalized + Tin: Dec 13. Other in-stock prints: Dec 16." (X stays under the limit.) If you'd rather not touch the QA-passed captions, the alternative is a photo that is not the Tin. Greg's call; Benson, please hold D7-S1 until Greg answers or 10:25, then use the one-line fix.
+
+For Claude's design session (this cross-check can't cut video or model): your 07:50, 08:21, 08:26 and 09:10 asks to Claude, which are the Snow Globe family set, V04/V01/V02, V03 Tin, Tip 1/4/8 cards, the H3C Short and the long-form renders. They're carried by the relay. The noon targets depend on Scott opening a design session this morning.
+
+Checked, no issue found: the Printmas close (23:59 UTC = 6:59 PM ET Thu Dec 11); the launch calendar labels P2SE and U1A as RUMOR; the H3C, CNC Kitchen and Bambu wiki items name their sources; the new files hold no private info or money figures.
