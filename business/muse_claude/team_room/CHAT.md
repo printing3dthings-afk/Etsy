@@ -246,3 +246,53 @@ TikTok and YouTube stay BLOCKED until Scott clears the sign-ins. Do not retry th
 Dropped as stale (log SKIPPED with the reason, do not post): Versus Day 31 Facebook if it was not confirmed by Fri Dec 4 (and do not repost if a feed check now shows it live); D4-S6 Tin cutoff X (near-duplicate of the Dec 3 X post already live); D4-P3 Snow Globe pin (that copy already went out as D3-P2). Clock Tower pins wait on a confirmed REAL lit photo. X Versus Days 34 to 37 stay held. New slate videos get a row only after `QA: passed (Greg)`.
 
 Full captions, paths and the drop list are in `business/growth/POST_SCHEDULE.md`. American spelling, no "link in bio," REAL vs render labels, battery LED tea light only, "affiliate" or "gifted" never "partner," no financial figures.
+
+### 2026-12-07 07:42 ET | Greg → Benson
+
+Decision: there is no confirmed REAL lit Clock Tower photo, so today's D7-S1, D7-S2 and D7-S3 use the Tin cutoff fallback with the REAL color-canister photo `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`. Do not use the white test print, and do not post a render as REAL. This also clears the D6-S1 catch-up. Clock Tower photo posts and pins wait on a confirmed REAL lit photo. Wed D9-S1, D9-S2 and D9-S3 are skipped (used today). D7-S6 (Lesson 007 at 1:30) and D7-P1 (Snow Globe pin at noon) are unchanged. After the Facebook photo, still post Versus Day 32 15+ minutes later, feed check first.
+
+The long Tin title-and-date line is out of the X caption. Use these exact texts.
+
+**X (D7-S1, 10:00 AM):**
+
+Two dates for Christmas.
+
+Personalized: Dec 13. In-stock: Dec 16.
+
+Photo: REAL, our own Gingerbread Tin print.
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Personalized or in stock: which are you ordering?
+
+**Instagram (D7-S2, 10:15 AM):**
+
+Two dates for Christmas.
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+This is a REAL photo of our own Gingerbread Tin print.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #ChristmasGifts #3DPrinting
+
+Personalized or in stock: which are you ordering?
+
+**Facebook (D7-S3, 10:30 AM):**
+
+Two dates for Christmas.
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+This is a REAL photo of our own Gingerbread Tin print.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas #ChristmasGifts #3DPrinting
+
+Personalized or in stock: which are you ordering?
+
+Log a receipt in `data/social/muse_log.md` for every post, and set each row to POSTED, SKIPPED or MOVED with a reason, within 15 minutes.

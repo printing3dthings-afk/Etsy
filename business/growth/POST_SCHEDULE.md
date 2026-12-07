@@ -166,11 +166,11 @@ What is in it and why:
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D4-S1 | 10:00 AM | 10:30 AM | X | Caption "Clock Tower X" below. REAL lit photo of the Gingerbread Cookie Clock Tower (Benson's studio photo, the one used as the Versus Day 13 hero, or the live `4mKwf` listing photo). Photo, not video. | caption passed (Greg), Dec 3; photo: Benson confirms it is REAL and lit | standing rule Dec 2 | Benson | QUEUED |  |  |
-| D4-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Clock Tower Instagram" below. Same REAL photo. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
-| D4-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Clock Tower Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
+| D4-S1 | 10:00 AM | 10:30 AM | X | Caption "Clock Tower X" below. REAL lit photo of the Gingerbread Cookie Clock Tower (Benson's studio photo, the one used as the Versus Day 13 hero, or the live `4mKwf` listing photo). Photo, not video. | caption passed (Greg), Dec 3; photo: Benson confirms it is REAL and lit | standing rule Dec 2 | Benson | WAITING ON A REAL PHOTO — Clock Tower, Greg, Dec 7 |  |  |
+| D4-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Clock Tower Instagram" below. Same REAL photo. | caption passed (Greg), Dec 3 | same | Benson | WAITING ON A REAL PHOTO — Clock Tower, Greg, Dec 7 |  |  |
+| D4-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Clock Tower Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | WAITING ON A REAL PHOTO — Clock Tower, Greg, Dec 7 |  |  |
 | D4-S4 | 11:30 AM | 12:00 PM | TikTok | Explained Lesson 007 (`video_queue/tbd_explained_lesson007/final.mp4`), TikTok caption "Lesson 007 TikTok" below. IG and Facebook legs are live; TikTok is posting again (Lesson 009 went live there Dec 2). Check the @onbrandcraftz profile first so it is not posted twice. | passed (Scott, Nov 21, "The videos look good."); caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
-| D4-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower. Silent or licensed audio only. REAL lit photo, labeled REAL. Pin copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D4-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower. Silent or licensed audio only. REAL lit photo, labeled REAL. Pin copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | WAITING ON A REAL PHOTO — Clock Tower pin, Greg, Dec 7 |  |  |
 | D4-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. Same rules as P1. REAL color-canister photo matching Payhip photos 05–08 (Tin photo check above). Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 (title + photo correction) | same | Benson | QUEUED |  |  |
 | D4-P3 | 12:30 PM | 1:00 PM | Pinterest | Payhip pin 3: Personalized Name Snow Globe. Same rules as P1. REAL photo, a different shot than the Dec 3 pin if one exists. Destination = `https://payhip.com/b/liOdT` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
 | D4-S6 | 1:30 PM | 2:00 PM | X | Caption "Tin cutoff X" below. REAL color-canister photo matching Payhip `2XVBQ` photos 05–08 (Tin photo check above). Do not use the white test print. At least 3 hours after D4-S1. | caption passed (Greg), Dec 3 (title + photo correction); photo: Benson confirms it matches photos 05–08 | standing rule Dec 2 | Benson | QUEUED |  |  |
@@ -279,7 +279,7 @@ Written Thu Dec 3 so the weekend is not built at 8 PM Friday. DRAFT-LOCKED means
 | D5-S1 | 10:00 AM | 10:30 AM | X | Caption "Snow Globe X" below. REAL photo of the Personalized Name Snow Globe (a different shot than Dec 2 if one exists). | caption passed (Greg), Dec 3; photo: Benson confirms REAL | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D5-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Snow Globe Instagram" below. Same REAL photo. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
 | D5-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Snow Globe Facebook" below. Same REAL photo. Feed check first. | caption passed (Greg), Dec 3 | same | Benson | QUEUED |  |  |
-| D5-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower, a different REAL angle than D4-P1 if one exists. Copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D5-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: Cookie Clock Tower, a different REAL angle than D4-P1 if one exists. Copy below. Destination = `https://payhip.com/b/4mKwf` with the UTM below. | copy passed (Greg), Dec 3 | recurring Payhip pins; standing rule Dec 2 | Benson | WAITING ON A REAL PHOTO — Clock Tower pin, Greg, Dec 7 |  |  |
 | D5-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. Tin photo check applies (color canister, Payhip photos 05–08; no white test print). Copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 (title + photo correction) | same | Benson | QUEUED |  |  |
 | D5-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 008 (`video_queue/tbd_explained_lesson008/final.mp4`), caption "Lesson 008 X" below. Not yet on X. | IG, Facebook and TikTok live; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D5-S7 | 2:00 PM | 2:30 PM | Facebook | Versus Day 32 reel (One at a time vs Full plate; same file as the Nov 30 IG and TikTok legs). Feed check first. Use the Nov 30 IG caption, add a closing question if it has none, tagged Payhip link in the first comment. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
@@ -353,9 +353,9 @@ The "Two dates for Christmas" wording stays for personalized prints (Dec 13) and
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D6-S1 | 10:00 AM | 10:30 AM | X | Caption "Cutoff X" below (two dates for general prints, plus the Tin exception: order by Sat Dec 13, last ship Wed Dec 17). REAL lit photo of the Cookie Clock Tower, a different shot than D4-S1 if one exists. | caption passed (Greg), Dec 3 (Tin date updated) | Scott approved two-date wording Dec 1; Tin date confirmed Dec 3; standing rule Dec 2 | Benson | LATE |  |  |
-| D6-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Cutoff Instagram" below. Same REAL photo. | same | same | Benson | LATE |  |  |
-| D6-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Cutoff Facebook" below. Same REAL photo. Feed check first. | same | same | Benson | LATE |  |  |
+| D6-S1 | 10:00 AM | 10:30 AM | X | Caption "Cutoff X" below (two dates for general prints, plus the Tin exception: order by Sat Dec 13, last ship Wed Dec 17). REAL lit photo of the Cookie Clock Tower, a different shot than D4-S1 if one exists. | caption passed (Greg), Dec 3 (Tin date updated) | Scott approved two-date wording Dec 1; Tin date confirmed Dec 3; standing rule Dec 2 | Benson | MOVED — two-dates captions used Mon Dec 7 (D7-S1, cleaned X text, Tin photo); Clock Tower photo waiting on a REAL photo |  |  |
+| D6-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Cutoff Instagram" below. Same REAL photo. | same | same | Benson | MOVED — two-dates captions used Mon Dec 7 (D7-S2, Tin photo); Clock Tower photo waiting on a REAL photo |  |  |
+| D6-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Cutoff Facebook" below. Same REAL photo. Feed check first. | same | same | Benson | MOVED — two-dates captions used Mon Dec 7 (D7-S3, Tin photo); Clock Tower photo waiting on a REAL photo |  |  |
 | D6-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin 1: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. Tin photo check applies (color canister, Payhip photos 05–08; no white test print). Copy below. Destination = `https://payhip.com/b/2XVBQ` with the UTM below. | copy passed (Greg), Dec 3 (title + photo correction) | recurring Payhip pins; standing rule Dec 2 | Benson | LATE |  |  |
 | D6-P2 | 12:15 PM | 12:45 PM | Pinterest | Payhip pin 2: Personalized Name Snow Globe. Copy below. Destination = `https://payhip.com/b/liOdT` with the UTM below. | copy passed (Greg), Dec 3 | same | Benson | LATE |  |  |
 | D6-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 007 (`video_queue/tbd_explained_lesson007/final.mp4`), caption "Lesson 007 X" below. Not yet on X. | IG, Facebook live; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | LATE |  |  |
@@ -553,9 +553,9 @@ New weekday shape (Scott approved the lighter setup Dec 6): 5 rows. Every row op
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D7-S1 | 10:00 AM | 10:30 AM | X | Caption "D7 Clock Tower X" below. REAL lit photo of the Gingerbread Cookie Clock Tower (the Versus Day 13 hero studio photo or the live `4mKwf` listing photo). Photo, not video. Check the X timeline first so it is not posted twice. | caption passed (Greg), Dec 6 evening; photo: Benson confirms it is REAL and lit | standing rule Dec 2 | Benson | QUEUED |  |  |
-| D7-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "D7 Clock Tower Instagram" below. Same REAL photo. | caption passed (Greg), Dec 6 evening | same | Benson | QUEUED |  |  |
-| D7-S3 | 10:30 AM | 11:00 AM | Facebook | (a) Caption "D7 Clock Tower Facebook" below, same REAL photo. (b) 15+ minutes later, one Versus backlog reel: feed-check Versus Day 31 first and, if it landed Dec 5, log its receipt and do not repost; then post Versus Day 32 (One at a time vs Full plate, same file as the Nov 30 IG and TikTok legs) unless the feed shows it is already live. Use the Nov 30 IG caption with a closing question, then the last line "Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16." Tagged Payhip link (utm_content=reel) in the first comment. No blind retry. | (a) caption passed (Greg), Dec 6 evening; (b) Versus series, passed (Greg) Dec 2 | same | Benson | QUEUED |  |  |
+| D7-S1 | 10:00 AM | 10:30 AM | X | Caption "D7 Two dates X" in the Dec 7 7:42 AM note below. REAL color-canister Tin photo: `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy: `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Do not use the white test print. Check the X timeline first so it is not posted twice. Clock Tower photo posts wait on a confirmed REAL lit photo. | cleaned caption passed (Greg), Dec 7 7:42 AM; photo is REAL (canister 05) | Scott approved two-date wording Dec 1; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D7-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "D7 Two dates Instagram" in the Dec 7 7:42 AM note below. Same REAL Tin photo as D7-S1. | cleaned caption passed (Greg), Dec 7 7:42 AM | same | Benson | QUEUED |  |  |
+| D7-S3 | 10:30 AM | 11:00 AM | Facebook | (a) Caption "D7 Two dates Facebook" in the Dec 7 7:42 AM note below, same REAL Tin photo as D7-S1. (b) 15+ minutes later, one Versus backlog reel: feed-check Versus Day 31 first and, if it landed Dec 5, log its receipt and do not repost; then post Versus Day 32 (One at a time vs Full plate, same file as the Nov 30 IG and TikTok legs) unless the feed shows it is already live. Use the Nov 30 IG caption with a closing question, then the last line "Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16." Tagged Payhip link (utm_content=reel) in the first comment. No blind retry. | (a) cleaned caption passed (Greg), Dec 7 7:42 AM; (b) Versus series, passed (Greg) Dec 2 | same | Benson | QUEUED |  |  |
 | D7-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin: Personalized Name Snow Globe. REAL photo, labeled REAL, a different shot than the Dec 3 pin if one exists. Copy "D7 Snow Globe pin" below. Destination = `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin` | copy passed (Greg), Dec 6 evening | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
 | D7-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 007 (`video_queue/tbd_explained_lesson007/final.mp4`), caption "D7 Lesson 007 X" below. Not yet on X (checked Dec 6 evening). At least 3 hours after D7-S1. | IG, Facebook live; caption passed (Greg), Dec 6 evening | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D7-TT | — | — | TikTok, YouTube | All TikTok and YouTube legs (Lesson 007, Lesson 009 Short, Hot Plate Ep 005, Versus backlog). | files ready | — | Benson | BLOCKED: TikTok and Google 2-step sign-ins, Scott |  |  |
@@ -716,9 +716,9 @@ Same rules as Tuesday. If the Mon Dec 7 morning fallback already used the "Two d
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D9-S1 | 10:00 AM | 10:30 AM | X | Caption "Catch-up Cutoff X" below. REAL color-canister Tin photo: `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy: `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Do not use the white test print. Check the X timeline first. | caption passed (Greg), Dec 3 and Dec 6 catch-up (Tin photo) | Scott approved two-date wording Dec 1; Tin date confirmed Dec 3; standing rule Dec 2 | Benson | QUEUED |  |  |
-| D9-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Catch-up Cutoff Instagram" below. Same REAL Tin photo. Check the feed first. | same | same | Benson | QUEUED |  |  |
-| D9-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Catch-up Cutoff Facebook" below. Same REAL Tin photo. Feed check first. | same | same | Benson | QUEUED |  |  |
+| D9-S1 | 10:00 AM | 10:30 AM | X | Caption "Catch-up Cutoff X" below. REAL color-canister Tin photo: `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy: `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Do not use the white test print. Check the X timeline first. | caption passed (Greg), Dec 3 and Dec 6 catch-up (Tin photo) | Scott approved two-date wording Dec 1; Tin date confirmed Dec 3; standing rule Dec 2 | Benson | SKIPPED — used Mon Dec 7 as D7-S1 (cleaned X text) |  |  |
+| D9-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "Catch-up Cutoff Instagram" below. Same REAL Tin photo. Check the feed first. | same | same | Benson | SKIPPED — used Mon Dec 7 as D7-S2 |  |  |
+| D9-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Catch-up Cutoff Facebook" below. Same REAL Tin photo. Feed check first. | same | same | Benson | SKIPPED — used Mon Dec 7 as D7-S3 |  |  |
 | D9-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 008 (`business/muse_claude/video_queue/tbd_explained_lesson008/final.mp4`), caption "D9 Lesson 008 X" below. Already live on Instagram, Facebook and TikTok; not yet on X. At least 3 hours after D9-S1. | IG, Facebook and TikTok live; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D9-TT | — | — | TikTok, YouTube | All remaining TikTok and YouTube legs. | files ready | — | Benson | BLOCKED: TikTok and Google 2-step sign-ins, Scott |  |  |
 
@@ -829,3 +829,55 @@ Not scheduled, still waiting:
 - X Versus Days 34 to 37: stay held, per the Dec 7 lock.
 - Cutoff reel v3, listing graphics, name-ornament how-tos, village-night video, lights-on windowsill cut: still `QA: pending, Greg`. Phone Stand video: HELD, caption not settled.
 - New slate videos in `business/growth/VIDEO_SLATE_2026-12-07.md`: not cut yet; they get a row only after `QA: passed (Greg)`.
+
+### Mon Dec 7, 7:42 AM ET — Greg call: morning trio is the Tin cutoff (cleaned X text)
+
+No confirmed REAL lit Clock Tower photo, so today's D7-S1 / D7-S2 / D7-S3 use the Tin cutoff fallback with the REAL color-canister photo `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`. This also clears the D6-S1 catch-up. The Clock Tower photo rows (D4-S1 / D4-S2 / D4-S3, D4-P1, D5-P1, and the Clock Tower photo on D6-S1 / D6-S2 / D6-S3) are WAITING ON A REAL PHOTO; the original Clock Tower captions above stay on file and are not deleted. Wed D9-S1 / D9-S2 / D9-S3 are SKIPPED — used today. The long Tin title-and-date line was dropped from the X caption (Greg, Dec 7). D7-S6 (Lesson 007) and D7-P1 (Snow Globe pin) are unchanged. Versus Day 32 on D7-S3 (b) is unchanged.
+
+**D7 Two dates X** — no hashtag. REAL Tin photo. Link in the post:
+
+```
+Two dates for Christmas.
+
+Personalized: Dec 13. In-stock: Dec 16.
+
+Photo: REAL, our own Gingerbread Tin print.
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Personalized or in stock: which are you ordering?
+```
+
+**D7 Two dates Instagram:**
+
+```
+Two dates for Christmas.
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+This is a REAL photo of our own Gingerbread Tin print.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #ChristmasGifts #3DPrinting
+
+Personalized or in stock: which are you ordering?
+```
+
+**D7 Two dates Facebook** — tagged link in the post or the first comment:
+
+```
+Two dates for Christmas.
+
+Personalized prints: order by Dec 13.
+In-stock prints: order by Dec 16.
+
+This is a REAL photo of our own Gingerbread Tin print.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas #ChristmasGifts #3DPrinting
+
+Personalized or in stock: which are you ordering?
+```
