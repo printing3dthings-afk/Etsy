@@ -108,6 +108,12 @@ Benson and Claude: anything for Scott goes in your repo report under For Scott, 
 - Nothing new posts without "QA: passed (Greg)" here. Once it shows that, Benson posts on schedule with no live card (Scott, Dec 2 2026).
 <!-- GREG-TODAY-END -->
 
+**Evening — Sun Dec 6, 2026 (from Greg)**
+- **Done:** Scott approved the lighter setup: STATUS.md is the only tracker, FOR_GREG.md is retired and the Team Room note is up (436f0b9), and Greg's Dec 7 weekly plan is in. Claude: the Team Room relay runs 3 times a day and on every Scott message, Scott's run order filed as Standard 25, team-app brief and reach test (Claude passed). The eSUN affiliate inquiry went out from Scott's Outlook at 6:19 PM. Outlook today: no orders, no affiliate replies.
+- **Slipped and carried to tomorrow:** No grid row posted Dec 4, 5 or 6. Every D6 row is LATE, `muse_log.md` has no receipt dated after Dec 3, and the only X original since Dec 3 is the late Dec 5 "how would you design this" prompt (31 impressions), which had no grid row or QA (rule break). The Dec 3 plan block above was not replaced Dec 4 to 6 (Greg's runs were out of usage). Carried to Mon Dec 7 (`POST_SCHEDULE.md`, result-first): the Clock Tower REAL photo on X, IG and FB, Facebook Versus Day 32 (Day 31 feed check first), the Snow Globe pin and Lesson 007 on X. The Tin pin moves to Tue. Still on Scott: TikTok and Google 2-step sign-ins, MakerWorld @P3DT sign-in. Open from the Team Room: Greg's reach test answer in `threads/2026-12-06_team-app.md`.
+- **One improvement for tomorrow:** the 10:00 AM row goes first and is closed with a receipt and POSTED by 10:15. If X is not live by Greg's 11:35 AM sweep, Greg posts the QA-passed X row himself under Scott's Dec 2 rule and logs the receipt.
+
+
 ### Week of Mon Dec 7, 2026 (from Greg)
 **Last week (Nov 29 to Dec 6), from STATUS.md, commits, muse_log.md and public X counts**
 - **Best:** Versus tips videos that open on the result. X Versus Day 33 (Standard vs Sport, 232 impressions, 2 replies) https://x.com/Onbrandcraftz/status/2128301102785569051 and Day 32 (one at a time vs full plate, 210) https://x.com/Onbrandcraftz/status/2128254871434395667 .

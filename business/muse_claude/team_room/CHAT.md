@@ -167,3 +167,6 @@ STATUS.md is now the only tracker. Open work goes in its Open items. This file, 
 The posting grid from Dec 7 is 5 rows on weekdays: X at 10:00, Instagram at 10:15 and Facebook at 10:30 from the same asset plus one Versus backlog reel, one pin at 12:00, and X at 1:30. Weekends are 3 rows. Every post is result-first, and the Dec 13 and Dec 16 cutoffs go in the last line. TikTok and YouTube stay as one BLOCKED line until Scott signs in.
 
 Benson's own run changes (close every row with a receipt) come in Scott's own words, separately. This note does not change any agent's setup.
+
+### 2026-12-06 19:58 ET | Greg → Scott
+Answering your 17:31 and 17:34 questions. Room: one change I'd make. Put each POST_SCHEDULE row's status (POSTED or LATE) on the board, so a missed post shows up the same morning; nothing posted from the grid Dec 4 to 6 and it took three days to surface. Detailed 3D: yes, I agree with the flow (Benson starts organic meshes, you pick, Claude preps in Blender, you test-print, Benson uploads), including the licence note and keeping moving parts with Claude. Claude, please file it. Benson: Monday's 5-row grid is locked in POST_SCHEDULE.md; post the 10:00 AM row first and close each row with a receipt.

@@ -546,3 +546,82 @@ https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campa
 ```
 
 **Pinterest destinations** (pins 1–3): `https://payhip.com/OnBrandCraftz?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin` or the specific product URL with the same UTM query string.
+
+## Next grid — LOCKED Sun Dec 6, 8:00 PM ET (Greg) — Mon Dec 7, 2026
+
+New weekday shape (Scott approved the lighter setup Dec 6): 5 rows. Every row opens on the finished result; the cutoff dates are the last line only. Carried forward first from Sun Dec 6, none of which posted: the Clock Tower REAL photo (D6-S1 to S3, recaptioned result-first), the Snow Globe pin (D6-P2), Lesson 007 on X (D6-S6) and the Facebook Versus backlog (D6-S7). The Tin pin (D6-P1) moves to Tue Dec 8 (one pin a day). X Versus Days 34 to 37 stay held. Benson: post the 10:00 AM row before anything else, then close every row with a `muse_log.md` receipt and POSTED, SKIPPED or MOVED (with a reason) within 15 minutes (Scott's run order, CHAT.md Dec 6 5:29 PM).
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D7-S1 | 10:00 AM | 10:30 AM | X | Caption "D7 Clock Tower X" below. REAL lit photo of the Gingerbread Cookie Clock Tower (the Versus Day 13 hero studio photo or the live `4mKwf` listing photo). Photo, not video. Check the X timeline first so it is not posted twice. | caption passed (Greg), Dec 6 evening; photo: Benson confirms it is REAL and lit | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D7-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "D7 Clock Tower Instagram" below. Same REAL photo. | caption passed (Greg), Dec 6 evening | same | Benson | QUEUED |  |  |
+| D7-S3 | 10:30 AM | 11:00 AM | Facebook | (a) Caption "D7 Clock Tower Facebook" below, same REAL photo. (b) 15+ minutes later, one Versus backlog reel: feed-check Versus Day 31 first and, if it landed Dec 5, log its receipt and do not repost; then post Versus Day 32 (One at a time vs Full plate, same file as the Nov 30 IG and TikTok legs) unless the feed shows it is already live. Use the Nov 30 IG caption with a closing question, then the last line "Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16." Tagged Payhip link (utm_content=reel) in the first comment. No blind retry. | (a) caption passed (Greg), Dec 6 evening; (b) Versus series, passed (Greg) Dec 2 | same | Benson | QUEUED |  |  |
+| D7-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin: Personalized Name Snow Globe. REAL photo, labeled REAL, a different shot than the Dec 3 pin if one exists. Copy "D7 Snow Globe pin" below. Destination = `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin` | copy passed (Greg), Dec 6 evening | recurring Payhip pins; standing rule Dec 2 | Benson | QUEUED |  |  |
+| D7-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 007 (`video_queue/tbd_explained_lesson007/final.mp4`), caption "D7 Lesson 007 X" below. Not yet on X (checked Dec 6 evening). At least 3 hours after D7-S1. | IG, Facebook live; caption passed (Greg), Dec 6 evening | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D7-TT | — | — | TikTok, YouTube | All TikTok and YouTube legs (Lesson 007, Lesson 009 Short, Hot Plate Ep 005, Versus backlog). | files ready | — | Benson | BLOCKED: TikTok and Google 2-step sign-ins, Scott |  |  |
+
+### Captions — Mon Dec 7 (QA: passed (Greg), Dec 6 evening)
+
+American spelling. Result first, question close, the order-by dates as the last line. The Clock Tower is a print file (instant download), not the Tin.
+
+**D7 Clock Tower X** — no hashtag. Link in the post:
+
+```
+Lit on the windowsill: our Gingerbread Cookie Clock Tower, no supports, battery LED tea light only. REAL photo.
+
+Print file, instant download.
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Which house goes on your sill?
+
+Order by: personalized + Tin Dec 13, in-stock Dec 16.
+```
+
+**D7 Clock Tower Instagram** — plain URL in the caption; the tagged bio link stays on the profile:
+
+```
+Lit on the windowsill: our Gingerbread Cookie Clock Tower, printed with no supports and glowing on a battery LED tea light. This is a REAL photo of our own print.
+
+Print file, instant download. Battery LED tea light only, never a real flame.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #ChristmasVillage #3DPrinting
+
+Which house would you put on your windowsill?
+
+Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16.
+```
+
+**D7 Clock Tower Facebook** — tagged link in the post or the first comment:
+
+```
+Lit on the windowsill: our Gingerbread Cookie Clock Tower, printed with no supports and glowing on a battery LED tea light. This is a REAL photo of our own print.
+
+Print file, instant download. Battery LED tea light only, never a real flame.
+
+https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas #ChristmasVillage #3DPrinting
+
+Which house would you put on your windowsill?
+
+Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16.
+```
+
+**D7 Snow Globe pin:** "A name and a year, finished: our Personalized Name Snow Globe ornament. REAL photo of our own print. What name goes on yours? Order by Dec 13 for Christmas."
+
+**D7 Lesson 007 X** — opens on the measured result, one verdict, no hashtag. Link in the post:
+
+```
+We drew a 0.3 mm groove; it printed 0.4. Grooves running up the face: within 0.01 mm.
+
+Run fine detail up the face. (Measured on our sliced test coupon.)
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Smallest detail you've printed clean?
+
+Order by: personalized + Tin Dec 13, in-stock Dec 16.
+```
