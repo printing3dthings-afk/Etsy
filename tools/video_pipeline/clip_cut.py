@@ -55,7 +55,7 @@ def draw_caption(fr, text, fnt, band, name, alpha=1.0):
     if not text or alpha <= 0:
         return fr
     d = ImageDraw.Draw(fr)
-    lines = sz.wrap(text, fnt, W - 120, d)
+    lines = sz.wrap(text, fnt, W - 80, d)
     block_h, _ = sz.measure(lines, fnt)
     cy = sz.cy_in_band(block_h, band, H)
     y0, y1 = sz.box_for(cy, block_h)
@@ -68,7 +68,7 @@ def draw_end(fr, lines, title_fnt, body_fnt, alpha=1.0):
     blocks = []
     for j, ln in enumerate(lines):
         f = title_fnt if j == 0 else body_fnt
-        wrapped = sz.wrap(ln, f, W - 120, d)
+        wrapped = sz.wrap(ln, f, W - 80, d)
         h, lh = sz.measure(wrapped, f)
         blocks.append((wrapped, f, h))
     gap = 36
@@ -124,7 +124,13 @@ def build(spec_path):
     place_tag(dummy, spec.get("label", "REAL"), tag_fnt)
     hook = spec.get("hook") or {}
     hold = spec.get("hold") or {}
+    hook_fnt_use = hook_fnt
     if hook.get("text"):
+        hook_fnt_use, _, hook_px = sz.fit_font(
+            lambda n: ov.font("Montserrat-ExtraBold.ttf", n), hook["text"],
+            HOOK_SIZE, 88, W - 80, sz.HOOK_BAND, H)
+        hook_fnt = hook_fnt_use
+        print(f"hook type {hook_px}px")
         draw_caption(dummy, hook["text"], hook_fnt, sz.HOOK_BAND, "hook")
     if hold.get("text"):
         draw_caption(dummy, hold["text"], cap_fnt, sz.CAPTION_BAND, "hold")

@@ -96,7 +96,7 @@ def draw_caption(fr, text, fnt, band, name, alpha=1.0):
     if not text or alpha <= 0:
         return fr
     d = ImageDraw.Draw(fr)
-    lines = sz.wrap(text, fnt, W - 120, d)
+    lines = sz.wrap(text, fnt, W - 80, d)
     block_h, _ = sz.measure(lines, fnt)
     cy = sz.cy_in_band(block_h, band, H)
     y0, y1 = sz.box_for(cy, block_h)
@@ -109,7 +109,7 @@ def draw_end(fr, lines, title_fnt, body_fnt, alpha=1.0):
     blocks = []
     for j, ln in enumerate(lines):
         f = title_fnt if j == 0 else body_fnt
-        wrapped = sz.wrap(ln, f, W - 120, d)
+        wrapped = sz.wrap(ln, f, W - 80, d)
         h, lh = sz.measure(wrapped, f)
         blocks.append((wrapped, f, h, lh))
     gap = 36
@@ -125,6 +125,18 @@ def draw_end(fr, lines, title_fnt, body_fnt, alpha=1.0):
     return fr
 
 
+def fit_hook(text, hook_fnt):
+    if not text:
+        return hook_fnt
+    fnt, _, px = sz.fit_font(
+        lambda n: ov.font("Montserrat-ExtraBold.ttf", n), text,
+        hook_fnt.size if hasattr(hook_fnt, "size") else HOOK_SIZE,
+        88, W - 80, sz.HOOK_BAND, H)
+    if px != HOOK_SIZE:
+        print(f"hook type {px}px")
+    return fnt
+
+
 def preflight(spec, shots, hook_fnt, cap_fnt, title_fnt, body_fnt, tag_fnt):
     """Measure every text box before rendering so a bad layout fails immediately."""
     dummy = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -134,7 +146,8 @@ def preflight(spec, shots, hook_fnt, cap_fnt, title_fnt, body_fnt, tag_fnt):
         if not txt:
             continue
         is_hook = bool(sh.get("hook") or si == 0)
-        draw_caption(dummy, txt, hook_fnt if is_hook else cap_fnt,
+        fnt = fit_hook(txt, hook_fnt) if is_hook else cap_fnt
+        draw_caption(dummy, txt, fnt,
                      sz.HOOK_BAND if is_hook else sz.CAPTION_BAND,
                      "hook" if is_hook else f"caption {si + 1}")
     draw_end(dummy, spec["end"]["lines"], title_fnt, body_fnt)
@@ -170,7 +183,7 @@ def build(spec_path):
         frames = int(round(float(sh["seconds"]) * FPS))
         t_cuts.append(n / FPS)
         is_hook = bool(sh.get("hook") or si == 0)
-        fnt = hook_fnt if is_hook else cap_fnt
+        fnt = fit_hook(sh.get("text"), hook_fnt) if is_hook else cap_fnt
         band = sz.HOOK_BAND if is_hook else sz.CAPTION_BAND
         name = "hook" if is_hook else f"caption {si + 1}"
         z0, z1 = sh.get("zoom", [0.94, 1.04])

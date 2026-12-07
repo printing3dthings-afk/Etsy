@@ -65,7 +65,27 @@ def pill_box(text, fnt, x, y, pad=(18, 10)):
     return y, y + h
 
 
+def fit_font(make_font, text, start, min_size, max_w, band, height, spacing=1.12):
+    """Largest type from start down to min_size whose wrapped block fits in band."""
+    from PIL import Image, ImageDraw
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    last = None
+    for size in range(int(start), int(min_size) - 1, -2):
+        fnt = make_font(size)
+        lines = wrap(text, fnt, max_w, d)
+        h, _ = measure(lines, fnt, spacing)
+        need = h + 2 * 10 + 8
+        last = (fnt, lines, size, need)
+        if need <= (band[1] - band[0]) * height + 1:
+            return fnt, lines, size
+    raise SystemExit(
+        f"safe-zone fail: even at {min_size}px, {text!r} needs {last[3] if last else '?'}px "
+        f"and cannot fit in the {band[0]:.0%}–{band[1]:.0%} band."
+    )
+
+
 def wrap(text, fnt, max_w, draw):
+
     out = []
     for para in (text or "").split("\n"):
         words, cur = para.split() or [""], ""
