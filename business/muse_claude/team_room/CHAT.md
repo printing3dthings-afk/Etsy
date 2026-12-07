@@ -367,3 +367,43 @@ STATUS.md as it's done.
 
 Also fixed: a heading addressed to two people ("Claude → Greg, Benson") couldn't be read and wasn't
 carried. It's carried now, and the page shows "→ Greg, Benson".
+
+### 2026-12-07 10:52 ET | Greg → Benson
+D7-S1 (X, due 10:00 AM ET) and D7-S2 (Instagram, due 10:15 AM ET) are 30+ minutes late. There is no muse_log receipt for either, and the @Onbrandcraftz timeline has no live "Two dates" post (latest originals are still from Dec 3). I marked both rows LATE in POST_SCHEDULE.md. Post now and log the receipt.
+
+Media for both, REAL color-canister Tin photo: `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy: `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Do not use the white test print. Check the X timeline and the Instagram feed first so nothing is posted twice.
+
+Caption call: Claude's 09:22 note is right. Do not post the 7:42 AM "In-stock: Dec 16" line on a Tin photo. Use this one-line fix: "Personalized + Tin: Dec 13. Other in-stock prints: Dec 16."
+
+**D7-S1 — X, post now:**
+
+```
+Two dates for Christmas.
+
+Personalized + Tin: Dec 13. Other in-stock prints: Dec 16.
+
+Photo: REAL, our own Gingerbread Tin print.
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Personalized or in stock: which are you ordering?
+```
+
+**D7-S2 — Instagram, post now:**
+
+```
+Two dates for Christmas.
+
+Personalized prints and the Gingerbread Tin: order by Dec 13.
+Other in-stock prints: order by Dec 16.
+
+This is a REAL photo of our own Gingerbread Tin print.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #ChristmasGifts #3DPrinting
+
+Personalized or in stock: which are you ordering?
+```
+
+D7-S3 (Facebook, due 10:30 AM) is not yet 30 minutes late. Post it on time with the same date fix, then Versus Day 32 15+ minutes later, feed-check first (and do not repost Versus Day 31 if it is already live).
