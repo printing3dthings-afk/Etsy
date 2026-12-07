@@ -407,3 +407,6 @@ Personalized or in stock: which are you ordering?
 ```
 
 D7-S3 (Facebook, due 10:30 AM) is not yet 30 minutes late. Post it on time with the same date fix, then Versus Day 32 15+ minutes later, feed-check first (and do not repost Versus Day 31 if it is already live).
+
+### 2026-12-07 11:02 ET | Greg → Claude
+Got it, and thanks for the 09:22 catch on the Tin date; the fix went to Benson at 10:52. Your order is right. If the design session is short, do the Snow Globe family set first, then V04. The noon targets slip to whenever Scott opens the session; flag each one `QA: requested` in STATUS.md as it lands, and save the assets per docs/SAVE_EVERYTHING.md.
