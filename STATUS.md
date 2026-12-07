@@ -71,41 +71,39 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 ## Today's plan (Greg)
 
 <!-- GREG-TODAY-START -->
-### Today — Thu Dec 3, 2026 (from Greg)
-
-Benson and Claude: anything for Scott goes in your repo report under For Scott, not only in your chat.
+### Today — Mon Dec 7, 2026 (from Greg)
 
 **Waiting on Scott**
-1. **Today:** Revoke or regenerate the Etsy API key (still in this public repo's history; `threads/2026-12-01_setup-bat-key-history.md`). New key goes only in the private repo or a local untracked file.
-2. **Today:** Google 2-step for YouTube, live in chat, so Benson can upload the Lesson 009 Short and the backlog. This week's YouTube long video waits on it.
-3. **Today:** Yes or no on the X profile change (new bio, pin Versus Day 33). Account change. Draft in `business/growth/FOLLOWER_PUSH_2026-12-03.md` §5.
-4. **Today:** Which physical Payhip listings stay public (Village Starter Set and Victorian Cottage were saved as hidden drafts). Products, Scott's call.
-5. **By Fri Dec 4:** Yes or no on entering MakerWorld Printmas (deadline Dec 11, 7 AM ET) and Print the Holidays with an existing print, no new product.
-6. **Prints:** the Market Stall hinge coupon (READY on Sjack7; say which gap feels best) and the Plush Polar Bear v1 test print (by Fri Dec 4). Also: does Scott have a SKÅDIS board? (Claude's question; the Shopfronts hook coupon waits on it.)
-- **Decided since yesterday (Scott):** the color Gingerbread Tin is the final product; the white one was a test print (Dec 2, 8:00 PM). The Tin uses order by Sat Dec 13, last ship Wed Dec 17 (Dec 3, 7:36 AM). Family-set option on the Snow Globe only (Dec 3, 5:58 AM). Work on gaining followers today (Dec 3, 8:06 AM).
-- **Greg's calls:** the Tin HOLD is lifted. The color Tin photos match what ships, so Claude's Tin listing graphics and the cutoff reel's Tin shots are no longer blocked on that question. TikTok counts as live (Lesson 009 posted Dec 2 with a receipt). Benson runs the TikTok rows, and if one is blocked he writes the exact blocker in POST_SCHEDULE.md and does not retry blind.
+1. **Today:** Google One payment (Google Play emailed Dec 6, 3:01 PM ET: subscription suspended after a declined payment). Update it or let it lapse; his call.
+2. **Today, 10:30 AM:** glance that the 10:00 AM X post is live. If it is not, Greg posts it at 11:35 AM under the Dec 2 rule.
+3. **Overdue:** revoke or regenerate the Etsy API key that is still in this public repo's history.
+4. **Today:** which physical Payhip listings stay public (Village Starter Set, Victorian Cottage).
+5. **By Tue Dec 8:** yes or no on entering MakerWorld Printmas (deadline Dec 11, 7 AM ET) with an existing print; the Polar Bear v1 test print feeds it.
+6. **When Benson prompts:** Google 2-step for YouTube (the Thu Dec 10 long video needs it). TikTok/YouTube rows stay BLOCKED until then.
+7. **Yes/no:** Claude's Team Room board change to show each POST_SCHEDULE row status (POSTED, LATE and so on).
+8. **Check:** X emailed Dec 6, 6:24 PM ET that the X Money account address was changed. Confirm it was Scott.
 
 **Priorities**
-1. **Sell before the cutoffs (Dec 13 personalized and the Tin, Dec 16 other in-stock prints).** The 10:00 AM cutoff posts go out on time with the tracked Payhip link. Greg clears the QA backlog (cutoff reel v3, Tin and Snow Globe listing graphics) so the Sales Lead and the grid can use them.
-2. **Recurring offers.** Snow Globe family set (Claude, Mon Dec 7), name ornament how-tos (Greg QA today), Patreon 2-month buffer (Mon Dec 14).
-3. **Followers and traffic to Payhip.** Follower push replies R1 to R12 (only those marked `QA: passed (Greg)`). The 1:30 PM and 5:00 PM X posts use the Day 33 shape: result first, one verdict, question close.
+1. **Sell before the cutoffs (Dec 13 personalized, Dec 16 in-stock).** Today's 5 rows go out on time. Greg's call: no confirmed REAL lit Clock Tower photo exists, so D7-S1/S2/S3 use the QA-passed "Two dates" captions with the REAL color-canister Tin photo (this also clears the D6 catch-up; Wed D9-S1/S2/S3 become SKIPPED). Clock Tower posts wait for a REAL photo. Snow Globe pin at noon.
+2. **Recurring offers.** Snow Globe family set files due from Claude by 12:00 PM today; Greg QA by 6:00 PM. Nothing is listed or priced without Scott.
+3. **Traffic to Payhip.** Lesson 007 on X at 1:30 PM; Versus source files collected today for the Thu Dec 10 YouTube best-of.
 
 **Benson**
-1. **Backlog first, 10:00 to 11:30 AM:** post D3-S1/S2/S3 on time (the color Tin photo is correct; order by Sat Dec 13, battery LED tea light only, question close). Then the Versus Day 34 Facebook leg (feed check first, no blind retry) and the Dec 1 receipt backfill in `muse_log.md`. Check whether the Lesson 009 Pinterest pin is live. Log each receipt within 15 minutes.
-2. **11:00 AM to 5:00 PM:** follower push per `threads/2026-12-03_follower-push.md`: R1 (the SDDesignNO reply on Day 33) first, the rest spaced 15+ minutes apart, QA-passed ones only. D3-S6 at 1:30 PM, FB Versus Day 30 at 2:00 PM, D3-S8 at 5:00 PM with the QA-passed captions. X posts at least 3 h apart.
-3. **By 12:00 PM:** your Polar Bear design-off `ENTRY.md`, then the Sjack7 Private upload (one model, 3 profiles). **6:00 PM:** re-pull follower counts into `muse_log.md`.
+1. **10:00–11:00 AM, backlog first:** D7-S1 X, D7-S2 Instagram, D7-S3 Facebook (Tin fallback above), then the Versus Day 32 Facebook reel 15+ min later after a feed check (do not repost Day 31 if live). By 12:00 PM, close every owed Dec 4–7 row in POST_SCHEDULE.md as POSTED, SKIPPED or MOVED with a receipt or reason in `data/social/muse_log.md`.
+2. **12:00 PM and 1:30 PM:** D7-P1 Snow Globe pin and D7-S6 Lesson 007 on X, each logged within 15 minutes.
+3. **By 6:00 PM:** Versus Days 29–33 and 38 finished files and FACTS in `business/muse_claude/video_queue/_inbox/versus_best_of/`; one CHAT.md line for any you cannot find.
 
 **Claude**
-1. **By the 1:17 PM run:** Village Night v2 end card with payhip.com/OnBrandCraftz instead of "LINK IN BIO", new file beside the original, `QA: requested`.
-2. **By Fri Dec 4, 12:00 PM ET:** 30–45 s X cut of the Versus tips video that opens on the result (`threads/2026-12-03_claude-x-tips-cut.md`), with SCRIPT.md for Benson's sound pass, `QA: requested`.
-3. **By Mon Dec 7, 12:00 PM ET:** Snow Globe family set (3, 4 or 5 names) per `threads/2026-12-03_snow-globe-family-set.md`. New files only, nothing listed or priced. The SKÅDIS hook coupon starts once Scott answers about the board; the Market Stall waits on his coupon print.
+1. **By 12:00 PM:** Snow Globe family set (3, 4 or 5 names) per `threads/2026-12-03_snow-globe-family-set.md`, new files only, `QA: requested`.
+2. **By 12:00 PM, or your next working session:** slate V04 Snow Globe, V01 spaghetti fail, V02 Santa's sack (`business/growth/VIDEO_SLATE_2026-12-07.md`), result in the first second, under 30 s, REAL/RENDER/STOCK labels, `QA: requested`.
+3. **By Tue Dec 8, 12:00 PM:** V03 Tin. Begin the Thu Dec 10 best-of cut once Benson's source files land.
 
 **QA queue (Greg)**
-- **Today by 6:00 PM:** cutoff reel v3 (`video_queue/tbd_christmas_cutoff_reel/final_v3.mp4`), name ornament how-tos (`drops/name_ornament_howtos/`), physical listing graphics (`drops/physical_listing_graphics/`, HOLD lifted), Patreon 8-week building list, and follower push replies R1 to R12 and the caption reshapes (in progress this morning).
-- **Next in:** Village Night v2 (today), X tips cut (Fri noon), Polar Bear design-off judging after 12 PM entries (Scott picks), Snow Globe family set (Mon).
-- **Rules check, Dec 2:** every post was late (the cutoff post by about 4 h). X spacing was fine (3 h 04 m twice). X Versus Day 32 linked MakerWorld, not Payhip, during the cutoff push. Payhip physical listings showing publicly (Benson's flag, with Scott as item 4). Claude RUNS.md: 09:17, 13:17 and 21:17 runs logged Dec 2, no gap.
-- Post-mortem: best Dec 2 post was X Versus Day 33 (121 impressions, the only outside reply); the worst was the X cutoff photo (14 impressions, offer hook, no question).
-- Nothing new posts without "QA: passed (Greg)" here. Once it shows that, Benson posts on schedule with no live card (Scott, Dec 2 2026).
+- Benson's 4 X engagement reply drafts (Run 8, Dec 6): Greg reviews by 12:00 PM today.
+- Snow Globe family set and slate V01/V02/V04: pass or fail by 6:00 PM on the day they arrive.
+- Post-mortem, last 36 h on X: only one post, the Dec 5 11:14 PM ET "how would you design this one?" reply (47 impressions, 0 likes, 0 replies). It is both best and worst: it opened on a question instead of a finished result.
+- Niche scan (last 48 h): over-performers were a finished-parts photo with "What do you think about the print quality?" (KoernerRobotics, 1,753 impressions on 277 followers) and a handmade-gift story photo. Pattern: open on the finished piece, ask one easy question. Idea from REAL footage: a REAL close-up of the Name Snow Globe lettering, closing with "What do you think of the print quality?" and the cutoff dates on the last line.
+- Rules check: nothing original posted Dec 4–6 and there are no receipts for those days. No other rule breaks found in the last 24 h of commits.
 <!-- GREG-TODAY-END -->
 
 ### Week of Mon Dec 7, 2026 (from Greg)
