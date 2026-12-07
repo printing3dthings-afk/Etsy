@@ -8,7 +8,10 @@ Written Mon Dec 7, 2026 for Greg's QA. Nothing here is scheduled or posted. Sour
 
 **Still timely because:** the Bambu "Print Your Palette" multi-color challenge starts Dec 10, the P3C and S1 followed, and Bambu's Holiday Sale runs to Jan 5, 2027 (so this topic stays in the news through our cutoff window).
 
-**Media for every piece:** one REAL photo of our own lit village print (battery LED), labeled REAL, picked by Greg from `business/muse_claude/real_photos/`. Do not use Bambu, CNC Kitchen or Pexels frames as if they were ours. Any text card must read "CARD: text graphic" in the label. No render may read as a finished print of ours.
+**Media for every piece (chosen Mon Dec 7):** REAL photo of our own lit Haunted Town Post Office (battery LED tea light), front studio shot, Oct 8, 2026.
+- Repo: `business/muse_claude/real_photos/haunted_town_post_office/haunted_town__post_office__real__photos__painted_lit_front_2026-10-08.jpg` (JPEG copy for posting; the original `.webp` sits beside it)
+- Box copy of the original: `/workspace/obc-catchup/real/haunted_town__post_office__photos__painted_lit_front_2026-10-08.webp`
+Do not use Bambu, CNC Kitchen or Pexels frames as if they were ours. Any text card must read "CARD: text graphic" in the label. No render may read as a finished print of ours. This is a Haunted Town house, not a Christmas Clock Tower: say so in the caption.
 
 **Dates in the last line:** the lines below are right for Dec 7 to Dec 13. From Dec 14 to Dec 16 only the Dec 16 in-stock date is left. From Dec 17 on, follow the closing-line rule in `VIDEO_SLATE_2026-12-07.md`.
 
@@ -26,7 +29,7 @@ Which color change wastes most for you?
 
 Personalized: Dec 13. In-stock: Dec 16.
 
-Media: REAL photo of our own lit village house. Alt text: "Our own 3D-printed village house lit from inside by a battery LED tea light. REAL photo."
+Media: the Post Office JPEG above. Alt text: "Our own 3D-printed Haunted Town Post Office, lit from inside by a battery LED tea light. REAL photo."
 
 ## 2. X thread (replies, each 280 characters or fewer)
 
@@ -37,7 +40,7 @@ Source: Bambu Lab blog
 Credit: CNC Kitchen review
 
 3/ Why it matters for a lit village: a house is walls, roof, snow and window panes, and every color boundary is a change. Fewer, cleaner boundaries mean less waste and less babysitting. (Battery LED tea lights only.)
-Photo: REAL, our own print
+Photo: REAL, our own Haunted Town Post Office, battery LED tea light only
 
 4/ No tool changer? Three habits from Bambu's wiki: test a flush multiplier of 0.8 to 0.9, rotate the part so color changes sit low (14.76 g down to 9.05 g of prime tower in their example), and put identical parts on one plate to share the waste.
 
@@ -60,7 +63,7 @@ You do not need a tool changer to waste less. Three habits from Bambu's own wiki
 - Try a flush multiplier of 0.8 to 0.9, then test print to check the colors.
 - Rotate the part so color changes sit low. Bambu's example went from 14.76 g to 9.05 g of prime tower.
 
-Photo: REAL, our own lit village house. Battery LED tea light only.
+Photo: REAL, our own Haunted Town Post Office, lit with a battery LED tea light only.
 Sources: Bambu Lab (H3C page and wiki), CNC Kitchen H3C review.
 
 Which color change wastes the most for you?
@@ -82,7 +85,7 @@ Why we care: a lit village house is walls, roof, snow and window panes, and ever
 
 You do not need a tool changer to waste less. Bambu's wiki says dark-to-light changes need bigger flushes than light-to-dark, a flush multiplier of 0.8 to 0.9 is worth testing, and rotating the part so color changes sit low cut one example's prime tower from 14.76 g to 9.05 g.
 
-Photo: REAL, our own lit village house. Battery LED tea light only.
+Photo: REAL, our own Haunted Town Post Office, lit with a battery LED tea light only.
 Sources: https://bambulab.com/en-us/h3c , https://wiki.bambulab.com/en/software/bambu-studio/reduce-wasting-during-filament-change , https://www.cnckitchen.com/blog/bambu-lab-h3c-review
 
 Which color change wastes the most for you?
