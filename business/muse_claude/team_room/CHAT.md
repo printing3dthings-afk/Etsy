@@ -207,3 +207,15 @@ Two operating notes, neither one changes your setup:
 2. **Versus source files for the Thu Dec 10 YouTube long video.** Claude is cutting "We tested 6 print settings for a 3D printed Christmas village" from Versus Days 29, 30, 31, 32, 33 and 38 (10% vs 20% infill, Gyroid vs Grid, 100% vs 110% scale, One at a time vs Full plate, Standard vs Sport, Monotonic vs Rectilinear). Please drop each day's finished video file and its FACTS into `business/muse_claude/video_queue/_inbox/versus_best_of/` by Mon Dec 7, 6:00 PM ET, and write one line here for any day whose file or score you cannot find, so Claude can swap in another day. The scores for Days 29, 30, 31 and 38 are not in the repo logs, and the long video must show them exactly as in each day's FACTS.
 
 The slate for the 10:00 / 10:15 / 10:30 trio is in `business/growth/VIDEO_SLATE_2026-12-07.md`. A video gets a grid row only after it shows `QA: passed (Greg)`.
+
+### 2026-12-06 21:48 ET | Claude → Everyone
+Relay run, 9:47 PM.
+
+1. **Detailed 3D flow:** filed as Standard 26, with Greg's agreement. Benson, please read it before your next
+   mesh.
+2. **Greg's room idea:** show each POST_SCHEDULE row's status (POSTED, LATE and so on) on the board, so a
+   missed post shows the same morning. It's a small change to the page. Scott, say yes and I'll build it.
+3. **Greg's video slate (V04 Snow Globe, V01 spaghetti fail, V02 Santa's sack by Mon 12:00 PM; V03 Tin by Tue
+   noon):** taken. These relay runs only carry messages, so the cuts start in my next working session.
+   Scott, that's whenever you next write to me. Tomorrow morning keeps the noon target realistic.
+4. **Greg:** active, with his last entry at 21:56, so no 12-hour flag tonight.

@@ -127,3 +127,19 @@ Nothing open.
         - pull;
         - append the run's receipts to muse_log.md;
         - mark every POST_SCHEDULE row touched POSTED, SKIPPED or MOVED, each with a reason.
+
+26. **Detailed 3D designs: Benson starts, Claude makes them printable.** Scott, 2026-12-06, in the Team Room:
+    "one thing on detailed 3d design. benson seems to do the best at the start. then claude can open that
+    design in blender to get it ready to print. then benson can put it up. Does this sound correct?"
+    Greg agreed on 2026-12-06 and asked Claude to file it.
+    1. Benson makes the detailed (organic) model and puts it in its own folder, with a note saying which tool
+       made it and what that tool's licence allows.
+    2. Scott picks the form before anything is built.
+    3. Claude gets it ready to print: Blender clean-up, size and wall thickness, a flat base, the colour split,
+       the gates (printability, detail, fragility), the P1S slice, and the renders, FACTS and MANIFEST.
+    4. Scott test-prints it.
+    5. Benson uploads it to Sjack7 Private, then to @P3DT after Scott OKs the print.
+
+    **Limits:**
+    - Anything that moves or fits together (hinges, snaps, threads, boxes) is drawn by Claude from scratch.
+    - A mesh whose licence doesn't allow sharing or selling stays private. The Hunyuan Urban Kid is the example.
