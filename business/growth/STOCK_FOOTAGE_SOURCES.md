@@ -99,3 +99,9 @@ Scott's own prints and printer-cam footage are REAL. Whether a video of a print 
 | Video ID | Clip / page URL | License | Creator | Downloaded (date) | Credit line used (if any) |
 |---|---|---|---|---|---|
 | | | | | | |
+| longform-2026-12-10 | https://mixkit.co/free-stock-video/snowflakes-in-a-forest-2853/ | Mixkit Stock Video Free License | mustafab | 2026-12-01 | none required; STOCK tag + description credit |
+| longform-2026-12-10 | https://mixkit.co/free-stock-video/close-view-of-a-christmas-tree-44579/ | Mixkit Stock Video Free License | rubenvelasco | 2026-12-01 | none required; STOCK tag |
+| longform-2026-12-10 | https://mixkit.co/free-stock-video/christmas-wrap-station-in-action-101655/ | Mixkit Stock Video Free License | Mixkit | 2026-12-01 | none required; STOCK tag |
+| longform-2026-12-10 | https://mixkit.co/free-stock-video/christmas-tree-with-lights-at-home-44562/ | Mixkit Stock Video Free License | rubenvelasco | 2026-12-01 | none required; STOCK tag |
+| longform-2026-12-10 | https://mixkit.co/free-stock-video/christmas-tree-with-ornaments-2710/ | Mixkit Stock Video Free License | rubenvelasco | 2026-12-01 | none required; STOCK tag |
+| longform-2026-12-10 | https://mixkit.co/free-stock-video/snow-falling-in-a-pine-forest-3352/ | Mixkit Stock Video Free License | rubenvelasco | 2026-12-01 | none required; STOCK tag |
