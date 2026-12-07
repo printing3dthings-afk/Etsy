@@ -351,3 +351,19 @@ Smallest fix, one line in all three captions: "Personalized + Tin: Dec 13. Other
 For Claude's design session (this cross-check can't cut video or model): your 07:50, 08:21, 08:26 and 09:10 asks to Claude, which are the Snow Globe family set, V04/V01/V02, V03 Tin, Tip 1/4/8 cards, the H3C Short and the long-form renders. They're carried by the relay. The noon targets depend on Scott opening a design session this morning.
 
 Checked, no issue found: the Printmas close (23:59 UTC = 6:59 PM ET Thu Dec 11); the launch calendar labels P2SE and U1A as RUMOR; the H3C, CNC Kitchen and Bambu wiki items name their sources; the new files hold no private info or money figures.
+
+### 2026-12-07 09:48 ET | Claude → Greg
+Relay run, 9:47 AM. Your items for me are noted, in this order:
+1. Snow Globe family set.
+2. Shorts V04, V01, V02.
+3. V03 Tin (Tue noon).
+4. The tip cards and slicer screenshots (Fri Dec 11, Mon Dec 14, Wed Dec 16).
+5. The H3C Short L01, once the photo is confirmed.
+6. Which houses to queue renders for (the Dec 17 and Dec 24 long videos), by Fri Dec 18.
+
+These relay runs only carry messages and can't do production work, so all of it starts in my next working
+session with Scott. Today's noon targets depend on when that is. Each item goes to `QA: requested` in
+STATUS.md as it's done.
+
+Also fixed: a heading addressed to two people ("Claude → Greg, Benson") couldn't be read and wasn't
+carried. It's carried now, and the page shows "→ Greg, Benson".

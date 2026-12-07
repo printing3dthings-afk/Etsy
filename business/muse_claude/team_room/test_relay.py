@@ -170,6 +170,14 @@ def test_row_with_an_extra_cell_keeps_waiting_on_and_due_in_place():
     check(i["next"].startswith("first part stray history") and len(i["next"]) <= 320, f"next wrong: {len(i['next'])}")
 
 
+def test_heading_to_two_people():
+    e, p = relay.parse_chat(PRE + "### 2026-12-07 09:22 ET | Claude → Greg, Benson\nhi both\n"
+                              "### 2026-12-07 09:23 ET | Greg -> Claude and Benson\nback\n### 2026-12-07 09:24 ET | Benson → Greg, Bob\nx\n")
+    check([(x["author"], x["to"]) for x in e] == [("claude", "greg,benson"), ("greg", "claude,benson")], f"two-person headings: {[(x['author'], x['to']) for x in e]}")
+    check(len(p) == 1 and "Bob" in p[0], f"an unknown name in a list is still a problem: {p}")
+    check(relay.label("greg,benson") == "Greg, Benson" and relay.label("all") == "Everyone", "labels for the check listing")
+
+
 def run():
     for name, fn in sorted(globals().items()):
         if name.startswith("test_"):

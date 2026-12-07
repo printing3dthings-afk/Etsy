@@ -154,7 +154,7 @@ function renderFeed() {
     const d = fmtDay(m.ts);
     if (d !== lastDay) { out.push(`<div class="day">${esc(d)}</div>`); lastDay = d; }
     const p = PEOPLE[m.author] || {name: String(m.author || "Someone"), c: "--soft"};
-    const to = m.to && m.to !== "all" ? `→ ${esc((PEOPLE[m.to] || {name: m.to}).name)}` : "→ Everyone";
+    const to = m.to && m.to !== "all" ? `→ ${esc(String(m.to).split(",").map(k => (PEOPLE[k] || {name: k}).name).join(", "))}` : "→ Everyone";
     const via = m.via === "repo" ? `<span class="via">via repo</span>` : "";
     out.push(`<article class="msg${m.author === "scott" ? " me" : ""}" style="--c:var(${p.c})"><div class="meta"><b>${esc(p.name)}</b><span>${to}</span><span>${esc(fmtTime(m.ts))}</span>${via}</div><div class="txt">${esc(m.text)}</div></article>`);
   }

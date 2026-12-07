@@ -45,13 +45,28 @@ ALIASES = {"grok": "greg", "muse": "benson", "everyone": "all", "team": "all", "
 # is caught and reported instead of being read as part of the message above it).
 HEADING_LIKE = re.compile(r"^#{2,4}\s*\d{4}-\d{1,2}-\d{1,2}\b")
 HEAD = re.compile(r"^#{2,4}\s*(\d{4}-\d{2}-\d{2})[ T]+(\d{1,2}):(\d{2})\s*(?:ET|EST|EDT)?\s*\|\s*"
-                  r"([A-Za-z]+)\s*(?:→|->|=>|—>|to)\s*([A-Za-z]+)\s*$", re.IGNORECASE)
+                  r"([A-Za-z]+)\s*(?:→|->|=>|—>|to)\s*([A-Za-z][A-Za-z ,&]*?)\s*$", re.IGNORECASE)
 
 
 def person(name):
     n = name.strip().lower()
     n = ALIASES.get(n, n)
     return n if n in NAMES else None
+
+
+def recipients(raw):
+    """"Greg", "Greg, Benson", "Greg and Benson" -> "greg" / "greg,benson"; None if any name is unknown.
+    (2026-12-07: the cross-check session wrote "Claude → Greg, Benson", which used to be unreadable.)"""
+    names = [person(n) for n in re.split(r"\s*(?:,|&|\band\b)\s*", raw.strip()) if n.strip()]
+    if not names or None in names:
+        return None
+    if "all" in names:
+        return "all"
+    return ",".join(dict.fromkeys(names))
+
+
+def label(to):
+    return ", ".join(NAMES.get(n, n) for n in str(to).split(","))
 
 
 def parse_chat(text):
@@ -66,7 +81,7 @@ def parse_chat(text):
             who = to = None
             if h:
                 d, hh, mm, who_raw, to_raw = h.groups()
-                who, to = person(who_raw), person(to_raw)
+                who, to = person(who_raw), recipients(to_raw)
             if not h or not who or not to or who == "all":
                 problems.append(f"CHAT.md line {no}: can't read this heading, so its message was not carried: {line.strip()[:120]}")
                 continue
@@ -237,7 +252,7 @@ if __name__ == "__main__":
     elif cmd == "check":
         entries, problems = parse_chat(CHAT.read_text() if CHAT.exists() else "")
         for e in entries:
-            print(f"line {e['line']}: {NAMES[e['author']]} → {NAMES[e['to']]}, {len(e['text'])} chars, id {e['id']}")
+            print(f"line {e['line']}: {NAMES[e['author']]} → {label(e['to'])}, {len(e['text'])} chars, id {e['id']}")
         for p in problems:
             print("PROBLEM", p)
         sys.exit(1 if problems else 0)
