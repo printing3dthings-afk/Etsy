@@ -14,11 +14,12 @@ model:
     lid_closed: {translate: [-68.0, 0, 35.8]}
     cookie: {translate: [-127.3987, 0, 55.0]}
 glow: backlight
+lightup: false   # not a tea-light piece: lit hero/reveal beat, no light-off phase
 hook: "The lid is the clicker."
 captions:
   build: ["Printed in 4 colors", "The lid screws on"]
   turntable: ["Snowflakes all the way around", "Press the cookie: click"]
-  lightup: ["Fill it with cookies or treats", "A gift that keeps clicking"]
+  lightup: ["Fill it with cookies or treats", "The lid is the clicker"]
 question: "Who on your list needs one?"
 cta: "OnBrandCraftz on Payhip"
 cutoff: "Order by Dec 13 for Christmas"
@@ -26,6 +27,9 @@ music: silent_night
 seed: 9
 scene:
   camera_elevation: 18
+  reveal_dist: 0.62
+  reveal_look: 0.80   # push in on the gingerbread lid
+  reveal_elev: 1.1
   fill: 0.44
   look_height: 0.45
   glow_energy: 14

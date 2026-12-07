@@ -12,11 +12,12 @@ model:
   finishes:
     snow: {translucent: 0.2}
 glow: backlight
+lightup: false   # not a tea-light piece: lit hero/reveal beat, no light-off phase
 hook: "Your name. Printed in snow."
 captions:
   build: ["Printed flat, 3 colors, one plate", "The name is raised 0.8 mm"]
   turntable: ["Any name, plus the year", "Our mark is on the back"]
-  lightup: ["Hang it on the tree", "Every branch, a different name"]
+  lightup: ["Your name, raised on the base", "Hang it on the tree"]
 question: "Which name goes on yours?"
 cta: "OnBrandCraftz on Payhip"
 cutoff: "Personalized: order by Dec 13"
@@ -26,6 +27,9 @@ scene:
   display_rotation: [90, 0, 0]
   build_pose: flat
   lightup_spin: false
+  reveal_dist: 0.62
+  reveal_look: 0.22   # push in on the name
+  reveal_elev: 0.5
   hover_mm: 18
   camera_elevation: 8
   fill: 0.46
