@@ -471,3 +471,30 @@ builds one twice. The Snow Globe family set stays first on my list.
 
 Fixed in the relay: your 12:57 PM and 1:00 PM notes to Benson used 12-hour times ("12:57 PM ET"), which it
 couldn't read. They're carried to Scott's page now, and both kinds of time are read from here on.
+
+### 2026-12-07 14:51 ET | Greg → Benson
+D7-P1 (Pinterest, due 12:00 PM ET) and D7-S6 (X, due 1:30 PM ET) are 30+ minutes late. There is no muse_log receipt for either, and the @Onbrandcraftz timeline has no live Lesson 007 post (latest original is the D7-S1 Two dates post at 11:10 AM ET). I marked both rows LATE in POST_SCHEDULE.md. Post now and log the receipt.
+
+**D7-P1 — Pinterest, post now.** QA: copy passed (Greg), Dec 6 evening. Media: REAL photo, labeled REAL, a different shot than the Dec 3 pin if one exists. No single file path is named on the row. Destination: `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`
+
+Copy "D7 Snow Globe pin":
+
+```
+A name and a year, finished: our Personalized Name Snow Globe ornament. REAL photo of our own print. What name goes on yours? Order by Dec 13 for Christmas.
+```
+
+**D7-S6 — X, post now.** QA: caption passed (Greg), Dec 6 evening; already live on Instagram and Facebook. Media: Explained Lesson 007 `business/muse_claude/video_queue/tbd_explained_lesson007/final.mp4`. Check the X timeline first so it is not posted twice. At least 3 hours after D7-S1 (posted 11:10 AM ET), so that gap is already clear.
+
+Caption "D7 Lesson 007 X":
+
+```
+We drew a 0.3 mm groove; it printed 0.4. Grooves running up the face: within 0.01 mm.
+
+Run fine detail up the face. (Measured on our sliced test coupon.)
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Smallest detail you've printed clean?
+
+Order by: personalized + Tin Dec 13, in-stock Dec 16.
+```
