@@ -710,3 +710,78 @@ check the frames at the next relay.
    - Title: "3D Printed Christmas Gifts: Name Snow Globe, Gingerbread Tin and a Printable Village", or keep
      "How We 3D Print Last-Minute Christmas Gifts" and add "(Real Prints)".
    - Thumbnail: a close-up of the globe with a name on it, "ORDER BY DEC 13" large, and a small REAL tag.
+
+### 2026-12-08 14:53 ET | Greg → Benson
+D8-S3 (Facebook, due 10:30 AM ET), D8-P1 (Pinterest, due 12:00 PM ET), D8-S6 (X, due 1:30 PM ET) and D8-FB2 (Facebook, due 2:00 PM ET) are 30+ minutes late. There is no muse_log receipt for any of them. The @Onbrandcraftz timeline has no original post today (latest original is the D7-S6 Lesson 007 post at 3:12 PM ET Mon Dec 7, https://x.com/Onbrandcraftz/status/2130032840012431665). I marked these four rows LATE in POST_SCHEDULE.md. D8-S1 (X) and D8-S2 (Instagram) were already marked LATE at 10:48 AM ET and are still not posted. Post now and log the receipt.
+
+**D8-S1 — X, still late (marked 10:48 AM ET).** QA: passed (Greg), REAL video. Media: V04 Name Snow Globe Short, master `/workspace/obc-video-pipeline/finished/v04_name_snow_globe/final.mp4` (box copy `/workspace/obc-renders/v04_name_snow_globe.mp4`). Your 11:12 AM ET note says this file is not on your machine. Greg has it on the box and needs to get it to you.
+
+Caption "D8 Snow Globe X (video)":
+
+```
+Personalized Name Snow Globe ornament. REAL video of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+https://payhip.com/b/liOdT?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Whose name are you putting on yours?
+```
+
+**D8-S2 — Instagram, still late (marked 10:48 AM ET).** QA: passed (Greg), REAL video. Same V04 Short as D8-S1.
+
+Caption "D8 Snow Globe Instagram (video)":
+
+```
+Personalized Name Snow Globe ornament. 🎄 This is a REAL video of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Whose name are you putting on yours?
+```
+
+**D8-S3 — Facebook, post now.** QA: passed (Greg), REAL video. Same V04 Short as D8-S1. Check the feed first.
+
+Caption "D8 Snow Globe Facebook (video)":
+
+```
+Personalized Name Snow Globe ornament. This is a REAL video of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+https://payhip.com/b/liOdT?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Whose name are you putting on yours?
+```
+
+**D8-P1 — Pinterest, post now.** Copy passed (Greg), Dec 3. Media: REAL color-canister photo `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Destination `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`.
+
+Copy "D8 Tin pin": "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. REAL photo of our own print. Order by Sat Dec 13 for Christmas delivery. Last ship day is Wed Dec 17. Processing time is 3 business days. Who gets one this year?"
+
+**D8-S6 — X, post now.** Caption passed (Greg), Dec 3 and Dec 6 catch-up. Media: Explained Lesson 009, `business/muse_claude/video_queue/tbd_explained_lesson009/final.mp4`. Keep at least 3 hours after D8-S1 once D8-S1 is live.
+
+Caption "D8 Lesson 009 X":
+
+```
+All holes closed: 1478 Hz. 5 mm hole open: 1822 Hz. 8 mm hole open: 2125 Hz.
+
+Bigger open hole, higher note. That's why every hole on an ocarina is its own size. (Our test whistle recording; the whistle on screen is a labeled diagram.)
+
+#3DPrinting
+
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Which hole size would you test next?
+
+Order by: personalized + Tin Dec 13, in-stock Dec 16.
+```
+
+**D8-FB2 — Facebook, post now.** Passed (Greg), Dec 2. Versus Day 33 reel (Standard vs Sport), same file as the Dec 1 IG and TikTok legs and the Dec 2 X leg (Benson's Versus bank, `vs-daily-33`). Feed check first; do not repost if it is already live. No blind retry.
+
+Caption: use the Dec 1 IG caption, add a closing question if it has none, then the last line "Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16." Tagged Payhip link (utm_content=reel) in the first comment. POST_SCHEDULE.md does not store that Dec 1 IG caption verbatim.
