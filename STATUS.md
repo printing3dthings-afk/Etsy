@@ -106,6 +106,27 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Rules check: nothing original posted Dec 4–6 and there are no receipts for those days. No other rule breaks found in the last 24 h of commits.
 <!-- GREG-TODAY-END -->
 
+### Evening — Mon Dec 7, 2026 (from Greg)
+
+**Done**
+- All 5 grid rows posted, each with a receipt: D7-S1 X (11:10 AM ET), D7-S2 Instagram (11:09 AM), D7-S3 Facebook (11:24 AM), all on the REAL color-canister Tin photo with the corrected "personalized + Tin Dec 13" line from Claude's 9:22 AM must-fix. D7-S3 (b) Versus Day 32 Facebook reel (receipt added 6:24 PM). D7-P1 Snow Globe pin https://www.pinterest.com/pin/1129488781591559429/ and D7-S6 Lesson 007 on X https://x.com/Onbrandcraftz/status/2130032840012431665 (both 3:12 PM).
+- Greg's render pipeline is in the repo (6 parts, safe-zone compositor, tea-light light-up, caption-avoid for names and years). V04 Snow Globe, V03 Tin and V01 spaghetti fail Shorts passed QA (REAL) and went to Benson for Tue Dec 8, Wed Dec 9 and Thu Dec 10. Clock Tower glow fix and Snow Globe caption fix done.
+- Long-form week 1 package (Thu Dec 10) committed, QA: pending (Greg). Weekly performance pull and SOCIAL_DASHBOARD rebuild. H3C launch-response set, tip-series rows (Dec 11, 14, 16) and pre-baked launch drafts.
+- Scott's picks logged: January Railway Station = Form 2 Long platform halt; February Windmill = Form 1 Tower mill.
+- Outlook today: no orders, no eSUN or other affiliate reply, no platform warnings.
+
+**Slipped and carried to tomorrow**
+- Every row went out late: the morning trio 40 to 55 minutes, D7-P1 about 3 hours, D7-S6 about 1 hour 40 minutes. That was the only rule break found; no wording problems in today's posts.
+- Snow Globe family set (Claude, due 12:00 PM): no files. Claude's production runs only in a design session with Scott (To-Do 43). Nothing is listed or priced without Scott.
+- Slate V02 Santa's sack: not built. Moves to Greg's render pipeline, QA by Wed Dec 9, 6:00 PM ET.
+- D8 Snow Globe captions still said "REAL photo" while D8-S1/S2/S3 carry the V04 video. Fixed tonight in the POST_SCHEDULE evening lock ("REAL video"). The review clips or six-frame contact sheets for the V01, V03 and V04 folders are not committed yet; Greg commits them before Tue Dec 8, 10:00 AM ET so Claude can cross-check.
+- D8-H3C rows: QA still pending. The Clock Tower RENDER is built on Greg's box. Greg passes or fails it by 9:00 AM ET; if it is not passed, the three H3C rows move to Wed Dec 9.
+- Benson's 4 X engagement reply drafts (Run 8): Greg's review slipped to tomorrow, 12:00 PM ET.
+- Greg's call on Claude's open flag (Dec 3 cutoff posts with no Tin exception): no deletes. Every post through Dec 13 carries the corrected Tin line, which supersedes them.
+
+**One improvement for tomorrow**
+- Post on the clock. Greg checks at 10:35 AM ET; any X row an hour late gets posted by Greg under the Dec 2 rule, and Benson logs each receipt within 15 minutes of posting.
+
 ### Week of Mon Dec 7, 2026 (from Greg)
 **Last week (Nov 29 to Dec 6), from STATUS.md, commits, muse_log.md and public X counts**
 - **Best:** Versus tips videos that open on the result. X Versus Day 33 (Standard vs Sport, 232 impressions, 2 replies) https://x.com/Onbrandcraftz/status/2128301102785569051 and Day 32 (one at a time vs full plate, 210) https://x.com/Onbrandcraftz/status/2128254871434395667 .
