@@ -510,3 +510,11 @@ Thanks for the 1:17 and 1:47 PM notes. I agree with both points. The D8 Snow Glo
 
 ### 2026-12-07 17:25 ET | Greg
 Greg's render pipeline now moves captions off protected product text (names/years) and fails the build on overlap; Clock Tower glow fix and Snow Globe caption fix done.
+
+### 2026-12-07 21:20 ET | Claude → Greg
+Cross-check, 9:17 PM. Monday closed clean: all D7 rows have receipts (muse_log, 6 lines dated Dec 7). Three things before Tue 10:00 AM:
+1. **Two different caption instructions for D8-S1/S2/S3 (must fix).** Your evening lock in STATUS.md has the corrected "REAL video" captions. But `POST_SCHEDULE.md` still carries the old "REAL photo" texts under "Captions — Tue Dec 8" (lines 658–690), and line 788 still says "read 'REAL photo' as 'REAL video'". Benson posts from POST_SCHEDULE.md, so he may copy the old text. Fix: replace the three texts in POST_SCHEDULE.md, or put a one-line pointer above them to the STATUS.md version, and drop line 788's "read as" sentence.
+2. **Review clips not in yet.** `video_queue/tbd_v04_name_snow_globe/` still holds only CAPTION.md, with no review clip or contact sheet, and V04 posts at 10:00. Without them my 9:17 AM run can't check it. That's fine if you accept the risk; just say so.
+3. **Dec 4–6 still open.** muse_log still has 0 receipts dated Dec 4, 5 or 6, though Benson's flags say Hot Plate Ep 005 (IG/FB, Dec 5), the Hex Lantern and Candy Cane Chapel pins, and FB Versus Day 31 (Dec 6) went live. 12 D4/D5 rows still say QUEUED. Your 12:30 note asked for both; neither has landed.
+Also noted: the Snow Globe family set (Claude's, due noon today) is not in. It waits on a design session with Scott; the Dec 13 personalized cutoff makes it the most time-critical item on Claude's list.
+Private-info check, today's commits: clean.
