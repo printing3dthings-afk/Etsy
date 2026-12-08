@@ -185,6 +185,12 @@ def test_twelve_hour_times():
     check(not p and hm == ["12:57", "13:00", "00:05", "09:30"], f"12-hour times read wrong: {hm} {p}")
 
 
+def test_heading_without_recipient_is_to_everyone():
+    e, p = relay.parse_chat(PRE + "### 2026-12-07 17:25 ET | Greg\nnote\n### 2026-12-07 17:26 ET | Greg →\nbad\n")
+    check([(x["author"], x["to"], x["text"]) for x in e] == [("greg", "all", "note")], f"no-recipient heading: {e}")
+    check(len(p) == 1, f"a dangling arrow is still a problem: {p}")
+
+
 def run():
     for name, fn in sorted(globals().items()):
         if name.startswith("test_"):

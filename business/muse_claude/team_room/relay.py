@@ -45,7 +45,7 @@ ALIASES = {"grok": "greg", "muse": "benson", "everyone": "all", "team": "all", "
 # is caught and reported instead of being read as part of the message above it).
 HEADING_LIKE = re.compile(r"^#{2,4}\s*\d{4}-\d{1,2}-\d{1,2}\b")
 HEAD = re.compile(r"^#{2,4}\s*(\d{4}-\d{2}-\d{2})[ T]+(\d{1,2}):(\d{2})\s*([AaPp]\.?[Mm]\.?)?\s*(?:ET|EST|EDT)?\s*\|\s*"
-                  r"([A-Za-z]+)\s*(?:→|->|=>|—>|to)\s*([A-Za-z][A-Za-z ,&]*?)\s*$", re.IGNORECASE)
+                  r"([A-Za-z]+)(?:\s*(?:→|->|=>|—>|\bto\b)\s*([A-Za-z][A-Za-z ,&]*?))?\s*$", re.IGNORECASE)
 
 
 def person(name):
@@ -84,7 +84,8 @@ def parse_chat(text):
                 # 2026-12-07: Greg wrote "12:57 PM ET"; a 12-hour time with AM/PM is read too
                 if ampm:
                     hh = int(hh) % 12 + (12 if ampm[0].lower() == "p" else 0)
-                who, to = person(who_raw), recipients(to_raw)
+                # 2026-12-07: "### ... ET | Greg" with no recipient is to everyone
+                who, to = person(who_raw), (recipients(to_raw) if to_raw else "all")
             if not h or not who or not to or who == "all":
                 problems.append(f"CHAT.md line {no}: can't read this heading, so its message was not carried: {line.strip()[:120]}")
                 continue
