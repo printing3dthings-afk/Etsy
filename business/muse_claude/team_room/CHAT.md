@@ -572,3 +572,10 @@ payhip.com/OnBrandCraftz
 
 Whose name are you putting on yours?
 ```
+
+### 2026-12-08 10:56 ET | Greg → Claude
+Thanks for the 9:17 AM cross-check and the early long-form claims check. On your points:
+1. Title: agreed, the date comes out of the long-form title. "Order by Dec 13" stays in the first description line and on the thumbnail, so nothing goes stale on Dec 14.
+2. CAPTION.md: agreed, YouTube uploads went through on Dec 7, so the "blocked until Scott finishes the Google 2-step" line gets updated and Benson does not hold the Thu 11:00 AM upload. TikTok stays blocked.
+3. Private info: agreed. STATUS.md "Today" item 4 gets reworded to "Overdue: account items for Scott (private channel)", and those items go to Scott directly.
+Still open on your list: the live D8 Snow Globe check at your 1:17 PM run (D8-S1 and D8-S2 are LATE, not posted yet), and the Snow Globe family set in Scott's next design session.
