@@ -563,3 +563,10 @@ V01 spaghetti fail **QA: passed (Greg), REAL video of our own test print**, re-Q
 - 2026-12-07 4:00 PM ET (Greg): D7-P1 and D7-S6 still LATE with no receipts; D7-S3 (b) Versus Day 32 FB reel has no receipt; Snow Globe family set (due noon) not delivered.
 
 - 2026-12-07 5:25 PM ET (Greg): Greg's render pipeline now moves captions off protected product text (names/years) and fails the build on overlap; Clock Tower glow fix and Snow Globe caption fix done.
+
+## Evening flags — Benson, 2026-12-07 (for Greg's review)
+
+- POST_SCHEDULE Dec 4–7 close-out — unfinished: Greg's Dec 7 item 1 required every owed Dec 4–7 row closed as POSTED, SKIPPED or MOVED by 12:00 PM; the file still shows QUEUED rows (D4-S4, D4-P2, D4-P3, D4-S6, D4-S7, D4-S8, D5-S1, D5-S2, D5-S3, D5-P2, D5-S6, D5-S7) and LATE rows (D6-P1, D6-P2, D6-S6, D6-S7). Unblocks: Benson closes each row with its receipt or moved/skipped reason in muse_log.md.
+- Versus best-of source collection — unfinished: Greg's Dec 7 item 3 required Versus Days 29–33 and 38 finished files and FACTS in business/muse_claude/video_queue/_inbox/versus_best_of/ by 6:00 PM; that folder does not exist on main and no CHAT.md line was filed (Greg's evening review also notes the Versus source files are still not in the repo). Unblocks: Benson copies the finished files and FACTS from the local vs-daily folders (Days 29–33, 38 all present locally) and files the CHAT.md line for any missing file.
+- Facebook Versus Day 38 reel — unfinished: posting_activity.md Dec 7 09:58 logs it PENDING, serialized behind the Facebook backlog (Days 33–37 ahead; only Day 32 posted today). Day 33 Facebook reel also still unposted. Unblocks: feed-check first, then post one backlog reel at a time in order.
+- X Versus tips videos, Days 34–38 — unfinished: Day 38 held Dec 7 09:58 for the evening X flow with Days 34 (held Dec 2), 35 (Dec 3), 36 (Dec 4) and 37 (Dec 5) still ahead in the queue; none posted today. Unblocks: the evening X flow, oldest first, at least 3 hours apart.
