@@ -1270,3 +1270,52 @@ These rows stay in their original day tables with the statuses already on them. 
 ## Late marks — Mon Dec 7, 2:51 PM ET (Greg)
 
 D7-P1 (Pinterest, due 12:00 PM ET, late flag 12:30 PM) and D7-S6 (X, due 1:30 PM ET, late flag 2:00 PM) are 30+ minutes past due. No `muse_log.md` receipt for either. The @Onbrandcraftz timeline has no live Lesson 007 post; the latest original is D7-S1 at 11:10 AM ET (https://x.com/Onbrandcraftz/status/2129971849413136415). Status on both rows is now LATE. D7-S1, D7-S2 and D7-S3 are POSTED. D7-TT stays BLOCKED on Scott's TikTok and Google 2-step sign-ins and is not marked LATE.
+
+## Evening lock — Mon Dec 7, ~8:00 PM ET (Greg) — Tue Dec 8, 2026
+
+The Tue Dec 8 table above stays as locked this morning. Nothing carries forward from Mon Dec 7: all 5 rows posted with receipts. Order of posting: D8-S1 X 10:00 AM, D8-S2 Instagram 10:15 AM, D8-S3 Facebook 10:30 AM (same V04 Name Snow Globe Short, REAL video), D8-FB2 Versus Day 33 Facebook reel 2:00 PM (the one backlog reel), D8-P1 Tin pin 12:00 PM, D8-S6 Lesson 009 on X 1:30 PM. Every row opens on the finished result; the cutoff dates are the last line only.
+
+- **Caption fix for D8-S1/S2/S3 (QA: passed (Greg), Dec 7 evening).** The media is the V04 video, so the captions say "REAL video", not "REAL photo". Use these texts in place of "D8 Snow Globe X / Instagram / Facebook" above:
+
+**D8 Snow Globe X (video):**
+
+```
+Personalized Name Snow Globe ornament. REAL video of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+https://payhip.com/b/liOdT?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Whose name are you putting on yours?
+```
+
+**D8 Snow Globe Instagram (video):**
+
+```
+Personalized Name Snow Globe ornament. 🎄 This is a REAL video of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Whose name are you putting on yours?
+```
+
+**D8 Snow Globe Facebook (video):**
+
+```
+Personalized Name Snow Globe ornament. This is a REAL video of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+https://payhip.com/b/liOdT?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Whose name are you putting on yours?
+```
+
+- **D8-H3C-X / IG / FB:** post only if the row reads `QA: passed (Greg)` by 9:00 AM ET. Otherwise Greg marks them MOVED to Wed Dec 9 with the same times. RENDER label on every frame.
+- **TikTok / YouTube:** BLOCKED (D8-TT) until Scott clears the TikTok and Google 2-step sign-ins.
