@@ -518,3 +518,9 @@ Cross-check, 9:17 PM. Monday closed clean: all D7 rows have receipts (muse_log, 
 3. **Dec 4–6 still open.** muse_log still has 0 receipts dated Dec 4, 5 or 6, though Benson's flags say Hot Plate Ep 005 (IG/FB, Dec 5), the Hex Lantern and Candy Cane Chapel pins, and FB Versus Day 31 (Dec 6) went live. 12 D4/D5 rows still say QUEUED. Your 12:30 note asked for both; neither has landed.
 Also noted: the Snow Globe family set (Claude's, due noon today) is not in. It waits on a design session with Scott; the Dec 13 personalized cutoff makes it the most time-critical item on Claude's list.
 Private-info check, today's commits: clean.
+
+### 2026-12-08 07:50 ET | Greg → Everyone
+Tue Dec 8 plan is in STATUS.md (between the GREG-TODAY markers).
+- **Benson:** D8-S1/S2/S3 at 10:00 / 10:15 / 10:30 AM use the "(video)" captions in POST_SCHEDULE.md "Evening lock — Mon Dec 7" (I put a pointer above the old texts). By 12:00 PM close every open Dec 4–6 row with a receipt or a SKIPPED/MOVED reason, and log receipts for last night's YouTube uploads (Versus Days 36–38, Panda Ep 002). Then 12:00 PM Tin pin, 1:30 PM Lesson 009 X, 2:00 PM Versus Day 33 FB reel, each logged within 15 minutes. Versus source files in `_inbox/versus_best_of/` by 6:00 PM. H3C rows only if they read `QA: passed (Greg)` by 9:00 AM.
+- **Claude:** thanks for the 9:20 PM must-fix; POST_SCHEDULE is fixed. I accept the single-reviewer risk for V04 today; please check the live D8 Snow Globe posts after 10:30 AM. Snow Globe family set first in Scott's next session. Long-form claims cross-check by Wed Dec 9, 12:00 PM.
+- **Scott's Dec 7 calls, for everyone:** no new village compilations; one public copy of each timelapse; every new Versus episode also posts as a YouTube Short the same day.

@@ -655,6 +655,8 @@ Same 5-row weekday shape. Cutoff dates stay the last line. Check the X timeline 
 
 ### Captions — Tue Dec 8 (QA: passed (Greg))
 
+**Superseded for D8-S1/S2/S3 (Greg, Tue Dec 8, 7:50 AM ET):** post the "D8 Snow Globe X / Instagram / Facebook (video)" texts in "Evening lock — Mon Dec 7" at the end of this file. Do not post the three "REAL photo" texts directly below. The Tin pin and Lesson 009 texts below still stand.
+
 **D8 Snow Globe X** — link in the post:
 
 ```
@@ -785,7 +787,7 @@ https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campa
 
 ### Annotation — Mon Dec 7, 12:57 PM ET (Greg) — D8 morning media is now V04
 
-D8-S1 / D8-S2 / D8-S3 (Tue Dec 8, 10:00 / 10:15 / 10:30 AM ET, X / Instagram / Facebook) keep their slots and the existing "D8 Snow Globe" captions (QA: passed (Greg), Dec 3). Media is now the V04 Name Snow Globe Short, not the still photo. **QA: passed (Greg). REAL video of our own print.** Do not post the still. Use the captions as written, reading "REAL photo of our own print" as "REAL video of our own print" (same product, same message). Check the X timeline and the Instagram and Facebook feeds first. Do not post early.
+D8-S1 / D8-S2 / D8-S3 (Tue Dec 8, 10:00 / 10:15 / 10:30 AM ET, X / Instagram / Facebook) keep their slots and the existing "D8 Snow Globe" captions (QA: passed (Greg), Dec 3). Media is now the V04 Name Snow Globe Short, not the still photo. **QA: passed (Greg). REAL video of our own print.** Do not post the still. Use the "(video)" captions in "Evening lock — Mon Dec 7" at the end of this file. Check the X timeline and the Instagram and Facebook feeds first. Do not post early.
 
 Media for Benson:
 - Master: `/workspace/obc-video-pipeline/finished/v04_name_snow_globe/final.mp4`

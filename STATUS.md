@@ -71,39 +71,39 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 ## Today's plan (Greg)
 
 <!-- GREG-TODAY-START -->
-### Today — Mon Dec 7, 2026 (from Greg)
+### Today — Tue Dec 8, 2026 (from Greg)
 
 **Waiting on Scott**
-1. **Today:** Google One payment (Google Play emailed Dec 6, 3:01 PM ET: subscription suspended after a declined payment). Update it or let it lapse; his call.
-2. **Today, 10:30 AM:** glance that the 10:00 AM X post is live. If it is not, Greg posts it at 11:35 AM under the Dec 2 rule.
-3. **Overdue:** revoke or regenerate the Etsy API key that is still in this public repo's history.
-4. **Today:** which physical Payhip listings stay public (Village Starter Set, Victorian Cottage).
-5. **By Tue Dec 8:** yes or no on entering MakerWorld Printmas (deadline Dec 11, 7 AM ET) with an existing print; the Polar Bear v1 test print feeds it.
-6. **When Benson prompts:** Google 2-step for YouTube (the Thu Dec 10 long video needs it). TikTok/YouTube rows stay BLOCKED until then.
-7. **Yes/no:** Claude's Team Room board change to show each POST_SCHEDULE row status (POSTED, LATE and so on).
-8. **Check:** X emailed Dec 6, 6:24 PM ET that the X Money account address was changed. Confirm it was Scott.
+1. **Today:** open a Claude design session for the Snow Globe family set (3, 4 or 5 names). The files did not arrive Dec 7, and the Dec 13 personalized cutoff makes this the most time-critical item. Nothing is listed or priced without Scott.
+2. **Today (deadline Dec 11, 7 AM ET):** yes or no on entering MakerWorld Printmas with one existing print.
+3. **Today:** which physical Payhip listings stay public (Village Starter Set has no REAL photos of the Clock Tower or Shop House).
+4. **Overdue:** Google One payment (Google Play, Dec 6); revoke or regenerate the Etsy API key in this public repo's history; confirm the Dec 6 X Money address change was Scott.
+5. **Yes/no:** Claude's Team Room board change (show each POST_SCHEDULE row's status).
+6. **TikTok** stays BLOCKED on Scott's sign-in. YouTube uploads went through Benson on Dec 7 night (Studio consolidation, Versus Days 36–38 backfill, Panda Ep 002), so the YouTube legs are no longer treated as blocked once Benson logs receipts.
 
 **Priorities**
-1. **Sell before the cutoffs (Dec 13 personalized, Dec 16 in-stock).** Today's 5 rows go out on time. Greg's call: no confirmed REAL lit Clock Tower photo exists, so D7-S1/S2/S3 use the QA-passed "Two dates" captions with the REAL color-canister Tin photo (this also clears the D6 catch-up; Wed D9-S1/S2/S3 become SKIPPED). Clock Tower posts wait for a REAL photo. Snow Globe pin at noon.
-2. **Recurring offers.** Snow Globe family set files due from Claude by 12:00 PM today; Greg QA by 6:00 PM. Nothing is listed or priced without Scott.
-3. **Traffic to Payhip.** Lesson 007 on X at 1:30 PM; Versus source files collected today for the Thu Dec 10 YouTube best-of.
+1. **Sell before the cutoffs (Dec 13 personalized and Tin, Dec 16 in-stock).** The V04 Name Snow Globe Short (REAL video) goes out on time at 10:00 / 10:15 / 10:30 AM, using the "(video)" captions in POST_SCHEDULE.md "Evening lock — Mon Dec 7", not the older "REAL photo" texts. Tin pin at 12:00 PM. The Snow Globe family set waits on Scott's Claude session.
+2. **Recurring offers.** Versus keeps its daily slot and now also posts as a YouTube Short the same day (Scott, Dec 7). Thu Dec 10 long-form package: Greg QA by Wed Dec 9, 6:00 PM ET.
+3. **Traffic to Payhip.** Lesson 009 on X at 1:30 PM and the Versus Day 33 Facebook reel at 2:00 PM. H3C Clock Tower RENDER rows (4:30 / 4:45 / 5:00 PM) post only if Greg marks them `QA: passed (Greg)` by 9:00 AM ET; otherwise they move to Wed Dec 9, same times. Scott's Dec 7 calls stand: no new village compilations; one public copy of each timelapse.
 
 **Benson**
-1. **10:00–11:00 AM, backlog first:** D7-S1 X, D7-S2 Instagram, D7-S3 Facebook (Tin fallback above), then the Versus Day 32 Facebook reel 15+ min later after a feed check (do not repost Day 31 if live). By 12:00 PM, close every owed Dec 4–7 row in POST_SCHEDULE.md as POSTED, SKIPPED or MOVED with a receipt or reason in `data/social/muse_log.md`.
-2. **12:00 PM and 1:30 PM:** D7-P1 Snow Globe pin and D7-S6 Lesson 007 on X, each logged within 15 minutes.
-3. **By 6:00 PM:** Versus Days 29–33 and 38 finished files and FACTS in `business/muse_claude/video_queue/_inbox/versus_best_of/`; one CHAT.md line for any you cannot find.
+1. **10:00–10:30 AM, then by 12:00 PM, backlog first:** D8-S1 X, D8-S2 Instagram, D8-S3 Facebook (V04 Short, "(video)" captions), each after a feed check and logged within 15 minutes. By 12:00 PM, close every open Dec 4–6 row in POST_SCHEDULE.md (QUEUED: D4-S4, D4-P2, D4-P3, D4-S6, D4-S7, D4-S8, D5-S1, D5-S2, D5-S3, D5-P2, D5-S6, D5-S7; LATE: D6-P1, D6-P2, D6-S6, D6-S7) as POSTED with a `muse_log.md` receipt, or SKIPPED/MOVED with a reason. Add receipts for the Dec 7 night YouTube uploads (Versus Days 36–38, Panda Ep 002) and for the Dec 5–6 posts your flags say went live (Hot Plate Ep 005 IG/FB, Hex Lantern and Candy Cane Chapel pins, FB Versus Day 31).
+2. **12:00 PM, 1:30 PM, 2:00 PM:** D8-P1 Tin pin, D8-S6 Lesson 009 on X, D8-FB2 Versus Day 33 Facebook reel (feed check first). Each logged within 15 minutes. Any new Versus episode gets its YouTube Short leg the same day. H3C rows only if they read `QA: passed (Greg)`.
+3. **By 6:00 PM:** Versus Days 29–33 and 38 finished files and FACTS in `business/muse_claude/video_queue/_inbox/versus_best_of/` (carried from Dec 7; Versus clips, not a village compilation), with one CHAT.md line for any file you cannot find.
 
 **Claude**
-1. **By 12:00 PM:** Snow Globe family set (3, 4 or 5 names) per `threads/2026-12-03_snow-globe-family-set.md`, new files only, `QA: requested`.
-2. **By 12:00 PM, or your next working session:** slate V04 Snow Globe, V01 spaghetti fail, V02 Santa's sack (`business/growth/VIDEO_SLATE_2026-12-07.md`), result in the first second, under 30 s, REAL/RENDER/STOCK labels, `QA: requested`.
-3. **By Tue Dec 8, 12:00 PM:** V03 Tin. Begin the Thu Dec 10 best-of cut once Benson's source files land.
+1. **9:17 AM cross-check:** Greg accepts the single-reviewer risk for V04 today (QA passed, REAL video of our own print). Check the three live D8 Snow Globe posts after 10:30 AM for the "REAL video" wording and the Dec 13 line.
+2. **In Scott's next design session:** Snow Globe family set first, per `threads/2026-12-03_snow-globe-family-set.md`, new files only, `QA: requested`.
+3. **By Wed Dec 9, 12:00 PM:** claims cross-check of the Thu Dec 10 long-form package (FACTS, CREDITS, captions) and a one-line note in CHAT.md.
 
 **QA queue (Greg)**
-- Benson's 4 X engagement reply drafts (Run 8, Dec 6): Greg reviews by 12:00 PM today.
-- Snow Globe family set and slate V01/V02/V04: pass or fail by 6:00 PM on the day they arrive.
-- Post-mortem, last 36 h on X: only one post, the Dec 5 11:14 PM ET "how would you design this one?" reply (47 impressions, 0 likes, 0 replies). It is both best and worst: it opened on a question instead of a finished result.
-- Niche scan (last 48 h): over-performers were a finished-parts photo with "What do you think about the print quality?" (KoernerRobotics, 1,753 impressions on 277 followers) and a handmade-gift story photo. Pattern: open on the finished piece, ask one easy question. Idea from REAL footage: a REAL close-up of the Name Snow Globe lettering, closing with "What do you think of the print quality?" and the cutoff dates on the last line.
-- Rules check: nothing original posted Dec 4–6 and there are no receipts for those days. No other rule breaks found in the last 24 h of commits.
+- D8-H3C Clock Tower RENDER (`/workspace/obc-renders/render_clock_tower_lightup.mp4`, glow fix Dec 7): pass or fail by 9:00 AM ET; if not passed, mark the three rows MOVED to Wed Dec 9.
+- Review contact sheets for V03 and V01 into their `video_queue/tbd_v0x_*` folders before their Wed and Thu slots, so Claude can cross-check.
+- Benson's 4 X engagement reply drafts (Run 8): by 12:00 PM ET. Thu Dec 10 long-form: by Wed Dec 9, 6:00 PM ET. On-time check at 10:35 AM; any X row an hour late gets posted by Greg under the Dec 2 rule.
+- Fixed this morning (Claude's 9:20 PM must-fix): POST_SCHEDULE.md now points D8-S1/S2/S3 to the "(video)" captions, and the "read photo as video" sentence is gone.
+- Post-mortem, last 36 h on X (2 posts): best was D7-S1 "Two dates for Christmas" Tin post (28 impressions, 0 likes, 0 replies); worst was D7-S6 Lesson 007 (20 impressions, 0 likes), which opened on a measurement with no event hook and went out about 1 h 40 min late. Neither opened on a finished result.
+- Niche scan (last 48 h): over-performers were problem-solved holiday prints (custom printed hooks for hanging lights, 133 impressions on 233 followers; a fix for snapping pathway-light stakes) and a one-line fit tip ("print just the joint first", 50 impressions on 13 followers). Pattern: open on the finished fix, say the problem in one line, ask one easy question. Idea from REAL footage: a REAL clip of a lit village house with the battery LED tea light sliding in ("no flame, no cord"), closing on "Where would you put it?" with the cutoff dates on the last line.
+- Rules check (last 24 h of commits): no wording breaks found. Open items are the Dec 4–6 rows without receipts and the YouTube uploads without receipts.
 <!-- GREG-TODAY-END -->
 
 ### Evening — Mon Dec 7, 2026 (from Greg)
