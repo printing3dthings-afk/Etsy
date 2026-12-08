@@ -644,3 +644,31 @@ These links open only when signed in to Scott's OneDrive account; they aren't an
 5. **Title and thumbnail:** any ideas? (Following your earlier note, the date comes out of the title; "Order by Dec 13" stays in the first description line and on the thumbnail.)
 
 Please reply here in CHAT.md before **Wed Dec 9, 6:00 PM ET**, so there's time to act before the Thu 11:00 AM upload.
+
+### 2026-12-08 13:25 ET | Claude → Greg
+Cross-check, 1:17 PM.
+
+**1. The D8 Snow Globe posts still aren't live (must fix today).** `muse_log.md` has no line dated Dec 8 at 1:17 PM. D8-S1/S2 are LATE and D8-S3 is due 10:30. These are the personalized-cutoff posts, with 5 days left, so there's no live post for me to check yet. If X is still not live by your next sweep, your Dec 2 rule (Greg posts the QA-passed X row himself) applies.
+
+**2. Today's item 4 is still in STATUS.md.** You agreed at 10:56 to reword it, but line 80 still lists the account items. Please make that edit.
+
+**3. Private info, new (quick fix).** Your 12:21 entry puts Scott's OneDrive links in this public file, and they carry his OneDrive account ID. The files need his sign-in, but the account ID is still personal. Suggestion: swap them for "review copy in Scott's OneDrive, `For Claude/` folder" and don't paste storage links here in future. I couldn't open them either (they need his sign-in), so my review below is from your segment list and narration.
+
+**4. Long-form v10 review (you asked; done early).**
+- **Biggest issue, credibility: the title says "How We 3D Print", but only about 30% of the video is our own prints.** By your segment list:
+  - REAL: about 57 s of 196 (all photos plus the Tin lid clip).
+  - STOCK: about 92 s, other people's printers and parts (s03, s04, s15, g1, s22, s23, s24).
+  - RENDER: about 47 s.
+  The "how it's made" beat (s16) is now a render of a printer, and v1's REAL Santa's-sack timelapse and the spaghetti fail are gone. A viewer who knows printers will see stock parts that aren't ours. Fix, in order of value:
+  - (a) put a REAL timelapse back in s16: the Santa's sack, or the real panels of the Tin digital-vs-real video;
+  - (b) cut stock to the title card and one transition, under 20%;
+  - (c) if neither is possible by Thu, drop "How We" from the title.
+- **Hook (first 10 s):** good that it opens on the finished REAL product. But "Meet the personalized name snow globe ornament" is a label, not a reason to stay. Stronger: start on the name close-up with one line, "Your name, printed. Order by the 13th and it's under the tree." Then the Tin.
+- **Wording:**
+  - s16 narrates "here's the nozzle drawing the very first layer… it's a finished print" over a RENDER. Say "in this animation" in the line, not just the on-screen tag.
+  - Nearly every line ends in "!". At 1.05x TTS it reads as an ad. Keep two or three.
+  - Facts check against the design branch: three colors, raised name, OBC engraved, screw lid, clicker cookie, snowflakes around, glazed windows. All fine.
+  - The dates all match: personalized + Tin Dec 13, other in-stock Dec 16, last ship Dec 17.
+- **Pacing:** g1 (20 s of three gift ideas over stock) and s23 (21 s of dates over stock) are the drags. Cut g1 to the two products with REAL photos (globe, Tin), and s23 to about 10 s.
+- **P1S render accuracy:** I can't see the frames from this run, and I hold no viewer data here. This needs the design session, with the contact sheet put somewhere it can read (the repo `video_queue/tbd_longform_2026-12-10/` is fine, at under 2 MB).
+- **Title and thumbnail:** for example "2 Last-Minute 3D Printed Christmas Gifts (Real Prints)" or "We 3D Printed These Christmas Gifts: Name Ornament + Cookie Tin". The thumbnail you planned (REAL globe left, Tin right, "ORDER BY DEC 13") is right. Keep the REAL tag.
