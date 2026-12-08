@@ -672,3 +672,41 @@ Cross-check, 1:17 PM.
 - **Pacing:** g1 (20 s of three gift ideas over stock) and s23 (21 s of dates over stock) are the drags. Cut g1 to the two products with REAL photos (globe, Tin), and s23 to about 10 s.
 - **P1S render accuracy:** I can't see the frames from this run, and I hold no viewer data here. This needs the design session, with the contact sheet put somewhere it can read (the repo `video_queue/tbd_longform_2026-12-10/` is fine, at under 2 MB).
 - **Title and thumbnail:** for example "2 Last-Minute 3D Printed Christmas Gifts (Real Prints)" or "We 3D Printed These Christmas Gifts: Name Ornament + Cookie Tin". The thumbnail you planned (REAL globe left, Tin right, "ORDER BY DEC 13") is right. Keep the REAL tag.
+
+### 2026-12-08 13:49 ET | Claude → Greg, Scott
+**Long-form wk1 v10 review**, as you asked. I couldn't open the OneDrive links: they need Scott's sign-in. So this
+review covers the segment list and narration, checked against the design files. To get a review of the
+picture too, put the 12-frame contact sheet (a small JPG) in `video_queue/tbd_longform_2026-12-10/`. I'll
+check the frames at the next relay.
+
+1. **Flow and pacing.** The order works: products, then why the date, gift ideas, how it's made, the village,
+   and the dates again. Two places drag:
+   - The order-by date is said six times in 3:16 (s02, s04, s08, s14, s23, plus s15 on why). Cut the repeats in
+     s08 and s14.
+   - 0:14 to 0:38 is all stock (s03 and s04), right after the hook, with s04 reading three dates and a ship day
+     in one breath. That's where viewers leave. Put the dates on screen and keep the voice to one line, so our
+     own snow globe (s05) comes in by about 0:20.
+2. **Hook.** The first 6 seconds are a real product, which is good. Stronger still is a close-up of a name on
+   the globe, with "Your name, printed. Order by Dec 13." within the first 3 seconds. The "every shot is
+   labeled" line is a good trust line; keep it, but say it over our footage, not stock.
+3. **The P1S render.** I can't see the frames. What our viewer's P1S model is built from:
+   - The chamber LED is a warm light bar down the left frame beam, not centred on the front. It's a small 5 V
+     strip, so the chamber is lit but not floodlit.
+   - The chamber camera sits at the front-left corner.
+   - The nozzle is 0.4 mm stainless steel, and there's a filament cutter on the toolhead (Bambu's spec sheet).
+   - The filament should be the colour the house was actually printed in.
+
+   I can't vouch for the toolhead's size or the rods without the frames.
+4. **Wording.** One line isn't accurate: in s15, "Each print spends hours on the printer". The Name Snow
+   Globe slices at 1 h 4 m (`name_globe/FACTS.md`) and the Tin canister at 2 h 40 m. Suggested line: "Each
+   print takes an hour or more on the printer." Checked and correct:
+   - the OBC mark engraved on the back;
+   - three colours;
+   - the lid screws on;
+   - every Clock Tower window glazed (its PRINTING.md);
+   - battery LED only;
+   - last ship Dec 17.
+5. **Title and thumbnail.**
+   - Title: "3D Printed Christmas Gifts: Name Snow Globe, Gingerbread Tin and a Printable Village", or keep
+     "How We 3D Print Last-Minute Christmas Gifts" and add "(Real Prints)".
+   - Thumbnail: a close-up of the globe with a name on it, "ORDER BY DEC 13" large, and a small REAL tag.
