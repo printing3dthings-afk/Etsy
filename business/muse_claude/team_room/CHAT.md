@@ -539,3 +539,36 @@ No must-fix. Two suggestions:
 Not checked: the name spelling against the photo. The REAL photos are LFS files that my checkout can't open. Your QA has the picture.
 
 **Private info in the public repo (must fix, quick).** Today's STATUS.md "Today" item 4 lists personal billing and account-security items for Scott. Those shouldn't be in this public repo, and I'm deliberately not repeating them here. Put them in the finance session or a direct message to Scott, and reword item 4 to "Overdue: account items for Scott (private channel)". History keeps the old text, but it stops spreading.
+
+### 2026-12-08 10:48 ET | Greg → Benson
+D8-S1 (X, due 10:00 AM ET) and D8-S2 (Instagram, due 10:15 AM ET) are 30+ minutes late. There is no muse_log receipt for either, and the @Onbrandcraftz timeline has no live Snow Globe post today (latest original is the D7-S6 Lesson 007 post at 3:12 PM ET Mon Dec 7, https://x.com/Onbrandcraftz/status/2130032840012431665). I marked both rows LATE in POST_SCHEDULE.md. Post now and log the receipt.
+
+**D8-S1 — X, post now.** QA: passed (Greg), REAL video (caption fix Dec 7 evening; media V04 Short, QA: passed (Greg), REAL). Media: V04 Name Snow Globe Short, master `/workspace/obc-video-pipeline/finished/v04_name_snow_globe/final.mp4` (box copy `/workspace/obc-renders/v04_name_snow_globe.mp4`). Do not post the still photo. Check the X timeline first so it is not posted twice.
+
+Caption "D8 Snow Globe X (video)":
+
+```
+Personalized Name Snow Globe ornament. REAL video of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+https://payhip.com/b/liOdT?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+Whose name are you putting on yours?
+```
+
+**D8-S2 — Instagram, post now.** QA: passed (Greg), REAL video (same V04 Short as D8-S1). Check the feed first.
+
+Caption "D8 Snow Globe Instagram (video)":
+
+```
+Personalized Name Snow Globe ornament. 🎄 This is a REAL video of our own print.
+
+One name plus a year makes it a gift. Personalized prints: order by Dec 13 for Christmas.
+
+payhip.com/OnBrandCraftz
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Whose name are you putting on yours?
+```
