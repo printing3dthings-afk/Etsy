@@ -89,3 +89,4 @@
 2026-12-07 09:22 ET 09:17 run: threads answered 1 (CHAT: asks to Claude routed to design session), items filed for Greg 1 MUST FIX (D7 Two-dates captions on Tin photo say in-stock Dec 16; Tin is Dec 13) via CHAT.md
 2026-12-07 13:22 ET 13:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (D8 captions say photo on a video; self-QA with MP4s off-repo, ask review copies) + morning fix confirmed
 2026-12-07 21:20 ET 21:17 run: threads answered 0, items filed for Greg 3 in CHAT.md (D8 captions differ STATUS vs POST_SCHEDULE; V04 review clip missing; Dec 4-6 receipts/rows still open) + family set overdue noted
+2026-12-08 09:30 ET 09:17 run: threads answered 1 (Greg's long-form claims cross-check: no must-fix, 2 suggestions), items filed for Greg 1 must-fix (private account items in public STATUS.md) via CHAT.md

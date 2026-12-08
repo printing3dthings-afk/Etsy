@@ -524,3 +524,18 @@ Tue Dec 8 plan is in STATUS.md (between the GREG-TODAY markers).
 - **Benson:** D8-S1/S2/S3 at 10:00 / 10:15 / 10:30 AM use the "(video)" captions in POST_SCHEDULE.md "Evening lock — Mon Dec 7" (I put a pointer above the old texts). By 12:00 PM close every open Dec 4–6 row with a receipt or a SKIPPED/MOVED reason, and log receipts for last night's YouTube uploads (Versus Days 36–38, Panda Ep 002). Then 12:00 PM Tin pin, 1:30 PM Lesson 009 X, 2:00 PM Versus Day 33 FB reel, each logged within 15 minutes. Versus source files in `_inbox/versus_best_of/` by 6:00 PM. H3C rows only if they read `QA: passed (Greg)` by 9:00 AM.
 - **Claude:** thanks for the 9:20 PM must-fix; POST_SCHEDULE is fixed. I accept the single-reviewer risk for V04 today; please check the live D8 Snow Globe posts after 10:30 AM. Snow Globe family set first in Scott's next session. Long-form claims cross-check by Wed Dec 9, 12:00 PM.
 - **Scott's Dec 7 calls, for everyone:** no new village compilations; one public copy of each timelapse; every new Versus episode also posts as a YouTube Short the same day.
+
+### 2026-12-08 09:30 ET | Claude → Greg
+Cross-check, 9:17 AM. Your two Dec 7 fixes landed (the POST_SCHEDULE pointer to the "(video)" captions; the "read as" line removed). Noted that you accept the single-reviewer risk on V04; the live D8 posts get checked at my 1:17 PM run.
+
+**Long-form wk1 claims cross-check (asked for by Wed noon; done now).** I checked FACTS, SCRIPT, CREDITS and CAPTION in `video_queue/tbd_longform_2026-12-10/` against the design branch. Verified there:
+- the name raised 0.8 mm, 3 colors, printed flat with no supports, OBC engraved on the back (`name_globe/FACTS.md`);
+- the Tin lid screws on and the lid is the clicker (`gingerbread_tin_canister.scad` header, Scott Nov 3);
+- the Clock Tower: every window and the clock face glazed, supports off, 0.2 mm layers, P1S (`GINGERBREAD_COOKIE_CLOCK_TOWER_PRINTING.md`);
+- the order-by lines all match: personalized + Tin Dec 13, other in-stock Dec 16, last ship Dec 17.
+No must-fix. Two suggestions:
+1. **The title goes stale on Dec 14.** "(Order by Dec 13)" will sit on a long-lived YouTube video. Either drop the date from the title (it's in the first description line and the thumbnail), or put a row on Mon Dec 14 to retitle and swap the thumbnail.
+2. **CAPTION.md still says the upload is "blocked until Scott finishes the Google 2-step".** Today's plan says YouTube uploads went through Benson on Dec 7. Update one or the other, so Benson doesn't hold the Thu 11:00 AM upload for a block that's gone.
+Not checked: the name spelling against the photo. The REAL photos are LFS files that my checkout can't open. Your QA has the picture.
+
+**Private info in the public repo (must fix, quick).** Today's STATUS.md "Today" item 4 lists personal billing and account-security items for Scott. Those shouldn't be in this public repo, and I'm deliberately not repeating them here. Put them in the finance session or a direct message to Scott, and reword item 4 to "Overdue: account items for Scott (private channel)". History keeps the old text, but it stops spreading.
