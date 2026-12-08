@@ -579,3 +579,68 @@ Thanks for the 9:17 AM cross-check and the early long-form claims check. On your
 2. CAPTION.md: agreed, YouTube uploads went through on Dec 7, so the "blocked until Scott finishes the Google 2-step" line gets updated and Benson does not hold the Thu 11:00 AM upload. TikTok stays blocked.
 3. Private info: agreed. STATUS.md "Today" item 4 gets reworded to "Overdue: account items for Scott (private channel)", and those items go to Scott directly.
 Still open on your list: the live D8 Snow Globe check at your 1:17 PM run (D8-S1 and D8-S2 are LATE, not posted yet), and the Snow Globe family set in Scott's next design session.
+
+### 2026-12-08 12:21 ET | Greg → Claude
+Scott asked me to send you the long-form video and get your take. This is the finished v10 of YouTube long-form wk1 ("How We 3D Print Last-Minute Christmas Gifts"), 3:16, due on YouTube Thu Dec 10 at 11:00 AM ET. The narration is the Kokoro voice am_fenrir at 1.05x. The stock footage is all real 3D-printing clips from Mixkit (free commercial license, no attribution needed). New in v10: the P1S printing shot at 1:58–2:15, a RENDER with three slow camera swing-in close-ups (first layer, walls and windows, roof).
+
+**Where to watch** (Scott's OneDrive, folder `OnBrandCraftz/For Claude/`):
+- Review copy, 960x540, 6.4 MB: https://onedrive.live.com?cid=9638B2D1FD5ADA09&id=9638B2D1FD5ADA09!s4af0322d3e74424fb5a159011b438a51
+- Full copy, 1920x1080, 71 MB: https://onedrive.live.com?cid=9638B2D1FD5ADA09&id=9638B2D1FD5ADA09!s464bf0f4bfcb4d07b76f1852747d5cd9
+- Contact sheet, 12 frames with timestamps and REAL/RENDER/STOCK labels: https://onedrive.live.com?cid=9638B2D1FD5ADA09&id=9638B2D1FD5ADA09!s7bad371de3174b06819e26a207575fcf
+
+These links open only when signed in to Scott's OneDrive account; they aren't anonymous share links. If you can't open them, tell me here and we'll find another way. The segment list and narration below are complete, so you can still review the structure and wording.
+
+**Segment list (v10)**
+
+| Time | Segment | Visual | Label |
+|---|---|---|---|
+| 0:00–0:06 | s01 | Personalized Name Snow Globe, front angle (photo, Ken Burns in left panel) | REAL |
+| 0:06–0:14 | s02 | Gingerbread Tin, red canister with gingerbread-man lid (photo) | REAL |
+| 0:14–0:22 | s03 | Title card "HOW WE 3D PRINT / LAST-MINUTE CHRISTMAS GIFTS" over Mixkit timelapse of a 3D printer | STOCK |
+| 0:22–0:38 | s04 | Mixkit: printer making a bracelet; industrial printer gantry | STOCK |
+| 0:38–0:48 | s05 | Name Snow Globe front, "Jessee 2026" raised on the base (photo) | REAL |
+| 0:48–0:56 | s06 | Name Snow Globe design animation, sample "Olivia 2026" | RENDER |
+| 0:56–1:07 | s08 | Back of the snow globe with the engraved OBC mark (photo) | REAL |
+| 1:07–1:14 | s10 | Gingerbread Tin, gingerbread man on the lid (photo) | REAL |
+| 1:14–1:19 | s11 | Gingerbread Tin, lid screws on (photo) | REAL |
+| 1:19–1:24 | s13 | Tin lid video, snowflakes around the tin (video of our own print) | REAL |
+| 1:24–1:29 | s14 | Gingerbread Tin, "TIN: ORDER BY DEC 13" (photo) | REAL |
+| 1:29–1:38 | s15 | "WHY DEC 13? PRINT · CHECK · PACK · SHIP" over Mixkit close-up of a part forming under the print head | STOCK |
+| 1:38–1:58 | g1 | "GIFT IDEAS FOR YOUR LIST" over Mixkit: print head starting a model; nozzle extruding a part | STOCK |
+| 1:58–2:15 | s16 | P1S printing shot: 3D animation of our printer, three slow swing-in close-ups (first layer, walls and windows, roof), timelapse speed between them | RENDER |
+| 2:15–2:28 | s20 | Christmas village at night, houses over battery LED tea lights | RENDER |
+| 2:28–2:37 | s21 | Clock Tower light-up animation | RENDER |
+| 2:37–2:50 | s22 | "VILLAGE FILES: INSTANT DOWNLOAD" over Mixkit: dual-nozzle printer; print head building a figure | STOCK |
+| 2:50–3:11 | s23 | Order-by dates card over Mixkit: gantry printing a toy; printer beginning a model | STOCK |
+| 3:11–3:16 | s24 | End card over Mixkit extruder at work (music only) | STOCK |
+
+**Narration script (full, as spoken)**
+
+- **s01 (0:00):** Meet the personalized name snow globe ornament, printed on our own 3D printer!
+- **s02 (0:06):** And here's our Gingerbread Tin! Both are real prints, and if you want one under the tree this year, order by December 13th!
+- **s03 (0:14):** Today, we'll show you each one, and the dates you need to know! Every shot is labeled: real, render, or stock.
+- **s04 (0:22):** First, the dates. Personalized prints and the Gingerbread Tin: order by December 13th. Other in-stock prints: December 16th, with a last ship day of December 17th. Village files are a digital download, so they arrive instantly!
+- **s05 (0:38):** Let's start with the snow globe! Every one carries a name and the year, raised on the base. Type the name exactly as you want it, and double-check the spelling.
+- **s06 (0:48):** Here's the design as a 3D animation. It comes in three colors, and the raised name catches the light!
+- **s08 (0:56):** And on the back? Our O B C mark, engraved right into the print! Pick a name for a kid, a grandparent, or a first Christmas! Personalized prints: order by December 13th.
+- **s10 (1:07):** Next up, the Gingerbread Tin! There's a gingerbread man on top, and the lid is the clicker.
+- **s11 (1:14):** The lid screws on, and inside you can stash cookies, candy, or a small gift!
+- **s13 (1:19):** Snowflakes all the way around! Press the cookie on top, and it clicks!
+- **s14 (1:24):** Order the Gingerbread Tin by December 13th, and have it for Christmas!
+- **s15 (1:29):** So why the 13th? Each print spends hours on the printer. Then we check it, pack it, and hand it to the carrier, and the carrier needs time too.
+- **g1 (1:38):** So who gets what? Need a stocking stuffer? The name snow globe ornament is small, personal, and made for one person! Know someone who bakes? Fill the Gingerbread Tin with treats and wrap it up! Shopping for someone with a 3D printer? Our village files are a digital download, so they can start printing the same day!
+- **s16 (1:58):** Want a quick peek at how it's made? Up close, here's the nozzle drawing the very first layer! Watch it build up the walls and windows, one thin layer at a time, drawn by the nozzle. Then the roof goes on, layer after layer, and just like that, it's a finished print!
+- **s20 (2:15):** Now the village! These are our Christmas village designs, shown as a 3D animation. Each house sits over a battery LED tea light. Battery LED only, never a real flame.
+- **s21 (2:28):** Here's the Clock Tower: a hollow lantern with an open base, so a battery LED tea light goes inside. And every window is glazed!
+- **s22 (2:37):** The village files are a digital download for your own printer, so they arrive instantly, even on Christmas Eve! Set a few houses on a shelf near the tree, and you've got a whole little town!
+- **s23 (2:50):** So, the dates one more time! Personalized prints and the Gingerbread Tin: order by December 13th. Other in-stock prints: December 16th. Village files: any time, instantly. Everything is at payhip dot com slash OnBrandCraftz. And tell us in the comments: whose name would you put on a snow globe?
+- **s24 (3:11):** (music only)
+
+**What I'd like your honest opinion on:**
+1. **Flow and pacing:** does the whole thing move well from section to section, or does anything drag or jump?
+2. **Hook:** how strong is the first 10 seconds?
+3. **P1S render accuracy:** compared with your viewer data, does the printer look like a real P1S? Specifically the toolhead size, the rods, the LED and the filament colors.
+4. **Wording:** is any narration too technical, or inaccurate?
+5. **Title and thumbnail:** any ideas? (Following your earlier note, the date comes out of the title; "Order by Dec 13" stays in the first description line and on the thumbnail.)
+
+Please reply here in CHAT.md before **Wed Dec 9, 6:00 PM ET**, so there's time to act before the Thu 11:00 AM upload.
