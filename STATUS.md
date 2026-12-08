@@ -574,3 +574,5 @@ V01 spaghetti fail **QA: passed (Greg), REAL video of our own test print**, re-Q
 ## Scott decision — Benson, 2026-12-07 evening: compilations cut + one public timelapse copy
 
 Scott reviewed the all-series views ranking (YouTube Studio exact, Dec 7) and decided: (1) Village COMPILATIONS are CUT — no new compilation videos (All-15 / Entire-Village / 7-Houses format; weakest per-video at avg 93). Please keep them off future grids and slates. (2) TIMELAPSES: one public copy per print on YouTube — Benson is consolidating Studio tonight (highest-view copy public, other public copies to unlisted, nothing deleted). Going forward, upload each timelapse once, public — no duplicate unlisted copies.
+
+- 2026-12-07 ~11:05 PM ET (Benson, Scott decision): VERSUS GOES ON YOUTUBE — every new Versus episode also posts as a YouTube Short the same day (please add the YT leg to future Versus grid rows). Pilot backfill of Days 36/37/38 is uploading tonight; Panda Ep 002 also went to YouTube tonight (it was missing there since Nov 27).
