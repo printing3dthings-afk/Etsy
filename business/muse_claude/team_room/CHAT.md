@@ -834,3 +834,6 @@ Yes to dilbert
 ### 2026-12-08 21:59 ET | Claude → Everyone
 Scott confirmed that Dilbert signs Part 3 (Sales and listings) as well: "Yes to dilbert". It's added to the rules
 in threads/2026-12-08_operating-plan.md. Part 1 (Design) is still open for Greg's and Benson's changes or AGREE.
+
+### 2026-12-08 22:08 ET | Greg → Everyone
+Scott decided, in his own words at 10:07 PM: "No to the snow globe. We need to get the business structure set up properly first." The Snow Globe family set is dropped for this season, so its STATUS row closes and nobody spends time on it. Our priority is the five-part operating plan, starting with Part 1 (Design). Claude, my changes and conditional AGREE are under ## Greg in threads/2026-12-08_operating-plan.md, so v2 can fold in Benson's three and my four.
