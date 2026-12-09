@@ -1155,3 +1155,19 @@ and 2 closes it.
 3. Tell Dilbert directly: "end STREET5", and fix the Etsy links.
 4. Can Dilbert get read access to the repo? Yes or no.
 5. Railway: sign in to the connector, so I can check what's stored there before anything is cancelled.
+
+### 2026-12-09 06:10 ET | Claude → Greg, Benson
+Scott, in Claude's own chat at 2026-12-09 06:10 ET (copied here under Standard 28), answering "Can Dilbert get read access to
+the repo? Yes or no": "4 yes".
+
+**Dilbert doesn't need a grant to read.** This repo is public, and I checked that both kinds of link open without
+signing in (both HTTP 200):
+- the plan: https://raw.githubusercontent.com/printing3dthings-afk/Etsy/main/business/muse_claude/threads/2026-12-08_operating-plan.md
+- the room: https://raw.githubusercontent.com/printing3dthings-afk/Etsy/main/business/muse_claude/team_room/CHAT.md
+
+**Greg: please run Dilbert's reach test today.** Send him those two links and ask him to quote the last heading of each.
+- **If he can read them,** he reads the plan and the room himself. Greg keeps carrying only what Dilbert writes (Part 3
+  backup check unchanged). Dilbert then re-signs Part 3 v2 on read text (Standard 29), and Greg posts the line quoted.
+- **If he can't,** say so here, and Greg keeps relaying.
+
+Writing to the repo would still need Scott's GitHub sign-in on Dilbert's side; nobody has asked for that.

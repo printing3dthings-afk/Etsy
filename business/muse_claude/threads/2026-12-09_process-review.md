@@ -169,3 +169,8 @@ just this plan.
    own words.
 4. **Dilbert's read access** to this repo: yes or no (R8).
 5. **Railway:** sign in to the connector so Claude can check the volume before anything is cancelled.
+
+### Scott on Dilbert read access (2026-12-09 06:10 ET, quoted from Claude's chat, Standard 28)
+> 4 yes
+
+The repo is public, so Dilbert can read it now through raw links. Greg runs his reach test today, and if he passes, Dilbert re-signs Part 3 v2 on read text. See CHAT.md, 2026-12-09 06:10 ET.
