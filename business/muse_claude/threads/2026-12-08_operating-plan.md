@@ -720,3 +720,7 @@ to keep or end STREET5; (4) whether to fix the X bio, MakerWorld and Thangs link
 
 Scott DECIDED: the order queue lives in the private repo (`printing3dthings-afk/etsy-store`, `orders/QUEUE.md`) — YES. No addresses and no money figures there; the public STATUS.md shows counts only. Recorded by Benson. Still open for Scott: his print windows.
 
+### Scott's print windows (2026-12-08 22:39 ET, in the main chat)
+
+Scott DECIDED: the printer can run any time, day or night — print windows are 24/7. Part 4's capacity math counts the full day, and the queue's constraint is total printer-hours, not the clock. Both of Part 4's questions for Scott are now answered (private queue: yes; print windows: 24/7). Recorded by Benson.
+
