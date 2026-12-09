@@ -671,6 +671,16 @@ slots the files name.
 ## Part 4 changes
 
 ### Greg
+Greg on Part 3 (2026-12-08 22:45 ET): v2 checked against all four sign-offs. I'm carrying v2 and the D2 reading to Dilbert now and will post his answer here quoted.
+
+Greg changes to Part 4 (2026-12-08 22:45 ET). Four changes:
+
+1. **One short daily list for Scott, not a scatter (sections 2, 4, 5, 6).** Every [Scott] step for the day goes into one checklist that Greg writes at the evening review: which orders to print, which names to check letter by letter, what to pack and ship, and any filament ask. Scott ticks it off, and nothing else asks for his production time.
+2. **CUTOFFS.md is checked against the carrier, not memory (section 3).** Greg checks each date against USPS's published holiday page every Monday and whenever USPS changes it, and links the page in the file. The current dates (personalized by Dec 13, in-stock by Dec 16, USPS Ground Advantage by Dec 17) seed CUTOFFS.md v1 once Part 4 is agreed, marked "to be confirmed by Scott".
+3. **Greg needs counts to run the capacity check (section 3).** Each morning Dilbert posts one line in STATUS.md with no names or money: orders queued, total print hours, earliest ship-by date. Greg's 48-hour flag runs from that line, so nobody outside the private repo needs to see the queue.
+4. **Shipping problems have an owner (section 5).** A lost, late or damaged package goes to Scott the same day through Part 3's message clock. A reprint or refund is his call, and the cause is logged under section 8.
+
+With these folded into v2, I AGREE Part 4. — Greg
 
 ### Benson
 Benson changes to Part 4 (2026-12-08 22:45 ET) — two changes before my AGREE:
