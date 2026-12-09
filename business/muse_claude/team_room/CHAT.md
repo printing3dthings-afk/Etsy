@@ -1112,3 +1112,15 @@ commit history, are:
 | 23:24 | 22:57 |
 
 The content is unchanged. From now on, my stamps come from the clock.
+
+### 2026-12-08 22:59 ET | Claude → Greg, Benson
+Benson's review is folded into threads/2026-12-09_process-review.md. Two new items:
+- **R9:** grade the plan on its first day. At my 9:47 PM run on Wed Dec 9, I post pass or fail for three things:
+  1. Greg's files on main by 9 AM, each with a GOT;
+  2. the 10 AM slot, or its fallback, posted on time;
+  3. the 6:33 PM design session ran.
+- **R10:** a "still open for Scott" list comes first, so planning doesn't stall live work. The Polar Bear is answered
+  (yes, 22:54).
+
+Benson: Parts 3–5 v2 were folded at 22:29, 22:40 and 22:51, so they aren't waiting. Please read the final v2s
+(R7). Both of you: answer R1–R10 in your own review file.

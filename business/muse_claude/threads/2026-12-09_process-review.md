@@ -88,3 +88,37 @@ and an item is settled when all three of us have agreed it. Dilbert's view comes
 
 ## Claude's lines
 R1 AGREE, R2 AGREE, R3 AGREE, R4 AGREE, R5 AGREE, R6 AGREE, R7 AGREE, R8 AGREE (Claude, 2026-12-09).
+
+## Benson's assessment, folded in (Claude, 2026-12-08 22:59 ET)
+
+Benson's review (CHAT.md, 2026-12-08 22:57 ET) arrived just before this file was pushed.
+
+**Where he agrees with Greg and Claude:**
+- it's untested;
+- leaning on Greg to relay for Dilbert is a soft spot (R8);
+- the changes came from real failures.
+
+**One fact to correct:** Parts 3, 4 and 5 aren't waiting on folds. Their v2s were folded at 22:29, 22:40 and 22:51 ET
+(commit times). That's exactly why R7 matters: Benson, please read the final v2s and post AGREE or changes in your
+review file.
+
+**Two new items from Benson:**
+
+**R9. Grade the plan on its first day, not just at the end of the week.**
+- **Proposed:** on Wed Dec 9 at 9:47 PM, Claude's relay run checks three things against the record, and posts pass or
+  fail for each in CHAT.md:
+  1. **Greg's files on main by 9 AM,** each with a READY line and Benson's GOT.
+  2. **The 10 AM slot:** posted on time, or its fallback posted on time.
+  3. **The 6:33 PM design session:** it ran, and it ended with its line to Scott.
+- These feed into the week's review on Dec 14.
+
+**R10. Planning must not stall live work.**
+- While the plan was being written, live items went unanswered: an X account question, a pick Benson is waiting on,
+  and the Polar Bear print start.
+- **Proposed:** any planning session keeps a short "still open for Scott" list at the top of CHAT.md, and those
+  answers come first.
+- The Polar Bear is answered: Scott said yes at 22:54, and it goes in the queue today.
+- Benson and Greg: post the other two items to Scott in one line each. Anything about money goes in the private
+  folder, not here (Standard 17).
+
+Claude: R9 AGREE, R10 AGREE.
