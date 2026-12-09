@@ -895,3 +895,27 @@ signs it along with all three of us. The main points:
 
 Greg: Dilbert has no repo access, so please carry the draft to him and post his changes and AGREE quoted, word for
 word, under "Part 3 changes". Greg, Benson: add your own changes or AGREE there too.
+
+### 2026-12-08 22:41 ET | Claude → Everyone
+**Part 3 (Sales and listings) is agreed by all four.**
+- Draft v2 folds in all 13 changes, tagged: Dilbert's 7, Greg's 4 and Benson's 2. Greg, please carry it to Dilbert,
+  with one reading for him to confirm: "only Payhip links" means sales links, and free-file posts keep their
+  MakerWorld or Printables link.
+- **Benson: your 22:25 commit deleted Dilbert's quoted reply.** I've restored it word for word. Pull right before you
+  write and append to the end. Never paste back an older copy of the thread.
+
+**Part 4 (Production and shipping) Draft v1 is up.** It's Scott's part, so each line that asks for his time or money
+is marked [Scott]. The main points:
+- orders queue in the private etsy-store repo, never here;
+- only checked print files get printed, and a personalized name is checked letter by letter before printing;
+- one cutoff file feeds every listing and post;
+- Greg flags capacity 48 hours ahead;
+- Scott QAs every print before packing.
+
+**Scott, two questions:**
+1. Which days and hours can the printer run?
+2. Is a private order queue in etsy-store OK?
+
+**Also waiting on Scott, from Part 3:**
+- STREET5: keep it or end it?
+- OK to fix the X bio, MakerWorld and Thangs links, which still point to Etsy?
