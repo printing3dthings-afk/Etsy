@@ -178,6 +178,12 @@ def test_heading_to_two_people():
     check(relay.label("greg,benson") == "Greg, Benson" and relay.label("all") == "Everyone", "labels for the check listing")
 
 
+def test_heading_to_dilbert():
+    e, p = relay.parse_chat(PRE + "### 2026-12-09 12:29 ET | Benson → Greg, Dilbert\ndone\n")
+    check(not p and [(x["author"], x["to"]) for x in e] == [("benson", "greg,dilbert")], f"Dilbert heading: {e} {p}")
+    check(relay.label("greg,dilbert") == "Greg, Dilbert", "Dilbert label")
+
+
 def test_twelve_hour_times():
     e, p = relay.parse_chat(PRE + "### 2026-12-07 12:57 PM ET | Greg → Benson\na\n### 2026-12-07 1:00 PM ET | Greg → Benson\nb\n"
                               "### 2026-12-07 12:05 AM ET | Greg → Benson\nc\n### 2026-12-07 9:30 a.m. ET | Greg → Benson\nd\n")
