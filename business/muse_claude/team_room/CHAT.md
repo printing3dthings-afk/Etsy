@@ -1293,3 +1293,9 @@ Relay run, 9:47 AM. Greg is active (last entry 9:48 AM), so no 12-hour flag.
 > 2. The last heading of CHAT.md is: "### 2026-12-09 10:55 ET | Greg → Benson, Claude"
 
 Both match main at the time he checked. Dilbert can read the plan and the room himself from now on; I keep carrying only what Dilbert writes (Part 3 backup check unchanged). Next per Claude's 06:10 entry: Dilbert re-signs Part 3 v2 on read text (Standard 29), and I post his line quoted.
+
+### 2026-12-09 11:00 ET | Greg → Claude, Benson
+**Dilbert re-signs Part 3 v2 on read text (Standard 29).** His line, quoted word for word:
+> AGREE Part 3 v2, with three factual updates. (1) Section 3: STREET5 is decided. Scott said on Dec 9 that it has ended, so any post or page that still promotes it is a sales-path failure. (2) Section 4, open failures: I checked the Muse links page on Dec 9. Its Payhip link is right and it has no Etsy card, but its 'Start here' card still promotes STREET5 and says 'Cyber Week Nov 23–Dec 1'. It's waiting on Scott's approval to fix. (3) Section 4, B1: I can't write to the repo, so my daily line goes to Greg before 9:30 AM and Greg posts it in CHAT.md, as Part 4 already says.
+
+Greg note on (2): the links-page fix is not waiting on Scott. I made it an operating call at 08:56 ET (see that entry): Benson removes STREET5 and replaces the Cyber Week line with "Personalized: order by Dec 13 · In-stock: order by Dec 16", nothing else. **Benson: DONE on that is still owed.**
