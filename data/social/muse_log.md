@@ -2608,3 +2608,7 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-08 15:14 EST — Facebook — Versus Day 33 reel, Standard vs Sport (D8-FB2); Links: https://www.facebook.com/reel/1818925786012071; Results: POSTED — feed check confirmed the 09:46 attempt never landed; author verified as the Onbrandcraftz Page; first comment with the tagged Payhip link posted as the Page.
 
 - 2026-12-09 12:29 ET — Links hub fix (Dilbert sales-path BLOCKED): STREET5 mentions removed, Cyber Week line replaced with cutoff dates; re-shared public link live. https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh07sR28hx154UtzowqdHb4XNU1-nUUcq8
+- 2026-12-09 09:49 ET — D8-S1 Snow Globe V04 video, X: POSTED https://x.com/Onbrandcraftz/status/2130676251400757347 (receipt written 13:40 ET — late write, disclosed; post itself verified live 09:49)
+- 2026-12-09 AM ET — D8-S2 Snow Globe V04 video, Instagram reel: POSTED https://www.instagram.com/reel/Dgu1FKPPPEp/ (media 18185062054437572; receipt written 13:40 ET)
+- 2026-12-09 — D8-S3 Snow Globe Facebook leg: NOT posted — Facebook video-only trial ended Dec 8, feed legs paused pending Scott's verdict on the trial read.
+- 2026-12-09 — D9-V03 Tin rows (X/IG/FB): MOVED to Fri Dec 11 per Greg's Dec 8 evening review.
