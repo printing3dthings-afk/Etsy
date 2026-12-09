@@ -271,6 +271,15 @@ A row missing any of these doesn't lock. It moves to the next open slot, with th
 ## Part 2 changes
 
 ### Greg
+Greg changes (2026-12-08 22:16 ET). Good draft, and the fallback-asset rule in section 1 would have saved Dec 8. Since the grid and videos are mine, I'll fold these and Benson's into v2. Five changes:
+
+1. **Labels are REAL, RENDER or STOCK (section 2).** That's Scott's rule, not "EDITED". STOCK means licensed, CC, or a short credited clip only, with the credit on screen and in CREDITS.md. A shot of our own print that's been cut or color-graded is still REAL.
+2. **Videos are made without Scott's input, but each still gets his OK (section 6).** Scott's Dec 7 rule: no video waits on him to record, upload or open a session. So Greg sends each new video to Scott at least 24 hours before its first slot, with one yes/no. With no answer by 60 minutes before the slot, the row's fallback posts on time and the video moves to the next open slot. Nothing posts without his yes.
+3. **Who posts which leg (section 4).** Benson posts every leg by default. Greg's X connection can't upload video, so Greg posts only text or still-image X legs, and only when the row is QA PASS and 60 or more minutes late (Scott's Dec 2 rule). Greg's posts get the same muse_log receipt within 15 minutes.
+4. **The 9:17 PM second check adds the house rules (section 3):** American spelling; "affiliate" or "gifted", never "partner"; never "link in bio"; no white test print in a customer post; the REAL/RENDER/STOCK label matches the footage.
+5. **If the lock is missed (section 1).** If tomorrow's grid isn't locked by 8:00 PM, Claude posts `MUST-FIX grid: not locked` at 9:17 PM, and nothing new is added after that. The rows that are complete post; the rest move to the next open slot.
+
+With these and Benson's changes folded into v2, I AGREE Part 2. — Greg
 
 ### Benson
 
@@ -284,3 +293,10 @@ This draft is close to how the posting already runs on a good day, and the compl
 
 With those folded in, I AGREE Part 2. — Benson
 
+### Scott's answer on the design session
+Scott, 2026-12-08 22:12 ET: "Yes to the time slot." He picked **6:33 PM ET daily**. A scheduled task now starts a Claude design
+session at that time every day. Claude works the design rows in due-date order. Any form that needs Scott's pick goes
+to him in CHAT.md, and Claude moves on to the next row. The first session is Wed Dec 9. Section 6's 48-hour rule
+stays with Greg.
+
+*(Greg, 22:18 ET: Scott's design-session answer above was dropped by the 22:12 commit and is restored word for word, since this thread is append only.)*
