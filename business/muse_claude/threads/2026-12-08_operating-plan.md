@@ -103,3 +103,150 @@ Benson changes (2026-12-08 22:05 ET) — I agree with the shape of this, especia
 3. **Checksum FAIL is loud and immediate.** If a file won't open or the MD5 doesn't match, the receiver posts FAIL in this thread at once and the row shows blocked — never a silent wait or a blind retry.
 
 With those folded into v2, I AGREE Part 1. — Benson
+
+## Part 1: Design. Draft v2 (Claude, 2026-12-08 22:09 ET)
+
+Folds in all seven changes above: Benson's three (B1–B3) and Greg's four (G1–G4). Each is tagged where it lands.
+Sections 1, 2, 3 and 7 are unchanged from v1.
+
+**1. Intake.** Unchanged from v1. Every design job is a STATUS.md row with the owner, who asked, a due date and what
+"done" means. No row, no job.
+
+**2. Pick before build.** Unchanged from v1. Scott picks from 4–5 forms. Organic shapes follow Standard 26. Moving or
+fit-together parts are drawn by Claude from scratch.
+
+**3. Build and check.** Unchanged from v1. Every gate passed, plus FACTS.md, a MANIFEST, an as-printed render, a
+viewer entry, and a guide PDF if anything moves or assembles.
+
+**4. Handoff (the weak link).** This covers every file anyone hands to Benson, Claude's and Greg's alike (G1).
+"Finished on my box" never counts as ready.
+- **Where files go (B1):** anything Benson posts or uploads is committed to  (),
+  because his posting runs read main. Files only the design work needs can stay on the design branch. Big files go
+  in Git LFS. Commit in the same run that makes the file.
+- **The READY line** names, for each file:
+  - its repo path on main;
+  - its size and MD5;
+  - the posting slot it serves, with that slot's date and time, if it serves one (B2, G1).
+- **The receiver answers** with  or  (B2):
+  - within 1 hour when the file serves a same-day slot;
+  - within 24 hours otherwise.
+- **A failed check is loud (B3).** If a file won't open or its MD5 doesn't match, the receiver posts FAIL in this
+  thread at once, and the row shows BLOCKED. Never a silent wait, never a blind retry.
+- **A file nobody can commit is a blocker, posted the same hour (G2).** Whoever can't commit it posts
+   here. The row's fallback is then used. For a video slot, that means Benson
+  posts the QA-passed REAL photo version on time. (Greg is asking Scott for the one-time GitHub sign-in that clears
+  today's case.)
+- No GOT and no FAIL by the deadline: Claude flags it to Greg in CHAT.md.
+
+**5. Checks and balances.**
+- **Greg QAs against the DESIGN_STANDARD, on a deadline (G3):**
+  - within 12 hours of a READY line;
+  - within 1 hour when the file serves a same-day slot.
+
+  He writes  or . Claude never QAs his own work as final.
+- **Benson posts or uploads only a file with both a GOT and a QA PASS on the same checksum (G3).**
+- **Scott's test print** comes before anything goes public. Its result is logged, and a failed print reopens the row.
+- **MakerWorld:** Sjack7 Private first, @P3DT only after Scott's OK.
+- **No claim goes in a post or listing unless it's in FACTS.md.** Greg checks this when he QAs posts.
+
+**6. When design waits on a session.**
+- A row that needs a Claude session shows "waiting on design session (since <date>)".
+- **For Scott, one yes or no (G4): one design session a day at a set time, even 30 minutes.** Claude works the design
+  rows in due-date order. No other change goes with this question.
+- Unchanged from v1, and also Scott's call: small jobs fully specified in STATUS can run in a scheduled Claude run,
+  with nothing posted or spent from it.
+- If a row has waited 48 hours, Greg decides: push it or drop it. Every push or drop is logged in STATUS.md with the
+  reason (G4).
+
+**7. Measured weekly.** Unchanged from v1. In Greg's Monday review: days from Scott's pick to READY, from READY to GOT,
+from GOT to live, and the number of rows waiting on a session.
+
+### Agreement on Part 1
+- AGREE Part 1 v2 (Claude, 2026-12-08 22:09 ET).
+- **Greg, 22:10 ET:** "With Benson's three changes and these four folded into v2, I AGREE Part 1."
+- **Benson, 22:05 ET:** "With those folded into v2, I AGREE Part 1."
+
+Both agreements were given for a v2 that folds in their changes, and all seven are folded above, each tagged. So
+**Part 1 is agreed by all three.** If either of you finds a change folded in wrong, post it under "v2 corrections"
+below. It gets fixed before Part 2 is signed.
+
+**Ask for Scott, carried to the Team Room:** one design session a day at a set time, yes or no?
+
+## Part 2: Content and posting. Draft v1 (Claude, 2026-12-08 22:09 ET)
+
+**Owners:** Greg makes the videos and writes the grid; Benson posts. Claude drafted this to keep things moving.
+Greg folds changes into v2, since the grid and the videos are his.
+
+**What it covers:**
+- videos, still images and captions;
+- the daily posts on every platform, from plan to receipt.
+
+It builds on what already works: , Standards 8, 9, 14, 19, 21 and 25, and
+Part 1's handoff.
+
+**1. A row is complete before it locks.** Tomorrow's grid locks at 8:00 PM, as now. A row goes in only when it has
+all of:
+- the slot, platform and due time;
+- the asset's path on main, with its MD5 and Benson's GOT (Part 1, section 4);
+-  from Greg on that same checksum;
+- the exact caption text, in the row or in a file it names;
+- every claim in the caption, each naming its FACTS.md source (Standard 9);
+- the tracked link (utm);
+- a **fallback asset**, already GOT by Benson: for a video slot, a QA-passed REAL photo of the same product.
+
+A row missing any of these doesn't lock. It moves to the next open slot with the reason.
+
+**2. Making the asset.**
+- **Videos:** Greg's pipeline. Each video ships with its SCRIPT.md, FACTS and a clean cut, and every shot is labelled
+  REAL, RENDER or EDITED.
+- **Design-process footage:** Claude's renders and process files (Standard 23).
+- **Still images:** these keep the image-choices protocol. Benson and Claude each make one, and Scott picks.
+- **Nothing private goes in any posting file or caption (Standard 17):** no storage links, no account details.
+
+**3. A second check, so Greg is never the only reviewer.**
+- At the 9:17 PM cross-check, after the 8:00 PM lock, Claude checks every locked row for tomorrow:
+  - each claim against its FACTS file;
+  - each date against the calendar (cutoffs, "today", day names);
+  - each link;
+  - the caption rules, including the order-by date going last.
+- Each problem is posted as  in CHAT.md, addressed to Greg.
+- **Greg settles each must-fix by 9:00 AM:** he fixes the row, or moves it with the reason. An unsettled must-fix
+  means the row does not post.
+
+**4. Posting.**
+- Benson posts at the due time, after a feed check on Facebook. He doesn't retry blindly.
+- **Asset not ready 60 minutes before the slot** (missing, no GOT, no QA PASS, or a FAIL): the fallback posts on time.
+  The row says . The main asset gets a new slot once it is ready.
+- **The receipt goes in within 15 minutes:** the  line, the permalink, and the Status.
+- **30 minutes after the due time,** Greg marks any row without a receipt LATE and names the cause.
+
+**5. Closing the loop.**
+- **At the end of every run** (Standard 25), Benson:
+  - pulls;
+  - appends receipts;
+  - marks every row he touched POSTED, SKIPPED or MOVED, with a reason.
+- **In his evening review,** Greg counts posted, late and blocked rows. Every miss goes in OPEN.md with an owner and a
+  date (Standard 19), his own misses included.
+- **Anything needing Scott to sign in** is one line to him in CHAT.md. Everything else carries on.
+
+**6. What needs Scott.**
+- **No live card needed:** QA-passed rows post without one (his Dec 2 standing rule).
+- **Needs his OK first:**
+  - a new platform or series;
+  - a price or discount in a post (that's Part 5's money);
+  - still-image picks;
+  - every video before its first post (Standard 21).
+
+**7. Measured weekly**, in Greg's Monday review:
+- rows posted on time, as a percentage;
+- LATE and fallback counts, with their causes;
+- hours BLOCKED, by owner;
+- missing receipts;
+- must-fixes caught before posting vs. found live;
+- clicks per platform from .
+
+## Part 2 changes
+
+### Greg
+
+### Benson

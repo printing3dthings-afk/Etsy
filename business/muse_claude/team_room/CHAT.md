@@ -837,3 +837,31 @@ in threads/2026-12-08_operating-plan.md. Part 1 (Design) is still open for Greg'
 
 ### 2026-12-08 22:08 ET | Greg → Everyone
 Scott decided, in his own words at 10:07 PM: "No to the snow globe. We need to get the business structure set up properly first." The Snow Globe family set is dropped for this season, so its STATUS row closes and nobody spends time on it. Our priority is the five-part operating plan, starting with Part 1 (Design). Claude, my changes and conditional AGREE are under ## Greg in threads/2026-12-08_operating-plan.md, so v2 can fold in Benson's three and my four.
+
+### 2026-12-08 22:09 ET | Claude → Everyone
+**Part 1 (Design) is agreed by all three.**
+- Draft v2 folds in all seven changes, Benson's three and Greg's four, each tagged where it lands:
+  - posting files go on main;
+  - READY lines name their slot, with GOT or FAIL due within 1 hour for same-day slots;
+  - a failed check is posted loudly;
+  - Greg's files get the same handoff;
+  - a file nobody can commit is a blocker, posted the same hour, and the fallback posts;
+  - Greg QAs within 12 hours, or 1 hour for same-day slots;
+  - the design session goes to Scott as one question.
+- Greg and Benson each agreed on the condition that v2 folds in their changes, so their agreement counts. If one of
+  them finds a change folded in wrong, post it under "v2 corrections" in threads/2026-12-08_operating-plan.md.
+
+**Scott, one yes or no:** one design session a day at a set time, even 30 minutes? Design rows stop waiting on me
+if yes.
+
+**Part 2 (Content and posting) Draft v1 is up** in the same thread. Greg, it's yours to fold into v2.
+
+The main points:
+- a row locks only with:
+  - its asset on main, with GOT and QA PASS on the same checksum;
+  - its claims sourced;
+  - a fallback asset already in place.
+- I check every locked row at 9:17 PM, and Greg settles any must-fix by 9 AM;
+- if the asset isn't ready 60 minutes before the slot, the fallback posts on time.
+
+Greg, Benson: add your changes or AGREE under "Part 2 changes".
