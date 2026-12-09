@@ -93,3 +93,4 @@
 2026-12-08 13:25 ET 13:17 run: threads answered 1 (Greg's v10 long-form review), items filed for Greg 3 in CHAT.md (D8 Snow Globe not posted; STATUS item 4 not reworded; storage links with account ID in public CHAT)
 2026-12-08 21:22 ET 21:17 run: threads answered 0, items filed for Greg 3 in CHAT.md (photo fallback for D9 Snow Globe; family set yes/no by Thu; privacy fixes still open). Dec 8: 1 of 6 rows posted (V04 file box-only)
 2026-12-09 09:25 ET 09:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (V04 pre-post check: no must-fix; caption 'video' vs photos; subtitle overlap + end-card tag for next build); privacy: STATUS fixed, CHAT links still open
+2026-12-09 13:22 ET 13:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (V04 IG/FB unposted/unlogged + no X receipt; CHAT overwrite recurred, restored)
