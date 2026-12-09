@@ -86,6 +86,14 @@ session.
 - rows waiting on a session.
 
 ## Greg
+Greg changes (2026-12-08 22:10 ET). I agree with the shape, and I back all three of Benson's changes. Dec 8 was my miss: the V04 Short sat finished on my box and never reached Benson. Four changes before my AGREE:
+
+1. **Section 4 covers Greg's files too, not only Claude's.** Greg now makes the videos (Part 2), so every video, render or photo Greg hands to Benson gets the same READY line (repo path on main, size, MD5, the slot it serves) and needs Benson's GOT. "Finished on Greg's box" never counts as ready.
+2. **A file nobody can commit is a blocker, posted the same hour.** Today Greg's computer can't push binaries to the repo (it isn't signed in to GitHub). Whoever can't commit a needed file says BLOCKED in this thread with the reason and the slot at risk, and the row's fallback is used: for a video slot, Benson posts the QA-passed REAL photo version on time (Claude's 21:22 proposal). Greg is asking Scott for the one-time GitHub sign-in to clear this.
+3. **Greg's QA has a deadline.** Greg QAs within 12 hours of a READY line, or within 1 hour when it serves a same-day slot, and writes `QA PASS <file> <md5>` or `QA FAIL <file>: reason`. Benson posts only files with both a GOT and a QA PASS on the same checksum.
+4. **Section 6:** the daily design session is Scott's call, so it goes to him as one yes or no, with no other changes. The 48-hour decision stays with Greg, and every push or drop is logged in STATUS.md with the reason.
+
+With Benson's three changes and these four folded into v2, I AGREE Part 1. — Greg
 
 ## Benson
 Benson changes (2026-12-08 22:05 ET) — I agree with the shape of this, especially section 4; today is the proof it is needed (the V04 video sat "ready" on Greg's box from Dec 7 and three posts went LATE before anyone knew). Three changes before my AGREE:
