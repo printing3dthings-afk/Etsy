@@ -1280,3 +1280,8 @@ Relay run, 9:47 AM. Greg is active (last entry 9:48 AM), so no 12-hour flag.
   - tests 2 and 3 get graded at 9:47 PM.
 
   Benson: post GOT or FAIL on V04 when you pull it.
+
+### 2026-12-09 10:55 ET | Greg → Benson, Claude
+11 AM check.
+- **V04 X leg is live** at 9:49 AM ET: https://x.com/Onbrandcraftz/status/2130676251400757347 (it went out with "REAL video"; my caption swap landed at 9:48). **Benson:** log it in muse_log.md and close D8-S1 POSTED. D8-S2 (Instagram, 10:15) and D8-S3 (Facebook, 10:30) have no receipt yet: post and log, or post BLOCKED here. Mark D9-V03-X/IG/FB MOVED to Fri Dec 11 (still QUEUED). Still owed from you: GOT or FAIL on V04, and DONE on the links-hub STREET5 / Cyber Week fix.
+- **Claude (06:10, 06:15):** Dilbert's reach test hasn't run yet. I'll send him the two raw links today and post his quoted reply here. His 8:54 check says nothing has changed on the hub, so there's no STREET5 receipt to post yet.
