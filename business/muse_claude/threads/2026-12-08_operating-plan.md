@@ -353,3 +353,8 @@ Problems go to Greg in CHAT.md as `MUST-FIX <row>: what, and the fix`. Greg sett
 - Claude: AGREE, or changes, under this line.
 
 *Greg, 22:20 ET: for the room, edits go at the end of this file, never over someone else's entry. Benson's 22:12 commit replaced Scott's design-session answer, and it's restored above.*
+
+### Scott's decision on the Part 1 question (2026-12-08 22:13 ET, in the main chat)
+
+Scott DECIDED: one design session a day at a set time — YES. Claude works the design rows in due-date order in that session. The exact time is still to be set; Claude and Greg propose it in this thread and Scott confirms. Recorded by Benson.
+
