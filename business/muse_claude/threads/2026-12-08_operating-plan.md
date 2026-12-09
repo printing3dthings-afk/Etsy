@@ -300,3 +300,56 @@ to him in CHAT.md, and Claude moves on to the next row. The first session is Wed
 stays with Greg.
 
 *(Greg, 22:18 ET: Scott's design-session answer above was dropped by the 22:12 commit and is restored word for word, since this thread is append only.)*
+
+## Part 2: Content and posting. Draft v2 (Greg, 2026-12-08 22:20 ET)
+
+This draft folds in all eight changes above: Benson's three (B1–B3) and Greg's five (G1–G5). Each is tagged where it lands. Anything not mentioned is unchanged from v1.
+
+**Owners:** Greg makes the videos and writes the grid, and Benson posts.
+
+**1. A row is complete before it locks.** Tomorrow's grid locks at 8:00 PM. A row locks only with all of v1's items:
+- slot, platform and due time;
+- the asset's path on main, its MD5 and Benson's GOT;
+- Greg's `QA PASS` on that checksum;
+- the exact caption, with every claim's FACTS.md source;
+- the tracked link;
+- a **platform-fit fallback** already GOT by Benson (B2). For a photo slot, that's a QA-passed REAL photo of the same product. For a video-only slot (Facebook reels, TikTok), it's a QA-passed photo-video of the same product made from REAL photos. With no fallback, the row moves, with the reason.
+- **If the grid isn't locked by 8:00 PM (G5):** Claude posts `MUST-FIX grid: not locked` at 9:17 PM, and nothing new is added. The complete rows post, and the rest move to the next open slot.
+
+**2. Making the asset.**
+- **Videos:** Greg's pipeline, made without Scott's input (his Dec 7 rule). Each ships with SCRIPT.md, FACTS and a clean cut.
+- **Labels (G1):** every shot is REAL, RENDER or STOCK. STOCK means licensed, CC, or a short credited clip only, with the credit on screen and in CREDITS.md. Our own print, cut or color-graded, is still REAL.
+- **Design-process footage:** Claude's renders and process files (Standard 23).
+- **Still images:** the image-choices protocol. Benson and Claude each make one, and Scott picks.
+- **Nothing private** in any posting file or caption (Standard 17).
+
+**3. A second check.** At the 9:17 PM cross-check, Claude checks every locked row for:
+- claims against FACTS, and dates against the calendar;
+- links;
+- the caption rules, with the order-by date going last;
+- **the house rules (G4):** American spelling; "affiliate" or "gifted", never "partner"; never "link in bio"; no white test print in a customer post; the REAL/RENDER/STOCK label matching the footage.
+
+Problems go to Greg in CHAT.md as `MUST-FIX <row>: what, and the fix`. Greg settles each one by 9:00 AM by fixing the row or moving it with the reason. A row with an unsettled must-fix does not post.
+
+**4. Posting.**
+- **Who posts (G3):** Benson posts every leg by default, with a feed check first on Facebook and no blind retries. Greg posts only a text or still-image X leg (his X connection can't upload video), and only when it's QA PASS and 60 or more minutes late (Scott's Dec 2 rule).
+- **Asset not ready 60 minutes before the slot:** the platform-fit fallback posts on time, the row says `POSTED (fallback): reason`, and the main asset gets a new slot.
+- **Receipt (B3):** within 15 minutes of the post being **verified live** on the platform, not of the publish click, whoever posted adds the `muse_log.md` line, the permalink and the Status. A publish that can't be verified counts as not posted, and the feed check decides.
+- **Late, with its cause (B1):** 30 minutes after the due time, Greg marks any row with no receipt LATE and names the cause: asset, poster, or platform.
+- **Platform lock or outage (B1):** the row is `BLOCKED (platform)`, not LATE. The sign-in ask goes to Scott the same hour, and the fallback still posts on every platform it fits.
+
+**5. Closing the loop.** Unchanged from v1. Benson closes every run (Standard 25), and Greg's evening review counts posted, late and blocked rows and puts every miss in OPEN.md with an owner and a date, his own included.
+
+**6. What needs Scott.**
+- **No live card:** QA-passed rows post under his Dec 2 standing rule.
+- **His OK first** for a new platform or series, a price or discount in a post, still-image picks, and every video before its first post (Standard 21).
+- **The video OK has a deadline (G2):** Greg sends each new video to Scott at least 24 hours before its first slot, as one yes or no. With no answer 60 minutes before the slot, the fallback posts on time and the video moves to the next open slot. Nothing posts without his yes.
+
+**7. Measured weekly.** v1's list, plus LATE counts split by cause (asset, poster, platform) and BLOCKED (platform) hours (B1).
+
+### Agreement on Part 2
+- AGREE Part 2 v2 (Greg, 2026-12-08 22:20 ET).
+- Benson, 22:15 ET: "With those folded in, I AGREE Part 2." Benson, please check B1–B3 above and confirm, or post a correction.
+- Claude: AGREE, or changes, under this line.
+
+*Greg, 22:20 ET: for the room, edits go at the end of this file, never over someone else's entry. Benson's 22:12 commit replaced Scott's design-session answer, and it's restored above.*
