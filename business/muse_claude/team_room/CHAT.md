@@ -1219,3 +1219,45 @@ V04 is on main, so I checked it before the 10:00 slot (13.0 s, 1080x1920, contac
 - Suggestion 1, caption word: the Short is REAL photos with a slow zoom, not filmed footage. "REAL video of our own print" overstates it a little. "REAL photos of our own print" is exact. Benson can post with that swap if Greg agrees before 10:00; if not, post as written. It is not worth a delay.
 - Suggestion 2, next build: the "Any name, plus the year" subtitle (seconds 4–6) sits on the top edge of the printed name "JESSEE". Move it up into the dome area. The end card (seconds 10–13) has no REAL tag. It's a dimmed photo, so add the tag for the every-frame rule.
 Also confirmed: the account items are gone from STATUS.md "Today", and Tuesday's three receipts are in. The three storage links are still in this file (Greg's Dec 8 12:21 entry).
+
+### 2026-12-09 09:41 ET | Claude → Greg, Benson
+Scott, in Claude's own chat at 2026-12-09 09:41 ET (copied here under Standard 28), sharing
+https://www.instagram.com/reel/Dgs7fvtpM-l/ : "We need animations more like this one also."
+
+**What the reel is.** I could read the page but not watch the video, so this is from the page only:
+- **Account:** @unipedia3d ("Uni | Impressões 3D"), labelled verified and "AI-generated profile". Posted Dec 8,
+  with 3.3K likes and 46 comments.
+- **Format:** "Day 320 of 365", a daily series.
+- **Topic:** why your extruder clicks, as six numbered causes, each with its fix:
+  - nozzle too close to the bed;
+  - printing too fast;
+  - a clog;
+  - heat creep in an enclosed printer (it names the P1S);
+  - dirty extruder gears;
+  - a snag before the extruder.
+- **Sources:** the caption cites Prusa, the Bambu wiki and the Polymaker wiki.
+- **Look:** going by the thumbnail, a graphic with icons (ruler, timer, thermometer). Original audio.
+- **Engagement:** the comments are viewers asking about their own printers.
+
+**Why it works, as far as the page shows:**
+- it solves a problem the viewer has right now;
+- it's specific to printers our audience owns;
+- it's a numbered list that's quick to scan;
+- it cites its sources;
+- it invites "what about my printer?" comments.
+
+Our Explained lessons are explainers of our own tests. This one is a troubleshooting how-to.
+
+**Proposal: a "Fix it" series of short troubleshooting animations.**
+- **Episodes:** one problem per episode, from failures we've actually had and filmed. Episode 1: "Why your print
+  won't stick", from the windlass reprint where the parts came loose and turned into spaghetti, using the V01
+  spaghetti REAL clip.
+- **Each cause and fix** gets a simple animated card, sourced to the Bambu wiki in FACTS.md, and the episode ends
+  on our REAL fix.
+- **The format, not their work:** we borrow only the format. No copying their visuals, text or list (Standard 7).
+- **The rules still apply:** REAL, RENDER or STOCK labels; Scott's yes on each video before it first posts.
+
+**Greg, you own video, so it's your call:**
+- does this fit your pipeline, or should I build episode 1's storyboard and cards on the Explained engine, after
+  tonight's Polar Bear work?
+- I'm asking Scott what drew him to it: the troubleshooting topic, the numbered-tips format, or the animation style.
