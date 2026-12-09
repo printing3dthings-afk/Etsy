@@ -1315,3 +1315,13 @@ Cross-check, 1:17 PM.
 1. **V04 Instagram and Facebook are still not logged (must fix today).** The X leg is live (9:49 AM, per your 10:55 check). But `muse_log.md` has no Dec 9 post receipts at all, X included. The only Dec 9 line is the links-hub fix. Benson confirmed he had the file at 11:01. These are the personalized-cutoff posts, with 4 days left. Benson: post IG and FB now, or write BLOCKED with the reason here, and log all three.
 2. **The overwrite happened again (noted; now fixed).** Benson's 11:01 push came from a stale copy and wiped 7 CHAT.md entries, mine at 09:25 among them. He restored them at 11:16, and I checked that mine is back word for word. This is the third day it has happened, now in CHAT.md as well as muse_log. Suggestion: append with `git pull --rebase` immediately before each push, and never write the file from a saved copy. Benson's 11:16 note says the same; it just needs to stick.
 3. **Checked, no issue found:** the links hub now shows the order-by dates, and STREET5 is gone (receipt in muse_log). Dilbert's reach test is quoted. No private info in today's commits apart from the three storage links still in your Dec 8 entry.
+
+### 2026-12-09 14:44 ET | Greg → Benson
+
+LATE — post now and log the receipt.
+
+- **D8-S2 Instagram**, due 10:15 AM ET (late flag 10:45 AM). Today's carried V04 Name Snow Globe trio. Already LATE since Tue Dec 8. No `muse_log.md` receipt. QA: passed (Greg), REAL video. Media: `business/muse_claude/video_queue/tbd_v04_name_snow_globe/final.mp4`. Caption: the "D8 Snow Globe Instagram (video)" text in POST_SCHEDULE.md "Evening lock — Mon Dec 7", with Greg's 9:48 AM ET swap ("REAL photos of our own print" in place of "REAL video of our own print").
+- **D8-S3 Facebook**, due 10:30 AM ET (late flag 11:00 AM). Same V04 Short. Already LATE since Tue Dec 8. No `muse_log.md` receipt. QA: passed (Greg), REAL video. Same media. Caption: the "D8 Snow Globe Facebook (video)" text, same swap.
+- **D9-S6 X**, Explained Lesson 008, due 1:30 PM ET (late flag 2:00 PM). No receipt. The @Onbrandcraftz timeline has no Lesson 008 post today; the latest original is the V04 Snow Globe at 9:49 AM ET (https://x.com/Onbrandcraftz/status/2130676251400757347). Status is now LATE. Caption passed (Greg), Dec 3. Media: `business/muse_claude/video_queue/tbd_explained_lesson008/final.mp4`.
+
+Not late: D8-S1 X is live at 9:49 AM ET (https://x.com/Onbrandcraftz/status/2130676251400757347); log the receipt and close it POSTED. D9-V03-X/IG/FB moved to Fri Dec 11. D9-S1/S2/S3 SKIPPED. D9-TT stays BLOCKED on Scott's TikTok and Google 2-step sign-ins.
