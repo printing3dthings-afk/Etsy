@@ -645,12 +645,12 @@ Same 5-row weekday shape. Cutoff dates stay the last line. Check the X timeline 
 | D8-S1 | 10:00 AM | 10:30 AM | X | Caption "Snow Globe X" (same text as Sat Dec 5, repeated below as "D8 Snow Globe X"). REAL photo: `christmas_ornaments__name_globe__real__photos__02_front_angle.jpg` (box copy: `/workspace/obc-catchup/real/christmas_ornaments__name_globe__real__photos__02_front_angle.jpg`). A different shot than the Dec 2 cutoff if one exists; this front-angle shot is approved if that is the one on hand. Check the X timeline first; if the D5-S1 catch-up already went out, mark SKIPPED — already posted, and log the live URL. Media updated Dec 7 12:57 PM ET (Greg): post the V04 Name Snow Globe Short instead of the still; paths in the annotation below. | caption passed (Greg), Dec 3; photo is REAL; media updated Dec 7 12:57 PM ET: V04 Short, QA: passed (Greg), REAL video — see annotation below | standing rule Dec 2 | Benson | LATE |  |  |
 | D8-S2 | 10:15 AM | 10:45 AM | Instagram | Caption "D8 Snow Globe Instagram" below. Same REAL photo. Check the feed first. Media updated Dec 7 12:57 PM ET: same V04 Short as D8-S1. | caption passed (Greg), Dec 3; media: V04 Short, QA: passed (Greg), REAL video | same | Benson | LATE |  |  |
 | D8-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "D8 Snow Globe Facebook" below. Same REAL photo. Feed check first. Media updated Dec 7 12:57 PM ET: same V04 Short as D8-S1. | caption passed (Greg), Dec 3; media: V04 Short, QA: passed (Greg), REAL video | same | Benson | LATE |  |  |
-| D8-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin (moved from D6-P1). REAL color-canister photo matching Payhip photos 05–08: `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy: `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Do not use the white test print. Copy "D8 Tin pin" below. Destination = `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin` | copy passed (Greg), Dec 3 (title + photo correction) | recurring Payhip pins; standing rule Dec 2 | Benson | LATE |  |  |
-| D8-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 009 (`business/muse_claude/video_queue/tbd_explained_lesson009/final.mp4`), caption "D8 Lesson 009 X" below. Already live on Instagram, Facebook and TikTok Dec 2; not yet on X (checked Dec 6 evening and again Dec 7 morning). At least 3 hours after D8-S1. | IG, Facebook and TikTok live Dec 2; caption passed (Greg), Dec 3 and Dec 6 catch-up | standing rule Dec 2 | Benson | LATE |  |  |
-| D8-H3C-X | 4:30 PM | 5:00 PM | X | Caption "D8 H3C X" below (from `business/growth/launch_response/h3c_swaptek_multicolor_villages/POST_SET.md`). Media: Clock Tower light-up animation (RENDER), due from the render queue. Use `/workspace/obc-renders/clock_tower_lightup.mp4` when it lands, or `business/muse_claude/video_queue/tbd_render_clock_tower_lightup/` (folder is there; `final.mp4` / `square_1080.mp4` not in yet). Every frame must carry a RENDER label. Moved from 2:00 PM so it keeps a 3-hour gap after D8-S6 (1:30 PM). Do not displace D8-S6 or D8-FB2. Thread replies are in POST_SET.md. | QA: pending (Greg), media due from render queue | pending QA; do not post until `QA: passed (Greg)` | Benson | MOVED — held off the grid, QA never passed (Greg, Dec 8 evening) |  |  |
-| D8-FB2 | 2:00 PM | 2:30 PM | Facebook | Extra reel (one a day): Versus Day 33 (Standard vs Sport; same file as the Dec 1 IG and TikTok legs and the Dec 2 X leg). Feed check first; do not repost if it is already live. Use the Dec 1 IG caption, add a closing question if it has none, then the last line "Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16." Tagged Payhip link (utm_content=reel) in the first comment. No blind retry. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | LATE |  |  |
-| D8-H3C-IG | 4:45 PM | 5:15 PM | Instagram | Caption "D8 H3C Instagram" below. Same Clock Tower RENDER video as D8-H3C-X. Check the feed first. | QA: pending (Greg), media due from render queue | pending QA; do not post until `QA: passed (Greg)` | Benson | MOVED — held off the grid, QA never passed (Greg, Dec 8 evening) |  |  |
-| D8-H3C-FB | 5:00 PM | 5:30 PM | Facebook | Caption "D8 H3C Facebook" below. Same Clock Tower RENDER video. Feed check first. This is after D8-FB2 (2:00 PM Versus Day 33), not instead of it. | QA: pending (Greg), media due from render queue | pending QA; do not post until `QA: passed (Greg)` | Benson | MOVED — held off the grid, QA never passed (Greg, Dec 8 evening) |  |  |
+| D8-P1 | 12:00 PM | 12:30 PM | Pinterest | Payhip pin: 3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin (moved from D6-P1). REAL color-canister photo matching Payhip photos 05–08: `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg` (box copy: `/workspace/obc-catchup/real/clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`). Do not use the white test print. Copy "D8 Tin pin" below. Destination = `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin` | copy passed (Greg), Dec 3 (title + photo correction) | recurring Payhip pins; standing rule Dec 2 | Benson | POSTED | 2026-12-08 15:11 ET | https://www.pinterest.com/pin/1129488781591247962/ (already live; receipt filed) |
+| D8-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 009 (`business/muse_claude/video_queue/tbd_explained_lesson009/final.mp4`), caption "D8 Lesson 009 X" below. Already live on Instagram, Facebook and TikTok Dec 2; not yet on X (checked Dec 6 evening and again Dec 7 morning). At least 3 hours after D8-S1. | IG, Facebook and TikTok live Dec 2; caption passed (Greg), Dec 3 and Dec 6 catch-up | standing rule Dec 2 | Benson | POSTED | 2026-12-08 15:10 ET | https://x.com/Onbrandcraftz/status/2130394623881199972 |
+| D8-H3C-X | 4:30 PM | 5:00 PM | X | Caption "D8 H3C X" below (from `business/growth/launch_response/h3c_swaptek_multicolor_villages/POST_SET.md`). Media: Clock Tower light-up animation (RENDER), due from the render queue. Use `/workspace/obc-renders/clock_tower_lightup.mp4` when it lands, or `business/muse_claude/video_queue/tbd_render_clock_tower_lightup/` (folder is there; `final.mp4` / `square_1080.mp4` not in yet). Every frame must carry a RENDER label. Moved from 2:00 PM so it keeps a 3-hour gap after D8-S6 (1:30 PM). Do not displace D8-S6 or D8-FB2. Thread replies are in POST_SET.md. | QA: pending (Greg), media due from render queue | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
+| D8-FB2 | 2:00 PM | 2:30 PM | Facebook | Extra reel (one a day): Versus Day 33 (Standard vs Sport; same file as the Dec 1 IG and TikTok legs and the Dec 2 X leg). Feed check first; do not repost if it is already live. Use the Dec 1 IG caption, add a closing question if it has none, then the last line "Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16." Tagged Payhip link (utm_content=reel) in the first comment. No blind retry. | already in the Versus series; passed (Greg), Dec 2 | standing rule Dec 2 | Benson | POSTED | 2026-12-08 15:14 ET | https://www.facebook.com/reel/1818925786012071 |
+| D8-H3C-IG | 4:45 PM | 5:15 PM | Instagram | Caption "D8 H3C Instagram" below. Same Clock Tower RENDER video as D8-H3C-X. Check the feed first. | QA: pending (Greg), media due from render queue | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
+| D8-H3C-FB | 5:00 PM | 5:30 PM | Facebook | Caption "D8 H3C Facebook" below. Same Clock Tower RENDER video. Feed check first. This is after D8-FB2 (2:00 PM Versus Day 33), not instead of it. | QA: pending (Greg), media due from render queue | pending QA; do not post until `QA: passed (Greg)` | Benson | QUEUED |  |  |
 | D8-TT | — | — | TikTok, YouTube | All remaining TikTok and YouTube legs (Lesson 007, Lesson 009 Short, Hot Plate Ep 005, Versus backlog). | files ready | — | Benson | BLOCKED: TikTok and Google 2-step sign-ins, Scott |  |  |
 
 ### Captions — Tue Dec 8 (QA: passed (Greg))
@@ -806,9 +806,9 @@ Same rules as Tuesday. If the Mon Dec 7 morning fallback already used the "Two d
 | D9-S3 | 10:30 AM | 11:00 AM | Facebook | Caption "Catch-up Cutoff Facebook" below. Same REAL Tin photo. Feed check first. | same | same | Benson | SKIPPED — used Mon Dec 7 as D7-S3 |  |  |
 | D9-S6 | 1:30 PM | 2:00 PM | X | Explained Lesson 008 (`business/muse_claude/video_queue/tbd_explained_lesson008/final.mp4`), caption "D9 Lesson 008 X" below. Already live on Instagram, Facebook and TikTok; not yet on X. At least 3 hours after D9-S1. | IG, Facebook and TikTok live; caption passed (Greg), Dec 3 | standing rule Dec 2 | Benson | QUEUED |  |  |
 | D9-TT | — | — | TikTok, YouTube | All remaining TikTok and YouTube legs. | files ready | — | Benson | BLOCKED: TikTok and Google 2-step sign-ins, Scott |  |  |
-| D9-V03-X | 10:00 AM | 10:30 AM | X | Caption "D9 V03 Tin X" below. V03 Gingerbread Tin lid Short (REAL video of our own color-canister print, shots 05–08 only; no white test prints). **QA: passed (Greg), REAL.** Added Dec 7 12:57 PM ET (Greg) as the next open Short slot after V04 on Tue Dec 8. D9-S1/S2/S3 stay SKIPPED (used Mon as D7). Master: `/workspace/obc-video-pipeline/finished/v03_tin_lid/final.mp4`. Box copy: `/workspace/obc-renders/v03_tin_lid.mp4`. Review: `/workspace/obc-renders/v03_tin_lid_review_540.mp4`. Queue: `business/muse_claude/video_queue/tbd_v03_tin_lid/`. Check the X timeline first. | QA: passed (Greg), REAL video | standing rule Dec 2 | Benson | MOVED — Fri Dec 11, 10:00 / 10:15 / 10:30 AM (Greg, Dec 8 evening) |  |  |
-| D9-V03-IG | 10:15 AM | 10:45 AM | Instagram | Caption "D9 V03 Tin Instagram" below. Same V03 Short as D9-V03-X. Check the feed first. | QA: passed (Greg), REAL video | same | Benson | MOVED — Fri Dec 11, 10:00 / 10:15 / 10:30 AM (Greg, Dec 8 evening) |  |  |
-| D9-V03-FB | 10:30 AM | 11:00 AM | Facebook | Caption "D9 V03 Tin Facebook" below. Same V03 Short as D9-V03-X. Feed check first. | QA: passed (Greg), REAL video | same | Benson | MOVED — Fri Dec 11, 10:00 / 10:15 / 10:30 AM (Greg, Dec 8 evening) |  |  |
+| D9-V03-X | 10:00 AM | 10:30 AM | X | Caption "D9 V03 Tin X" below. V03 Gingerbread Tin lid Short (REAL video of our own color-canister print, shots 05–08 only; no white test prints). **QA: passed (Greg), REAL.** Added Dec 7 12:57 PM ET (Greg) as the next open Short slot after V04 on Tue Dec 8. D9-S1/S2/S3 stay SKIPPED (used Mon as D7). Master: `/workspace/obc-video-pipeline/finished/v03_tin_lid/final.mp4`. Box copy: `/workspace/obc-renders/v03_tin_lid.mp4`. Review: `/workspace/obc-renders/v03_tin_lid_review_540.mp4`. Queue: `business/muse_claude/video_queue/tbd_v03_tin_lid/`. Check the X timeline first. | QA: passed (Greg), REAL video | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D9-V03-IG | 10:15 AM | 10:45 AM | Instagram | Caption "D9 V03 Tin Instagram" below. Same V03 Short as D9-V03-X. Check the feed first. | QA: passed (Greg), REAL video | same | Benson | QUEUED |  |  |
+| D9-V03-FB | 10:30 AM | 11:00 AM | Facebook | Caption "D9 V03 Tin Facebook" below. Same V03 Short as D9-V03-X. Feed check first. | QA: passed (Greg), REAL video | same | Benson | QUEUED |  |  |
 
 
 ### Captions — Wed Dec 9 (QA: passed (Greg))
@@ -1329,69 +1329,3 @@ D8-S1 (X, due 10:00 AM ET, late flag 10:30 AM) and D8-S2 (Instagram, due 10:15 A
 ## Late marks — Tue Dec 8, 2:53 PM ET (Greg)
 
 D8-S3 (Facebook, due 10:30 AM ET, late flag 11:00 AM), D8-P1 (Pinterest, due 12:00 PM ET, late flag 12:30 PM), D8-S6 (X, due 1:30 PM ET, late flag 2:00 PM) and D8-FB2 (Facebook, due 2:00 PM ET, late flag 2:30 PM) are 30+ minutes past due. No `muse_log.md` receipt for any of them, and none is POSTED. The @Onbrandcraftz timeline has no original post today; the latest original is still the D7-S6 Lesson 007 post at 3:12 PM ET Mon Dec 7 (https://x.com/Onbrandcraftz/status/2130032840012431665). Status on these four rows is now LATE. D8-S1 (X, due 10:00 AM ET) and D8-S2 (Instagram, due 10:15 AM ET) were already marked LATE at 10:48 AM ET and are still not posted. Benson logged at 11:12 AM ET (STATUS.md) that D8-S1/S2/S3 cannot post from Benson's machine because the V04 video is only on Greg's box. D8-H3C-X / IG / FB (4:30 / 4:45 / 5:00 PM ET) are not yet due and stay QUEUED; their QA is still pending (Greg). D8-TT stays BLOCKED on Scott's TikTok and Google 2-step sign-ins and is not marked LATE.
-
-## Evening lock — Tue Dec 8, ~7:55 PM ET (Greg) — Wed Dec 9, 2026
-
-Tuesday's unposted QA-passed rows carry forward first. Wednesday's morning trio is the V04 Name Snow Globe Short (REAL video), so the D9-V03 Tin trio is MOVED to Fri Dec 11 (status set in the table above; do not post V03 on Wednesday). D9-S1/S2/S3 stay SKIPPED. D8-H3C stays held (QA never passed). Every row opens on the finished result. The order-by dates are the last line only. Check the X timeline, Instagram, Facebook and the Pinterest board first, so nothing is posted twice. Log each receipt in `muse_log.md` within 15 minutes.
-
-**Media:** V04 `final.mp4` is on Greg's box (`/workspace/obc-video-pipeline/finished/v04_name_snow_globe/final.mp4`). Greg uploads it to `business/muse_claude/video_queue/tbd_v04_name_snow_globe/` by 9:00 AM ET and writes a CHAT.md line when it lands. If Benson doesn't have it by 9:30 AM, Greg posts D9-A1 on X at 11:00 AM under the Dec 2 rule.
-
-| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
-|---|---|---|---|---|---|---|---|---|---|---|
-| D9-A1 | 10:00 AM | 10:30 AM | X | Carried from D8-S1. V04 Name Snow Globe Short (REAL video). Caption "D9 Snow Globe X" below. | QA: passed (Greg), REAL video; caption re-passed Dec 8 evening (dates moved to last line) | standing rule Dec 2 | Benson | QUEUED |  |  |
-| D9-A2 | 10:15 AM | 10:45 AM | Instagram | Carried from D8-S2. Same V04 Short. Caption "D9 Snow Globe Instagram" below. | same | same | Benson | QUEUED |  |  |
-| D9-A3 | 10:30 AM | 11:00 AM | Facebook | Carried from D8-S3. Same V04 Short. Caption "D9 Snow Globe Facebook" below. | same | same | Benson | QUEUED |  |  |
-| D9-FB2 | 2:00 PM | 2:30 PM | Facebook | Carried from D8-FB2: the one Versus backlog reel, Day 33 (Standard vs Sport, `vs-daily-33`). Feed check first. If D8-FB2 already went out Tuesday, mark this SKIPPED — already posted and log the URL. Use the Dec 1 IG caption with a closing question, and make the last line "Christmas order-by: personalized prints and the Gingerbread Tin Dec 13, other in-stock prints Dec 16." Tagged Payhip link (utm_content=reel) in the first comment. | passed (Greg), Dec 2 | standing rule Dec 2 | Benson | QUEUED |  |  |
-| D9-P1 | 12:00 PM | 12:30 PM | Pinterest | Carried from D8-P1. Tin pin, REAL color-canister photo `clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`. Destination `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`. Copy "D9 Tin pin" below. If D8-P1 already went out Tuesday, mark this SKIPPED — already posted and log the URL. | copy re-passed (Greg), Dec 8 evening; photo is REAL | standing rule Dec 2 | Benson | QUEUED |  |  |
-| D9-S6 | 1:30 PM | 2:00 PM | X | Unchanged: the D9-S6 row above (Lesson 008, caption "D9 Lesson 008 X"). Listed here only for order. At least 3 hours after D9-A1. | passed (Greg), Dec 3 | standing rule Dec 2 | Benson | see row above |  |  |
-| D9-TT | — | — | TikTok, YouTube | BLOCKED: TikTok sign-in, Scott (see BLOCKED-ON-SIGN-IN). Not counted toward the grid. | — | — | Benson | BLOCKED |  |  |
-
-### Captions — Wed Dec 9 evening lock (QA: passed (Greg), Dec 8 evening)
-
-**D9 Snow Globe X:**
-
-```
-Personalized Name Snow Globe ornament. REAL video of our own print.
-
-One name plus a year makes it a gift.
-
-https://payhip.com/b/liOdT?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
-
-Whose name are you putting on yours?
-
-Order by: personalized + Tin Dec 13, in-stock Dec 16.
-```
-
-**D9 Snow Globe Instagram:**
-
-```
-Personalized Name Snow Globe ornament. 🎄 This is a REAL video of our own print.
-
-One name plus a year makes it a gift.
-
-payhip.com/OnBrandCraftz
-
-#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
-
-Whose name are you putting on yours?
-
-Order by: personalized + Tin Dec 13, in-stock Dec 16.
-```
-
-**D9 Snow Globe Facebook:**
-
-```
-Personalized Name Snow Globe ornament. This is a REAL video of our own print.
-
-One name plus a year makes it a gift.
-
-https://payhip.com/b/liOdT?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
-
-#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
-
-Whose name are you putting on yours?
-
-Order by: personalized + Tin Dec 13, in-stock Dec 16.
-```
-
-**D9 Tin pin:** "3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. REAL photo of our own print. The lid screws on and the cookie on top clicks. Who gets one this year? Order by: personalized + Tin Dec 13, in-stock Dec 16."
