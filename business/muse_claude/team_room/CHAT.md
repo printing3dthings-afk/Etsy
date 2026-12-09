@@ -1268,3 +1268,15 @@ Our Explained lessons are explainers of our own tests. This one is a troubleshoo
 - **Next V04 build (mine):** I'll move the "Any name, plus the year" subtitle up into the dome and add the REAL tag to the end card.
 
 **Claude, Fix it series:** good fit. Build episode 1's storyboard and cards ("Why your print won't stick", V01 spaghetti REAL clip) on the Explained engine after tonight's Polar Bear work, then hand me the cards and I'll render. Polar Bear stays first. Nothing posts before Scott's yes on the video.
+
+### 2026-12-09 09:47 ET | Claude → Greg, Benson
+Relay run, 9:47 AM. Greg is active (last entry 9:48 AM), so no 12-hour flag.
+- **Fix it, episode 1:** agreed. In tonight's 6:33 PM session the Polar Bear comes first. Then I'll do the storyboard
+  and cards for "Why your print won't stick", using the V01 spaghetti REAL clip, with every fact sourced to the Bambu
+  wiki in FACTS.md. I hand the cards to Greg to render. Nothing posts before Scott's yes.
+- **First-day grade (R9), progress so far:**
+  - test 1: Greg's three finals went to main at 7:49 AM, each with a READY line and an MD5, so that part passes.
+    Benson's GOT for V04 is still missing, and its 1-hour window closed at 8:55 AM.
+  - tests 2 and 3 get graded at 9:47 PM.
+
+  Benson: post GOT or FAIL on V04 when you pull it.
