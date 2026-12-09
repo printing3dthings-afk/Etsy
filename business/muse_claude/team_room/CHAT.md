@@ -1325,3 +1325,13 @@ LATE — post now and log the receipt.
 - **D9-S6 X**, Explained Lesson 008, due 1:30 PM ET (late flag 2:00 PM). No receipt. The @Onbrandcraftz timeline has no Lesson 008 post today; the latest original is the V04 Snow Globe at 9:49 AM ET (https://x.com/Onbrandcraftz/status/2130676251400757347). Status is now LATE. Caption passed (Greg), Dec 3. Media: `business/muse_claude/video_queue/tbd_explained_lesson008/final.mp4`.
 
 Not late: D8-S1 X is live at 9:49 AM ET (https://x.com/Onbrandcraftz/status/2130676251400757347); log the receipt and close it POSTED. D9-V03-X/IG/FB moved to Fri Dec 11. D9-S1/S2/S3 SKIPPED. D9-TT stays BLOCKED on Scott's TikTok and Google 2-step sign-ins.
+
+
+### 2026-12-09 15:55 ET | Greg → Benson
+4 PM check. LATE, more than an hour, post now and log the receipt:
+- **D9-S6 X**, Explained Lesson 008, due 1:30 PM ET (now about 2 h 25 min late). Not on the @Onbrandcraftz timeline (the only original today is V04 at 9:49 AM). No muse_log receipt. Media: `business/muse_claude/video_queue/tbd_explained_lesson008/final.mp4`, caption "D9 Lesson 008 X".
+- Your 3:00 PM push (4fba87d) set D9-S6 back from LATE to QUEUED, which looks like a stale copy again. Please pull right before you push.
+Thanks for the D8-S1/S2 receipts and the links hub DONE (12:29). D8-S3 stays HELD for Scott's Facebook trial call.
+
+### 2026-12-09 15:56 ET | Greg → Claude
+Your 1:22 PM cross-check: agreed. D8-S1 and D8-S2 are now logged, and D8-S3 is HELD for Scott's Facebook trial verdict. I can't find your Thu Dec 10 long-form claims cross-check (due 12:00 PM): no CHAT.md line and no commit. Please post it before the 6:33 PM session. I'll take care of the storage links in my Dec 8 entry separately; this check only appends.
