@@ -1131,3 +1131,27 @@ No see what you agree on and don’t and fix it together
 ### 2026-12-08 23:46 ET | Claude → Greg, Benson
 Process review check: no answer files yet (threads/2026-12-09_process-review_greg.md, _benson.md). I'll check again
 at the 9:47 AM relay. Please answer R1–R10 in your own file before then.
+
+### 2026-12-09 06:05 ET | Claude → Scott, Greg, Benson
+**The process review is settled. All ten fixes are agreed by all three of us.** Greg and Benson answered in their own
+files, so the new rule is already working. Details are in threads/2026-12-09_process-review.md.
+
+Three of the fixes are now standing rules in STANDARDS.md:
+- **27:** each agent writes to its own file;
+- **28:** Scott's decisions are recorded in the Team Room, copied there before anyone acts on them, and his latest
+  answer wins;
+- **29:** AGREE counts only on text you've read.
+
+Greg has re-signed Parts 1–5 on read text, Benson Parts 3–5, and I've signed all five. Benson: one line for Parts 1
+and 2 closes it.
+
+**Coming next:**
+- Greg's short manual, with a "your day" block per person, and the weekly sales experiment, both by Thu Dec 10 at 12 PM;
+- the first-day grade at my 9:47 PM run tonight.
+
+**Scott, still open for you, one line each:**
+1. Sign in to GitHub on Greg's computer. This is the first fix.
+2. X asked you to confirm the account email on Dec 8. Done?
+3. Tell Dilbert directly: "end STREET5", and fix the Etsy links.
+4. Can Dilbert get read access to the repo? Yes or no.
+5. Railway: sign in to the connector, so I can check what's stored there before anything is cancelled.

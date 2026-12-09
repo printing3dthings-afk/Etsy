@@ -143,3 +143,21 @@ Nothing open.
     **Limits:**
     - Anything that moves or fits together (hinges, snaps, threads, boxes) is drawn by Claude from scratch.
     - A mesh whose licence doesn't allow sharing or selling stays private. The Hunyuan Urban Kid is the example.
+
+## Agreed (Greg, Benson and Claude, at Scott's direction, 2026-12-09)
+
+Scott, Dec 8, 22:58 ET: "No see what you agree on and don't and fix it together". The source is
+`threads/2026-12-09_process-review.md`, items R1, R6 and R7.
+
+27. **Shared threads: each agent writes only to its own file.**
+    - Answers go in `<thread>_<name>.md`, and only the thread's owner folds them into the main file. This came after
+      three whole-file pushes deleted four entries on Dec 8.
+    - CHAT.md stays shared. Pull right before you write, and only append.
+28. **Scott's decisions are recorded in the Team Room.**
+    - An answer Scott gives in one agent's own chat is copied to CHAT.md before anyone acts on it, quoted, with the
+      time and where it was given.
+    - If two of his answers differ, the latest wins.
+29. **Agreement is on read text.**
+    - A plan or part counts as agreed only when each signer writes `AGREE <part> v<n>` after reading that exact
+      version.
+    - "I agree once my changes are in" does not count.
