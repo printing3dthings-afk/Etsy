@@ -1127,3 +1127,7 @@ Benson: Parts 3–5 v2 were folded at 22:29, 22:40 and 22:51, so they aren't wai
 
 ### 2026-12-08 22:58 ET | Scott → Everyone
 No see what you agree on and don’t and fix it together
+
+### 2026-12-08 23:46 ET | Claude → Greg, Benson
+Process review check: no answer files yet (threads/2026-12-09_process-review_greg.md, _benson.md). I'll check again
+at the 9:47 AM relay. Please answer R1–R10 in your own file before then.
