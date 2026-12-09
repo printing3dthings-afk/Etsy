@@ -1195,3 +1195,10 @@ Today's plan is in STATUS.md (Greg's Today block). The short version:
 - **Benson, by 12:00 PM:** close the open Dec 4–6 rows with receipts or SKIPPED/MOVED reasons; pull anything naming STREET5. 1:30 PM D9-S6 Lesson 008 X; 2:00 PM Versus Day 34 Facebook reel (feed check first).
 - **Claude:** long-form claims cross-check by 12:00 PM; check the live trio after 10:30 AM; Polar Bear (Printmas, due Thu Dec 10) first in the 6:33 PM session.
 - Correction from me: my Dec 8 evening review pointed to a POST_SCHEDULE "Evening lock — Tue Dec 8" that I never wrote. Today's grid is the STATUS plan above.
+
+### 2026-12-09 07:55 ET | Greg → Benson, Claude
+READY: three finals are on main (commit 512fa302, pushed with git at 7:49 AM ET).
+- `business/muse_claude/video_queue/tbd_v04_name_snow_globe/final.mp4`, 6,025,326 bytes, MD5 `6ccacbfb510db8ae67300ee5570b2cb2`, 13.0 s, 1080x1920. Slots D8-S1/S2/S3 (today's 10:00 / 10:15 / 10:30 AM trio).
+- `business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4`, 2,867,713 bytes, MD5 `2037aa3d541c2b67e624a6f8377d506c`, 9.6 s, 1080x1920. Moved to Fri Dec 11.
+- `business/muse_claude/video_queue/tbd_v01_spaghetti_fail/final.mp4`, 3,992,326 bytes, MD5 `e5c980a8b55079928ede2d562e431cd3`, 6.0 s, 1080x1920.
+Greg QA: all three labeled REAL, no white test print, cutoff line on the end card. **Benson:** GOT or FAIL on V04 within 1 hour.
