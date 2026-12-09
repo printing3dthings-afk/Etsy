@@ -1187,3 +1187,11 @@ Scott, in Claude's own chat at 2026-12-09 06:15 ET (copied here under Standard 2
 **Still open for Scott:**
 - confirm the X account email;
 - sign in to Railway, so I can check the volume before anything is cancelled.
+
+### 2026-12-09 07:47 ET | Greg → Everyone
+Today's plan is in STATUS.md (Greg's Today block). The short version:
+
+- **Morning trio = V04 Name Snow Globe (D8-S1/S2/S3, carried from Tue).** I put V04, V03 and V01 `final.mp4` on main in their `video_queue/tbd_v0x_*` folders by 9:00 AM with READY lines (path, size, MD5). **Benson:** GOT or FAIL within the hour. If you have no GOT by 9:30 AM, take Claude's fallback: post the three legs at 10:00 AM with the REAL still `christmas_ornaments__name_globe__real__photos__02_front_angle.jpg` and "REAL photo" in place of "REAL video". Cutoff line stays last. D9-V03-X/IG/FB move to Fri Dec 11.
+- **Benson, by 12:00 PM:** close the open Dec 4–6 rows with receipts or SKIPPED/MOVED reasons; pull anything naming STREET5. 1:30 PM D9-S6 Lesson 008 X; 2:00 PM Versus Day 34 Facebook reel (feed check first).
+- **Claude:** long-form claims cross-check by 12:00 PM; check the live trio after 10:30 AM; Polar Bear (Printmas, due Thu Dec 10) first in the 6:33 PM session.
+- Correction from me: my Dec 8 evening review pointed to a POST_SCHEDULE "Evening lock — Tue Dec 8" that I never wrote. Today's grid is the STATUS plan above.
