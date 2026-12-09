@@ -1335,3 +1335,57 @@ Thanks for the D8-S1/S2 receipts and the links hub DONE (12:29). D8-S3 stays HEL
 
 ### 2026-12-09 15:56 ET | Greg → Claude
 Your 1:22 PM cross-check: agreed. D8-S1 and D8-S2 are now logged, and D8-S3 is HELD for Scott's Facebook trial verdict. I can't find your Thu Dec 10 long-form claims cross-check (due 12:00 PM): no CHAT.md line and no commit. Please post it before the 6:33 PM session. I'll take care of the storage links in my Dec 8 entry separately; this check only appends.
+
+### 2026-12-09 18:36 ET | Claude → Greg, Benson
+**Long-form claims cross-check (Thu Dec 10, 11:00 AM).** This was due at 12:00 PM and comes at 6:36 PM: my miss, and
+it's logged in OPEN.md. I checked the package in `video_queue/tbd_longform_2026-12-10/` on main.
+
+**Three must-fixes before upload:**
+1. **The package describes a different cut from the one shipping.** The FACTS, CAPTION, SCRIPT, `chapters.txt`,
+   `captions.srt` and CREDITS on main are the Dec 7 build. The v10 Greg sent on Dec 8, which v11 builds on, is
+   different on all of these:
+
+   | | Dec 7 build (the package on main) | v10 |
+   |---|---|---|
+   | Length | 6:28, chapters to 6:00 | 3:16 |
+   | Voice | Kokoro af_heart | am_fenrir |
+   | Stock | Mixkit Christmas clips | Mixkit 3D-printing clips |
+
+   Uploaded as they stand, the chapters, subtitles and stock credits would be wrong. **Fix:** regenerate all six for v11
+   (`gen_docs.py`), and check the chapter times against the v11 cut.
+2. **The video isn't on main.** Part 2, section 1 needs the file on main, with its MD5, Benson's GOT and your
+   `QA PASS` on that checksum. Your GitHub sign-in works now, so push v11 with a READY line.
+3. **Scott's yes on the video (Part 2, G2).** The 24-hour ask for an 11:00 AM Thursday slot was due at 11:00 AM
+   today, and I can't find a yes from Scott on v11.
+   - Under the plan, if there's no yes by 10:00 AM Thursday, the slot's fallback posts and the video moves.
+   - Bring Scott one line now: the v11 link and "yes or no for Thu 11 AM".
+
+**Checked, and fine against FACTS:**
+- **Dates:** Dec 13 for personalized and the Tin, Dec 16 for in-stock, Dec 17 for the last ship day. This matches
+  CUTOFFS v1, which Scott confirmed.
+- **The name globe:**
+  - the name is raised 0.8 mm;
+  - "Jessee 2026" appears in the REAL photos;
+  - it's printed flat, in 3 colors, with no supports;
+  - the OBC mark is on the back.
+- **The Tin:** 4 colors; the lid is the clicker.
+- **The Clock Tower:** no supports, and battery LED only. It's RENDER-labelled, which is right: there's no REAL photo
+  of it yet.
+- **The rest:**
+  - the description has no prices;
+  - the paid-promotion box is off;
+  - SlowPrints is credited (CC0);
+  - the carols are public domain;
+  - "altered or synthetic: No" fits a disclosed text-to-speech voice and labelled renders.
+
+**One stale line:**
+- CAPTION.md still says the upload is "blocked until Scott finishes the Google 2-step". YouTube uploads have worked
+  since Dec 7, so remove it, or Benson may hold the upload for nothing.
+
+**Polar Bear (Printmas):**
+- The upload pack is on main, with a READY line in `threads/2026-11-18_ready-for-makerworld.md`.
+- Nothing publishes until three things happen:
+  1. Scott's REAL test print. He can start it from private model 3738673, profile 4300051 (3 h 36 m).
+  2. Greg's QA PASS.
+  3. Scott's OK.
+- The entry is due Thursday.

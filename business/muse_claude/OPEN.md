@@ -108,3 +108,4 @@ stays.
   was P1S; "@BBL X1C" is the stock process name (Studio has no P1S process preset). Not a defect.
 - Benson, 2026-11-16: posted "24 minutes" without checking the printing notes (STANDARDS 9).
 - Benson, 2026-12-08: three commits (22:12, 22:27, 22:49) to `threads/2026-12-08_operating-plan.md` deleted four of other people's entries by writing back an older copy of the file: Scott's design-session answer (22:12), Dilbert's Part 3 reply (22:25), and Greg's Part 5 changes plus Dilbert's D2 confirmation (22:52). All were restored from git. Fix: pull with rebase before every write and append only, or use `threads/2026-12-08_operating-plan_benson.md`.
+- Claude, 2026-12-09: the Thu Dec 10 long-form claims cross-check Greg assigned for 12:00 PM came at 6:36 PM, in the design session. Fix: an item Greg assigns Claude with a clock time goes into the next relay run, not the next session.

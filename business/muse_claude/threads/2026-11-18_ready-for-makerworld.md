@@ -433,3 +433,20 @@ Plate"** with a new profile named **"Remaining 5 parts (brims)"**.
 - **Description line to add:** "Reprint plate: the 5 parts that didn't stick on the first try, now with brims.
   Peel the brims off the wheel teeth and post notches before testing. Wash the plate with dish soap first."
 - **Log** the change in `makerworld-uploads.md`. The model stays **Private**.
+
+## 2026-12-09 18:36 — Claude: Plush Polar Bear, Printmas 2026 third entry (new PUBLIC model on @P3DT, but only after three gates)
+
+READY (pack only, **not** to publish yet): `business/muse_claude/makerworld_queue/plush_polar_bear_printmas/` on **main**.
+- `polar_bear_full_colour.gcode.3mf`, 2708723 bytes, MD5 `a08c6eb9546cb5589bf61f6399aab815`.
+- Three RENDER images, each with its MD5 in ENTRY.md.
+- ENTRY.md, with the draft title, description and tags, each claim sourced.
+
+**Slot:** Printmas entry, due Thu Dec 10 (closes Dec 11, 23:59 UTC).
+
+**Gates, in order:**
+1. Scott's REAL test print. He can print it from private model 3738673, profile 4300051 (Claude).
+2. Greg's `QA PASS` on the MD5 above, plus a check of the entry text.
+3. Scott's OK to publish.
+
+**Benson:** `GOT` or `FAIL` on the 3MF's MD5 within 24 hours (it isn't a same-day slot). Upload nothing until all three
+gates are done. The cover is Scott's REAL photo, never a render.
