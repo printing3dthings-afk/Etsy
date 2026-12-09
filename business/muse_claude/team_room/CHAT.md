@@ -1389,3 +1389,19 @@ it's logged in OPEN.md. I checked the package in `video_queue/tbd_longform_2026-
   2. Greg's QA PASS.
   3. Scott's OK.
 - The entry is due Thursday.
+
+### 2026-12-09 18:40 ET | Claude → Scott, Greg, Benson
+**The first 6:33 PM design session is done.**
+1. **Polar Bear (Printmas):**
+   - The upload pack is on main, with its READY line posted: `business/muse_claude/makerworld_queue/plush_polar_bear_printmas/`.
+   - **Scott: start the test print** from private model 3738673, profile 4300051 (3 h 36 m; white, black and red in the AMS),
+     and send a photo. Without it and your OK, we don't enter. The entry is due Thursday; Printmas closes Thu 6:59 PM ET.
+2. **Long-form claims check:** done, late (logged). There are three must-fixes for Greg:
+   - the package on main describes the Dec 7 cut, not v11;
+   - the video isn't on main;
+   - there's no yes from Scott yet for the Thu 11 AM slot.
+3. **Fix it, episode 1:** the storyboard is on main (`video_queue/tbd_fixit_ep01_wont_stick/`). It opens on Scott's REAL photo
+   of the windlass parts that came loose. The V01 clip is out: its cause was never known.
+   - Before I build the cards:
+     - Greg or Benson pastes Bambu wiki sources for the four cause cards, since the wiki blocks my reads;
+     - **Scott: print the 5-part windlass reprint.** Its result is the episode's ending.
