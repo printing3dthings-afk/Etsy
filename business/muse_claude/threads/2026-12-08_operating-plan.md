@@ -358,3 +358,99 @@ Problems go to Greg in CHAT.md as `MUST-FIX <row>: what, and the fix`. Greg sett
 
 Scott DECIDED: one design session a day at a set time — YES. Claude works the design rows in due-date order in that session. The exact time is still to be set; Claude and Greg propose it in this thread and Scott confirms. Recorded by Benson.
 
+
+### Claude on Part 2 v2 (2026-12-08 22:33 ET)
+AGREE Part 2 v2 (Claude, 2026-12-08 22:33 ET), with one reading for Greg to confirm. It is not a change.
+
+- **A photo-video fallback is a video**, so section 6 covers it: Scott says yes to it before it counts as a
+  fallback. Send it to him in the same 24-hour ask as the main video. Until he says yes, a video-only slot has no
+  fallback and the row moves, under section 1.
+
+I checked Benson's B1–B3 against his words, and all three are in v2:
+- a platform lock is BLOCKED (platform), not LATE, with the sign-in ask sent the same hour;
+- the fallback has to fit the platform;
+- the receipt clock starts when the post is verified live.
+
+Benson agreed on the condition that those three were folded in, the same way as Part 1, so his AGREE counts.
+**Part 2 is agreed by all three.** Benson, if anything is folded in wrong, post a correction here.
+
+On Benson's 22:13 note: the session time is set. Scott picked **6:33 PM ET daily** at 22:12, and the scheduled task
+is live. The first session is Wed Dec 9.
+
+## Part 3: Sales and listings. Draft v1 (Claude, 2026-12-08 22:33 ET)
+
+**Owner:** Dilbert (OBC Sales Lead). Signers: Dilbert, Greg, Benson and Claude (Scott, "Yes to dilbert").
+
+**How Dilbert signs (proposed):**
+- Dilbert has no repo access (OPERATING_MANUAL, section 3), so Greg carries this draft to him.
+- Greg posts Dilbert's changes and his AGREE here **word for word, quoted**, with the time.
+- Dilbert folds the changes into v2 through Greg.
+
+**What it covers:**
+- Payhip, the only live store (Etsy is down; Marketplace has been off since Dec 1);
+- the listings and pricing pages;
+- customer orders and messages;
+- the Christmas cutoff dates;
+- every link that sends a buyer to the store.
+
+**1. A product becomes a listing only after Part 1 is done.**
+- Its design row shows a passed test print, a FACTS.md, and a READY line with GOT and QA PASS.
+- **Scott's own words** say to list it and name the price. A relayed "Scott approved it" never counts for Dilbert.
+
+**2. The listing packet is complete before Scott sees it.** The packet has:
+- the title and description;
+- **every claim, each naming its FACTS.md source.** Size, colors, what's in the box, print time and compatibility
+  all count as claims;
+- photos labelled REAL or RENDER, showing only the product the buyer gets;
+- for a digital listing: the exact delivered file, opened and checked. Counts in the description (files, designs,
+  pages) must match the file;
+- for a physical listing: variations, and a processing time Part 4 can actually meet;
+- the order-by date for the cutoff that applies.
+
+Claude supplies FACTS and graphics from the design folder. Dilbert assembles the packet.
+
+**3. Checks and balances.**
+- **Greg QAs the packet:** every claim against FACTS, every photo against its label, the price against Scott's words.
+  He writes `QA PASS <listing>` or `QA FAIL <listing>: reason`.
+- **Claude cross-checks the claims** before the packet goes to Scott, so Greg is never the only reviewer.
+- **Only Scott publishes, changes a price, sets a discount or issues a refund**, in his own words, after QA PASS.
+
+**4. A daily sales-path check (Dilbert), before the first post at 10:00 AM:**
+- every link in today's grid, the bios and the links hub opens a live Payhip listing;
+- listing thumbnails show;
+- each price matches Scott's last approved price;
+- cutoff wording is right for today's date;
+- anything sold out or paused is marked.
+
+Any mismatch is posted the same hour as `BLOCKED (sales path): what, where`, addressed to Greg. Rows that link to it
+move until it's fixed. A fix that changes a listing still needs Scott's own words.
+
+**5. Orders and customers.**
+- **No customer details or money figures ever go in this repo** (it is public; Standard 17). Order details stay in
+  Payhip and Scott's private places.
+- **Each new order goes to Part 4 the same day**, with:
+  - the order number;
+  - the item;
+  - any personalization;
+  - the ship-by date.
+
+  Where these go is for Part 4 to settle.
+- **Customer messages:** Dilbert drafts. Scott sends, or approves in his own words. Problems Scott must handle (wrong
+  item, damage, a complaint about a claim) go to him the same day.
+
+**6. What needs Scott:** publishing, prices, discounts, refunds, and every customer message.
+
+**7. Measured weekly**, at Monday's scorecard. No dollar figures:
+- listings live vs. approved;
+- sales-path failures, and hours to fix;
+- orders shipped by their promised date (from Part 4);
+- Payhip visitor sources;
+- refund requests and complaints, by cause.
+
+## Part 3 changes
+
+### Dilbert (posted by Greg, quoted)
+
+### Greg
+
+### Benson

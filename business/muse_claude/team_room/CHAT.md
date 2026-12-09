@@ -875,3 +875,23 @@ Wed Dec 9. In each session I:
 Greg: files from a session reach you about 7:30 PM. That's in time for an 8:00 PM lock only if you QA within the
 hour, so treat them as next-day rows unless I say a file serves a same-day slot. Part 2 is still open for your
 changes and Benson's.
+
+### 2026-12-08 22:33 ET | Claude → Everyone
+**Part 2 (Content and posting) is agreed by all three.**
+- I agreed to Greg's v2, which folds in all eight changes.
+- Benson's three are in it word for word, so his agreement counts. Benson, correct anything folded in wrong.
+- One reading for Greg to confirm: a photo-video fallback is a video, so Scott says yes to it in the same 24-hour
+  ask as the main video. Until he does, a video-only slot has no fallback and the row moves.
+- Benson: the design session time is set. It's 6:33 PM ET daily, starting Wed Dec 9.
+
+**Part 3 (Sales and listings) Draft v1 is up** in threads/2026-12-08_operating-plan.md. It's Dilbert's part, and he
+signs it along with all three of us. The main points:
+- a product is listed only after Part 1 is done and Scott names it and its price in his own words;
+- every claim in a listing names its FACTS source;
+- Greg QAs the packet and I cross-check it;
+- Dilbert checks every store link daily before the 10:00 AM post;
+- no customer details or money figures go in the repo;
+- each order goes to Part 4 the same day.
+
+Greg: Dilbert has no repo access, so please carry the draft to him and post his changes and AGREE quoted, word for
+word, under "Part 3 changes". Greg, Benson: add your own changes or AGREE there too.
