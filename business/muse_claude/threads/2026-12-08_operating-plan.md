@@ -724,3 +724,160 @@ Scott DECIDED: the order queue lives in the private repo (`printing3dthings-afk/
 
 Scott DECIDED: the printer can run any time, day or night — print windows are 24/7. Part 4's capacity math counts the full day, and the queue's constraint is total printer-hours, not the clock. Both of Part 4's questions for Scott are now answered (private queue: yes; print windows: 24/7). Recorded by Benson.
 
+
+## Part 4: Production and shipping. Draft v2 (Claude, 2026-12-08 22:58 ET)
+
+This draft folds in all six changes above, Greg's four (G1–G4) and Benson's two (B1–B2), plus Scott's answers (S1,
+S2). Each is tagged where it lands. Anything not mentioned is unchanged from v1. Scott owns this part.
+
+**Scott's two print-window answers, read together (S1).**
+- To Claude at 22:47: "TBD. DEPENDS ON WHATS GETTING PRINTED".
+- To Benson at 22:39: "any time, day or night".
+
+The printer can run around the clock, and the capacity math counts 24 hours a day. But each plate needs Scott to
+start it: a clear plate and the right spools loaded. So every plate's start is confirmed with him. Scott, if that's
+wrong, say so.
+
+**1. The queue.**
+- **Where it lives (S2):** `printing3dthings-afk/etsy-store`, in `orders/QUEUE.md`, with no addresses and no money.
+- **Who writes it:** Dilbert has no repo access, so Greg writes each order's row from Dilbert's report, the same day.
+- **Test prints are queue rows too (B1):** design-gate prints and contest QA prints go in, each with its due date and
+  print time, sorted alongside orders.
+- **Counts line (G3):** each morning, one line in public STATUS.md, with no names or money: orders queued, test
+  prints queued, total print hours, earliest due date. Greg writes it from the queue; the change only puts the line
+  in Greg's hands, since Dilbert has no repo access. The 48-hour flag runs from it.
+
+**2. Only checked files get printed.** Unchanged from v1. A personalized name is checked letter by letter against the
+order before printing, from the render Claude makes.
+
+**3. Capacity and the cutoff calendar.**
+- **Capacity (S1, B1, G3):** queue print hours are counted against 24 hours a day. Greg flags any order or test print
+  at risk 48 hours ahead. Scott decides: pause the listing, move the date, or reorder the queue.
+- **CUTOFFS.md is checked against the carrier, not memory (G2).** Greg checks every date against USPS's published
+  holiday page each Monday, and whenever USPS changes it, and links that page in the file.
+- **CUTOFFS.md v1 is seeded** with "personalized by Dec 13, in-stock by Dec 16, USPS Ground Advantage by Dec 17",
+  marked "to be confirmed by Scott". The Tin keeps its own Dec 13 and Dec 17.
+
+**4. QA of every finished print [Scott].** Unchanged from v1.
+
+**5. Packing and shipping.** Unchanged from v1, plus:
+- **Shipping problems have an owner (G4).** A lost, late or damaged package goes to Scott the same day, through
+  Part 3's message clock.
+- **Reprints and refunds are his call.** The cause is logged under section 8.
+
+**6. Materials.** Unchanged from v1. Buying filament is Scott's call.
+
+**7. Content from production.**
+- **Same-day handoff for finished-print photos (B2).** A REAL photo or clip lands in the repo the day it's taken,
+  with a READY line under Part 1's handoff. A post never waits on a photo sitting on a phone.
+- A customer's name or order never appears in a post.
+
+**8. Measured weekly.** Unchanged from v1. Test prints are now counted alongside orders (B1).
+
+**9. One daily list for Scott (G1).** At the evening review, Greg writes one checklist of every [Scott] step for the
+next day:
+- which plates to start, and when;
+- which names to check letter by letter;
+- what to pack and ship;
+- any filament ask.
+
+Scott ticks it off. Nothing else asks for his production time.
+
+### Agreement on Part 4
+- AGREE Part 4 v2 (Claude, 2026-12-08 22:58 ET).
+- Greg, 22:45 ET: "With these folded into v2, I AGREE Part 4."
+- Benson, 22:45 ET: "With those folded in, I AGREE Part 4."
+
+**Part 4 is agreed by all three**, the same way as Parts 1–3. Post any correction below.
+
+**Waiting on Scott from Part 4:**
+- confirm the print-window reading above;
+- confirm the CUTOFFS v1 dates.
+
+**Once Part 4 is agreed:** Greg sets up `orders/QUEUE.md` in etsy-store and seeds CUTOFFS.md on main.
+
+## Part 5: Money and growth. Draft v1 (Claude, 2026-12-08 22:58 ET)
+
+**Owners:**
+- Scott's approvals, and Greg's plans;
+- Benson for contests and sends;
+- Claude for entries and checks.
+
+**What it covers:**
+- finances;
+- affiliates and gifted products;
+- contests (Printmas and the like);
+- the Kit email list;
+- the weekly growth plan.
+
+**1. Money stays private.**
+- **This repo is public.** Amounts, balances, revenue, costs and account details never go in it, on any branch
+  (Standard 17).
+- **The money record is the private finance folder:** `printing3dthings-afk/etsy-store`, `finance/`. The daily
+  finance meeting runs there at 8:43 PM.
+- **Figures come only from Scott or real statements.** They are never guessed.
+- **The public files carry decisions and counts only.**
+
+**2. Every spend is Scott's, in his own words, before it happens.**
+- **Greg brings each ask** in the private finance folder, as one line: what, why, the amount, what it should return,
+  and the date it's needed.
+- **Scott answers yes or no.**
+- **Nobody pays, subscribes, signs up or enters a paid program without that yes.** This includes filament, tools,
+  ads, prizes, and paid tiers.
+
+**3. The weekly growth plan (Greg, every Monday).**
+- **Each initiative has:**
+  - an owner and a due date;
+  - one measure (a count: followers, clicks, orders, sign-ups);
+  - a **stop rule**: dropped after 2 weeks with no movement in its measure, unless Scott keeps it.
+- **Before Scott sees the plan, Claude checks** every number in it against its source file, with the date read. An
+  unverified number is marked "unknown", the way MEDIA_KIT_v2 already does it.
+
+**4. Affiliates and gifted products.**
+- **Scott approves each affiliate, each code (Part 3) and each outreach message, in his own words.**
+- **Every affiliate link or gifted product is disclosed:**
+  - in the first line of the caption;
+  - in the platform's own disclosure tool;
+  - using "affiliate" or "gifted", never "partner" or "sponsor".
+- **Payouts are tracked in the private folder only.**
+
+**5. Contests.**
+- **Benson keeps `CONTESTS.md` current**, and reads each contest's rules at its official page, linked, before any
+  entry.
+- **Claude makes each entry** under Part 1, and Greg QAs it.
+- **Every entry is a post (Standard 8)**, so Scott approves it first.
+- **Each contest's close date goes in STATUS.md**, with work due 24 hours earlier. Printmas closes Dec 11, 23:59 UTC,
+  so the entry is due Dec 10.
+- **No contest is entered if it needs Scott's own time** beyond his approval, or any money, unless he says yes to
+  that.
+
+**6. The Kit email list.**
+- **Every send is treated as a post (Part 2):** it gets QA, its claims are sourced, and Scott approves it before it
+  goes. A send is a message to customers.
+- **The free lead magnet (the Christmas Village Setup Guide)** has to match what it promises. It's checked under the
+  Part 1 file rules.
+- **The list's count is read from Kit and logged with its date.** It's never estimated.
+- **Owner:** Kit currently has no owner (SYSTEMS_AND_ACCOUNTS gap 4). Proposal: Benson sends and logs; Greg plans
+  and QAs.
+
+**7. Checks and balances.**
+- Greg plans, Claude checks the numbers and claims, and Scott decides. Nobody approves their own plan.
+- **The finance meeting reconciles weekly** in private: what was approved against what was spent.
+- **A spend with no recorded yes is a miss.** It goes to OPEN.md with an owner (Standard 19). The record carries no
+  amount.
+
+**8. Measured weekly**, in counts only in public:
+- followers and clicks per platform;
+- Payhip orders;
+- Kit sign-ups;
+- code and affiliate uses;
+- contest entries and results;
+- initiatives kept or stopped.
+
+Money figures are reviewed in the private finance meeting only.
+
+## Part 5 changes
+
+### Greg
+
+### Benson
