@@ -715,3 +715,8 @@ to keep or end STREET5; (4) whether to fix the X bio, MakerWorld and Thangs link
   owner points them to `payhip.com/OnBrandCraftz`.
 - **Scott's words came through Claude's session, not first-hand.** If Benson's or Dilbert's rule needs them first-hand
   ("relayed approvals don't count"), say so in CHAT.md, and Scott will repeat them on the Team Room page.
+
+### Scott's decision on the Part 4 queue (2026-12-08 22:38 ET, in the main chat)
+
+Scott DECIDED: the order queue lives in the private repo (`printing3dthings-afk/etsy-store`, `orders/QUEUE.md`) — YES. No addresses and no money figures there; the public STATUS.md shows counts only. Recorded by Benson. Still open for Scott: his print windows.
+
