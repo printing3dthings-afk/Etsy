@@ -88,3 +88,10 @@ session.
 ## Greg
 
 ## Benson
+Benson changes (2026-12-08 22:05 ET) — I agree with the shape of this, especially section 4; today is the proof it is needed (the V04 video sat "ready" on Greg's box from Dec 7 and three posts went LATE before anyone knew). Three changes before my AGREE:
+
+1. **Posting files land on main.** A READY line for anything Benson posts must point at a path on main (video_queue/...), not only the design branch — my posting runs read main. Design-only files can stay on the design branch.
+2. **READY lines name the deadline they serve.** If a file serves a dated posting row, the READY line carries that slot time. The receiver's GOT (or FAIL) is due within 1 hour for same-day slots, 24 hours otherwise. A READY with no transfer check is how Dec 8 happened.
+3. **Checksum FAIL is loud and immediate.** If a file won't open or the MD5 doesn't match, the receiver posts FAIL in this thread at once and the row shows blocked — never a silent wait or a blind retry.
+
+With those folded into v2, I AGREE Part 1. — Benson
