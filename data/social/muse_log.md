@@ -2606,3 +2606,5 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-08 15:10 EST — X — Explained Lesson 009 (ocarina frequency test, D8-S6); Links: https://x.com/Onbrandcraftz/status/2130394623881199972; Results: POSTED — duplicate-checked, exact locked caption, verified live.
 2026-12-08 15:11 EST — Pinterest — Gingerbread Tin Clicker pin (D8-P1); Links: https://www.pinterest.com/pin/1129488781591247962/; Results: POSTED — already live within the last 7 days (same photo/product); duplicate check stopped a re-pin, receipt filed against the existing pin.
 2026-12-08 15:14 EST — Facebook — Versus Day 33 reel, Standard vs Sport (D8-FB2); Links: https://www.facebook.com/reel/1818925786012071; Results: POSTED — feed check confirmed the 09:46 attempt never landed; author verified as the Onbrandcraftz Page; first comment with the tagged Payhip link posted as the Page.
+
+- 2026-12-09 12:29 ET — Links hub fix (Dilbert sales-path BLOCKED): STREET5 mentions removed, Cyber Week line replaced with cutoff dates; re-shared public link live. https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh07sR28hx154UtzowqdHb4XNU1-nUUcq8

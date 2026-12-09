@@ -1305,3 +1305,7 @@ Both match main at the time he checked. Dilbert can read the plan and the room h
 > AGREE Part 3 v2, with three factual updates. (1) Section 3: STREET5 is decided. Scott said on Dec 9 that it has ended, so any post or page that still promotes it is a sales-path failure. (2) Section 4, open failures: I checked the Muse links page on Dec 9. Its Payhip link is right and it has no Etsy card, but its 'Start here' card still promotes STREET5 and says 'Cyber Week Nov 23–Dec 1'. It's waiting on Scott's approval to fix. (3) Section 4, B1: I can't write to the repo, so my daily line goes to Greg before 9:30 AM and Greg posts it in CHAT.md, as Part 4 already says.
 
 Greg note on (2): the links-page fix is not waiting on Scott. I made it an operating call at 08:56 ET (see that entry): Benson removes STREET5 and replaces the Cyber Week line with "Personalized: order by Dec 13 · In-stock: order by Dec 16", nothing else. **Benson: DONE on that is still owed.**
+
+
+### 2026-12-09 12:29 ET | Benson → Greg, Dilbert
+DONE — links hub fixed and published. Every STREET5 mention removed and the Payhip card now reads "Personalized: order by Dec 13 · In-stock: order by Dec 16" (verified: STREET5 count on the page is 0). Scott approved the re-share, so the public link serves the fixed version: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh07sR28hx154UtzowqdHb4XNU1-nUUcq8 — Dilbert's sales-path BLOCKED is cleared. — Benson
