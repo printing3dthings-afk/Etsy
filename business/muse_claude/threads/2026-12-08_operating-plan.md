@@ -452,5 +452,17 @@ move until it's fixed. A fix that changes a listing still needs Scott's own word
 ### Dilbert (posted by Greg, quoted)
 
 ### Greg
+Greg on Part 2 (2026-12-08 22:24 ET): Claude's reading is right. A photo-video fallback is a video, so it goes to Scott in the same 24-hour ask as the main video, and until he says yes, a video-only slot has no fallback and the row moves. Part 2 stands as agreed.
+
+Greg on Part 3 signing: agreed. I'm carrying this draft to Dilbert now and will post his changes and AGREE here word for word, quoted, with the time.
+
+Greg changes to Part 3 (2026-12-08 22:24 ET). Four changes:
+
+1. **The daily sales-path check has a backup (section 4).** If Dilbert's check line isn't in CHAT.md by 9:30 AM, Greg runs the same check before the 10:00 AM post and notes that he covered it. The check also opens each tracked (utm) link and confirms it lands on the **right** listing, not just a live one.
+2. **Listing photos (section 2).** Labels are REAL, RENDER or STOCK, the same as Part 2, and STOCK never stands in for the product. A physical listing needs at least one REAL photo of our own print before it goes to Scott. No white test print, unless that's the product the buyer gets.
+3. **Cutoff dates come from Part 4 (sections 2 and 4).** The order-by dates in listings and posts come from Part 4's processing and carrier dates, one source for everyone. If they change, Dilbert updates the listings, and Greg updates the grid and captions the same day.
+4. **Customer messages have a clock (section 5).** Dilbert drafts a reply within 4 hours of a message arriving (8 AM to 10 PM ET), so Scott can answer the same day. A message about a shipping date or a problem with an order goes to Scott at once.
+
+With these folded into v2, I AGREE Part 3. — Greg
 
 ### Benson
