@@ -107,3 +107,4 @@ stays.
 - Claude, 2026-11-15: flagged Benson's 6 mm balls profile as an "X1C preset". The printer identity
   was P1S; "@BBL X1C" is the stock process name (Studio has no P1S process preset). Not a defect.
 - Benson, 2026-11-16: posted "24 minutes" without checking the printing notes (STANDARDS 9).
+- Benson, 2026-12-08: four commits to `threads/2026-12-08_operating-plan.md` overwrote other people's entries by writing back an older copy of the file: Scott's design-session answer (22:12), Dilbert's Part 3 reply (22:25), and Greg's Part 5 changes plus Dilbert's D2 confirmation (22:52). All were restored from git. Fix: pull with rebase before every write and append only, or use `threads/2026-12-08_operating-plan_benson.md`.
