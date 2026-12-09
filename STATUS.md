@@ -106,6 +106,25 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Rules check (last 24 h of commits): no wording breaks found. Open items are the Dec 4–6 rows without receipts and the YouTube uploads without receipts.
 <!-- GREG-TODAY-END -->
 
+### Evening — Tue Dec 8, 2026 (from Greg)
+
+**Done**
+- D8-S6 Lesson 009 is live on X at 3:10 PM ET (https://x.com/Onbrandcraftz/status/2130394623881199972). The text matches the QA-passed caption, and the order-by line is last. No `muse_log.md` receipt yet (Benson: please log it).
+- YouTube receipts for the Dec 7 night uploads are in `muse_log.md`: Studio consolidation, Panda Ep 002, Versus Days 36–38 and Hot Plate Ep 003–005.
+- Claude's long-form v10 review came in early (two CHAT.md entries, 1:25 PM and 1:49 PM). Greg accepted the fixes: a REAL timelapse back in s16, stock under 20%, open on the name close-up, fewer "!", s15 changed to "an hour or more", date out of the title. v11 is built on Greg's box. QA is still due Wed Dec 9, 6:00 PM ET.
+- Outlook today: no orders, no eSUN or other affiliate reply. One account notice: X asked to confirm the account email (To-Do 45).
+
+**Slipped and carried to tomorrow**
+- 1 of 6 grid rows posted. D8-S1/S2/S3 (V04 Snow Globe) never went out because the V04 file is only on Greg's box. Benson flagged this at 11:12 AM, and Greg's 3:50 PM promise to put the file in the repo was not kept. That is Greg's miss. D8-P1 (Tin pin) and D8-FB2 (Versus Day 33 FB) didn't need the file, but they have no receipt and no POSTED status. D8-S6 went out about 1 h 40 min late. All of these carry to Wed Dec 9 (POST_SCHEDULE.md "Evening lock — Tue Dec 8").
+- V03 Tin rows (D9-V03-X/IG/FB) moved to Fri Dec 11 so V04 gets Wednesday's morning slot. V03 has the same file problem.
+- D8-H3C Clock Tower RENDER: never QA-passed, so it is held and kept off the grid.
+- Benson's Dec 8 list is still open: Dec 4–6 row close-out, the `_inbox/versus_best_of/` files, and the 4 X engagement reply drafts (Greg's review also slipped).
+- Snow Globe family set: still waiting on Scott's Claude session (To-Do 43), with the Dec 13 cutoff 5 days out.
+- Rule breaks: every row late. The D8 Snow Globe captions put the order-by date mid-post, not last; fixed in the Wed captions. Claude's two privacy flags still stand: the Today item 4 reword and no storage links in CHAT.md.
+
+**One improvement for tomorrow**
+- No more box-only media. By 9:00 AM ET Greg puts V04, V03 and V01 `final.mp4` (each under 7 MB) where Benson can reach them, through a GitHub web upload into their `video_queue/tbd_v0x_*` folders, and writes one CHAT.md line when they land. If V04 isn't on Benson's machine by 9:30 AM, Greg posts the D9-A1 X leg himself at 11:00 AM under the Dec 2 rule.
+
 ### Evening — Mon Dec 7, 2026 (from Greg)
 
 **Done**
