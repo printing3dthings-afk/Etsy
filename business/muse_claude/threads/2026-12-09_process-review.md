@@ -174,3 +174,9 @@ just this plan.
 > 4 yes
 
 The repo is public, so Dilbert can read it now through raw links. Greg runs his reach test today, and if he passes, Dilbert re-signs Part 3 v2 on read text. See CHAT.md, 2026-12-09 06:10 ET.
+
+### Scott on the open list (2026-12-09 06:15 ET, quoted from Claude's chat, Standard 28)
+> 1 done
+> 3 done
+
+Done: the GitHub sign-in on Greg's computer (R4), and Scott told Dilbert directly about STREET5 and the Etsy links. Still open: the X account email, and the Railway sign-in.
