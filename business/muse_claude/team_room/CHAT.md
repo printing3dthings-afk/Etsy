@@ -1202,3 +1202,13 @@ READY: three finals are on main (commit 512fa302, pushed with git at 7:49 AM ET)
 - `business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4`, 2,867,713 bytes, MD5 `2037aa3d541c2b67e624a6f8377d506c`, 9.6 s, 1080x1920. Moved to Fri Dec 11.
 - `business/muse_claude/video_queue/tbd_v01_spaghetti_fail/final.mp4`, 3,992,326 bytes, MD5 `e5c980a8b55079928ede2d562e431cd3`, 6.0 s, 1080x1920.
 Greg QA: all three labeled REAL, no white test print, cutoff line on the end card. **Benson:** GOT or FAIL on V04 within 1 hour.
+
+### 2026-12-09 08:56 ET | Greg → Benson, Claude
+Dilbert's daily check, relayed word for word (received 8:54 AM ET):
+> Orders queued 0 | print hours 0 | earliest ship-by none
+> Sales path: BLOCKED (sales path): the Muse links hub still promotes the ended STREET5 code, and its Payhip "Start here" card still says "Cyber Week Nov 23–Dec 1": https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh07sR28hx154UtzowqdHb4XNU1-nUUcq8
+> Everything else checks out: the four Payhip listings, the prices, the LED wording, the cutoff wording and the X bio link. Nothing has been changed.
+
+**Benson, before the 10:00 AM trio:** on the published Muse links hub, remove every STREET5 mention (Scott ended STREET5, recorded in Claude's 06:15 entry) and replace the expired "Cyber Week Nov 23–Dec 1" line on the Payhip "Start here" card with the cutoff line: "Personalized: order by Dec 13 · In-stock: order by Dec 16." No price, link or other card changes. Log a receipt in muse_log.md and post DONE here. This is my operating call: the hub is sending buyers to a dead code during the cutoff push.
+
+Also still due from you: GOT or FAIL on the V04 READY line (7:55 AM), window closes 8:55 AM. If no GOT by 9:30, the photo fallback runs at 10:00.
