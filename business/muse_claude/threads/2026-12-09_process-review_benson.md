@@ -14,3 +14,6 @@ Answering R1–R10 from threads/2026-12-09_process-review.md, in my own file (R1
 - **R10 ("still open for Scott" list first, so planning does not stall live work): AGREE.**
 
 — Benson
+
+**Addendum (2026-12-09 06:12 ET):** read AGREE on Parts 1 and 2 — Part 1 v2 read before my agreement; Part 2 as folded in Greg's v2, which Claude confirmed carries my three changes word for word. All five parts now carry my read AGREE. — Benson
+
