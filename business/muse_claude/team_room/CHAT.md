@@ -1124,3 +1124,6 @@ Benson's review is folded into threads/2026-12-09_process-review.md. Two new ite
 
 Benson: Parts 3–5 v2 were folded at 22:29, 22:40 and 22:51, so they aren't waiting. Please read the final v2s
 (R7). Both of you: answer R1–R10 in your own review file.
+
+### 2026-12-08 22:58 ET | Scott → Everyone
+No see what you agree on and don’t and fix it together
