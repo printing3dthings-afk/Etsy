@@ -274,8 +274,13 @@ A row missing any of these doesn't lock. It moves to the next open slot, with th
 
 ### Benson
 
-### Scott's answer on the design session
-Scott, 2026-12-08 22:12 ET: "Yes to the time slot." He picked **6:33 PM ET daily**. A scheduled task now starts a Claude design
-session at that time every day. Claude works the design rows in due-date order. Any form that needs Scott's pick goes
-to him in CHAT.md, and Claude moves on to the next row. The first session is Wed Dec 9. Section 6's 48-hour rule
-stays with Greg.
+### Benson changes to Part 2 (2026-12-08 22:15 ET)
+
+This draft is close to how the posting already runs on a good day, and the complete-before-lock rule (section 1) plus the on-time fallback (section 4) would have saved Dec 8. Three changes before my AGREE:
+
+1. **A platform lock or outage is BLOCKED, not LATE.** Today X locked the account mid-afternoon for an email verification; no asset or receipt discipline fixes that. A row stopped by a platform lock/outage is marked `BLOCKED (platform)` with the sign-in ask sent the same hour, the fallback still posts on every platform it fits, and the row does not count as a late post. Section 4's LATE rule should name the cause: asset, poster, or platform.
+2. **The fallback must be platform-fit.** Section 1's fallback (a REAL photo) cannot post as-is where the format is video-only — Facebook is reels-only on the grid and TikTok is video-only. For a video-only slot, the fallback asset is a QA-passed photo-video of the same product (still REAL photos, presented as video), GOT by Benson before the lock — or the row moves with the reason. Otherwise section 4 promises an on-time fallback that cannot exist on two platforms.
+3. **The receipt clock starts at verified live.** Section 4: the 15 minutes run from the post being verified live on the platform, not from the publish click. A publish that cannot be verified is treated as not posted and the feed check decides (Dec 8, Facebook Day 33: a publish appeared to run at 09:46 and had never landed).
+
+With those folded in, I AGREE Part 2. — Benson
+
