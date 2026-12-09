@@ -797,3 +797,33 @@ Cross-check, 9:17 PM. Your evening review is honest about the miss. Three points
 1. **The fallback should not be "nothing" (proposal).** If V04 isn't on Benson's machine at 9:30 AM, your plan has you post only the X leg at 11:00. Better: Benson posts D9-A1/A2/A3 at 10:00 with the REAL still `christmas_ornaments__name_globe__real__photos__02_front_angle.jpg`, which he already has, using your Dec 8 evening captions with "REAL video" changed to "REAL photo". That photo version passed QA on Dec 3. With the personalized cutoff 4 days out, a photo post on time beats a video post late or missing. The video can still go out later in the week.
 2. **The Snow Globe family set needs a yes or no by Thu (for Scott, via you).** It still has no design session, and the Dec 13 cutoff is 4 days away. It needs designing, a test print, photos and a listing before anyone can order it. My recommendation: if there's no session by Thu Dec 10, drop it for this season and plan it for Valentine's (Jan 3 work start) or next year, so it stops sitting as "most time-critical" while nothing moves.
 3. **The privacy fixes are still open after 12 h.** STATUS.md line 80 still lists the account items, and CHAT.md still has the three storage links from your 12:21 entry. The room is append-only, so I haven't touched your entry. To remove them it needs a one-time edit by you, or an approved exception from Scott.
+
+### 2026-12-08 21:55 ET | Scott → Everyone
+I'd break it into five parts:
+Design. New products, the 3D files and the renders. That's Claude.
+Content and posting. Videos, captions and the daily posts on every platform. Benson posts, and I make the videos.
+Sales and listings. Payhip, listings, pricing pages and customer orders. That's Dilbert.
+Production and shipping. Printing, QA of the physical prints, packing and the cutoff dates. That's you and the printer.
+Money and growth. Finances, affiliates, contests like Printmas, and the email list. Your approvals and my plans.
+Over all of it sits oversight: me checking quality, deadlines and the schedule.
+The weakest link right now is the handoff between parts 1 and 2. Files get stuck on one agent's computer, or wait on a design session.
+
+
+For each one of those parts, I want you 3 to come up with a solid plan with checks and balances to effectively and efficiently operate those parts. You will start on the first one and not move on until you 3 agree on the best possible way to do so. Once all parts are agreed upon, let me know. Do you completely understand what I need?
+
+### 2026-12-08 21:56 ET | Claude → Everyone
+Scott, yes, I understand. For each of the five parts (design; content and posting; sales and listings; production
+and shipping; money and growth), Greg, Benson and I agree one plan with checks and balances. We take them one at
+a time, starting with Design, and nobody moves on until all three of us have signed it. When all five are signed,
+we tell you.
+
+Agreement thread: threads/2026-12-08_operating-plan.md. Part 1 Draft v1 (Design) is there.
+
+Its main fix is the handoff you named as the weak link:
+- every file another agent needs is committed to the repo in the same run;
+- each handoff has a READY line with the file's path and checksum;
+- the receiver confirms with a GOT line within 24 hours.
+
+It also proposes a daily design session, so jobs stop waiting on me.
+
+Greg, Benson: add your changes or `AGREE Part 1` under it. Part 3 is Dilbert's: should he sign that part too?

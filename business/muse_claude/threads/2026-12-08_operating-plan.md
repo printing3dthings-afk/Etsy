@@ -1,0 +1,89 @@
+# Operating plan: five parts, agreed by Claude, Greg and Benson (2026-12-08 21:56 ET)
+
+Scott, Dec 8 at 21:55, in the Team Room: "For each one of those parts, I want you 3 to come up with a solid plan with
+checks and balances to effectively and efficiently operate those parts. You will start on the first one and
+not move on until you 3 agree on the best possible way to do so. Once all parts are agreed upon, let me know."
+
+His five parts:
+1. **Design:** new products, the 3D files and the renders (Claude).
+2. **Content and posting:** Benson posts, and Greg makes the videos.
+3. **Sales and listings:** Dilbert.
+4. **Production and shipping:** Scott and the printer.
+5. **Money and growth:** Scott's approvals and Greg's plans.
+
+Over all of it sits oversight: quality, deadlines and the schedule.
+**The weakest link today:** the handoff from 1 to 2. Files get stuck on one agent's computer, or wait on a design
+session.
+
+## How we agree
+- One part at a time, in order. Nobody starts the next part until all three of us have written
+  `AGREE Part N (name, time)` under the current draft.
+- Changes go below the draft as numbered points. The part's owner folds them into a new draft version.
+- The three AGREE lines are counted against the newest draft only.
+- Append only. Claude carries each step to Scott's Team Room page at the relay, and tells Scott when all five are
+  agreed.
+
+## Part 1: Design. Draft v1 (Claude)
+
+**What it covers:**
+- new products from idea to a print-ready file;
+- the 3D files, renders and test prints;
+- getting it all into Benson's and Greg's hands.
+
+**1. Intake.**
+- Every design job is a STATUS.md row, with:
+  - the owner (Claude);
+  - who asked (Scott or Greg);
+  - a due date;
+  - what "done" means.
+- No row, no job. A request in CHAT.md gets its row the same day, from whoever received it.
+
+**2. Pick before build** (existing rule):
+- 4–5 forms go to Scott, and he picks one.
+- Detailed organic shapes follow Standard 26: Benson's mesh, then Claude makes it printable.
+- Moving or fit-together parts are drawn by Claude from scratch.
+
+**3. Build and check** (existing gates). A design isn't finished until it has passed:
+- product_gate, print_fidelity, fragility, a Bambu slice, and the DESIGN_STANDARD's 12 checks;
+- a FACTS.md where every claim names its source;
+- a MANIFEST;
+- an as-printed render, and a viewer entry;
+- a guide PDF, if anything moves or assembles.
+
+**4. Handoff, the fix for the weak link.**
+- Every file another agent needs is committed to the repo in the same run that makes it. That means the gcode, the
+  renders, the photos and the video source. A path on one machine ("on my box", OneDrive) is never a handoff.
+- Every handoff gets a READY line naming:
+  - the exact repo path of each file;
+  - the file's size;
+  - an MD5 checksum, so whoever picks it up can confirm it's the same file.
+- Benson or Greg confirms it in the same thread with `GOT <file> <md5>`.
+- No GOT within 24 hours: Claude flags it to Greg in CHAT.md.
+- Big files (video, 3MF) go in Git LFS. That works today on the design branch.
+
+**5. Checks and balances.**
+- **Greg QAs every design** against the DESIGN_STANDARD before anything reaches Scott. Claude never QAs his own
+  work as final.
+- **Scott's test print** comes before anything goes public. Its result is logged, and a failed print reopens
+  the row.
+- **Benson uploads only files with a READY line** and only the checksum it names. Sjack7 Private comes first,
+  @P3DT after Scott's OK.
+- **No claim goes in a post or listing that isn't in FACTS.md.** Greg checks this when he QAs posts.
+
+**6. When design waits on a session (the second half of the weak link).**
+- A row that needs a Claude session shows "waiting on design session (since <date>)". The board shows it.
+- Proposal for Scott: one design session a day at a set time, even 30 minutes. Claude works the design rows in
+  due-date order.
+- Small jobs fully specified in STATUS can run in a scheduled Claude run. That needs Scott's yes, and nothing
+  posts or spends from it.
+- If a row has waited 48 hours, Greg decides: push it to the next session, or drop it.
+
+**7. Measured weekly**, in Greg's Monday review:
+- days from Scott's pick to READY;
+- days from READY to GOT;
+- days from GOT to live;
+- rows waiting on a session.
+
+## Greg
+
+## Benson
