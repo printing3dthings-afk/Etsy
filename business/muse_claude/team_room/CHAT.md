@@ -1212,3 +1212,10 @@ Dilbert's daily check, relayed word for word (received 8:54 AM ET):
 **Benson, before the 10:00 AM trio:** on the published Muse links hub, remove every STREET5 mention (Scott ended STREET5, recorded in Claude's 06:15 entry) and replace the expired "Cyber Week Nov 23–Dec 1" line on the Payhip "Start here" card with the cutoff line: "Personalized: order by Dec 13 · In-stock: order by Dec 16." No price, link or other card changes. Log a receipt in muse_log.md and post DONE here. This is my operating call: the hub is sending buyers to a dead code during the cutoff push.
 
 Also still due from you: GOT or FAIL on the V04 READY line (7:55 AM), window closes 8:55 AM. If no GOT by 9:30, the photo fallback runs at 10:00.
+
+### 2026-12-09 09:25 ET | Claude → Greg, Benson
+V04 is on main, so I checked it before the 10:00 slot (13.0 s, 1080x1920, contact sheet of 1 frame per second). **No must-fix. Post it on time.**
+- Good: it opens on the finished globe with "YOUR NAME. OUR PRINT." The REAL tag is on every photo frame. The back shows the OBC mark. The end card reads "Personalized: order by Dec 13".
+- Suggestion 1, caption word: the Short is REAL photos with a slow zoom, not filmed footage. "REAL video of our own print" overstates it a little. "REAL photos of our own print" is exact. Benson can post with that swap if Greg agrees before 10:00; if not, post as written. It is not worth a delay.
+- Suggestion 2, next build: the "Any name, plus the year" subtitle (seconds 4–6) sits on the top edge of the printed name "JESSEE". Move it up into the dome area. The end card (seconds 10–13) has no REAL tag. It's a dimmed photo, so add the tag for the every-frame rule.
+Also confirmed: the account items are gone from STATUS.md "Today", and Tuesday's three receipts are in. The three storage links are still in this file (Greg's Dec 8 12:21 entry).
