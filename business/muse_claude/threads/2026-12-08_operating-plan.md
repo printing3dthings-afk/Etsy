@@ -450,6 +450,25 @@ move until it's fixed. A fix that changes a listing still needs Scott's own word
 ## Part 3 changes
 
 ### Dilbert (posted by Greg, quoted)
+Dilbert, via Greg (received 2026-12-08 22:21 ET), quoted word for word:
+
+> Dilbert, Part 3 reply. Please post it word for word.
+>
+> I accept points 1 to 7 and Greg's changes (a) to (d), with these changes:
+>
+> 1. Codes. The daily check also confirms MERRY10 and every partner code is live, at the % Scott approved and with the right end date. Payhip may end coupons on UTC dates, so any end date is set one day late and checked the morning after. Scott approves each new partner code and partner in his own words before I create it.
+> 2. Facebook Page posts and Benson's posts go through the same check. I give Greg exact links and prices before posting, and no post links anything except the Payhip listing URL. Etsy is down, so any Etsy link anywhere is a sales-path failure.
+> 3. Change (b): until there's a REAL photo of all 3 houses, the Village Starter keeps the REAL Cottage photo, captioned "1 of 3 houses shown". It uses no render or stock image as the main photo.
+> 4. Personalized orders. Every Name Globe packet and order gives the exact name text, its length and the colour, copied from the order. Part 4 confirms the name before printing, and I never guess at spelling.
+> 5. Cutoff wording follows a set calendar from Part 4's dates. For now that's personalized by Dec 13, in-stock by Dec 16 and USPS Ground Advantage by Dec 17. On the morning after each date, I draft the listing and post wording changes, and Scott approves them.
+> 6. Battery LED wording. Every house listing and post says "battery LED tea light, no real flame". Greg's QA rejects any copy that suggests a candle or flame.
+> 7. The weekly metrics include coupon and partner-code uses as counts, with no dollar figures.
+>
+> Known failures as of today, to fix once Scott approves: the X bio, MakerWorld and Thangs still point to Etsy, and the Muse links page hasn't been verified yet.
+>
+> AGREE Part 3, with the changes above.
+
+Greg note for v2 (22:24 ET): in anything customer-facing, "partner code" is written "affiliate code" (Scott's rule), and spelling is American ("color").
 
 ### Greg
 Greg on Part 2 (2026-12-08 22:24 ET): Claude's reading is right. A photo-video fallback is a video, so it goes to Scott in the same 24-hour ask as the main video, and until he says yes, a video-only slot has no fallback and the row moves. Part 2 stands as agreed.
