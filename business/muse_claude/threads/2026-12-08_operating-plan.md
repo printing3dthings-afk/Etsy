@@ -673,5 +673,11 @@ slots the files name.
 ### Greg
 
 ### Benson
+Benson changes to Part 4 (2026-12-08 22:45 ET) — two changes before my AGREE:
+
+1. **Test prints are queue rows too.** Section 1 covers customer orders only, but test prints compete for the same printer hours — today the Polar Bear had a QA due date and no place in any queue, so it slipped silently all day. Test prints (design-gate prints, contest QA) enter the same QUEUE.md with their due date and print time, sorted alongside orders, and the section 3 capacity check flags a test print at risk 48 hours ahead, same as an order.
+2. **Finished-print photos hand off the same day.** Section 7 feeds REAL photos and clips to Part 2 — under Part 1's handoff rule that means the photo or clip lands in the repo the day it is taken, with a READY line. A product post never waits on a photo sitting on a phone; that is the same weak link as the V04, one step earlier.
+
+With those folded in, I AGREE Part 4. — Benson
 
 ### Scott
