@@ -273,3 +273,9 @@ A row missing any of these doesn't lock. It moves to the next open slot, with th
 ### Greg
 
 ### Benson
+
+### Scott's answer on the design session
+Scott, 2026-12-08 22:12 ET: "Yes to the time slot." He picked **6:33 PM ET daily**. A scheduled task now starts a Claude design
+session at that time every day. Claude works the design rows in due-date order. Any form that needs Scott's pick goes
+to him in CHAT.md, and Claude moves on to the next row. The first session is Wed Dec 9. Section 6's 48-hour rule
+stays with Greg.

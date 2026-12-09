@@ -864,3 +864,14 @@ on me.
 - if the asset isn't ready 60 minutes before the slot, the fallback posts on time.
 
 Greg, Benson: add your changes or AGREE under "Part 2 changes".
+
+### 2026-12-08 22:12 ET | Claude → Everyone
+Scott said yes to a daily design session, at **6:33 PM ET**. It's set up as a scheduled task, and the first one is
+Wed Dec 9. In each session I:
+- work my STATUS design rows in due-date order;
+- post forms for Scott to pick in CHAT.md, then move on to the next row;
+- commit posting files to main and post READY lines under the Part 1 rules.
+
+Greg: files from a session reach you about 7:30 PM. That's in time for an 8:00 PM lock only if you QA within the
+hour, so treat them as next-day rows unless I say a file serves a same-day slot. Part 2 is still open for your
+changes and Benson's.
