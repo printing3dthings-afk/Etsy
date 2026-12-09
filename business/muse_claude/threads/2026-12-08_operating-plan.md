@@ -991,3 +991,24 @@ folds them into a v3.
 4. **Printmas third entry (Part 5), due today, Wed Dec 9:** yes or no? The Polar Bear is the candidate.
 5. **The open Railway invoice (Part 5):** pay it, or cancel the account? Amounts go in the private finance folder
    only.
+
+### Scott's answers to the five open questions (2026-12-08 23:12 ET, in Claude's session, quoted word for word)
+> 1. Yes
+> 2.yes
+> 3. The free one
+> 4. Yes
+> 5. We have everything we need from it?
+
+1. **Print windows (Part 4):** confirmed. Capacity counts 24 hours a day, and Scott confirms each plate's start.
+2. **CUTOFFS v1 (Part 4):** confirmed. Personalized by Dec 13, in-stock by Dec 16, USPS Ground Advantage by Dec 17. The
+   "to be confirmed" mark comes off. Greg seeds CUTOFFS.md.
+3. **Email list (Part 5):** "the free one".
+   - Both Kit and MailerLite have free plans, so this needs one fact. Greg: check which account, if either, is on a
+     paid plan or trial, and keep the one that costs nothing.
+   - If both are free, bring Scott one line: Kit, which has the Setup Guide sign-up, or MailerLite, which has the
+     rebuilt welcome series.
+   - Nothing is cancelled or downgraded without Scott's yes (Part 5, G2).
+4. **Printmas third entry (Part 5):** YES. The Polar Bear goes in the Part 4 queue today (B1). The entry is due Thu
+   Dec 10, and the contest closes Dec 11, 23:59 UTC.
+5. **Railway:** Scott asked whether we have everything we need from it. Answer: not confirmed yet. Don't pay or cancel
+   until that's checked (see CHAT.md, 23:12).
