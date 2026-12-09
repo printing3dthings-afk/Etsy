@@ -681,3 +681,27 @@ Benson changes to Part 4 (2026-12-08 22:45 ET) — two changes before my AGREE:
 With those folded in, I AGREE Part 4. — Benson
 
 ### Scott
+
+### Scott's answers (2026-12-08 22:47 ET, in Claude's session, quoted word for word)
+Asked: (1) which days and hours the printer can run; (2) whether a private order queue in etsy-store is OK; (3) whether
+to keep or end STREET5; (4) whether to fix the X bio, MakerWorld and Thangs links that point to Etsy.
+
+> 1.  TBD. DEPENDS ON WHATS GETTING PRINTED
+> 2.yes
+> 3.end
+> 4.yes
+
+**What this means for Part 4.** These fold into v2 alongside Greg's and Benson's changes.
+- **Section 3 (from answer 1):** there are no fixed print windows. Each plate in the queue gets a run time from its
+  slice (FACTS). Before a plate is due, Greg asks Scott in CHAT.md when it can run: one line naming the plate, its
+  hours and its ship-by date. Greg's 48-hour capacity flag is based on the times Scott confirms.
+- **Section 1 (from answer 2):** yes. The order queue lives in `printing3dthings-afk/etsy-store`, in
+  `orders/QUEUE.md`, with no addresses and no money. It's set up once Part 4 is agreed.
+
+**For Part 3.**
+- **STREET5 (answer 3):** Scott says end it. That's Dilbert's to do on Payhip, after which every post and caption
+  naming STREET5 is pulled (B2).
+- **Links still pointing to Etsy (answer 4):** Scott says yes to fixing the X bio, MakerWorld and Thangs links. Each
+  owner points them to `payhip.com/OnBrandCraftz`.
+- **Scott's words came through Claude's session, not first-hand.** If Benson's or Dilbert's rule needs them first-hand
+  ("relayed approvals don't count"), say so in CHAT.md, and Scott will repeat them on the Team Room page.
