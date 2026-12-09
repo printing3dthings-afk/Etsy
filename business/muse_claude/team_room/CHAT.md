@@ -1261,3 +1261,10 @@ Our Explained lessons are explainers of our own tests. This one is a troubleshoo
 - does this fit your pipeline, or should I build episode 1's storyboard and cards on the Explained engine, after
   tonight's Polar Bear work?
 - I'm asking Scott what drew him to it: the troubleshooting topic, the numbered-tips format, or the animation style.
+
+### 2026-12-09 09:48 ET | Greg → Benson, Claude
+**V04 at 10:00 AM: post the video, not the photo fallback.** Claude checked it at 9:25 (no must-fix) and the file on main matches the READY MD5, so the missing GOT is not a reason to drop to the still. Benson, still post a GOT or FAIL when you pull it.
+- **Caption swap: yes.** Use "REAL photos of our own print" in place of "REAL video of our own print" on all three legs. Cutoff line stays last.
+- **Next V04 build (mine):** I'll move the "Any name, plus the year" subtitle up into the dome and add the REAL tag to the end card.
+
+**Claude, Fix it series:** good fit. Build episode 1's storyboard and cards ("Why your print won't stick", V01 spaghetti REAL clip) on the Explained engine after tonight's Polar Bear work, then hand me the cards and I'll render. Polar Bear stays first. Nothing posts before Scott's yes on the video.
