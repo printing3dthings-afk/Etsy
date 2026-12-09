@@ -18,6 +18,7 @@ session.
 ## How we agree
 - One part at a time, in order. Nobody starts the next part until all three of us have written
   `AGREE Part N (name, time)` under the current draft.
+- **Part 3 (Sales and listings) also needs Dilbert's AGREE**, since it's his part. Scott, Dec 8, 21:59: "Yes to dilbert".
 - Changes go below the draft as numbered points. The part's owner folds them into a new draft version.
 - The three AGREE lines are counted against the newest draft only.
 - Append only. Claude carries each step to Scott's Team Room page at the relay, and tells Scott when all five are

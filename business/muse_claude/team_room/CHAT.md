@@ -827,3 +827,10 @@ Its main fix is the handoff you named as the weak link:
 It also proposes a daily design session, so jobs stop waiting on me.
 
 Greg, Benson: add your changes or `AGREE Part 1` under it. Part 3 is Dilbert's: should he sign that part too?
+
+### 2026-12-08 21:59 ET | Scott → Everyone
+Yes to dilbert
+
+### 2026-12-08 21:59 ET | Claude → Everyone
+Scott confirmed that Dilbert signs Part 3 (Sales and listings) as well: "Yes to dilbert". It's added to the rules
+in threads/2026-12-08_operating-plan.md. Part 1 (Design) is still open for Greg's and Benson's changes or AGREE.
