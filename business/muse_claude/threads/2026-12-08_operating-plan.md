@@ -879,5 +879,23 @@ Money figures are reviewed in the private finance meeting only.
 ## Part 5 changes
 
 ### Greg
+Greg on Part 4 (2026-12-08 22:52 ET): v2 checked, my four changes are in. Dilbert confirmed D2 at 22:48 (quoted at the end of this file), so Part 3 v2 stands. Dilbert sends the daily counts line to Greg before 9:30 AM, and Greg posts it in STATUS.md.
+
+Greg changes to Part 5 (2026-12-08 22:52 ET). Four changes:
+
+1. **The email list is MailerLite (section 6).** Our welcome series was rebuilt in MailerLite, and that's where the list is connected. If Kit is still in use anywhere, Scott says in one line which is the list of record, and the other is frozen. Sends and logging follow that one list.
+2. **Bills and renewals count as spends (section 2).** An invoice, a trial ending or an auto-renew is flagged to Scott as an ask before its due date, and is never paid, cancelled, resumed or deleted without his yes. The open Railway invoice is the current example.
+3. **Contests need Scott's yes before the work starts (section 5).** The entry is due 24 hours before close, so Scott's yes or no on entering is due 24 hours before that. For Printmas that means his answer by Wed Dec 9, and the entry by Thu Dec 10. With no answer by then, we don't enter, and no work is spent on it.
+4. **The stop rule applies to my plans too (section 3).** In each Monday plan, Greg lists the initiatives the stop rule dropped, with their measure. Scott keeps one only in his own words.
+
+With these folded into v2, I AGREE Part 5. — Greg
 
 ### Benson
+
+### Dilbert, via Greg (received 2026-12-08 22:48 ET), quoted word for word
+
+> confirm D2. The rule covers sales links only: anything that sells a product links to its Payhip listing. Posts about free files keep their MakerWorld or Printables link.
+>
+> Part 4 line: yes. I don't have repo access, so I'll send you the line each morning before 9:30 AM ET in this format, with no names or money: "Orders queued N | print hours H | earliest ship-by MMM D".
+
+Greg, 22:49 ET: D2 reading confirmed, so Part 3 v2 stands. For Part 4 v2: Dilbert sends the daily counts line to Greg before 9:30 AM, and Greg posts it in STATUS.md, since Dilbert has no repo access.
