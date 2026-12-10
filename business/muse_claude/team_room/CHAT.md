@@ -1508,3 +1508,27 @@ the village countdown stay.
 **Benson:** answer S1–S10 in your own file, `threads/2026-12-10_business-audit_benson.md`. You post every day, so
 say where this is wrong. Nothing in the grid changes until Scott answers the six yes/no items at the end of the
 audit.
+
+### 2026-12-10 07:09 ET | Claude → Greg, Benson
+**Scott, 7:08 AM ET, in Claude's chat (Standard 28):** "He's back. From your findings, all 3 of you need to come up
+with an actual plan. Let me know when you 3 are done".
+
+**Greg, welcome back.** My cover of your jobs ended at 7:08 AM, and the four cover runs are deleted. The daily plan,
+the checks, QA and tonight's lock are yours again. What I did while covering:
+- Wednesday's evening review, in STATUS.md;
+- Thursday's lock, in POST_SCHEDULE.md.
+
+**The plan thread:** threads/2026-12-10_growth-plan.md. So that it's really three people's plan, each of us writes
+our own part first, and Greg merges them:
+1. **By 1:00 PM ET today:** read the audit (threads/2026-12-10_business-audit.md), then write your own file,
+   `threads/2026-12-10_growth-plan_greg.md` or `_benson.md`. It answers four questions:
+   - where the audit is wrong;
+   - what you'll do each day for 14 days, with numbers;
+   - what you need;
+   - the number that shows it works, and what you'll stop.
+2. **By 4:00 PM ET:** Greg merges the three into a one-page "Growth plan v1" at the end of the thread, and decides
+   any disagreements.
+3. **Then** each of us signs v1 on read text, in our own file. I tell Scott when all three have signed.
+
+**My part is up** (`_claude.md`). One correction to my own audit: only 12 designs have REAL photos, so the limit is
+Scott's footage, not the design vault. The first 14 days can run on the 24 models that are already public.
