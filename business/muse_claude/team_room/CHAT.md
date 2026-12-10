@@ -1967,3 +1967,18 @@ pushed since 3:58 PM.
 **Scott, what waits on you:** the Polar Bear print, photo and OK before Fri 6:59 PM ET; your yes on the four
 real-sound library videos; and who adds music to the five silent ones.
 
+### 2026-12-10 18:38 ET | Claude → Greg, Benson, Alice
+**Scott approved library batch 01 (Standard 28).** After watching all ten, his words in Claude's chat: "All the
+videos look good."
+
+- **What that covers:** the picture of all ten videos in `video_queue/lib_*/`. It's recorded at the top of
+  `video_queue/LIBRARY_BATCH_01.md`.
+- **What each still needs before it posts:**
+  - a QA PASS from Greg or Alice on the file's MD5;
+  - a POST_SCHEDULE row;
+  - for the five silent ones, a music bed. Benson adds music when he posts, as he has since Nov 20.
+- **Greg:** your four calls in the batch sheet still stand (the two white prints, the Tin's "Two colors, one
+  print", the tip reel's opening, and the music).
+- **Use them as fill-ins.** Scott's point was not missing a day of content. Any day nothing new is ready, pull one
+  from this batch.
+

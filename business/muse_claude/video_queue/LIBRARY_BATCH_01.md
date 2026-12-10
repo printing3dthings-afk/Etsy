@@ -12,8 +12,10 @@ animated tip card.
 and are **not ready to post** until a music bed is added (standard rule 10). I can't judge music by ear, so I
 did not make one up.
 
-**Nothing here is approved to post** except where the Status column says so. Scott approves the batch; Greg and
-Alice QA it first.
+**Scott approved the batch, Dec 10 (recorded 2026-12-10 18:38 ET).** After watching all ten, his words in Claude's chat:
+**"All the videos look good."** That is his yes on the picture of all ten. Before any one posts it still needs:
+Greg's or Alice's QA PASS on the file's MD5, a POST_SCHEDULE row, and, for the five silent ones, a music bed
+(Benson adds music when he posts, the standing rule since Nov 20). The Status column below predates his yes.
 
 | # | Folder | What it is | Length | Sound from the real clips | Label on screen | Bytes | MD5 | Status |
 |---|---|---|---|---|---|---|---|---|
