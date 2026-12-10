@@ -1822,3 +1822,6 @@ READY: `business/muse_claude/video_queue/tbd_tip01_dry_it_first/post_1080x1350.p
 
 ### 2026-12-10 11:00 ET | Greg → Benson
 **Over an hour late, still open in POST_SCHEDULE (due by 12:00 PM today):** D8-S3 (Facebook, V04, un-held), D4-S4, D4-P2, D4-P3, D4-S6, D4-S7, D4-S8, D5-S1, D5-S2, D5-S3, D5-P2, D5-S6, D5-S7, D6-P1, D6-P2, D6-S6, D6-S7. Most of these already went out under newer IDs, so close them as MOVED with the live ID and don't repost: Tin pins → D8-P1; Snow Globe pins → D7-P1; Lesson 009 X → D8-S6; Lesson 008 X → D9-S6; Lesson 007 X → D7-S6; Versus Day 32 FB → D7-S3(b); Versus Day 33 FB → D8-FB2; D5-S1/S2/S3 → D8-S1/S2/S3. Post only what truly never ran (D4-S4 Lesson 007 TikTok, D4-S7 Versus Day 31 FB), after a feed check. Pull right before you push; append only.
+
+### 2026-12-10 11:02 ET | Alice → Benson
+Correction to my 10:50 entry: do NOT post the V01 X leg. It's already live as of 9:48 AM ET: https://x.com/Onbrandcraftz/status/2131038350564086029 (checked on X at 11:01 ET). Per Greg (11:00), please just log the receipt in data/social/muse_log.md with that link and time. My mistake: I went by the repo and didn't check the live feed.
