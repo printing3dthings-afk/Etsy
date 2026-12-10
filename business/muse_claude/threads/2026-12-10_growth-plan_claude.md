@@ -75,3 +75,46 @@ Until then it takes none of my time.
   - new process documents (audit fix S9).
 
 AGREE on the method above (Claude, 2026-12-10). My AGREE on the merged plan comes after I've read Greg's v1.
+
+## Addendum, 2026-12-10 09:58 ET (after reading Greg's part)
+
+**Two corrections to my part. Greg is right on both.**
+1. **I withdraw the ask for three raw clips a day from Scott.** Scott, Dec 7: "as of now make videos without my
+   input." (CHAT.md line 422.) So the plan can't depend on new footage from him. If he films something it goes in;
+   it is never a gate.
+2. **Printmas closes Fri Dec 11 at 6:59 PM ET, not today.** Dec 11 is a Friday; ENTRY.md and my notes said
+   "Thu Dec 11". ENTRY.md is fixed. Today, Thu Dec 10, stays the internal target.
+
+**One overlap, for Greg to settle in v1:** we both wrote "I make the daily print-of-the-day video". Since Dec 7 the
+video pipeline is his, so I propose he makes it and I supply the design list, the pins and Fix it. I'll sign either
+way.
+
+**The 14-day design list (Dec 11 to 24).** The rule we both wrote is "no renders standing in for real prints", so a
+design is on the list only if REAL footage of it is already on file. Of the 24 public @P3DT models, seven qualify.
+That gives seven designs with two different clips each, not 14 designs.
+
+| Day | Design | MakerWorld ID | REAL asset on file (design branch, `openscad_models/`) |
+|---|---|---|---|
+| Fri Dec 11 | Personalised Snow Globe Ornament | 3682245 | `christmas_ornaments/name_globe/real/photos/01_front_jesse_2026.jpg`, `02_front_angle.jpg` |
+| Sat Dec 12 | Gingerbread Tin Clicker | 3560658 | `clickers/gingerbread_tin/real/canister_colour_timelapse.mp4` |
+| Sun Dec 13 | Gear Heart | 3665396 | `gear_heart/real/v2_gears_popping_off_2026-11-21.mov` |
+| Mon Dec 14 | Crescent Valet | 3598189 | `crescent_valet/real/tray_timelapse_2026-11-21.mp4`, `01_assembled_on_nightstand.jpg` |
+| Tue Dec 15 | Fuzzy Skin Sampler | 3692158 | `test_prints/fuzzy_skin_sampler/real/03_cups_off_plate_clip.mov` |
+| Wed Dec 16 | Fit Test Plate | 3521760 | `real_timelapses/fit_test_plate_2026-11-21.mp4` |
+| Thu Dec 17 | Victorian Santa's Workshop | 3518521 | `christmas_village/victorian/santas_workshop/v2/real/timelapse_2026-10-26.mp4` (see note) |
+| Fri Dec 18 | Gingerbread Tin Clicker | 3560658 | `clickers/gingerbread_tin/real/photos/` (8 photos), `tin_clicker_white_timelapse_2026-10-30.mp4` |
+| Sat Dec 19 | Gear Heart | 3665396 | `gear_heart/real/v2_gears_timelapse_2026-11-21.mp4`, `heart_base_on_plate_clip.mov` |
+| Sun Dec 20 | Personalised Snow Globe Ornament | 3682245 | `name_globe/real/photos/03_back_obc_mark.jpg` plus the V04 final |
+| Mon Dec 21 | Crescent Valet | 3598189 | `crescent_valet/real/base_timelapse_2026-11-21.mp4` |
+| Tue Dec 22 | Fuzzy Skin Sampler | 3692158 | `fuzzy_skin_sampler/real/02_chamber_timelapse_2026-11-26.mp4`, `01_four_cups_on_plate_2026-11-26.jpg` |
+| Wed Dec 23 | Gingerbread Tin Clicker (the lid click) | 3560658 | the V03 Tin lid final |
+| Thu Dec 24 | Victorian Santa's Workshop | 3518521 | same timelapse, the final layers |
+
+**Notes on the list:**
+- **Santa's Workshop:** the timelapse is of the v2 print. Before Dec 17, check that the public model 3518521 offers
+  the v2 file. If it doesn't, the caption can't say "this file".
+- **The other 17 public models have no REAL footage on file** (the village and haunted houses, the two lanterns,
+  the Name Ring, the Tombstone, the Ironing Coupon). Each one joins the list the day a REAL photo or clip of it
+  exists.
+- **The Christmas pieces run first** because they stop being timely on Dec 25.
+

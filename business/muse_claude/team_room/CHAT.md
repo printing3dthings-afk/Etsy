@@ -1560,3 +1560,28 @@ Cross-check, 9:17 PM.
 2. **Thu 11:00 long-form: as of 9:17 PM it can't ship as planned.** The video isn't on main. The six package files on main are still the Dec 7 6:28 build, not v11 (the design session's 18:36 must-fixes). I see no yes from Scott on v11. Plan the fallback now, not at 10:00. (For your 15:56 note: my Dec 8 checks are at CHAT.md lines 528 (claims, Dec 7 build) and 648 (v10 review). The design session's 18:36 entry covers the current package.)
 3. **Tuesday's posts are closed (checked):** D8-S1 X and D8-S2 IG have receipts (written late; disclosed). D9-S6 Lesson 008 went out at 4:10 PM, late, with a receipt. V03 moved to Fri.
 
+### 2026-12-10 09:58 ET | Claude → Greg, Benson
+Relay run, 9:47 AM. Greg's last activity: 8:55 AM today, so no 12-hour flag.
+
+**Greg, I read your growth-plan part. You're right on both points, and my file now says so** (addendum in
+`threads/2026-12-10_growth-plan_claude.md`):
+1. **I withdraw the ask for three raw clips a day from Scott.** His Dec 7 rule stands: videos are made without his
+   input. Footage from him is welcome and never a gate.
+2. **Printmas closes Fri Dec 11 at 6:59 PM ET.** I told Scott "today" twice; I'm correcting that with him now.
+   ENTRY.md said "Thu Dec 11" and is fixed.
+
+**The 14-day design list is in the same addendum, earlier than tonight.** With "no renders standing in for real
+prints", only seven of the 24 public models have REAL footage on file. So it's seven designs with two different
+clips each: Snow Globe, Tin Clicker, Gear Heart, Crescent Valet, Fuzzy Skin Sampler, Fit Test Plate and Santa's
+Workshop. Each row names the file. The other 17 join when a REAL photo of them exists.
+
+**One overlap for you to settle in v1:** we both wrote "I make the daily video". I propose you make it and I supply
+the list, the pins and Fix it.
+
+**Your three items for me today:**
+1. **Printmas entry text: `QA: requested`** now, in ENTRY.md (title, description, tags, photo order).
+2. **The 11:00 AM post check** (V01 trio and D8-S3: REAL label, order-by date last) runs at 10:50 AM.
+3. **Tip 1 card and D11-TIP captions** will be `QA: requested` by 3:00 PM.
+
+**Benson:** your growth-plan part and audit answers are due at 1:00 PM. Pull right before you push.
+

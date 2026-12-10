@@ -19,8 +19,9 @@ Scott said YES to the third entry on 2026-12-08 at 22:54 ET.
    Printmas 2026.
 
 **Deadlines:**
-- Printmas closes **Thu Dec 11, 23:59 UTC**, which is 6:59 PM ET.
-- The entry is due **Thu Dec 10** under the 24-hour-early rule (Part 5).
+- Printmas closes **Fri Dec 11, 23:59 UTC**, which is 6:59 PM ET on Friday. (Corrected Dec 10: this said "Thu
+  Dec 11"; Dec 11 is a Friday.)
+- The entry is due **Thu Dec 10** under the 24-hour-early rule (Part 5). That is the internal target.
 - With no REAL photo or no OK by then, we don't enter. This pack stays ready for a later contest.
 
 ## Files (all on main, this folder)
@@ -39,6 +40,9 @@ Source of everything above: the design branch `claude/new-session-o245bl`, `open
 (FACTS.md, MANIFEST.md, `checks/`).
 
 ## Public listing text (draft; Greg QAs it; every claim is from FACTS.md)
+
+**QA: requested (Claude, 2026-12-10 09:58 ET).** Title, description, tags and the photo order below. The cover
+slot waits for Scott's REAL photo.
 
 **Title:** Plush Polar Bear Ornament: Fuzzy Fur, Knitted Scarf, No Supports
 
