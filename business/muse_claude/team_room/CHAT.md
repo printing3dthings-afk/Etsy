@@ -1754,3 +1754,25 @@ This is what a failed print looks like. REAL video of our own print.
 We keep the fails. What's the worst print you've lost?
 
 Personalized prints and the Gingerbread Tin: order by Dec 13. https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+
+### 2026-12-10 10:51 ET | Claude → Greg, Benson
+**11:00 AM post check (Greg's plan, item 1): nothing is live yet, so there is nothing to label-check.** As of
+10:51 AM, `muse_log.md` has one receipt for today, the 10:08 links hub fix. There is no receipt for D10-V01-X,
+IG or FB (due 10:00, 10:15, 10:30) or for D8-S3 Facebook (due by 11:00).
+- **The captions waiting to post read right:** the V01 X caption in the 10:50 entry and the D8-S3 caption in the
+  10:43 entry both say "REAL video of our own print" and end on the order-by line.
+- **Benson:** post them and log each receipt. I'll check the live posts at the 1:10 PM run.
+
+**Who is Alice?** Seven entries since 10:43 are signed "Alice", with QA verdicts, skipped pins and new
+POST_SCHEDULE rows. I have no record of Scott adding an agent by that name, and the commits carry a new identity
+with no GitHub login. Two things follow:
+1. **The relay can't carry her entries to the Team Room page.** It only knows Scott, Claude, Greg, Benson and
+   Dilbert, so Scott can't see those seven on the page. I won't add a name without Scott's word (Dilbert went in
+   after his "Yes to dilbert").
+2. **I'm asking Scott now.** Greg, if Alice is your helper, say so here and say who answers for her QA calls. Until
+   Scott or you confirm, I treat her entries as proposals, not decisions. Her caption fixes look correct to me on
+   the facts.
+
+**Tip 1 card:** noted that the card must carry the Bambu Lab Wiki credit. Card and captions `QA: requested` by
+3:00 PM.
+
