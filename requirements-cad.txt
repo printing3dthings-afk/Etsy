@@ -1,0 +1,8 @@
+# 3D modelling libraries for cloud design sessions (not the Railway server image).
+# Install with: python3 -m pip install -r requirements-cad.txt
+# Tested 2026-12-10; results in .claude/skills/3d-print-design/ENGINEERING_REFERENCE.md section 1.
+build123d==0.14.0     # exact solids: fillets, chamfers, lofts, STEP export
+meshlib==3.2.0.75     # uniform-wall shells and offsets of organic meshes
+manifold3d==3.5.5     # closed booleans; colour regions in tools/sdf_figure.py
+scikit-image          # marching cubes for tools/sdf_figure.py
+trimesh==5.2.2        # mesh checks, used by tools/mesh_gate.py

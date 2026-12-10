@@ -55,6 +55,50 @@ minutes; acting on a false limit costs a session.
 
 ## 1. Tool choice: OpenSCAD stays primary, Blender is a narrow secondary tool
 
+> **EXTENDED 2026-12-10 by direct test (Scott: "Find better programs that you
+> can use to build 3d models then convert them to prints").** One authoring tool
+> is added, for the job OpenSCAD does worst. Every figure below was measured in
+> this container. Install: `python3 -m pip install -r requirements-cad.txt`.
+>
+> **What was already here, by job** (checked before adding anything):
+> hard-surface parts, relief, lettering and customizers in OpenSCAD + BOSL2;
+> characters as blended distance fields in `tools/sdf_figure.py`; brush detail
+> in `tools/mesh_sculpt.py`; organic shells, measurement and renders in Blender;
+> slicing in Bambu Studio's own CLI; the gates in `tools/`.
+>
+> | Candidate | Test | Result | Verdict |
+> |---|---|---|---|
+> | **build123d 0.14.0** (OpenCascade exact solids) | Wall hook: 6 mm blended arm joint, 1.6 mm rounds, 0.5 mm bed chamfer, two countersunk holes (`examples/build123d_hook.py`) | Built in 0.1 s, `is_valid` True, `mesh_gate` PASSED, STL + STEP written, blend faces found by query | **Adopted** for dimensioned functional and mechanical parts |
+> | **meshlib 3.2.0** (voxel offset) | 1.6 mm uniform shell of an organic figure mesh | 0.6 s, watertight, outer + inner shell | **Adopted, narrow:** uniform-wall shells and offsets of organic meshes |
+> | manifold3d `Manifold.level_set` | Blended figure + exact cuts | 6.2 s, closed, `mesh_gate` PASSED | **Not adopted.** `tools/sdf_figure.py` already does this on a numpy grid, with self-support and colour regions |
+> | fogleman/sdf 0.1 | Same figure | 0.4 s, watertight | **Not adopted.** Same reason, and no closed-mesh guarantee |
+> | OpenSCAD snapshot 2026.12.10 | `tombstone.scad`: 50.2 s in 2021.01 | **Not timed.** The snapshot downloads and reports its version; the session's permission check refused to run it on a model | Open. Manifold has been its default backend since Aug 2025 (OpenSCAD mailing list), so a large speed-up is likely but unmeasured here |
+> | TRELLIS.2, Hunyuan3D-2 (image to 3D) | none | Not tested: both need a CUDA GPU, which this container lacks | **Not adopted.** Reported licence limits too: TRELLIS.2 depends on non-commercial nvdiffrast; Hunyuan3D-2 is under a Tencent community licence |
+>
+> **When to reach for build123d, not OpenSCAD:**
+> - an edge that gets touched or a joint that carries load needs a real fillet,
+>   chosen after the shape exists (select the edge, fillet it);
+> - a mechanism whose clearances have to be measured on the exact geometry
+>   (`mechanism_engineering_handbook.md` section 7);
+> - someone needs a STEP file.
+>
+> Anything that ships as a MakerWorld customizer stays in OpenSCAD: customizers
+> need `.scad`. CadQuery was turned down on 2026-09-06 as "a second modelling
+> stack"; build123d is accepted as one only for the three cases above.
+>
+> **Rules from the test:**
+> - Every gate applies whatever wrote the mesh. `mesh_gate` was run on the
+>   build123d part; `product_gate`, `print_fidelity` and `fragility` have not
+>   been run on one yet.
+> - build123d can fail silently on exactly tangent geometry (reported by
+>   ModelRift, a vendor). Always print `is_valid` and the volume, then run
+>   `mesh_gate`.
+> - Context7 was over its monthly quota on the day, so the calls were checked
+>   against the installed package's own `help()`, not live docs.
+> - The first draft of this note called blended figures a new capability. They
+>   were not: `tools/sdf_figure.py` has done it since 2026-11-04. The test suite
+>   caught it. Search `tools/` and this skill before testing a "new" tool.
+
 > **CORRECTED 2026-09-11 by direct test — see `BLENDER_REFERENCE.md` §2.**
 > The Boolean paragraph below is sourced from bug reports and is too harsh.
 > Run against a real 59k-face organic shell, the **Exact** solver was correct

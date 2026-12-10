@@ -230,6 +230,14 @@ rule this shop already applies to AI photos and Etsy mutations.**
   geometry gets authored, and this never substitutes for the AI-photo
   pipeline CLAUDE.md requires for actual Etsy listings. It also has no
   3MF importer in this container (confirmed live) — feed it STL/OBJ/PLY.
+- **build123d is available for exact solids (2026-12-10).** Use it for a
+  dimensioned functional or mechanical part that needs real fillets and
+  chamfers on chosen edges, clearances measured on exact geometry, or a STEP
+  file. Customizers, buildings, relief and lettering stay in OpenSCAD;
+  characters stay in `tools/sdf_figure.py`. The test results and rules are in
+  `ENGINEERING_REFERENCE.md` §1, a runnable part is `examples/build123d_hook.py`,
+  and the install is `python3 -m pip install -r requirements-cad.txt`. Every
+  gate below still applies to its output.
 - **`tools/mesh_gate.py` is the pass/fail check before a mesh ships.**
   `python3 tools/mesh_gate.py model.stl --overhang` (add `-c N` for a
   print-in-place assembly whose N separate bodies are intentional). It

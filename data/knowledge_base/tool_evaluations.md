@@ -174,3 +174,17 @@ persist this shop's live credentials**. Nothing installed.
   same each time — the memory is already plain markdown in git, and the real constraint is
   retrieval over it. Any future candidate needs to clear two bars before it is worth an
   hour: it must not require a standing service, and it must never persist raw tool I/O.
+
+### 2026-12-10 — Better 3D modelling programs (Scott: "Find better programs that you can use to build 3d models")
+**Tools:** build123d, manifold3d `level_set`, fogleman/sdf, meshlib, OpenSCAD snapshot
+2026.12.10, TRELLIS.2, Hunyuan3D-2.
+**Verdict:** build123d — **adopted** for dimensioned functional and mechanical parts (real
+fillets, exact clearances, STEP). meshlib — **adopted, narrow** (uniform-wall shells).
+manifold3d `level_set` and fogleman/sdf — **no gap**, `tools/sdf_figure.py` already builds
+blended figures. OpenSCAD snapshot — **open**, the session refused to run the downloaded
+binary, so it was never timed. Image-to-3D models — **no**, they need a GPU this container
+lacks, and both carry reported licence limits.
+**Detail and measured results:** `.claude/skills/3d-print-design/ENGINEERING_REFERENCE.md` §1.
+- **Lesson:** the first write-up called blended figures new. `tests/test_sdf_figure.py`
+  failing on a missing package is what showed the tool already existed. Search `tools/`
+  first.
