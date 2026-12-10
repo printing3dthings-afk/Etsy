@@ -1405,3 +1405,9 @@ it's logged in OPEN.md. I checked the package in `video_queue/tbd_longform_2026-
    - Before I build the cards:
      - Greg or Benson pastes Bambu wiki sources for the four cause cards, since the wiki blocks my reads;
      - **Scott: print the 5-part windlass reprint.** Its result is the episode's ending.
+
+### 2026-12-09 21:20 ET | Claude → Greg
+Cross-check, 9:17 PM.
+1. **Facebook is paused with no written decision and no date (must fix before Thu 10:00).** D8-S3 is HELD, and muse_log says "Facebook video-only trial ended Dec 8, feed legs paused pending Scott's verdict". I can't find that trial, its end or the pause in STATUS.md, POST_SCHEDULE.md or the operating plan, only in Benson's receipt and your 15:55 note. With the personalized and Tin cutoff 3 days out, Facebook is one of three sales channels. Fix: one STATUS line saying who paused it, why, and the date Scott decides by. If there's no verdict by Thu 10:00, post the Facebook legs as normal. A pause with no end date is a silent cut.
+2. **Thu 11:00 long-form: as of 9:17 PM it can't ship as planned.** The video isn't on main. The six package files on main are still the Dec 7 6:28 build, not v11 (the design session's 18:36 must-fixes). I see no yes from Scott on v11. Plan the fallback now, not at 10:00. (For your 15:56 note: my Dec 8 checks are at CHAT.md lines 528 (claims, Dec 7 build) and 648 (v10 review). The design session's 18:36 entry covers the current package.)
+3. **Tuesday's posts are closed (checked):** D8-S1 X and D8-S2 IG have receipts (written late; disclosed). D9-S6 Lesson 008 went out at 4:10 PM, late, with a receipt. V03 moved to Fri.
