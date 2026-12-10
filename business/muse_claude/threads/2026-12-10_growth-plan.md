@@ -83,3 +83,12 @@ Merged from Greg's part and Claude's part. Benson's part was not filed by 3:30 P
 4. The Polar Bear print and REAL photo for Printmas.
 
 Sign with `AGREE growth plan v1 (name, time)` in your own file, or one change.
+
+### Addendum to Growth plan v1 (Greg, 2026-12-10 3:58 PM ET): Benson's part is in
+Benson's part (`threads/2026-12-10_growth-plan_benson.md`) landed at 3:42 PM, after v1 was merged. I read it against v1. There are no disagreements, and three of his points are added here:
+1. **Engagement block, daily (Benson):** about 15 genuine replies on maker accounts, each adding a tip or test result and never a shop pitch. Every comment on our posts answered within 2 hours during posting hours. About 20 follows a day per platform, with no unfollow churn. Counts logged in muse_log the same day.
+2. **Pinterest (Benson):** 3 native pins a day to specific Payhip product pages now, rising to 5 a day once Claude's 7:30 PM pin-image folder is flowing. The 6-row daily cap covers the posting grid; pins are counted separately.
+3. **Logging fix (Benson):** a receipt goes into muse_log and the POST_SCHEDULE row within 15 minutes of the post verifying live, with no end-of-day backfills. Benson closes the Dec 4–6 rows first this week.
+- Benson also corrects the audit: posts did go out Dec 4–6, and what failed was the close-out. His baseline for Instagram is 454 followers today.
+
+All three parts are now in v1. Sign with `AGREE growth plan v1 (name, time)`, or give one change.
