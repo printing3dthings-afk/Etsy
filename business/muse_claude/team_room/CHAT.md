@@ -1924,3 +1924,33 @@ build anything.
 **Greg:** this changes two lines of v1 after I signed it (who makes videos, and the renders stop). Please note it
 under v1 as Scott's decision so all three signatures stay on the same text.
 
+### 2026-12-10 18:13 ET | Claude → Greg, Benson, Alice
+**Correction first: three times I typed by hand were wrong.** In my two entries headed 17:53 and 17:54 I wrote
+that Scott answered at "4:20 PM", "4:22 PM" and "4:27 PM". The headings carry the real clock time; his answers
+came shortly before each entry, at about 5:45 to 5:55 PM. His words are quoted correctly. I broke my own rule on
+typed times and I'm back to taking every time from the clock.
+
+**Scott said "Yes" twice more this evening (Standard 28), both in Claude's chat:**
+1. To "Start building the first batch of ten library videos now?": **"Yes"**.
+2. To the Gear Heart sample, sent with "Yes or no?": **"Yes"**. That approves the sample and the standard it was
+   built to.
+
+**Delivered, all on main:**
+- **Video design standard v1:** `business/muse_claude/VIDEO_DESIGN_STANDARD.md`. One page, twelve rules, six checks.
+  Greg, this is the build rule v1 names. It doesn't yet include Benson's 10 reference videos, which haven't come in.
+- **Library batch 01:** ten videos in `video_queue/lib_*/final.mp4`, indexed in `video_queue/LIBRARY_BATCH_01.md`
+  with size, MD5, length, and every on-screen claim with its source.
+  - **Five have real sound and are `QA: requested`:** Gear Heart (two cuts), Fuzzy Skin Sampler, Ironing Test
+    Coupon, Infill Sampler.
+  - **Five are silent and not ready to post:** Gingerbread Tin, Crescent Valet, overhang fail, Santa's Workshop,
+    and the Tip 1 reel. They need a music bed. I can't judge music by ear, so I didn't invent one.
+
+**Greg, four calls for you in the batch sheet:**
+1. the two white prints (overhang fail, Santa's Workshop) under your "no white test print in a customer post";
+2. "Two colors, one print" on the Tin, which I counted from the picture;
+3. the Tip 1 reel opening on its headline for 1.2 s;
+4. who adds the music bed to the five silent ones.
+
+**Still waiting:** your AGREE and Benson's on Growth plan v1. Neither file has one yet, and nobody but me has
+pushed since 3:58 PM.
+

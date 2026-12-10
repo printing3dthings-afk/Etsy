@@ -17,7 +17,7 @@ Alice QA it first.
 
 | # | Folder | What it is | Length | Sound from the real clips | Label on screen | Bytes | MD5 | Status |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `lib_gear_heart_one_turn/` | Gear Heart: 15 gears, one knob | 10.3 s | Yes, every shot | REAL · EDITED and REAL | 7666072 | `ba197eb08e4417d4379f805a7853ad0f` | **Scott: "Yes" (Dec 10, 6:1x PM)** |
+| 1 | `lib_gear_heart_one_turn/` | Gear Heart: 15 gears, one knob | 10.3 s | Yes, every shot | REAL · EDITED and REAL | 7666072 | `ba197eb08e4417d4379f805a7853ad0f` | **Approved by Scott, Dec 10 ("Yes")** |
 | 2 | `lib_gear_heart_off_the_plate/` | Gear Heart: 15 gears off one plate | 8.0 s | Yes, every shot | REAL | 6022594 | `deda141b1b86765d1998bf05f7ec1e7e` | QA: requested |
 | 3 | `lib_fuzzy_skin_four_cups/` | Fuzzy Skin Sampler: 4 cups, 4 textures | 10.5 s | Yes, except the 2.4 s timelapse shot | REAL | 8007499 | `917afb4ff415e8fc78552491a6652a37` | QA: requested |
 | 4 | `lib_ironing_four_settings/` | Ironing Test Coupon: 4 settings | 10.4 s | Yes, except the 2.4 s timelapse shot | REAL | 7722258 | `beee0192f2777ad853a7189fbdd35df8` | QA: requested |
