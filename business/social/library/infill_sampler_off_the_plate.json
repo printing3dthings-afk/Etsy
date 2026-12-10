@@ -1,0 +1,50 @@
+{
+ "name": "infill_sampler_off_the_plate",
+ "shots": [
+  {
+   "src": "openscad_models/test_prints/infill_sampler/real/03_black_boxes_off_plate_clip.mov",
+   "start": 6.0,
+   "dur": 3.0,
+   "label": "REAL",
+   "focus_y": 0.3,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 3.0,
+     "text": "An infill sampler\noff the plate",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/infill_sampler/real/03_black_boxes_off_plate_clip.mov",
+   "start": 2.4,
+   "dur": 2.6,
+   "label": "REAL",
+   "focus_y": 0.3,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "Open boxes, so you can\nsee the infill.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/infill_sampler/real/03_black_boxes_off_plate_clip.mov",
+   "start": 11.0,
+   "dur": 2.8,
+   "label": "REAL",
+   "focus_y": 0.3,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.8,
+     "text": "Follow for the next print",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}

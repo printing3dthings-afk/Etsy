@@ -1,0 +1,64 @@
+{
+ "name": "fuzzy_skin_four_cups",
+ "shots": [
+  {
+   "src": "openscad_models/test_prints/fuzzy_skin_sampler/real/03_cups_off_plate_clip.mov",
+   "start": 4.0,
+   "dur": 3.0,
+   "label": "REAL",
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 3.0,
+     "text": "4 cups\n4 textures",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/fuzzy_skin_sampler/real/02_chamber_timelapse_2026-11-26.mp4",
+   "start": 3.0,
+   "dur": 2.4,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.4,
+     "text": "Fuzzy skin: off, 0.06,\n0.12 and 0.18.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/fuzzy_skin_sampler/real/03_cups_off_plate_clip.mov",
+   "start": 1.2,
+   "dur": 2.4,
+   "label": "REAL",
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.4,
+     "text": "We liked 0.12 and 0.18.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/fuzzy_skin_sampler/real/03_cups_off_plate_clip.mov",
+   "start": 8.4,
+   "dur": 2.6,
+   "label": "REAL",
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "Free file on MakerWorld\nFollow for the next print",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}

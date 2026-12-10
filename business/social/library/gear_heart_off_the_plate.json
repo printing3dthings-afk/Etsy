@@ -1,0 +1,50 @@
+{
+ "name": "gear_heart_off_the_plate",
+ "shots": [
+  {
+   "src": "openscad_models/gear_heart/real/v2_gears_popping_off_2026-11-21.mov",
+   "start": 5.0,
+   "dur": 2.8,
+   "label": "REAL",
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.8,
+     "text": "15 gears\noff one plate",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/gear_heart/real/v2_gears_popping_off_2026-11-21.mov",
+   "start": 1.8,
+   "dur": 2.4,
+   "label": "REAL",
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.4,
+     "text": "Printed flat, with their pins.\nNo supports.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/gear_heart/real/v2_gears_popping_off_2026-11-21.mov",
+   "start": 9.4,
+   "dur": 2.7,
+   "label": "REAL",
+   "focus_y": 0.3,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.7,
+     "text": "Free file on MakerWorld\nFollow for the next print",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}

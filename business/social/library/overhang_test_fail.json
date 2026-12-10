@@ -1,0 +1,61 @@
+{
+ "name": "overhang_test_fail",
+ "shots": [
+  {
+   "src": "openscad_models/real_timelapses/overhang_test_failed_2026-11-23.mp4",
+   "start": 7.6,
+   "dur": 2.8,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.8,
+     "text": "This print\nfailed",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/real_timelapses/overhang_test_failed_2026-11-23.mp4",
+   "start": 0.4,
+   "dur": 2.6,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "An overhang test.\nIt started fine.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/real_timelapses/overhang_test_failed_2026-11-23.mp4",
+   "start": 3.0,
+   "dur": 3.0,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "Then it let go,\njust above the base.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/real_timelapses/overhang_test_failed_2026-11-23.mp4",
+   "start": 8.4,
+   "dur": 2.3,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.3,
+     "text": "We keep the fails\nFollow for the fix",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}

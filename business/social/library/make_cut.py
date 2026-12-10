@@ -110,7 +110,11 @@ def build_shot(shot, idx, td):
     for t in shot.get("texts", []):
         overlays.append(text_card(t["text"], t.get("style", "cap")))
         times.append((float(t["t0"]), float(t["t1"])))
-    cmd = ["ffmpeg", "-v", "error", "-y", "-ss", str(shot["start"]), "-t", str(dur * speed), "-i", str(src)]
+    still = src.suffix.lower() in (".jpg", ".jpeg", ".png")
+    if still:                      # a photo: looped for the shot, with the slow push-in the standard asks for
+        cmd = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", str(FPS), "-t", str(dur), "-i", str(src)]
+    else:
+        cmd = ["ffmpeg", "-v", "error", "-y", "-ss", str(shot["start"]), "-t", str(dur * speed), "-i", str(src)]
     for k, im in enumerate(overlays):
         p = f"{td}/s{idx}_o{k}.png"
         im.save(p)
@@ -118,6 +122,11 @@ def build_shot(shot, idx, td):
     # fill 9:16 from any source shape, then crop around the focus point
     vf = (f"[0:v]setpts=PTS/{speed},fps={FPS},scale={int(W * zoom)}:{int(H * zoom)}:force_original_aspect_ratio=increase,"
           f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy},setsar=1[v0]")
+    if still:
+        n = int(dur * FPS)
+        vf = (f"[0:v]scale={int(W * zoom * 1.5)}:{int(H * zoom * 1.5)}:force_original_aspect_ratio=increase,"
+              f"crop={int(W * 1.5)}:{int(H * 1.5)}:(iw-{int(W * 1.5)})*{fx}:(ih-{int(H * 1.5)})*{fy},"
+              f"zoompan=z='1+0.07*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},setsar=1[v0]")
     last = "v0"
     for k, (a, b) in enumerate(times):
         vf += f";[{last}][{k + 1}:v]overlay=0:0:enable='between(t,{a},{b})'[v{k + 1}]"

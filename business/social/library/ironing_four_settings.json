@@ -1,0 +1,65 @@
+{
+ "name": "ironing_four_settings",
+ "shots": [
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov",
+   "start": 3.4,
+   "dur": 3.0,
+   "label": "REAL",
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 3.0,
+     "text": "4 ironing\nsettings",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_timelapse_2026-11-21.mp4",
+   "start": 0.0,
+   "dur": 2.4,
+   "speed": 0.5,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.4,
+     "text": "One plate. 1 h 28 m.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov",
+   "start": 0.4,
+   "dur": 2.4,
+   "label": "REAL",
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.4,
+     "text": "Tiles A to D: same print,\ndifferent ironing.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov",
+   "start": 5.0,
+   "dur": 2.5,
+   "label": "REAL",
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.5,
+     "text": "Free file on MakerWorld\nFollow for the next print",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}

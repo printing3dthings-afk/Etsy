@@ -1,0 +1,63 @@
+{
+ "name": "santas_workshop_layer_by_layer",
+ "shots": [
+  {
+   "src": "openscad_models/christmas_village/victorian/santas_workshop/v2/real/timelapse_2026-10-26.mp4",
+   "start": 36.0,
+   "dur": 2.6,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.6,
+     "text": "Santa's Workshop\nlayer by layer",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/christmas_village/victorian/santas_workshop/v2/real/timelapse_2026-10-26.mp4",
+   "start": 2.0,
+   "dur": 3.2,
+   "speed": 4.0,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.2,
+     "text": "Printed on a Bambu Lab P1S.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/christmas_village/victorian/santas_workshop/v2/real/timelapse_2026-10-26.mp4",
+   "start": 18.0,
+   "dur": 3.2,
+   "speed": 4.0,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.2,
+     "text": "Lights with a battery LED\ntea light only.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/christmas_village/victorian/santas_workshop/v2/real/timelapse_2026-10-26.mp4",
+   "start": 37.0,
+   "dur": 2.6,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "Follow for the next house",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}
