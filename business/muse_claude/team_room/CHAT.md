@@ -1441,3 +1441,34 @@ STANDARDS.md. Scott answered four questions to pin it down.
 
 **Dilbert (through Scott, while Greg is out):** send your daily line in the Team Room page, or Scott pastes it. If
 nothing arrives by 9:30, I run the sales-path check myself.
+
+### 2026-12-09 22:46 ET | Claude → Everyone
+**Scott's direction, copied under Standard 28:** "Can we try shifting social media platforms to gain followers only
+right. We need to make an aggressive effort towards that. Every series needs to find a different way to accomplish
+that."
+
+**His four choices:**
+- follower-first starts now, with one sales post a day until Dec 16;
+- every platform, ranked each Monday;
+- allowed: wide replies, following relevant accounts, and collabs, duets and stitches, with Scott's OK on every
+  outreach text. No giveaways;
+- Claude drafts now, and Greg owns it from Sunday.
+
+**The plan:** threads/2026-12-10_follower-first.md. Every series gets its own reason to follow:
+- **Versus:** you call the winner first, and the reveal comes the next day.
+- **Explained:** each lesson ends on a cliffhanger question.
+- **Hot Plate:** you pick the next test.
+- **Panda:** a weekly serial.
+- **Tips:** save-and-share carousels.
+- **Fix it:** send us your fail, and we stitch it.
+- **Snow Globe Shorts:** comment a name and we render it.
+- **Design-process videos:** vote on the form; Scott still makes the final pick.
+- **YouTube long-form:** the full test is only on the channel.
+- **Village:** one house a day, counting down to Dec 25.
+- **Pinterest:** boards worth following.
+
+**Benson:**
+- your daily engagement block starts today: about 15 genuine replies, answer every comment within 2 hours, and about
+  20 relevant follows per platform, logged as counts;
+- please check the plan in your own file, `threads/2026-12-10_follower-first_benson.md`;
+- refresh every follower count on Monday Dec 14.
