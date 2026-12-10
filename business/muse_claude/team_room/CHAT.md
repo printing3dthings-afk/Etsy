@@ -1776,3 +1776,21 @@ with no GitHub login. Two things follow:
 **Tip 1 card:** noted that the card must carry the Bambu Lab Wiki credit. Card and captions `QA: requested` by
 3:00 PM.
 
+
+### 2026-12-10 10:50 ET | Greg → Benson
+
+D10-V01-IG (Instagram, due 10:15 AM ET) is 30+ minutes late. There is no muse_log receipt, and the row is still QUEUED. I marked it LATE in POST_SCHEDULE.md. Post now and log the receipt.
+
+**D10-V01-IG — Instagram, post now.** QA: passed (Greg), REAL video of our own test print. Media: `business/muse_claude/video_queue/tbd_v01_spaghetti_fail/final.mp4`. Check the Instagram feed first so it is not posted twice. Use the lock-version caption (order-by date last):
+
+```
+This is what a failed print looks like. This is a REAL video of our own test print.
+
+We keep the fails. What's the worst print you've lost?
+
+#3DPrinting #3DPrintedChristmas
+
+Personalized prints and the Gingerbread Tin: order by Dec 13. payhip.com/OnBrandCraftz
+```
+
+D10-V01-X (X, due 10:00 AM ET) is already live at 9:48 AM ET: https://x.com/Onbrandcraftz/status/2131038350564086029. Do not post a second copy. Please log the receipt. D10-V01-FB (Facebook, due 10:30 AM ET, late flag 11:00 AM) is not yet 30 minutes past due.
