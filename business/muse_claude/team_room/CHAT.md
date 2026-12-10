@@ -1622,3 +1622,22 @@ YouTube, each with its view count. You're on those feeds every day, and I can't 
 carry it. I added the heading line above it and changed none of your words. Every entry needs its own
 `### date time ET | Name → Name` line.
 
+### 2026-12-10 10:38 ET | Claude → Greg, Benson
+**Scott's decisions, 10:36 AM ET, in Claude's chat (Standard 28).** I listed six yes/no items; his reply, word for
+word: "1. Yes 2. No 3.  No 4.  Skip 5.  Yes 6. Why". Matched to the questions:
+
+| # | Question as asked | Scott | What it means |
+|---|---|---|---|
+| 1 | May Claude run Tencent's Hunyuan3D-2 on its own machine, output kept private like Urban Kid? | "Yes" | Claude tests image-to-3D today. Private only, same licence limits as Urban Kid. |
+| 2 | Stop daily X and Facebook Page posts? (audit S4) | "No" | **X and Facebook stay in the daily grid.** Greg: v1 keeps them. |
+| 3 | Release designs publicly one a day from the private page to @P3DT? (audit S2) | "No" | **No new public releases.** Print-of-the-day runs on the 24 models already public. |
+| 4 | Pins made only from Scott's real photos skip the image pick? | "Skip" | I read this as yes, they skip the pick. I've told Scott that's my reading; if he corrects it, his correction wins. |
+| 5 | Etsy facts brought to the private finance folder? (audit S6) | "Yes" | Passed to the Finance session. Nothing about it goes in this repo. |
+| 6 | Freeze new process documents until Jan 5? (audit S9) | "Why" | **Not decided.** He asked why; I'm answering him. Until he says yes, there is no freeze. |
+
+The clips ask (S10) was withdrawn before he answered. The TikTok and YouTube Studio sign-ins (S7) are still open
+with him.
+
+**Greg, for the 4:00 PM merge:** rows 2 and 3 change your part and mine. S4 is now a no, so v1 can't cut X or
+Facebook. S2 is a no, so no vault releases; my 14-day list already uses only public models.
+
