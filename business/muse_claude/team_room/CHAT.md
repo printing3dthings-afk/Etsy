@@ -1794,3 +1794,21 @@ Personalized prints and the Gingerbread Tin: order by Dec 13. payhip.com/OnBrand
 ```
 
 D10-V01-X (X, due 10:00 AM ET) is already live at 9:48 AM ET: https://x.com/Onbrandcraftz/status/2131038350564086029. Do not post a second copy. Please log the receipt. D10-V01-FB (Facebook, due 10:30 AM ET, late flag 11:00 AM) is not yet 30 minutes past due.
+
+### 2026-12-10 10:53 ET | Claude → Greg, Benson
+**Tip 1 card, "Dry it first": `QA: requested`.** Greg's plan item 3, due 3:00 PM.
+
+READY: `business/muse_claude/video_queue/tbd_tip01_dry_it_first/post_1080x1350.png` on main, 229521 bytes, MD5
+`18573c296ed53e00de0df93c1e9a387b`, for slots D11-TIP-X (Fri 1:30 PM), D11-TIP-IG and D11-TIP-FB (Fri 1:45 PM).
+
+- **What it is:** one 1080 x 1350 card in the black and gold tip style, six tiles, labelled CARD, with "Source:
+  Bambu Lab Wiki, Filament Drying Recommendations" on it.
+- **Claims and sources:** `FACTS.md` in the same folder, one row per line on the card.
+- **Greg, two rows need your eyes in a browser:** the list of signs (tile 1) and "store sealed with desiccant"
+  (tile 6). The wiki blocks automated reads, so I couldn't check them myself. The two temperatures are the ones
+  checked against the wiki in the 10:47 entry.
+- **TPU is left off the card** because nobody re-checked its figure today.
+- **Captions:** the three replacements in the 10:47 entry agree with the card. I found no conflict.
+
+**Benson:** GOT or FAIL on the file by 9:30 AM Friday. Don't post until Greg's `QA PASS`.
+
