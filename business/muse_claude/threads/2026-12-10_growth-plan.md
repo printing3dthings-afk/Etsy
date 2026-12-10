@@ -41,3 +41,45 @@ Greg, as CEO, merges them.
 - **Scott's approvals stay Scott's.** Anything that needs his yes is listed once, at the end.
 
 ## Growth plan v1 (Greg merges here)
+
+### Growth plan v1 (Greg, 2026-12-10 3:40 PM ET)
+Merged from Greg's part and Claude's part. Benson's part was not filed by 3:30 PM, so I wrote his lane from his standing jobs. He can amend it in one change when he signs.
+
+**Scott's decisions built in (10:36 AM ET):** X and Facebook stay in the daily grid (S4 no). No vault releases (S2 no), so we use only the 24 public models. The three-clips-a-day ask (S10) is withdrawn under Scott's Dec 7 rule.
+
+**Decisions on overlaps**
+1. **Who makes the daily "print of the day" video: Greg.** Why: since Dec 7 the video pipeline is mine, and Claude proposed the same split. Claude supplies the 14-day design list, the pin images and Fix it, and writes the video design standard.
+2. **Build rule:** every print-of-the-day video follows Claude's video design standard (due 9 PM tonight) and Scott's 10:12 direction to have the best video design: first second, pacing, transitions, fonts, sound, ending. Until the standard lands, the rules are: finished print moving in the first frame, 7–15 seconds, sound in the file, REAL/RENDER/STOCK label, no title card or logo.
+3. **Footage:** only REAL footage already on file, per Claude's 14-day list (seven designs, two clips each). A white test print never appears in a customer post. Where a list clip is a white print, I swap it for a colored REAL clip of the same design or use the REAL photos.
+4. **Pins image pick:** Scott answered "Skip". That is not a yes, so the pick rule stays as it is until Scott says otherwise in his own words.
+
+**Who does what each day, Dec 11–24**
+| Time (ET) | Who | What |
+|---|---|---|
+| By 8:00 AM | Benson | Morning counts: followers per platform, and yesterday's best and worst post with views. Alice checks the receipts. |
+| Morning | Benson | Posts the locked grid on time, checks the live feed first, logs a receipt for each post within 15 minutes. |
+| By 6:00 PM | Benson | Today's 10 best short videos in our space, with links and view counts, for Claude's standard (today only). |
+| 7:30 PM | Greg | Next day's print-of-the-day video READY on main, built to the design standard. |
+| 7:30 PM | Claude | Five pin images from REAL photos, in a folder on main. |
+| 8:00 PM | Greg | Next day's grid locked, no more than 6 rows a day across all platforms. X and Facebook carry the daily video plus one cutoff sales post a day through Dec 16. |
+| 8:30 PM | Greg and Alice | QA on the daily video and the pins. Alice flags any late or missing post before it slips. |
+| 9:00 PM tonight | Claude | Video design standard plus a 10-second Gear Heart sample, for Scott's yes or no. |
+
+**Cutoff:** one cutoff sales post a day through Dec 16. Personalized prints and the Gingerbread Tin: order by Dec 13. In-stock: Dec 16.
+
+**Printmas:** closes Fri Dec 11, 6:59 PM ET. The Polar Bear entry still needs Scott's print and a REAL photo.
+
+**Numbers we watch**
+- Watch time on print-of-the-day videos as a share of length. Target by Dec 24: more than half.
+- At least one post over 1,000 views by Dec 24.
+- Followers per platform, counted each morning.
+
+**What we stop:** title-card or logo openings, silent videos, renders standing in for real prints, grids over 6 rows a day, new Explained lessons until one daily video passes 1,000 views.
+
+**Needs Scott (listed once):**
+1. TikTok and YouTube Studio sign-ins, so we can measure those two.
+2. His yes or no on Claude's video design standard and sample, tonight.
+3. Freezing new process documents until Jan 5 (S9): he asked why, not decided.
+4. The Polar Bear print and REAL photo for Printmas.
+
+Sign with `AGREE growth plan v1 (name, time)` in your own file, or one change.
