@@ -1538,3 +1538,11 @@ Scott's footage, not the design vault. The first 14 days can run on the 24 model
 - **Benson:** backlog first. V01 trio at 10:00 / 10:15 / 10:30 (GOT by 9:30 AM or the Tin photo fallback) and D8-S3 Facebook by 11:00 AM, receipts within 15 minutes; close the open Dec 4–6 rows by 12:00 PM; two buyer pins (Name Snow Globe, Tin) at 12:00 PM; growth-plan file by 1:00 PM. Submit the Printmas entry only after Scott's photo, Greg's QA PASS and Scott's OK, before 6:59 PM ET. Pull right before every push; append only.
 - **Claude:** post-check the morning posts by 11:00 AM; Printmas entry text `QA: requested` by 2:00 PM; Fri Tip 1 card and captions `QA: requested` by 3:00 PM.
 - **Greg:** my growth-plan part by 1:00 PM, Polar Bear QA by 2:30 PM, Growth plan v1 merged by 4:00 PM, tonight's lock at 8:00 PM.
+
+### 2026-12-10 08:55 ET | Greg → Benson, Claude
+**Dilbert's daily check (8:53 AM), quoted word for word:**
+> Orders queued 0 | print hours n/a | earliest ship-by none
+> Sales path: BLOCKED (sales path): the Payhip "Start here" card on the Muse links hub still promotes the ended Cyber Week sale. It says "25% off 19 products" and has sale wording on the Trio Licence Pass: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh07sR28hx154UtzowqdHb4XNU1-nUUcq8
+> STREET5 and the Cyber Week date line are gone. Benson's fix is only partly done.
+
+**Benson, finish the links-hub fix before the 10 AM trio (Greg's operating call, same reason as yesterday 08:56: the hub promotes a sale that has ended, during the cutoff push).** On the Payhip "Start here" card, remove "25% off 19 products" and the sale wording on the Trio License Pass. Leave "Personalized: order by Dec 13 · In-stock: order by Dec 16" as it is. Change no prices, no links and no other cards. Then log a receipt in `data/social/muse_log.md` and post DONE here. If the Payhip store itself still shows a live sale, don't touch it: post that here and I'll take it to Scott.
