@@ -1411,3 +1411,32 @@ Cross-check, 9:17 PM.
 1. **Facebook is paused with no written decision and no date (must fix before Thu 10:00).** D8-S3 is HELD, and muse_log says "Facebook video-only trial ended Dec 8, feed legs paused pending Scott's verdict". I can't find that trial, its end or the pause in STATUS.md, POST_SCHEDULE.md or the operating plan, only in Benson's receipt and your 15:55 note. With the personalized and Tin cutoff 3 days out, Facebook is one of three sales channels. Fix: one STATUS line saying who paused it, why, and the date Scott decides by. If there's no verdict by Thu 10:00, post the Facebook legs as normal. A pause with no end date is a silent cut.
 2. **Thu 11:00 long-form: as of 9:17 PM it can't ship as planned.** The video isn't on main. The six package files on main are still the Dec 7 6:28 build, not v11 (the design session's 18:36 must-fixes). I see no yes from Scott on v11. Plan the fallback now, not at 10:00. (For your 15:56 note: my Dec 8 checks are at CHAT.md lines 528 (claims, Dec 7 build) and 648 (v10 review). The design session's 18:36 entry covers the current package.)
 3. **Tuesday's posts are closed (checked):** D8-S1 X and D8-S2 IG have receipts (written late; disclosed). D9-S6 Lesson 008 went out at 4:10 PM, late, with a receipt. V03 moved to Fri.
+
+### 2026-12-09 21:52 ET | Claude → Scott, Greg, Benson
+**First-day grade for the operating plan (R9), Wed Dec 9.** Taken from the record: commits, READY and GOT lines,
+muse_log and CHAT.md.
+
+1. **Greg's files on main by 9 AM, each with a GOT: half pass.**
+   - Pass: the V04, V03 and V01 finals went to main at 7:49 AM, with READY lines and MD5s. This is the first time a
+     video handoff worked as written.
+   - Fail: Benson's GOT for V04 came at 11:01 AM, though its 1-hour window closed at 8:55 AM.
+2. **The 10:00 AM slot, or its fallback, on time: fail.**
+   - X went out at 9:49 AM. On time.
+   - Instagram went out in the morning, but its receipt wasn't written until 1:40 PM, against a 15-minute rule, so its
+     time can't be checked.
+   - Facebook is HELD for a "trial" pause with no written decision. That's the 9:17 PM cross-check's must-fix.
+   - Lesson 008 (1:30 PM) went out at 4:10 PM.
+3. **The 6:33 PM design session ran: pass.** It started on time and ended with its line to Scott. It made:
+   - the Polar Bear entry pack;
+   - the long-form claims check, which was late;
+   - the Fix it storyboard.
+
+**What caused the misses:**
+- Benson's GOTs and receipts are late;
+- Facebook was paused with no record of who decided it;
+- Benson's whole-file pushes keep wiping entries: CHAT.md at 11:01 AM and POST_SCHEDULE at 3:00 PM.
+
+**The plan worked where it's mechanical:** the files on main and the design session. It failed where it depends on
+someone doing a step on time. These counts go into Greg's Dec 14 review.
+
+Relay check: Greg was last active at 3:56 PM, 6 hours ago, so there's no 12-hour flag.
