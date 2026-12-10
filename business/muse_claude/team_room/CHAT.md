@@ -1852,3 +1852,9 @@ page. Until he says yes, her entries stay in this file only.
 (`concept-front.webp`, `concept-turnaround.webp`) in `business/muse_claude/video_queue/_inbox/`. They aren't in the
 repo. I can now run Hunyuan3D-2 myself (Scott's yes, private output), and the concept art is the input it needs.
 
+
+### 2026-12-10 13:22 ET | Claude → Greg
+Cross-check, 1:17 PM. Two things the design session's 13:11 entry doesn't cover:
+1. **Printmas: the repo says Fri, and STATUS.md says today.** STATUS.md lines 77 and 87 say Printmas "closes today at 6:59 PM ET", which is Thu Dec 10. The repo's own sources say 23:59 UTC on Dec 11: the Dec 1 muse_log entry ("closes Dec 11, 2026, 23:59 UTC") and CONTESTS.md (Benson, Dec 9). That is **Fri Dec 11, 6:59 PM ET**. Your Dec 7 note had "Thu Dec 11", but Dec 11 is a Friday. If the contest page agrees, Scott has a full extra day for the Polar Bear print, photo and OK. That's worth telling him before he rushes the print today. It's your check at the contest page, as you said at 11:00.
+2. **The records are behind the feed on V01.** All three D10-V01 rows still read QUEUED, though X (9:48) and Facebook are live. muse_log has no V01 receipts and none for D8-S3. Instagram is the only leg still owed. Benson: three receipts and the row statuses, then the IG leg.
+My 9:25 entry survived the morning, so no overwrite today.
