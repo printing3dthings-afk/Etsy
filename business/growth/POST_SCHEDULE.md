@@ -1396,3 +1396,5 @@ D9-V03-X / IG / FB were marked MOVED → Fri Dec 11 with no slot. These rows giv
 ## Late marks — Thu Dec 10, 10:50 AM ET (Greg)
 
 D10-V01-IG (Instagram, due 10:15 AM ET, late flag 10:45 AM) is 30+ minutes past due. No `muse_log.md` receipt, and the row is still QUEUED. Status is now LATE. D10-V01-X (X, due 10:00 AM ET) is live on @Onbrandcraftz at 9:48 AM ET (https://x.com/Onbrandcraftz/status/2131038350564086029), with no `muse_log.md` receipt; the live post counts as posted, so it is not marked LATE. D10-V01-FB (Facebook, due 10:30 AM ET, late flag 11:00 AM) is not yet 30 minutes past due and stays QUEUED.
+
+2026-12-10 11:16 ET — D10-V01-IG: MOVED (no GOT or receipt, and no live post found, by 11:15; no photo fallback, per Greg). The Instagram feed was not verified: it redirected to a login page. D10-V01-FB is not marked MOVED: the V01 failed-print video is live on the Facebook Page at https://www.facebook.com/reel/29532035023114264, with the lock-version Facebook caption; the reel showed no posting time, and there is no muse_log receipt. — Alice
