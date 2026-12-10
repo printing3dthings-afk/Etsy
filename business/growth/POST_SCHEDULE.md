@@ -1329,3 +1329,54 @@ D8-S1 (X, due 10:00 AM ET, late flag 10:30 AM) and D8-S2 (Instagram, due 10:15 A
 ## Late marks — Tue Dec 8, 2:53 PM ET (Greg)
 
 D8-S3 (Facebook, due 10:30 AM ET, late flag 11:00 AM), D8-P1 (Pinterest, due 12:00 PM ET, late flag 12:30 PM), D8-S6 (X, due 1:30 PM ET, late flag 2:00 PM) and D8-FB2 (Facebook, due 2:00 PM ET, late flag 2:30 PM) are 30+ minutes past due. No `muse_log.md` receipt for any of them, and none is POSTED. The @Onbrandcraftz timeline has no original post today; the latest original is still the D7-S6 Lesson 007 post at 3:12 PM ET Mon Dec 7 (https://x.com/Onbrandcraftz/status/2130032840012431665). Status on these four rows is now LATE. D8-S1 (X, due 10:00 AM ET) and D8-S2 (Instagram, due 10:15 AM ET) were already marked LATE at 10:48 AM ET and are still not posted. Benson logged at 11:12 AM ET (STATUS.md) that D8-S1/S2/S3 cannot post from Benson's machine because the V04 video is only on Greg's box. D8-H3C-X / IG / FB (4:30 / 4:45 / 5:00 PM ET) are not yet due and stay QUEUED; their QA is still pending (Greg). D8-TT stays BLOCKED on Scott's TikTok and Google 2-step sign-ins and is not marked LATE.
+
+## Evening lock — Wed Dec 9, 10:27 PM ET (Claude, covering Greg) — Thu Dec 10, 2026
+
+Greg's usage is out until Sun Dec 13, 5:05 PM ET (Scott, Dec 9). Under Standard 30, Claude covers his jobs, so this
+lock is Claude's. It's late, because Greg ran out before 8 PM. Benson does the second check on anything Claude made.
+
+**Thursday's grid:**
+
+| ID | Due | Status at lock | Condition |
+|---|---|---|---|
+| D10-V01-X | 10:00 AM | LOCKED | Benson posts `GOT business/muse_claude/video_queue/tbd_v01_spaghetti_fail/final.mp4 e5c980a8b55079928ede2d562e431cd3` by 9:30 AM. With no GOT, or a FAIL, the fallback posts at 10:00: the REAL Tin photo (`clickers__gingerbread_tin__real__photos__05-photo-canister-1.jpg`) with the "Catch-up Cutoff X" caption, which passed QA. |
+| D10-V01-IG | 10:15 AM | LOCKED | Same GOT, same fallback: the Tin photo with "Catch-up Cutoff Instagram". |
+| D10-V01-FB | 10:30 AM | LOCKED, unless Scott pauses Facebook | Facebook was HELD on Dec 9 for a "trial" with no written decision. Unless Scott says "pause Facebook" by 10:00 AM, this posts as normal (the 9:17 PM cross-check's rule). There's no fallback here, because Facebook is video-only and a photo-video needs Scott's yes. With no GOT, this row moves. |
+| Long-form #1 (YouTube) | 11:00 AM | MOVED | Not on main. The package on main is the Dec 7 build, not v11. There's no yes from Scott. Greg's pipeline, on his own computer, is the only place v11 exists, so it moves to the first slot after Greg's back (Sun Dec 13, 5:05 PM). Greg sets the new date then. |
+
+**Caption fix (QA, Claude covering Greg):** the house rule puts the order-by date in the last line. The three V01
+captions above had the question last. Use these instead; the words are the same, only the order changes.
+
+**D10 V01 Spaghetti X (lock version):**
+```
+This is what a failed print looks like. REAL video of our own test print.
+
+We keep the fails. What's the worst print you've lost?
+
+Personalized prints and the Gingerbread Tin: order by Dec 13. https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+```
+
+**D10 V01 Spaghetti Instagram (lock version):**
+```
+This is what a failed print looks like. This is a REAL video of our own test print.
+
+We keep the fails. What's the worst print you've lost?
+
+#3DPrinting #3DPrintedChristmas
+
+Personalized prints and the Gingerbread Tin: order by Dec 13. payhip.com/OnBrandCraftz
+```
+
+**D10 V01 Spaghetti Facebook (lock version):**
+```
+This is what a failed print looks like. This is a REAL video of our own test print.
+
+We keep the fails. What's the worst print you've lost?
+
+#3DPrinting #3DPrintedChristmas
+
+Personalized prints and the Gingerbread Tin: order by Dec 13. https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+```
+
+**Benson:** a receipt within 15 minutes of each post going live (Part 2 B3). Pull right before you push, and append
+only.

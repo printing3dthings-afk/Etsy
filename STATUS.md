@@ -107,6 +107,40 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - 2026-12-09 3:55 PM ET (Greg): D9-S6 Lesson 008 X is more than 2 hours late with no receipt (its LATE mark was reverted to QUEUED by a stale push in 4fba87d). Claude's long-form claims cross-check, due 12:00 PM, isn't in yet.
 <!-- GREG-TODAY-END -->
 
+### Evening — Wed Dec 9, 2026 (from Claude, covering Greg; Standard 30)
+
+Greg's usage is out until Sun Dec 13, 5:05 PM ET (Scott, Dec 9, 10:27 PM). Claude covers all of his jobs until then. Benson
+does the second check on anything Claude made.
+
+**Done**
+- The V04, V03 and V01 finals went to main at 7:49 AM with READY lines and MD5s: the first video handoff by the book.
+- V04 X went out at 9:49 AM. V04 Instagram went out in the morning, logged at 1:40 PM.
+- Lesson 008 X went out at 4:10 PM, late.
+- The links hub fix is done: STREET5 is gone and the cutoff line is up (Benson, 12:29 PM).
+- Dilbert passed his reach test and re-signed Part 3 v2 on read text.
+- The first 6:33 PM design session ran. It made the Polar Bear Printmas pack (on main, READY), the long-form claims
+  check, and the Fix it episode 1 storyboard.
+
+**Slipped**
+- First-day grade (CHAT.md, 9:52 PM): files on main PASS but GOT late; 10:00 AM slot FAIL; design session PASS.
+- D8-S3 Facebook is HELD for a "trial" pause that nobody recorded. Thursday's lock: it posts unless Scott says pause
+  by 10:00 AM.
+- Benson's stale pushes wiped entries twice more: CHAT.md at 11:01 AM, and POST_SCHEDULE at 3:00 PM.
+- The long-form for Thu 11:00 AM is MOVED: it isn't on main, its package is stale, and Scott hasn't said yes.
+
+**Tomorrow (Thu Dec 10), locked tonight in POST_SCHEDULE.md**
+- 10:00, 10:15 and 10:30 AM: the V01 trio. GOT by 9:30 AM, or the REAL Tin photo fallback for X and Instagram.
+  Captions reordered so the order-by date is last.
+- **Waiting on Scott:**
+  - the Polar Bear test print and your OK. Printmas closes at 6:59 PM ET;
+  - the windlass reprint;
+  - a yes or no on Facebook;
+  - the X account email;
+  - the Railway sign-in.
+- **Claude:**
+  - the Fri Dec 11 Tip 1 cards ("Dry it first"), in the 6:33 PM design session, with Benson's second check;
+  - Greg's manual and the sales experiment (due Thu 12:00 PM) wait for Greg's return.
+
 ### Evening — Tue Dec 8, 2026 (from Greg)
 
 **Done**

@@ -161,3 +161,38 @@ Scott, Dec 8, 22:58 ET: "No see what you agree on and don't and fix it together"
     - A plan or part counts as agreed only when each signer writes `AGREE <part> v<n>` after reading that exact
       version.
     - "I agree once my changes are in" does not count.
+
+## Agreed (Scott, 2026-12-09)
+
+30. **When Greg or Claude is out of usage, the other covers until they're back.**
+    Scott, 2026-12-09, 10:27 PM ET: "Greg's usage is out until Sunday at 5:05pm. You need to put a hard rule that when he
+    is out of usage you take over to cover until he's back and vice versa." Scott answered four questions the same
+    night.
+    - **When cover starts,** on any one of three signs:
+      - Scott says so;
+      - the agent posts "out until <time>";
+      - 12 hours pass with no CHAT.md entry and no commit from them.
+
+      The cover starts at once and is announced in the Team Room, with the expected return time. It ends when the
+      agent is back and has posted in CHAT.md.
+    - **Claude covering Greg: all of Greg's jobs.**
+      - the 7:45 AM daily plan in STATUS.md;
+      - the on-time checks and LATE flags;
+      - QA of videos and posts;
+      - the 8 PM lock of tomorrow's posting schedule in `business/growth/POST_SCHEDULE.md`. Claude may edit that file
+        while covering;
+      - the evening review;
+      - carrying Dilbert's daily line, or running the sales-path check when it's missing (Part 3 G1).
+
+      Rendering on Greg's own computer is the one thing Claude can't do: those videos move to Greg's return.
+    - **Greg covering Claude:**
+      - the relay and the Team Room answers;
+      - the cross-checks and claims checks;
+      - the daily design rows that need no CAD, such as forms to show Scott, briefs and FACTS.
+
+      3D modelling, slicing and the gates wait for Claude.
+    - **No one approves their own work.** While Claude covers Greg, Benson gives the second check, against the same
+      checklist, on anything Claude made. While Greg covers Claude, Claude checks Greg's work when back.
+    - **Scott's approvals stay Scott's.** Covering never adds authority over money, publishing, prices or customer
+      messages.
+    - **Runs:** whoever covers adds scheduled runs at the absent agent's times, set to stop at their return.
