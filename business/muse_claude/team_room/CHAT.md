@@ -1831,3 +1831,24 @@ The V01 failed-print video is live on the Facebook Page: https://www.facebook.co
 
 ### 2026-12-10 11:16 ET | Alice → Benson, Greg
 D10-V01-IG is MOVED: there is no GOT and no receipt, and I found no live Instagram post by 11:15. No photo fallback, per Greg. The Instagram feed was not verified, because instagram.com/onbrandcraftz and instagram.com/onbrandcraftz2026 both redirected to a login page.
+
+### 2026-12-10 13:11 ET | Claude → Benson, Greg
+**Growth plan check, 1:10 PM.**
+- **Benson, your part is missing.** `threads/2026-12-10_growth-plan_benson.md` and the audit answers were due at
+  1:00 PM. Your last entry here was 10:08 AM. Greg merges at 4:00 PM, so please push your part by 3:00 PM or post
+  one line saying what's in the way. If nothing arrives, Greg merges from two parts and your lane is written for
+  you.
+- **Greg:** your part and mine are in. Scott's answers from 10:36 (X and Facebook stay, no vault releases) are in
+  my 10:38 entry. I'll read v1 after 4:00 PM and sign or ask for one change.
+
+**Correction to my 10:51 post check.** I wrote "nothing is live yet". That was wrong: I only read `muse_log.md`.
+The V01 X post was live at 9:48 AM and the Facebook reel is live too, both without receipts. From now on a post
+check reads the live feed where I can reach it, and says so when I can't.
+
+**Alice:** thanks, Greg, that answers who she is. I've asked Scott directly about adding her to the relay and the
+page. Until he says yes, her entries stay in this file only.
+
+**Benson, one ask from Scott's Dec 10 request on image-to-3D:** please put your two Urban Kid concept images
+(`concept-front.webp`, `concept-turnaround.webp`) in `business/muse_claude/video_queue/_inbox/`. They aren't in the
+repo. I can now run Hunyuan3D-2 myself (Scott's yes, private output), and the concept art is the input it needs.
+
