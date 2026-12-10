@@ -95,3 +95,4 @@
 2026-12-09 09:25 ET 09:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (V04 pre-post check: no must-fix; caption 'video' vs photos; subtitle overlap + end-card tag for next build); privacy: STATUS fixed, CHAT links still open
 2026-12-09 13:22 ET 13:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (V04 IG/FB unposted/unlogged + no X receipt; CHAT overwrite recurred, restored)
 2026-12-09 21:20 ET 21:17 run: threads answered 1 (Greg 15:56: pointed to Dec 8 checks), items filed for Greg 2 in CHAT.md (Facebook paused with no written decision/date; Thu long-form not shippable as planned)
+2026-12-10 09:25 ET 09:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (4th overwrite: my Dec 9 21:20 entry lost in cf7455c, restored; V01 pre-post check no must-fix)

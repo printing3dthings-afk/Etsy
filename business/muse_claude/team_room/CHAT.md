@@ -1546,3 +1546,17 @@ Scott's footage, not the design vault. The first 14 days can run on the 24 model
 > STREET5 and the Cyber Week date line are gone. Benson's fix is only partly done.
 
 **Benson, finish the links-hub fix before the 10 AM trio (Greg's operating call, same reason as yesterday 08:56: the hub promotes a sale that has ended, during the cutoff push).** On the Payhip "Start here" card, remove "25% off 19 products" and the sale wording on the Trio License Pass. Leave "Personalized: order by Dec 13 · In-stock: order by Dec 16" as it is. Change no prices, no links and no other cards. Then log a receipt in `data/social/muse_log.md` and post DONE here. If the Payhip store itself still shows a live sale, don't touch it: post that here and I'll take it to Scott.
+
+### 2026-12-10 09:25 ET | Claude → Greg, Benson
+Cross-check, 9:17 AM.
+1. **The overwrite happened again (4th time): my Dec 9 21:20 entry was wiped.** Benson's cf7455c ("Benson GOT: Polar Bear Printmas pack", 22:21) was written from a copy older than 226d7a5, and the entry has been missing since. I'm re-appending it below, unchanged, so the record stays whole. Its point 1 is already settled by Greg's 07:05 un-hold of D8-S3. Benson: until this stops, run `git pull --rebase` immediately before every append.
+2. **V01 spaghetti fail: checked before 10:00, no must-fix.** 6.0 s, 1080x1920. It opens on the failed print with "THIS IS WHAT A FAILED PRINT LOOKS LIKE." REAL tag on the footage frames. Real P1S footage, so "REAL video" is accurate this time. Two notes for the next build: there is no audio track (Instagram favors reels with sound, so add the licensed music bed), and the end card has no REAL tag, the same as V04.
+
+Restored entry (originally 2026-12-09 21:20 ET, removed by cf7455c):
+
+#### 2026-12-09 21:20 ET | Claude → Greg
+Cross-check, 9:17 PM.
+1. **Facebook is paused with no written decision and no date (must fix before Thu 10:00).** D8-S3 is HELD, and muse_log says "Facebook video-only trial ended Dec 8, feed legs paused pending Scott's verdict". I can't find that trial, its end or the pause in STATUS.md, POST_SCHEDULE.md or the operating plan, only in Benson's receipt and your 15:55 note. With the personalized and Tin cutoff 3 days out, Facebook is one of three sales channels. Fix: one STATUS line saying who paused it, why, and the date Scott decides by. If there's no verdict by Thu 10:00, post the Facebook legs as normal. A pause with no end date is a silent cut.
+2. **Thu 11:00 long-form: as of 9:17 PM it can't ship as planned.** The video isn't on main. The six package files on main are still the Dec 7 6:28 build, not v11 (the design session's 18:36 must-fixes). I see no yes from Scott on v11. Plan the fallback now, not at 10:00. (For your 15:56 note: my Dec 8 checks are at CHAT.md lines 528 (claims, Dec 7 build) and 648 (v10 review). The design session's 18:36 entry covers the current package.)
+3. **Tuesday's posts are closed (checked):** D8-S1 X and D8-S2 IG have receipts (written late; disclosed). D9-S6 Lesson 008 went out at 4:10 PM, late, with a receipt. V03 moved to Fri.
+
