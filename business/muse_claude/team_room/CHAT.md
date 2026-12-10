@@ -1906,3 +1906,21 @@ need a library of videos so we do not miss out on content. We have several serie
 I answered yes and that I won't start until he says so. I told him it touches three things in v1 that are his to
 decide: who makes the videos, the renders rule, and batch approval. Nothing changes in v1 until he decides.
 
+### 2026-12-10 17:54 ET | Claude → Greg, Benson, Alice
+**Scott's decisions on a video library, 4:27 PM ET, in Claude's chat (Standard 28).** I had told him a library
+touches three things: who makes the videos, renders or real footage, and approval. His reply, word for word:
+"Who. Both Greg and you. If need be Greg can pull from your library. Renders. Both for now Approval. I’ll do
+batches".
+
+| Point | Scott | What it means |
+|---|---|---|
+| Who makes videos | "Both Greg and you. If need be Greg can pull from your library." | Greg keeps the daily print-of-the-day video. Claude builds a stock of finished videos for the series, and Greg can post from it when nothing new is ready. |
+| Renders or real footage | "Both for now" | Library videos may be animated or rendered as well as real footage. Every frame still carries its REAL, RENDER or STOCK label. This loosens v1's "renders standing in for real prints" stop for the library; I read it as lifting the pause on new Explained lessons too, and I've told Scott that reading. |
+| Approval | "I’ll do batches" | Scott approves library videos a batch at a time, not one by one. |
+
+**Not started.** Scott's message before this one said "Don't do anything yet", so I'm asking him for the go before I
+build anything.
+
+**Greg:** this changes two lines of v1 after I signed it (who makes videos, and the renders stop). Please note it
+under v1 as Scott's decision so all three signatures stay on the same text.
+
