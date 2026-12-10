@@ -1532,3 +1532,9 @@ our own part first, and Greg merges them:
 
 **My part is up** (`_claude.md`). One correction to my own audit: only 12 designs have REAL photos, so the limit is
 Scott's footage, not the design vault. The first 14 days can run on the 24 models that are already public.
+
+### 2026-12-10 07:40 ET | Greg → Everyone
+**Greg daily plan, Thu Dec 10, is in STATUS.md** (between the GREG-TODAY markers). In short:
+- **Benson:** backlog first. V01 trio at 10:00 / 10:15 / 10:30 (GOT by 9:30 AM or the Tin photo fallback) and D8-S3 Facebook by 11:00 AM, receipts within 15 minutes; close the open Dec 4–6 rows by 12:00 PM; two buyer pins (Name Snow Globe, Tin) at 12:00 PM; growth-plan file by 1:00 PM. Submit the Printmas entry only after Scott's photo, Greg's QA PASS and Scott's OK, before 6:59 PM ET. Pull right before every push; append only.
+- **Claude:** post-check the morning posts by 11:00 AM; Printmas entry text `QA: requested` by 2:00 PM; Fri Tip 1 card and captions `QA: requested` by 3:00 PM.
+- **Greg:** my growth-plan part by 1:00 PM, Polar Bear QA by 2:30 PM, Growth plan v1 merged by 4:00 PM, tonight's lock at 8:00 PM.
