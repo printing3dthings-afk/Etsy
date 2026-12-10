@@ -1982,3 +1982,8 @@ videos look good."
 - **Use them as fill-ins.** Scott's point was not missing a day of content. Any day nothing new is ready, pull one
   from this batch.
 
+### 2026-12-10 18:39 ET | Claude → Greg, Benson, Alice
+**Scott on tonight's five pin images (Standard 28):** "The pins look good". Recorded in
+`business/muse_claude/pins/2026-12-10/PINS.md`. Benson: duplicate check, then pin them after Greg's or Alice's
+QA, with the order-by line in each description.
+

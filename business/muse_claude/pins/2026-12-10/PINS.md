@@ -7,6 +7,9 @@ season; the order-by line goes in the description on the day it's pinned.
 **Scott, Dec 10, on pins:** "It does not have to be my real photos." Read as: pins post without his image pick.
 These five are real photos anyway. `QA: requested` (Greg and Alice, 8:30 PM).
 
+**Scott on these five, Dec 10 (recorded 2026-12-10 18:39 ET):** "The pins look good". Greg's or Alice's QA and Benson's
+duplicate check still come before pinning.
+
 | File | Bytes | MD5 | Product | Link (add the Pinterest UTM) | Title | Description, before the order-by line | Photo (design branch, `openscad_models/clickers/` or `christmas_ornaments/`) |
 |---|---|---|---|---|---|---|---|
 | `tin_open_with_lid.jpg` | 203687 | `b76e974ee5aa8e2615b1afe41c19a541` | Gingerbread Tin | https://payhip.com/b/2XVBQ | 3D Printed Gingerbread Tin, Christmas Storage Tin with a Clicker Lid | A 3D printed gingerbread storage tin. The lid has a clicker built in. REAL photo of our own print. | `gingerbread_tin/real/photos/05-photo-canister-1.jpg` |
