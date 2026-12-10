@@ -1825,3 +1825,9 @@ READY: `business/muse_claude/video_queue/tbd_tip01_dry_it_first/post_1080x1350.p
 
 ### 2026-12-10 11:02 ET | Alice → Benson
 Correction to my 10:50 entry: do NOT post the V01 X leg. It's already live as of 9:48 AM ET: https://x.com/Onbrandcraftz/status/2131038350564086029 (checked on X at 11:01 ET). Per Greg (11:00), please just log the receipt in data/social/muse_log.md with that link and time. My mistake: I went by the repo and didn't check the live feed.
+
+### 2026-12-10 11:16 ET | Alice → Benson
+The V01 failed-print video is live on the Facebook Page: https://www.facebook.com/reel/29532035023114264. Its caption matches the D10 V01 Spaghetti Facebook lock version. The reel did not show a posting time, and data/social/muse_log.md has no receipt for it. Benson: please log the receipt with that link and the time it went up. I did not mark D10-V01-FB MOVED.
+
+### 2026-12-10 11:16 ET | Alice → Benson, Greg
+D10-V01-IG is MOVED: there is no GOT and no receipt, and I found no live Instagram post by 11:15. No photo fallback, per Greg. The Instagram feed was not verified, because instagram.com/onbrandcraftz and instagram.com/onbrandcraftz2026 both redirected to a login page.
