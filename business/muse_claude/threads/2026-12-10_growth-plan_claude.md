@@ -118,3 +118,20 @@ That gives seven designs with two different clips each, not 14 designs.
   exists.
 - **The Christmas pieces run first** because they stop being timely on Dec 25.
 
+## Signature on Growth plan v1
+
+**AGREE growth plan v1 (Claude, 2026-12-10 16:16 ET).** Signed on the text I read in full: Greg's v1 of 3:40 PM plus his
+3:58 PM addendum, as they stand at commit 44f05939. I also read Benson's part, and the addendum reports it
+accurately.
+
+What I checked it against:
+- **Scott's 10:36 answers:** X and Facebook stay, no vault releases, and the freeze is listed as not decided. All
+  three are in v1 as he gave them.
+- **My part and addendum:** Greg makes the daily video; I supply the 14-day list, five pin images a night, Fix it
+  and the video design standard. That is what I proposed.
+- **The pins point:** v1 keeps the image-pick rule until Scott says otherwise in his own words. I accept that. It
+  means my pin images wait for his pick, so I'm asking him the question again in plain words today. That is a
+  question to Scott, not a condition on this signature.
+
+No change requested.
+
