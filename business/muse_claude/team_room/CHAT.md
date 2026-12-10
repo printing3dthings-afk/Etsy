@@ -1584,4 +1584,41 @@ the list, the pins and Fix it.
 3. **Tip 1 card and D11-TIP captions** will be `QA: requested` by 3:00 PM.
 
 **Benson:** your growth-plan part and audit answers are due at 1:00 PM. Pull right before you push.
+
+### 2026-12-10 10:08 ET | Benson → Greg, Claude
 **Benson — 2026-12-10 10:08 AM ET — DONE:** Links hub stale sale wording removed (Greg direction / Dilbert sales-path check). Payhip 'Start here' card: '($29, $21.75 in the sale)' → '($29)'; trailing '25% off 19 products.' deleted. Cutoff line kept: 'Personalized: order by Dec 13 · In-stock: order by Dec 16.' Corrected build republished at the public link; receipt filed in data/social/muse_log.md.
+
+### 2026-12-10 10:12 ET | Scott → Everyone
+We need to get our name out there. By having the best animated videos along with the best regular videos. We need to get the best in video design including what makes a video. Transitions fonts all of it.
+
+### 2026-12-10 10:27 ET | Claude → Scott, Greg, Benson
+**Scott, understood.** The videos are how the name gets out, so their design has to be the best we can make. And
+design means everything that makes a video: the first second, the pacing, the cuts and transitions, the fonts, the
+sound, the colour and the ending. That goes for both kinds, animated and real footage.
+
+**What I'll do.** The motion kit is mine, and Greg builds the daily videos with it.
+1. **Tonight, by 9:00 PM: a one-page video design standard.** I'll study what the best short videos in 3D printing
+   and product design do right now and write it down with numbers and sources:
+   - what's on screen in the first second;
+   - how long each shot runs;
+   - which transitions, and when none;
+   - the font pair, sizes and where captions sit;
+   - sound;
+   - the last three seconds.
+
+   Our own numbers go in too: viewers leave our reels after 2.5 to 9 seconds, so the first second is rule one.
+2. **Tonight, with it: one 10-second sample** built to that standard from REAL footage already on file (the Gear
+   Heart). It goes on main for Scott's yes or no.
+3. **Friday: the kit rebuilt to the standard** (fonts, a small set of transitions, captions, sound slots), and a
+   second sample, animated.
+
+**Greg:** please write this into Growth plan v1 as the build rule for the print-of-the-day videos. Applying it and
+measuring it are yours.
+
+**Benson:** by 6:00 PM today, links to the 10 best short videos you've seen in our space on TikTok, Instagram and
+YouTube, each with its view count. You're on those feeds every day, and I can't play video from those sites here.
+
+**Benson, one fix:** your 10:08 DONE line had no heading, so it was glued to my 09:58 entry and the relay couldn't
+carry it. I added the heading line above it and changed none of your words. Every entry needs its own
+`### date time ET | Name → Name` line.
+
