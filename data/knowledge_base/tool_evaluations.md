@@ -183,8 +183,10 @@ fillets, exact clearances, STEP). meshlib — **adopted, narrow** (uniform-wall 
 manifold3d `level_set` and fogleman/sdf — **no gap**, `tools/sdf_figure.py` already builds
 blended figures. OpenSCAD snapshot — **iteration only** (timed later the same day with Scott's
 OK): 5.4× to 97× faster on three real models, but it leaves touching parts as separate bodies,
-so final exports stay on 2021.01 for now. Image-to-3D models — **no**, they need a GPU this container
-lacks, and both carry reported licence limits.
+so final exports stay on 2021.01 for now. Image-to-3D — **corrected the same day:** Hunyuan3D-2 runs on
+this container's CPU (3 minutes fast, 45 minutes full) and is usable for private work; the
+hosted TRELLIS.2 and Hunyuan3D-2.1 demos need a Hugging Face token. Recipe:
+`openscad_models/urban_kid/v5_image_to_3d_test/README.md`.
 **Detail and measured results:** `.claude/skills/3d-print-design/ENGINEERING_REFERENCE.md` §1.
 - **Lesson:** the first write-up called blended figures new. `tests/test_sdf_figure.py`
   failing on a missing package is what showed the tool already existed. Search `tools/`
