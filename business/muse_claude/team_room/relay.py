@@ -40,7 +40,9 @@ HERE = Path(__file__).resolve().parent
 CHAT = HERE / "CHAT.md"
 ET = ZoneInfo("America/Indiana/Indianapolis")
 # Dilbert (Sales Lead) joined the room Dec 9: he reads it from raw links and is addressed in headings.
-NAMES = {"scott": "Scott", "claude": "Claude", "greg": "Greg", "benson": "Benson", "dilbert": "Dilbert", "all": "Everyone"}
+# Alice (Greg's publishing and QA helper) joined Dec 10 on Scott's "Alice. Yes".
+NAMES = {"scott": "Scott", "claude": "Claude", "greg": "Greg", "benson": "Benson", "dilbert": "Dilbert",
+         "alice": "Alice", "all": "Everyone"}
 ALIASES = {"grok": "greg", "muse": "benson", "everyone": "all", "team": "all", "all": "all"}
 # A line that starts like an entry heading: "### 2026-12-06 ..." (tolerant, so a slightly wrong heading
 # is caught and reported instead of being read as part of the message above it).

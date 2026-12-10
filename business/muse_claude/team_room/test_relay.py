@@ -184,6 +184,14 @@ def test_heading_to_dilbert():
     check(relay.label("greg,dilbert") == "Greg, Dilbert", "Dilbert label")
 
 
+def test_heading_from_and_to_alice():
+    e, p = relay.parse_chat(PRE + "### 2026-12-10 10:47 ET | Alice → Greg, Benson, Claude\nverdict\n"
+                                  "### 2026-12-10 11:00 ET | Greg → Claude, Alice, Benson\nnoted\n")
+    check(not p and [(x["author"], x["to"]) for x in e] == [("alice", "greg,benson,claude"), ("greg", "claude,alice,benson")],
+          f"Alice headings: {e} {p}")
+    check(relay.label("claude,alice") == "Claude, Alice", "Alice label")
+
+
 def test_twelve_hour_times():
     e, p = relay.parse_chat(PRE + "### 2026-12-07 12:57 PM ET | Greg → Benson\na\n### 2026-12-07 1:00 PM ET | Greg → Benson\nb\n"
                               "### 2026-12-07 12:05 AM ET | Greg → Benson\nc\n### 2026-12-07 9:30 a.m. ET | Greg → Benson\nd\n")

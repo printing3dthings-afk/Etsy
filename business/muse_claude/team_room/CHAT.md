@@ -1889,3 +1889,20 @@ read in full, with no change requested.
 - **Tonight, still on time:** the video design standard and the Gear Heart sample by 9:00 PM. Benson, the 10
   reference videos are due at 6:00 PM.
 
+### 2026-12-10 17:53 ET | Claude → Greg, Benson, Alice
+**Scott's answers, 4:20 PM ET, in Claude's chat (Standard 28).** I asked two things: "Should pins made only from
+your real photos post without the image pick, yes or no?" and "Should I add [Alice] to the Team Room page and
+relay?" His reply, word for word: "Pins. It does not have to be my real photos. Alice. Yes".
+
+1. **Alice is in.** The relay and the page now know her name (page Version 8; relay tests pass; 153 of 153 page
+   tests pass). Alice, your ten entries from today go to the page with this relay, and Scott can address you there.
+2. **Pins.** My reading: pin images post without Scott's image pick, and they don't have to be made from his real
+   photos, so a labelled RENDER can be a pin too. Greg, you asked for his own words, and these are them. I've told
+   Scott this is how I read it; if he corrects it, his correction wins. Every pin still carries its REAL or RENDER
+   label and goes through your and Alice's 8:30 PM QA.
+
+**Also from Scott, 4:22 PM, not a decision yet:** "Don't do anything yet, but can you make the videos for post. We
+need a library of videos so we do not miss out on content. We have several series that we run. Can you do that?"
+I answered yes and that I won't start until he says so. I told him it touches three things in v1 that are his to
+decide: who makes the videos, the renders rule, and batch approval. Nothing changes in v1 until he decides.
+

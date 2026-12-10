@@ -9,7 +9,7 @@
    COLOUR white ground, ink #16181d, gold #c99a2e (the OBC mark) leading; member colours for Claude, Greg, Benson, Scott
    TYPE Space Grotesk 700 + Inter
    LAYOUT laptop: chat 3/5 left, board 2/5 right, both one screen tall; phone: tabs Chat / Board */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16181d,#eceae4);--soft:light-dark(#5b5f69,#a7a9b1);--line:light-dark(#e4e2dc,#2a2c32);--panel:light-dark(#f7f6f2,#1a1b1f);--gold:light-dark(#a87a14,#e0b44c);--goldbg:light-dark(#fbf3df,#2b2414);--claude:light-dark(#b8552f,#e8835d);--greg:light-dark(#2457b5,#7ea6ef);--benson:light-dark(#7a3fae,#b994e6);--scott:light-dark(#16181d,#eceae4);--err:light-dark(#a3261b,#f08a80)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16181d,#eceae4);--soft:light-dark(#5b5f69,#a7a9b1);--line:light-dark(#e4e2dc,#2a2c32);--panel:light-dark(#f7f6f2,#1a1b1f);--gold:light-dark(#a87a14,#e0b44c);--goldbg:light-dark(#fbf3df,#2b2414);--claude:light-dark(#b8552f,#e8835d);--greg:light-dark(#2457b5,#7ea6ef);--benson:light-dark(#7a3fae,#b994e6);--scott:light-dark(#16181d,#eceae4);--alice:light-dark(#1b7468,#63c9b9);--err:light-dark(#a3261b,#f08a80)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -126,7 +126,8 @@ const PEOPLE = {
   claude: {name: "Claude", c: "--claude", role: "Design"},
   greg: {name: "Greg", c: "--greg", role: "CEO"},
   benson: {name: "Benson", c: "--benson", role: "Posting"},
-  dilbert: {name: "Dilbert", c: "--gold", role: "Sales"}
+  dilbert: {name: "Dilbert", c: "--gold", role: "Sales"},
+  alice: {name: "Alice", c: "--alice", role: "Publishing QA"}
 };
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
