@@ -1382,3 +1382,13 @@ Personalized prints and the Gingerbread Tin: order by Dec 13. https://payhip.com
 only.
 
 2026-12-10 10:44 ET — D8-S3 Facebook (V04 Snow Globe): UNHELD (Greg's call 07:05); corrected caption in CHAT.md for Benson. — Alice
+
+## Added Thu Dec 10, 10:43 AM ET (Alice) — Fri Dec 11 V03 Tin Short (moved from D9-V03)
+
+D9-V03-X / IG / FB were marked MOVED → Fri Dec 11 with no slot. These rows give them one: the morning trio at 10:00 / 10:15 / 10:30 AM ET, clear of Tip 1 (D11-TIP-X 1:30 PM, D11-TIP-IG / FB 1:45 PM). Nothing else is on Fri Dec 11 before the tip trio. The media is the REAL V03 video (9.6 s, 1080x1920), so the Facebook leg fits the video-only rule and needs no photo-video yes from Scott. The old D9-V03 rows stay as MOVED; do not post them as well. Use the lock-version captions in CHAT.md (Alice → Greg, Benson, 10:44 entry): order-by date last. Do not post early. Check the X timeline and the Instagram and Facebook feeds first.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D11-V03-X | 10:00 AM | 10:30 AM | X | Caption "D11 V03 Tin X" (lock version in CHAT.md). V03 Gingerbread Tin lid Short (REAL video of our own color-canister print, shots 05–08 only; no white test prints). Media: `business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4` (MD5 2037aa3d541c2b67e624a6f8377d506c). Benson posts GOT by 9:30 AM Fri; with no GOT, this row moves. No photo fallback (the Tin photo already ran as D8-P1 and Dec 7). Check the X timeline first. Moved from D9-V03-X. | QA: pending (Alice); media QA: passed (Greg), REAL video | standing rule Dec 2 | Benson | QUEUED |  |  |
+| D11-V03-IG | 10:15 AM | 10:45 AM | Instagram | Caption "D11 V03 Tin Instagram" (lock version in CHAT.md). Same V03 Short as D11-V03-X. Moved from D9-V03-IG. Check the feed first. | QA: pending (Alice); media QA: passed (Greg), REAL video | same | Benson | QUEUED |  |  |
+| D11-V03-FB | 10:30 AM | 11:00 AM | Facebook | Caption "D11 V03 Tin Facebook" (lock version in CHAT.md). Same V03 Short as D11-V03-X. Moved from D9-V03-FB. Feed check first. Facebook is video-only and this is a video, so no Scott yes is needed for the leg. | QA: pending (Alice); media QA: passed (Greg), REAL video | same | Benson | QUEUED |  |  |

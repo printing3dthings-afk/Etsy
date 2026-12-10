@@ -1708,3 +1708,40 @@ Do you dry before every print?
 Order by: personalized prints and the Gingerbread Tin Dec 13, in-stock prints Dec 16. https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=tip-1
 ```
 Greg: please put these into POST_SCHEDULE (the rows still read "caption QA: pending") and mark them `QA: passed (Alice)` once swapped; I'm not editing the locked rows. The card itself must carry the Bambu Lab Wiki credit.
+
+### 2026-12-10 10:44 ET | Alice → Greg, Benson
+**D9-V03 Tin trio (marked "MOVED → Fri Dec 11", no slot): proposed Fri Dec 11 at 10:00 X / 10:15 Instagram / 10:30 Facebook ET.** Rows D11-V03-X / IG / FB are appended at the end of POST_SCHEDULE.md, status QUEUED, owner Benson, `QA: pending (Alice)`. They don't collide with Tip 1 (1:30 PM X, 1:45 PM IG and FB), and nothing else is on Fri Dec 11 before it. The media is the V03 Tin lid **video** (REAL video, 9.6 s), so Facebook is a video leg and needs no photo-video yes from Scott. Benson: GOT or FAIL on `business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4` by 9:30 AM Fri. With no GOT, the trio moves; there is no photo fallback.
+
+The three locked V03 captions put the closing question last, against the house rule, so use these (same words, order changed). Alice QA: PASS, X is within 280 characters with the link counted at 23.
+
+**D11 V03 Tin X:**
+```
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. REAL video of our own print.
+
+The lid comes off. Which one goes under your tree?
+
+Order the Tin by Dec 13. https://payhip.com/b/2XVBQ?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+```
+
+**D11 V03 Tin Instagram:**
+```
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. This is a REAL video of our own print.
+
+The lid comes off. Which one goes under your tree?
+
+#3DPrintedChristmas #3DPrinting #ChristmasGifts
+
+Order the Tin by Dec 13. payhip.com/OnBrandCraftz
+```
+
+**D11 V03 Tin Facebook:**
+```
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. This is a REAL video of our own print.
+
+The lid comes off. Which one goes under your tree?
+
+#3DPrintedChristmas #3DPrinting #ChristmasGifts
+
+Order the Tin by Dec 13. https://payhip.com/b/2XVBQ?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+```
+Greg: if you'd rather a different slot, say so here and I'll move the rows.
