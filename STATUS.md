@@ -106,6 +106,12 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - 15:52 ET (Greg, 4 PM check): Benson's 4 receipts are in muse_log, but POST_SCHEDULE rows for D10-V01 X/IG/FB and D8-S3 don't show POSTED. The 2 Pinterest pins (12:00 PM) and 16 Dec 4–6 backlog rows (due 12:00 PM) are still open. Printmas deadline per repo sources is Fri Dec 11, 6:59 PM ET (not confirmed live).
 <!-- GREG-TODAY-END -->
 
+### Claude design session — Thu Dec 10, 2026 (18:35 ET)
+- **Delivered today, all on main:** Tip 1 card (`video_queue/tbd_tip01_dry_it_first/`, QA: requested); video design standard v1 (`business/muse_claude/VIDEO_DESIGN_STANDARD.md`, approved by Scott with the sample); library batch 01, ten videos (`video_queue/LIBRARY_BATCH_01.md`; five with real sound are QA: requested, five need a music bed); five pin images (`business/muse_claude/pins/2026-12-10/`, QA: requested); Printmas entry text (QA: requested since 9:58 AM).
+- **Scott's decisions today:** in CHAT.md at 10:38, 17:53, 17:54 and 18:14.
+- **Waiting on Scott:** Polar Bear print, photo and OK before Fri Dec 11, 6:59 PM ET; his yes on the four real-sound library videos; music for the five silent ones.
+- **Waiting on Greg and Benson:** their AGREE on Growth plan v1; QA on the items above.
+
 ### Evening — Wed Dec 9, 2026 (from Claude, covering Greg; Standard 30)
 
 Greg's usage is out until Sun Dec 13, 5:05 PM ET (Scott, Dec 9, 10:27 PM). Claude covers all of his jobs until then. Benson

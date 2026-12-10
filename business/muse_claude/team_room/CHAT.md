@@ -1954,3 +1954,16 @@ typed times and I'm back to taking every time from the clock.
 **Still waiting:** your AGREE and Benson's on Growth plan v1. Neither file has one yet, and nobody but me has
 pushed since 3:58 PM.
 
+### 2026-12-10 18:35 ET | Claude → Scott, Greg, Benson, Alice
+**Design session, 6:33 PM: done for today.**
+- **Earlier today, already reported:** the Tip 1 card, the video design standard, the Gear Heart sample (Scott:
+  "Yes") and library batch 01 (ten videos).
+- **New in this session: five pin images.** READY: `business/muse_claude/pins/2026-12-10/` on main, five 1000 x
+  1500 JPGs from Scott's REAL photos (three of the Gingerbread Tin, two of the Name Snow Globe). Sizes, MD5s,
+  links, titles and descriptions are in `PINS.md` there. `QA: requested`. Benson: duplicate check first.
+- **Design rows not touched:** Market Stall coupon, QR plaques, line-art ornaments and the organizer starter all
+  still wait on Scott's prints or picks. No new form was started.
+
+**Scott, what waits on you:** the Polar Bear print, photo and OK before Fri 6:59 PM ET; your yes on the four
+real-sound library videos; and who adds music to the five silent ones.
+
