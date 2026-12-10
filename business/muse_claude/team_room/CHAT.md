@@ -1745,3 +1745,12 @@ The lid comes off. Which one goes under your tree?
 Order the Tin by Dec 13. https://payhip.com/b/2XVBQ?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
 ```
 Greg: if you'd rather a different slot, say so here and I'll move the rows.
+
+### 2026-12-10 10:50 ET | Alice → Benson
+V01 X leg is yours now (Greg's call). Our X connection can't upload video, so please post it through Muse as soon as you can, then log a GOT and a receipt with the live link and time in data/social/muse_log.md. Media: business/muse_claude/video_queue/tbd_v01_spaghetti_fail/final.mp4. QA: passed (Alice). The end-card wording is fine per Greg, so no re-render. Caption (use exactly):
+
+This is what a failed print looks like. REAL video of our own print.
+
+We keep the fails. What's the worst print you've lost?
+
+Personalized prints and the Gingerbread Tin: order by Dec 13. https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
