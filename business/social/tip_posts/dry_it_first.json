@@ -1,0 +1,47 @@
+{
+  "headline": [
+    [
+      "Dry it first",
+      "white"
+    ],
+    [
+      "before it ruins the print",
+      "gold"
+    ]
+  ],
+  "sub": "Bambu's figures. Other brands: check the spool.",
+  "tips": [
+    {
+      "title": "Know the signs",
+      "text": "Popping at the nozzle, bubbles, more stringing, rough surfaces, holes, weaker layers.",
+      "picture": "strings"
+    },
+    {
+      "title": "Dry when in doubt",
+      "text": "A spool that sat open, or any print that has to look or fit right.",
+      "picture": "spool"
+    },
+    {
+      "title": "PLA Basic and Matte",
+      "text": "Bambu recommends 50 °C for 8 hours in a convection oven.",
+      "picture": "temp:50 °C:0.62"
+    },
+    {
+      "title": "PETG",
+      "text": "Bambu recommends 60 to 65 °C for 8 hours in a convection oven.",
+      "picture": "temp:60-65 °C:0.8"
+    },
+    {
+      "title": "Dry them apart",
+      "text": "65 °C is above Bambu's PLA figure. Give PLA and PETG separate runs.",
+      "picture": "apart"
+    },
+    {
+      "title": "Then keep it sealed",
+      "text": "Store the dry spool in a closed bag or box with desiccant.",
+      "picture": "sealed"
+    }
+  ],
+  "cta": "SAVE THIS FOR YOUR NEXT SPOOL",
+  "source": "CARD. Source: Bambu Lab Wiki, Filament Drying Recommendations."
+}

@@ -169,6 +169,52 @@ def diagram(kind, w, h):
             x += 2 * r + W * 0.07
         d.text((W * 0.3, H * 0.92), "kept", font=BODY(34), fill=GOLD2, anchor="mm")
         d.text((W * 0.74, H * 0.92), "dropped", font=BODY(34), fill=SOFT, anchor="mm")
+    elif kind == "strings":       # two printed posts with wet-filament strings and blobs between them
+        base, top = H * 0.9, H * 0.14
+        for cx in (W * 0.24, W * 0.76):
+            d.rectangle([cx - W * 0.07, top, cx + W * 0.07, base], fill=LAYER + (255,))
+        d.line([W * 0.1, base, W * 0.9, base], fill=WHITE, width=4)
+        for i, (ya, yb) in enumerate(((0.22, 0.3), (0.36, 0.33), (0.5, 0.58), (0.66, 0.62), (0.78, 0.84))):
+            d.line([W * 0.31, H * ya, W * 0.69, H * yb], fill=GOLD2, width=3)
+            bx = W * (0.38 + 0.06 * i)
+            by = H * (ya + (yb - ya) * (bx / W - 0.31) / 0.38)
+            d.ellipse([bx - 9, by - 9, bx + 9, by + 9], fill=GOLD2)
+    elif kind == "spool":         # a spool seen face on, with water drops on it
+        cx, cy, r = W * 0.42, H * 0.5, H * 0.4
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=WHITE, width=lw)
+        d.ellipse([cx - r * 0.72, cy - r * 0.72, cx + r * 0.72, cy + r * 0.72], fill=LAYER + (255,))
+        d.ellipse([cx - r * 0.3, cy - r * 0.3, cx + r * 0.3, cy + r * 0.3], fill=SLOT + (255,), outline=WHITE, width=4)
+        for dx, dy, s in ((0.78, 0.26, 1.0), (0.9, 0.56, 0.75), (0.7, 0.74, 0.6)):
+            x, y, k = W * dx, H * dy, H * 0.09 * s
+            d.polygon([(x, y - k * 1.5), (x - k * 0.78, y + k * 0.15), (x + k * 0.78, y + k * 0.15)], fill=GOLD2)
+            d.ellipse([x - k * 0.8, y - k * 0.55, x + k * 0.8, y + k], fill=GOLD2)
+    elif kind.startswith("temp:"):   # "temp:50 °C:0.5" = a big figure, "8 h" under it, and a bar filled to 0.5
+        _, label, level = kind.split(":")
+        bx0, bx1, by0, by1 = W * 0.1, W * 0.2, H * 0.1, H * 0.9
+        d.rounded_rectangle([bx0, by0, bx1, by1], radius=18, outline=WHITE, width=4)
+        fill_top = by1 - (by1 - by0) * float(level)
+        d.rounded_rectangle([bx0 + 8, fill_top, bx1 - 8, by1 - 8], radius=12, fill=GOLD2)
+        fs = int(H * 0.36)
+        while fs > 20 and d.textlength(label, font=HEAD(fs)) > W * 0.64:
+            fs -= 4
+        d.text((W * 0.6, H * 0.36), label, font=HEAD(fs), fill=GOLD2, anchor="mm")
+        d.text((W * 0.6, H * 0.74), "for 8 hours", font=BOLD(int(H * 0.13)), fill=WHITE, anchor="mm")
+    elif kind == "apart":         # two spools that must not share one oven run
+        r = H * 0.27
+        for cx, lab, col in ((W * 0.24, "PLA", WHITE), (W * 0.76, "PETG", GOLD2)):
+            d.ellipse([cx - r, H * 0.42 - r, cx + r, H * 0.42 + r], outline=col, width=lw)
+            d.ellipse([cx - r * 0.3, H * 0.42 - r * 0.3, cx + r * 0.3, H * 0.42 + r * 0.3], outline=col, width=4)
+            d.text((cx, H * 0.88), lab, font=BOLD(int(H * 0.14)), fill=col, anchor="mm")
+        d.line([W * 0.5, H * 0.1, W * 0.5, H * 0.74], fill=(200, 70, 60), width=8)
+    elif kind == "sealed":        # a spool inside a closed bag with a desiccant pack
+        d.rounded_rectangle([W * 0.14, H * 0.2, W * 0.86, H * 0.92], radius=26, outline=WHITE, width=lw)
+        d.line([W * 0.14, H * 0.3, W * 0.86, H * 0.3], fill=GOLD2, width=8)
+        cx, cy, r = W * 0.4, H * 0.62, H * 0.22
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=LAYER + (255,), outline=WHITE, width=4)
+        d.ellipse([cx - r * 0.3, cy - r * 0.3, cx + r * 0.3, cy + r * 0.3], fill=SLOT + (255,))
+        d.rounded_rectangle([W * 0.62, H * 0.5, W * 0.78, H * 0.78], radius=10, outline=GOLD2, width=4)
+        for k in range(3):
+            d.ellipse([W * 0.685, H * (0.56 + 0.07 * k), W * 0.715, H * (0.56 + 0.07 * k) + W * 0.03], fill=GOLD2)
     return im.resize((w, h), Image.LANCZOS)
 
 
