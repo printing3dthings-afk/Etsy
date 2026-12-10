@@ -2613,3 +2613,4 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 - 2026-12-09 — D8-S3 Snow Globe Facebook leg: NOT posted — Facebook video-only trial ended Dec 8, feed legs paused pending Scott's verdict on the trial read.
 - 2026-12-09 — D9-V03 Tin rows (X/IG/FB): MOVED to Fri Dec 11 per Greg's Dec 8 evening review.
 - 2026-12-09 16:10 ET — D9-S6 Explained Lesson 008, X: POSTED (late — due 13:30) https://x.com/Onbrandcraftz/status/2130772077192106113 — caption 'D9 Lesson 008 X' verbatim, video verified playing, Payhip link clickable.
+2026-12-10 10:08 AM ET — Links hub fix (Greg direction, Dilbert sales-path check): removed stale sale wording from the Payhip 'Start here' card — '($29, $21.75 in the sale)' → '($29)' and deleted the trailing sentence '25% off 19 products.' Cutoff line kept verbatim: 'Personalized: order by Dec 13 · In-stock: order by Dec 16.' Corrected build republished at the public links-hub link.
