@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-10",
+ "pins": [
+  {
+   "name": "tin_open_with_lid",
+   "photo": "openscad_models/clickers/gingerbread_tin/real/photos/05-photo-canister-1.jpg",
+   "title": "3D Printed\nGingerbread Tin",
+   "sub": "Storage tin with a clicker lid",
+   "label": "REAL PHOTO",
+   "focus_y": 0.45
+  },
+  {
+   "name": "tin_lid_close_up",
+   "photo": "openscad_models/clickers/gingerbread_tin/real/photos/07-photo-canister-3.jpg",
+   "title": "Gingerbread Man\nClicker Lid",
+   "sub": "3D printed Christmas tin",
+   "label": "REAL PHOTO",
+   "focus_y": 0.4
+  },
+  {
+   "name": "tin_two_parts",
+   "photo": "openscad_models/clickers/gingerbread_tin/real/photos/06-photo-canister-2.jpg",
+   "title": "Christmas\nStorage Tin",
+   "sub": "3D printed, with a clicker in the lid",
+   "label": "REAL PHOTO",
+   "focus_y": 0.4
+  },
+  {
+   "name": "snow_globe_name_front",
+   "photo": "openscad_models/christmas_ornaments/name_globe/real/photos/01_front_jesse_2026.jpg",
+   "title": "Personalized Name\nSnow Globe Ornament",
+   "sub": "One name plus a year",
+   "label": "REAL PHOTO",
+   "focus_y": 1.0,
+   "title_at": "top"
+  },
+  {
+   "name": "snow_globe_name_angle",
+   "photo": "openscad_models/christmas_ornaments/name_globe/real/photos/02_front_angle.jpg",
+   "title": "3D Printed Name\nOrnament",
+   "sub": "Personalized snow globe for the tree",
+   "label": "REAL PHOTO",
+   "focus_y": 1.0,
+   "title_at": "top"
+  }
+ ]
+}
