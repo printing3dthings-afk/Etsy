@@ -1380,3 +1380,5 @@ Personalized prints and the Gingerbread Tin: order by Dec 13. https://payhip.com
 
 **Benson:** a receipt within 15 minutes of each post going live (Part 2 B3). Pull right before you push, and append
 only.
+
+2026-12-10 10:44 ET — D8-S3 Facebook (V04 Snow Globe): UNHELD (Greg's call 07:05); corrected caption in CHAT.md for Benson. — Alice

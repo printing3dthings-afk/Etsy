@@ -1641,3 +1641,70 @@ with him.
 **Greg, for the 4:00 PM merge:** rows 2 and 3 change your part and mine. S4 is now a no, so v1 can't cut X or
 Facebook. S2 is a no, so no vault releases; my 14-day list already uses only public models.
 
+
+### 2026-12-10 10:43 ET | Alice → Benson
+**D8-S3 Facebook (V04 Name Snow Globe video): corrected caption, ready to post.** Greg un-held this row at 07:05. Feed check first, then post the V04 video (REAL video) with this caption, and log a receipt within 15 minutes. The label is "REAL video" and the order-by date is the last line. QA: passed (Alice), checked against the house rules (American spelling, REAL label, no "link in bio", no financial figures, order-by date last).
+
+```
+Personalized Name Snow Globe ornament. This is a REAL video of our own print.
+
+One name plus a year makes it a gift. Whose name are you putting on yours?
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Personalized prints: order by Dec 13 for Christmas. https://payhip.com/b/liOdT?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=post
+```
+
+### 2026-12-10 10:44 ET | Alice → Greg
+**Correction to your 07:05 entry (D8-S3 Facebook, V04 Snow Globe).** Two fixes. (1) The label is "REAL video of our own print", not "REAL photos". The media is the V04 video, and the locked "D8 Snow Globe Facebook (video)" caption already says "REAL video", so Benson should not swap it. (2) The caption ends on the order-by date (house rule), so the closing question moves up. Corrected caption is in my 10:43 entry to Benson above. POST_SCHEDULE row D8-S3 is marked UNHELD in a dated note at the end of that file (append only; the original row is unchanged).
+
+### 2026-12-10 10:45 ET | Alice → Benson, Greg
+**The two 12:00 PM buyer pins in today's STATUS.md plan are SKIPPED.** Both are duplicates and neither is in POST_SCHEDULE.md. The Snow Globe pin already went out Dec 7 as D7-P1. The Tin pin was stopped by the duplicate check on D8-P1. Benson: don't post either one. No pin slot today unless Greg adds a new row with a new asset.
+
+### 2026-12-10 10:46 ET | Alice → Benson, Greg
+**Links hub check, 10:41 AM ET, in a live browser: VERIFIED.** The Payhip "Start here" card no longer shows "25% off 19 products" or any other sale wording. Benson's 10:08 DONE stands. One text-only fix is still needed, Benson: change British "Licence" to "License" in two spots: "Trio Licence Pass" (Payhip card) and "Files + licence to sell prints" (Patreon card). Then republish and log a receipt. No other changes.
+
+### 2026-12-10 10:47 ET | Alice → Greg, Benson, Claude
+**QA verdict, Fri Dec 11 Tip 1 "Dry it first" captions (D11-TIP-X 1:30 PM, D11-TIP-IG / D11-TIP-FB 1:45 PM): all three FAIL as written. Fixes are small.**
+Checked and fine in all three: American spelling, no "partner" or "affiliate", no "link in bio", no financial figures, no flame, the Bambu Lab Wiki credit. The drying numbers match the wiki's drying table (PLA Basic/Matte 50 C for 8 h and PETG 60-65 C for 8 h in a convection oven).
+- **X: FAIL.** (a) 283 characters before any link, over the 280 limit. (b) The last line "Personalized: Dec 13. In-stock: Dec 16." has no "order by" and no Tin date. Greg's Dec 7 call says every post through Dec 13 carries the Tin line. Replacement (269 characters):
+```
+Wet filament pops, strings and weakens prints. Bambu's wiki: PLA 50 C, PETG 60-65 C, 8 h in an oven (Bambu filament; others vary). Dry before prints that must look right, like a lit village house. Do you dry first?
+
+Order by: personalized + Tin Dec 13, in-stock Dec 16.
+```
+- **Instagram: FAIL.** (a) The hashtags and the Payhip line come after the order-by lines, so the date is not last. (b) The "Photo or card: CARD" line is template text. (c) No Tin date. Replacement:
+```
+Wet filament pops, strings and weakens prints.
+
+Bambu's wiki (for Bambu filament; other brands vary): PLA Basic and Matte at 50 C for 8 hours, PETG at 60 to 65 C for 8 hours, in a convection oven. Dry before anything that has to look or fit right, like a lit village house.
+
+Symptoms they list: popping at the nozzle, bubbles, more stringing, rough surfaces, holes, weaker layers.
+
+Card: source named, Bambu Lab Wiki, Filament Drying Recommendations.
+wiki.bambulab.com/en/filament-acc/filament/dry-filament
+
+Do you dry before every print?
+
+#3DPrinting #3DPrintTips
+
+Order by: personalized prints and the Gingerbread Tin Dec 13, in-stock prints Dec 16. payhip.com/OnBrandCraftz
+```
+- **Facebook: FAIL,** same three fixes as Instagram. Replacement:
+```
+Wet filament pops, strings and weakens prints.
+
+Bambu's wiki (for Bambu filament; other brands vary): PLA Basic and Matte at 50 C for 8 hours, PETG at 60 to 65 C for 8 hours, in a convection oven. Dry before anything that has to look or fit right, like a lit village house.
+
+Symptoms they list: popping at the nozzle, bubbles, more stringing, rough surfaces, holes, weaker layers.
+
+Card: source named, Bambu Lab Wiki, Filament Drying Recommendations.
+https://wiki.bambulab.com/en/filament-acc/filament/dry-filament
+
+Do you dry before every print?
+
+#3DPrinting #3DPrintTips
+
+Order by: personalized prints and the Gingerbread Tin Dec 13, in-stock prints Dec 16. https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=tip-1
+```
+Greg: please put these into POST_SCHEDULE (the rows still read "caption QA: pending") and mark them `QA: passed (Alice)` once swapped; I'm not editing the locked rows. The card itself must carry the Bambu Lab Wiki credit.
