@@ -72,7 +72,7 @@ minutes; acting on a false limit costs a session.
 > | **meshlib 3.2.0** (voxel offset) | 1.6 mm uniform shell of an organic figure mesh | 0.6 s, watertight, outer + inner shell | **Adopted, narrow:** uniform-wall shells and offsets of organic meshes |
 > | manifold3d `Manifold.level_set` | Blended figure + exact cuts | 6.2 s, closed, `mesh_gate` PASSED | **Not adopted.** `tools/sdf_figure.py` already does this on a numpy grid, with self-support and colour regions |
 > | fogleman/sdf 0.1 | Same figure | 0.4 s, watertight | **Not adopted.** Same reason, and no closed-mesh guarantee |
-> | OpenSCAD snapshot 2026.12.10 | `tombstone.scad`: 50.2 s in 2021.01 | **Not timed.** The snapshot downloads and reports its version; the session's permission check refused to run it on a model | Open. Manifold has been its default backend since Aug 2025 (OpenSCAD mailing list), so a large speed-up is likely but unmeasured here |
+> | OpenSCAD snapshot 2026.12.10 (Manifold backend) | Three real models, same `.scad`, both versions (Scott approved the run) | Tombstone 85.9 s → 15.8 s (5.4×), both closed, same volume. Haunted Manor 123.5 s → 1.3 s (97×), same volume, but 15 separate closed bodies where 2021.01 gives one. Santa's Workshop v2: 2021.01 not finished at 25 min, snapshot 218 s, 4,713 bodies of which 92 are not closed | **Use for fast iteration only.** Not a drop-in for final export: see the rule below |
 > | TRELLIS.2, Hunyuan3D-2 (image to 3D) | none | Not tested: both need a CUDA GPU, which this container lacks | **Not adopted.** Reported licence limits too: TRELLIS.2 depends on non-commercial nvdiffrast; Hunyuan3D-2 is under a Tencent community licence |
 >
 > **When to reach for build123d, not OpenSCAD:**
@@ -95,6 +95,11 @@ minutes; acting on a false limit costs a session.
 >   `mesh_gate`.
 > - Context7 was over its monthly quota on the day, so the calls were checked
 >   against the installed package's own `help()`, not live docs.
+> - **The OpenSCAD snapshot does not merge parts that only touch.** CGAL (2021.01) fuses bodies that share a face;
+>   Manifold leaves them as separate closed bodies, so `mesh_gate`'s body count fails on a model that passed before.
+>   Final exports stay on 2021.01 until the touching parts in a model are given a real overlap and the snapshot's
+>   output passes `mesh_gate`. The Workshop's 92 open bodies are unexplained and need a look before that model is
+>   ever exported from the snapshot. The snapshot is not installed; it was run from a scratch folder.
 > - The first draft of this note called blended figures a new capability. They
 >   were not: `tools/sdf_figure.py` has done it since 2026-11-04. The test suite
 >   caught it. Search `tools/` and this skill before testing a "new" tool.

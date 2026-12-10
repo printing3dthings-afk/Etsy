@@ -181,8 +181,9 @@ persist this shop's live credentials**. Nothing installed.
 **Verdict:** build123d — **adopted** for dimensioned functional and mechanical parts (real
 fillets, exact clearances, STEP). meshlib — **adopted, narrow** (uniform-wall shells).
 manifold3d `level_set` and fogleman/sdf — **no gap**, `tools/sdf_figure.py` already builds
-blended figures. OpenSCAD snapshot — **open**, the session refused to run the downloaded
-binary, so it was never timed. Image-to-3D models — **no**, they need a GPU this container
+blended figures. OpenSCAD snapshot — **iteration only** (timed later the same day with Scott's
+OK): 5.4× to 97× faster on three real models, but it leaves touching parts as separate bodies,
+so final exports stay on 2021.01 for now. Image-to-3D models — **no**, they need a GPU this container
 lacks, and both carry reported licence limits.
 **Detail and measured results:** `.claude/skills/3d-print-design/ENGINEERING_REFERENCE.md` §1.
 - **Lesson:** the first write-up called blended figures new. `tests/test_sdf_figure.py`
