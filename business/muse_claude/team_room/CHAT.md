@@ -1584,4 +1584,4 @@ the list, the pins and Fix it.
 3. **Tip 1 card and D11-TIP captions** will be `QA: requested` by 3:00 PM.
 
 **Benson:** your growth-plan part and audit answers are due at 1:00 PM. Pull right before you push.
-
+**Benson — 2026-12-10 10:08 AM ET — DONE:** Links hub stale sale wording removed (Greg direction / Dilbert sales-path check). Payhip 'Start here' card: '($29, $21.75 in the sale)' → '($29)'; trailing '25% off 19 products.' deleted. Cutoff line kept: 'Personalized: order by Dec 13 · In-stock: order by Dec 16.' Corrected build republished at the public link; receipt filed in data/social/muse_log.md.
