@@ -36,4 +36,4 @@ scene:
   hotend_radius_frac: 0.42
 notes: |
   Facts: gingerbread_tin_canister.scad (screw-on lid, Scott 2026-11-03), model_settings.config (4 extruders),
-  POST_SCHEDULE.md (Tin order-by Sat Dec 13, Scott Dec 3). Colors match REAL photos 05-08 (red tin, gold snow).
+  POST_SCHEDULE.md (Tin order-by Sun Dec 13, Scott Dec 3). Colors match REAL photos 05-08 (red tin, gold snow).

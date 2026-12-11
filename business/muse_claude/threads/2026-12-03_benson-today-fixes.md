@@ -67,7 +67,7 @@ D3-S1, S2 and S3 show `POSTED` by 10:45 AM with receipts, the Day 33 reply is lo
 
 ## Scott decision, Thu Dec 3 (appended by Greg)
 
-Scott decided: the Gingerbread Tin uses order-by Sat Dec 13 for Christmas (last ship day Wed Dec 17). The general in-stock date (Dec 16) does not apply to the Tin.
+Scott decided: the Gingerbread Tin uses order-by Sun Dec 13 for Christmas (last ship day Wed Dec 17). The general in-stock date (Dec 16) does not apply to the Tin.
 
 The D3-S1, D3-S2, D3-S3 and D3-P1 captions in `business/growth/POST_SCHEDULE.md` are updated for the Dec 13 Tin date and, later this morning, for the color-canister correction. Use those captions verbatim, including the closing question already in the file (do not add a second question). The Tin photo check still applies, as corrected at the top of this file: the photo must show the color canister on `https://payhip.com/b/2XVBQ` (photos 05–08), not the white test print.
 

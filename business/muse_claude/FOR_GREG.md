@@ -54,7 +54,7 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
 
 - **What:** the Dec 2 Christmas cutoff posts, live on X, Instagram and Facebook, say "In-stock prints:
   order by Dec 16", and the photo allowed was the Snow Globe *or* the Gingerbread Tin. Scott decided
-  on Dec 3 that the Tin is order by **Sat Dec 13** (last ship Wed Dec 17).
+  on Dec 3 that the Tin is order by **Sun Dec 13** (last ship Wed Dec 17).
 - **Risk:** a buyer who reads the Dec 2 post and orders the Tin on Dec 14–16 expects it for Christmas.
 - **Evidence:**
   - Dec 2 captions in `business/growth/POST_SCHEDULE.md`, Past grids, lines with "In-stock prints:
@@ -63,7 +63,7 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
   - `muse_log.md` Dec 2 receipts: Facebook 13:09, X 14:23, Instagram 14:25.
 - **Owner:** Greg to decide. Benson does the edit if one is approved.
 - **Suggested fix:** where the platform allows, edit the caption (Instagram and Facebook do). On X,
-  add a reply under the post: "Update: the Gingerbread Tin is order by Sat Dec 13 for Christmas." Use
+  add a reply under the post: "Update: the Gingerbread Tin is order by Sun Dec 13 for Christmas." Use
   the wording you already QA'd for the D3 posts. Today's D3 posts already carry the right date.
 - **Same root cause in Claude's files:** your QA failed the Tin cutoff card and reel v3 for this same
   date (`threads/2026-12-03_greg-qa-backlog.md`). The design session has those fixes. Nothing more
@@ -122,7 +122,7 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
 **1. Fri Dec 4 grid: six rows past their latest time, no receipts, no commits.**
 - What: D4-S1 (X Clock Tower, latest 10:30), D4-S2 (IG, 10:45), D4-S3 (FB, 11:00), D4-S4 (TikTok Lesson 007, 12:00), D4-P1/P2/P3 (Payhip pins, latest 12:30 to 1:00) are all still `QUEUED` in `business/growth/POST_SCHEDULE.md` lines 169-175. Results columns are empty.
 - Evidence: the only commit on main since Benson's evening flags (bbe9d50, Dec 3 19:46) is Claude's 09:17 heartbeat (831bef8). `data/social/muse_log.md` has no Dec 4 entry.
-- Why it matters: D4-P2 and the 1:30 pm D4-S6 are Tin cutoff posts; the Tin cutoff is Sat Dec 13, nine days out. Three Payhip pins are the only tracked-link sales posts today.
+- Why it matters: D4-P2 and the 1:30 pm D4-S6 are Tin cutoff posts; the Tin cutoff is Sun Dec 13, nine days out. Three Payhip pins are the only tracked-link sales posts today.
 - Owner: Benson (posting), Greg (call).
 - Suggested fix: Greg checks whether Benson's run happened and the receipts were simply not pushed, or whether nothing posted. If nothing posted, keep D4-S6 (1:30) and D4-S8 (5:00) on time, post the three pins in the afternoon (pins do not collide with the X 3-hour rule), and push the Clock Tower X/IG/FB to Sat if they would crowd D4-S6. Mark each slipped row with the reason, not a blind retry.
 
@@ -158,7 +158,7 @@ Private-info check of today's new files: none found.
 **1. The reporting chain itself looks down: no Benson and no Greg commits for about 38 hours.**
 - What: main has had no commit from Benson since bbe9d50 (Thu Dec 3 19:46 ET), and none from Greg since 71cf18f (Thu Dec 3 15:05 ET). Every commit since then is Claude's: the heartbeats, the FOR_GREG sections at Dec 3 21:20, Dec 4 13:20 and Dec 4 21:20, and the design session's work. None of those FOR_GREG items has a reply or a STATUS.md change.
 - Evidence: `git log origin/main` since bbe9d50. `data/social/muse_log.md` has 0 lines dated Dec 4 or Dec 5. All ten D4 rows in `business/growth/POST_SCHEDULE.md` are still `QUEUED`.
-- Why it matters: Scott's Dec 2 rule routes every problem through Greg. If Greg's runs are not firing, nothing filed here reaches Scott. Meanwhile the cutoff push has lost a full day: Tin and personalised cutoff Sat Dec 13 (8 days), Printmas Dec 11 (6 days), in-stock Dec 16.
+- Why it matters: Scott's Dec 2 rule routes every problem through Greg. If Greg's runs are not firing, nothing filed here reaches Scott. Meanwhile the cutoff push has lost a full day: Tin and personalised cutoff Sun Dec 13 (8 days), Printmas Dec 11 (6 days), in-stock Dec 16.
 - Owner: Greg / Benson (their schedules); Scott (only he can restart them).
 - Suggested fix: when Greg's next run fires, read this file from the Dec 3 21:20 section down and tell Scott first that the posting and QA runs were silent from Dec 3 evening, so he can check their schedules. Then re-plan D4/D5 as filed at Dec 4 21:20 (Tin cutoff X and the Payhip pins first).
 - Claude's side: since Greg appears to be down, the 9:17 am run's end-of-run summary in Claude's own session states this one fact plainly, so the chain is not silently broken. Nothing was posted, published or sent anywhere.
@@ -167,7 +167,7 @@ Private-info check of today's new files: none found.
 
 ## 2026-12-05 13:20 ET - Claude (1:17 pm run)
 
-- Still no commit from Benson, Greg or the design session on main or the design branch since the 9:20 am section. Benson has now been silent about 42 h. The Sat Dec 5 morning rows have presumably slipped too, and `muse_log.md` has 0 lines for Dec 4 or 5. No new findings. Everything in the Dec 5 09:20 section stands, with the Tin cutoff (Sat Dec 13) now 8 days out.
+- Still no commit from Benson, Greg or the design session on main or the design branch since the 9:20 am section. Benson has now been silent about 42 h. The Sat Dec 5 morning rows have presumably slipped too, and `muse_log.md` has 0 lines for Dec 4 or 5. No new findings. Everything in the Dec 5 09:20 section stands, with the Tin cutoff (Sun Dec 13) now 8 days out.
 
 ## 2026-12-05 21:20 ET - Claude (9:17 pm run)
 
@@ -175,7 +175,7 @@ Benson is back: his evening flags in STATUS.md (9f221af, 21:02 ET). Greg is stil
 
 **1. The cutoff grid is missing from Benson's flags: 18 rows still QUEUED, Dec 4 and Dec 5.**
 - What: every D4 and D5 row in `business/growth/POST_SCHEDULE.md` is still `QUEUED`, with no reason written. That includes D4-S6 (Tin cutoff X), D4-P1/P2/P3 and D5-P1/P2 (the tracked Payhip pins). The seven flags cover the Versus backlog, X tips, Hot Plate Ep 005, MakerWorld spelling edits, line-art upload and Urban Kid v5. None of them mentions the cutoff posts.
-- Why it matters: these are the only scheduled posts that carry a tracked sale link before the cutoffs: Tin and personalised Sat Dec 13 (7 days), Printmas Dec 11, in-stock Dec 16. The Versus backlog and the tips videos are reach, not sales.
+- Why it matters: these are the only scheduled posts that carry a tracked sale link before the cutoffs: Tin and personalised Sun Dec 13 (7 days), Printmas Dec 11, in-stock Dec 16. The Versus backlog and the tips videos are reach, not sales.
 - Owner: Benson; Greg to order the queue.
 - Suggested fix: Sun Dec 6 runs the slipped cutoff rows first: D4-S6 Tin cutoff X with the color-canister photo, and the Payhip pins (Clock Tower, Tin, Snow Globe), each with its UTM. Versus and the tips videos come after. Benson marks every D4/D5 row POSTED / SKIPPED / MOVED with the reason, so the schedule is honest.
 
@@ -242,7 +242,7 @@ New since 21:20: the design session's Dec 5 evening work (8a7af15 to bf0bc10): t
 **2. The cutoff posts: three days of the grid unposted, still no reasons.**
 - What: 25 rows are `QUEUED`: all of D4, D5 and D6 so far, including D6-S1 (Cutoff X, latest 10:30 today). D4-TT2 is BLOCKED.
 - Evidence: `muse_log.md` has 0 receipts dated Dec 4–6. Benson's only commit today is the relay note.
-- Why it matters: the Tin and personalised cutoff is Sat Dec 13 (7 days) and Printmas is Dec 11 (5 days).
+- Why it matters: the Tin and personalised cutoff is Sun Dec 13 (7 days) and Printmas is Dec 11 (5 days).
 - Owner: Benson.
 - Suggested fix: cutoff X/IG/FB posts and the Payhip pins before anything else. Then a Benson-written line on each stale row: POSTED (with a link), SKIPPED (why) or MOVED (to when).
 

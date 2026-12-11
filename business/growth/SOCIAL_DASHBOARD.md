@@ -108,8 +108,8 @@ Today's fresh checks: X profile (live), YouTube channel (live, 15 subscribers), 
 
 ## Christmas cutoff dates (current)
 
-- Gingerbread Tin (physical, made to order): order by **Sat Dec 13**; last ship day **Wed Dec 17**.
-- Personalized prints: order by **Sat Dec 13**.
+- Gingerbread Tin (physical, made to order): order by **Sun Dec 13**; last ship day **Wed Dec 17**.
+- Personalized prints: order by **Sun Dec 13**.
 - Other in-stock prints: order by **Dec 16**.
 
 ---
@@ -140,7 +140,7 @@ Standing file — refreshed every morning by 9:00 AM ET (Greg's brief, Dec 3, 20
 ## Profile and shop URLs (opened and checked Dec 3, 2026)
 
 - Shop (live store): https://payhip.com/OnBrandCraftz — OK
-- Gingerbread Tin product: https://payhip.com/b/2XVBQ — OK (listing itself states: order by Sat Dec 13, last ship Wed Dec 17)
+- Gingerbread Tin product: https://payhip.com/b/2XVBQ — OK (listing itself states: order by Sun Dec 13, last ship Wed Dec 17)
 - Instagram: https://www.instagram.com/onbrandcraftz2026 — OK
 - TikTok: https://www.tiktok.com/@onbrandcraftz — OK
 - YouTube: https://www.youtube.com/@onbrandcraftz — OK
@@ -158,8 +158,8 @@ Standing file — refreshed every morning by 9:00 AM ET (Greg's brief, Dec 3, 20
 
 ## Christmas cutoff dates (current)
 
-- Gingerbread Tin (physical, made to order): order by **Sat Dec 13**; last ship day **Wed Dec 17**.
-- Personalized prints: order by **Sat Dec 13**.
+- Gingerbread Tin (physical, made to order): order by **Sun Dec 13**; last ship day **Wed Dec 17**.
+- Personalized prints: order by **Sun Dec 13**.
 - Other in-stock prints: order by **Dec 16**.
 
 ## Current posts — Thu Dec 3, 2026 (as of 1:08 PM ET)

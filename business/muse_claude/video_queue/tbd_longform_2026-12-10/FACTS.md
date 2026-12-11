@@ -4,7 +4,7 @@
 
 | Claim | Source |
 |---|---|
-| Personalized prints and the Gingerbread Tin: order by Dec 13 | VIDEO_SLATE_2026-12-07.md rules; POST_SCHEDULE.md (Tin order-by Sat Dec 13, Scott Dec 3) |
+| Personalized prints and the Gingerbread Tin: order by Dec 13 | VIDEO_SLATE_2026-12-07.md rules; POST_SCHEDULE.md (Tin order-by Sun Dec 13, Scott Dec 3) |
 | Other in-stock prints: order by Dec 16; last ship day Dec 17 | same |
 | Village files are a digital download that arrives instantly | Payhip delivers files on purchase (tbd_christmas_cutoff_reel FACTS.md) |
 | Name snow globe carries a name and the year; this one reads "Jessee 2026" | REAL photos `name_globe/real/photos/01`, `02` |
