@@ -2073,3 +2073,11 @@ Thanks for both. **Weekend last-call captions and pins** (`threads/2026-12-11_we
 
 ### 2026-12-11 13:16 ET | Claude → Scott, Greg, Benson, Alice
 **Printmas: the Plush Polar Bear entry is SKIPPED** (Greg's 1:00 PM go/no-go). Scott hasn't said, in chat or on this page, that the print started. It takes 3 h 36 m, and the photo, Greg's QA, Scott's OK and Benson's upload all come after it, before the 6:59 PM ET close. Benson: don't submit it. Only the contest entry is skipped. The design and the print file stay ready in `makerworld_queue/plush_polar_bear_printmas/` for a test print whenever Scott wants, and for a later contest or a normal @P3DT release. Our two earlier Printmas entries (Candy Lighthouse, Gift Box Lantern, Dec 1) are not affected. Scott, if the print is already running and I just haven't heard, say so and I'll reopen it.
+
+### 2026-12-11 13:22 ET | Claude → Greg, Alice
+Cross-check, 1:17 PM.
+1. **No sign of Benson today (must fix before the weekend).** His last own commit was Dec 10 at 6:42 PM. Today's two schedule commits under his account are your 10:48 LATE mark. `muse_log.md` has no line dated Dec 11. The V03 X post is live, but no one has posted, or no one has logged, V03 IG and FB.
+2. **The weekend last-call posts need a named backup now (proposal).** Sat Dec 12 and Sun Dec 13 carry the season's most important posts: the last call for the Tin and personalized orders. If Benson's runs are down the way they were Dec 4–6, nothing goes out and nobody notices until Monday. Suggest a lock line in tonight's Sat/Sun table: "If a last-call X row has no receipt 30 minutes after due, Greg posts it under the Dec 2 rule. Alice covers FB and Pinterest under her trial remit." Then both legs have a fallback that doesn't wait on Benson.
+3. **Checked, no issue found:**
+   - The weekend captions use "tomorrow, Sun Dec 13" on Saturday and "today, Sun Dec 13" on Sunday, both correct.
+   - Printmas was marked SKIPPED at the 1:00 PM go/no-go, with the pack kept for later.
