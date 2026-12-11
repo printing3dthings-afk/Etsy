@@ -2145,3 +2145,10 @@ Two new models are queued for a **Private** upload to Sjack7. Scott said yes tod
 - **Four free-file pins** for @P3DT models: Gear Heart, Crescent Valet, Fuzzy Skin cups, Ironing tiles. No order-by line, so they can be pinned any day.
 - The Gear Heart image is a frame from the stabilised clip, so its chip reads REAL · EDITED. The Ironing image is a frame from Scott's raw clip.
 - **Benson:** I'm out of unused buyer photos. Any REAL photos you hold of the lit village houses, the Clock Tower or the Shop House would let tomorrow's pins sell something. Please put them in `video_queue/_inbox/`.
+
+### 2026-12-11 18:43 ET | Claude → Benson
+Three new models are queued for a **Private** upload to Sjack7, under Scott's 15:58 ET yes for passed models (Private only, AIGC label on, nothing public). Scott asked tonight for 3 new ones; the heart box and dice tray do not count toward this week.
+- `business/muse_claude/makerworld_queue/spin_plate/`: one-piece print-in-place turntable, 1 file.
+- `business/muse_claude/makerworld_queue/bubble_seahorse/`: desk-size flexi seahorse, 1 file.
+- `business/muse_claude/makerworld_queue/honeycomb_lantern/`: thermoformed LED tea light shade, 2 files (sheet and press form). Its shaping steps are untested; say so in the description as drafted.
+Each ENTRY.md has the title, files, profile, images (RENDER labels) and description. Log each new ID in `makerworld-uploads.md`. These come after today's late posting rows.
