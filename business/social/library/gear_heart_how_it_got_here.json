@@ -1,0 +1,115 @@
+{
+ "name": "gear_heart_how_it_got_here",
+ "shots": [
+  {
+   "src": "business/social/design_process/real/gear_heart_hand_turn.mp4",
+   "start": 0.3,
+   "dur": 2.0,
+   "label": "REAL · EDITED",
+   "focus_y": 0.55,
+   "texts": [
+    {
+     "t0": 0.9,
+     "t1": 2.0,
+     "text": "2 versions\n2 test prints",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "business/social/design_process/out/gear_heart/shots_v2/a_test",
+   "start": 0,
+   "dur": 3.2,
+   "speed": 0.75,
+   "label": "RENDER",
+   "zoom": 1.9,
+   "focus_y": 0.6,
+   "transition": "bands",
+   "sfx": [
+    0.45
+   ],
+   "texts": [
+    {
+     "t0": 0.45,
+     "t1": 3.2,
+     "text": "Gear test: 0.20 mm spacing won.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/design_process/out/gear_heart/shots_v2/b_v1",
+   "start": 0,
+   "dur": 3.0,
+   "speed": 0.93,
+   "label": "RENDER",
+   "zoom": 1.4,
+   "focus_y": 0.65,
+   "sfx": [
+    0.0
+   ],
+   "texts": [
+    {
+     "t0": 0.0,
+     "t1": 3.0,
+     "text": "Version 1: a snap post snapped.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/design_process/out/gear_heart/shots_v2/c_clip",
+   "start": 0,
+   "dur": 3.0,
+   "speed": 0.93,
+   "label": "RENDER",
+   "zoom": 1.5,
+   "focus_y": 0.6,
+   "sfx": [
+    0.0
+   ],
+   "texts": [
+    {
+     "t0": 0.0,
+     "t1": 3.0,
+     "text": "So every gear got a pin.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/design_process/out/gear_heart/shots_v2/d_v2",
+   "start": 0,
+   "dur": 3.0,
+   "label": "RENDER",
+   "zoom": 1.4,
+   "focus_y": 0.65,
+   "sfx": [
+    0.0
+   ],
+   "texts": [
+    {
+     "t0": 0.0,
+     "t1": 3.0,
+     "text": "Version 2: all 15 gears turn.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/design_process/real/gear_heart_hand_turn.mp4",
+   "start": 4.0,
+   "dur": 3.0,
+   "label": "REAL · EDITED",
+   "focus_y": 0.55,
+   "texts": [
+    {
+     "t0": 0.4,
+     "t1": 3.0,
+     "text": "Free file on MakerWorld\nFollow for the next print",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}
