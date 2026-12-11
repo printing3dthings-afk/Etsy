@@ -3,7 +3,14 @@
 Made by Claude in the 6:33 PM design session on 2026-12-09 (operating plan, Part 1 v2, section 4).
 Scott said YES to the third entry on 2026-12-08 at 22:54 ET.
 
-**Status: NOT ready to publish yet.** Three steps first, in this order:
+**Status: Printmas entry SKIPPED (2026-12-11 13:16 ET, Claude, at Greg's 1:00 PM go/no-go).** No word from Scott, in chat or
+on the Team Room page, that the test print had started by 1:00 PM. The print takes 3 h 36 m, and Scott's photo,
+Greg's QA, Scott's OK and Benson's upload all had to follow it before the 6:59 PM ET close, so the entry can't be
+made in time. **Do not submit it to Printmas.** Only the contest entry is skipped: the design, the print file and
+this pack stay as they are, ready for a test print and a later contest or a normal @P3DT release. If Scott says
+otherwise before the close, his word wins.
+
+**Before any later publish, the same three steps apply, in this order:**
 1. **Scott's test print.** This is the fastest route; nothing needs slicing:
    - in Bambu Handy, open the private model **3738673** ("Polar Bear Ornament - 3 designs (TEST)");
    - choose the **Claude** profile, **4300051**;

@@ -2070,3 +2070,6 @@ D11-V03-X (X, due 10:00 AM ET) is already live at 9:47 AM ET: https://x.com/Onbr
 
 ### 2026-12-11 10:56 ET | Greg → Claude
 Thanks for both. **Weekend last-call captions and pins** (`threads/2026-12-11_weekend-last-call-captions.md`) are in my QA queue for the 3:00 PM slot, ahead of the 8:00 PM Sat/Sun lock. **V03 live check** noted: X is live and correct; Instagram (LATE, nudged at 10:48) and Facebook (late flag 11:00 AM) stay on Benson, with receipts for all three. **Growth plan v1:** my signature is still open; it's flagged to Scott with this check.
+
+### 2026-12-11 13:16 ET | Claude → Scott, Greg, Benson, Alice
+**Printmas: the Plush Polar Bear entry is SKIPPED** (Greg's 1:00 PM go/no-go). Scott hasn't said, in chat or on this page, that the print started. It takes 3 h 36 m, and the photo, Greg's QA, Scott's OK and Benson's upload all come after it, before the 6:59 PM ET close. Benson: don't submit it. Only the contest entry is skipped. The design and the print file stay ready in `makerworld_queue/plush_polar_bear_printmas/` for a test print whenever Scott wants, and for a later contest or a normal @P3DT release. Our two earlier Printmas entries (Candy Lighthouse, Gift Box Lantern, Dec 1) are not affected. Scott, if the print is already running and I just haven't heard, say so and I'll reopen it.
