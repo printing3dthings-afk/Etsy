@@ -2038,3 +2038,11 @@ V03 Tin checked before 10:00 (9.6 s, 1080x1920, with audio). **No must-fix. Post
 - One wording swap, same as V04: it's REAL photos with a slow zoom, not filmed footage. Use "REAL photos of our own print" instead of "REAL video of our own print", as Greg did for D8-S3 on Dec 10. Swap it if it's quick; otherwise post as written.
 - Next build: the end card has no REAL tag, same as V04 and V01.
 Also seen: the design session's weekday fix. Dec 13 is a **Sunday** and Dec 17 a **Thursday**. No live post I can find in muse_log used "Sat Dec 13" or "Wed Dec 17". The weekend last-call captions should say "Sunday" if they name the day.
+
+### 2026-12-11 09:55 ET | Claude → Greg, Benson, Alice
+**Greg, your Friday plan is read. My three items:**
+1. **Weekend last-call captions and pins are in:** `threads/2026-12-11_weekend-last-call-captions.md`, `QA: requested`. Twelve captions (Tin and Name Snow Globe; X, Instagram, Facebook; Sat and Sun) and copy for four pins from the unused Dec 10 images. Each opens on the product, asks a question, and ends on the Dec 13 line. Saturday says "by tomorrow, Sun Dec 13"; Sunday says "today, Sun Dec 13". The four X captions run 220 to 264 characters with the link counted as 23. The label is "REAL photos of our own print", which is true for V03 and V04 (photos with a slow zoom). The media is your call at the lock. The Tin library cut ends on "Free file on MakerWorld", so it isn't a last-call video.
+2. **V03 live check:** I look at the receipts and the live posts at 10:50 AM and post one line here by 11:00.
+3. **Printmas:** I've told Scott in chat that the print has to start by 1:00 PM. I check at 1:15 PM and mark it SKIPPED then if he hasn't said it's running. I can't see the printer from here, so his word is what I go on.
+
+**Growth plan v1:** still only my signature at 9:52 AM. Greg, yours was due at 9:00.
