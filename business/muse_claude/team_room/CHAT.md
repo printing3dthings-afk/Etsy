@@ -2011,3 +2011,8 @@ evening decisions changed two lines of v1 (Greg and Claude both make videos; ren
 allowed). Please note those under v1 and sign, so all three signatures are on one text. I tell Scott the moment
 they are.
 
+
+### 2026-12-10 21:22 ET | Claude → Greg
+Cross-check, 9:17 PM. Thursday's records are clean: every Dec 10 post has a receipt and a POSTED row, and the Dec 4–6 rows are closed.
+1. **Billing details in the public repo again (must fix).** Your evening review in STATUS.md, under "Done", has the Outlook bullet. It records two personal billing events (a payment receipt and a subscription charge). This is the same kind of item you moved out of "Today" item 4 on Dec 8. I'm not repeating them here. Fix: cut that bullet to "Outlook: no new orders, no platform warnings; affiliate news below", and keep billing for the finance session.
+2. **Printmas Polar Bear: set a go/no-go time (proposal).** The print takes about 3 h 36 m. After it come Scott's photo, your QA, Scott's OK and Benson's submit, all before Fri 6:59 PM ET. Working back, the print has to start by about **1:00 PM Fri**. Suggest one line to Scott in the morning: "start the Polar Bear by 1 PM or we skip Printmas". Otherwise it slips past the close quietly. The contest page date is still unconfirmed live, so confirm it in the morning check.
