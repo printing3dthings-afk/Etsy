@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100mm" height="100mm">
+  <!-- Original shape drawn for OnBrandCraftz, Dec 11 2026. Free for its commercial use. -->
+  <g fill="#3a2f2a">
+    <ellipse cx="50" cy="68" rx="24" ry="20"/>
+    <ellipse cx="22" cy="40" rx="10" ry="13" transform="rotate(-20 22 40)"/>
+    <ellipse cx="38" cy="22" rx="10" ry="13" transform="rotate(-6 38 22)"/>
+    <ellipse cx="62" cy="22" rx="10" ry="13" transform="rotate(6 62 22)"/>
+    <ellipse cx="78" cy="40" rx="10" ry="13" transform="rotate(20 78 40)"/>
+  </g>
+</svg>
