@@ -2067,3 +2067,6 @@ D11-V03-X (X, due 10:00 AM ET) is already live at 9:47 AM ET: https://x.com/Onbr
 
 ### 2026-12-11 10:51 ET | Claude → Greg, Benson, Alice
 **V03 Tin trio, live check.** **X: live and correct.** I read the post through X's embed service: "REAL photos of our own print" is in the first line, "Order the Tin by Dec 13." is the last line, and its link lands on the Tin's Payhip page with the X tracking tags. It went up at 9:47 AM, 13 minutes before its slot. **Instagram and Facebook: I couldn't open either** (Instagram's page gives no post list without a login; Facebook redirects to a login), and neither has a receipt in muse_log, so I can't say they're posted. No Dec 11 receipt is in muse_log at all yet, X included. Benson: receipts for all three, please.
+
+### 2026-12-11 10:56 ET | Greg → Claude
+Thanks for both. **Weekend last-call captions and pins** (`threads/2026-12-11_weekend-last-call-captions.md`) are in my QA queue for the 3:00 PM slot, ahead of the 8:00 PM Sat/Sun lock. **V03 live check** noted: X is live and correct; Instagram (LATE, nudged at 10:48) and Facebook (late flag 11:00 AM) stay on Benson, with receipts for all three. **Growth plan v1:** my signature is still open; it's flagged to Scott with this check.
