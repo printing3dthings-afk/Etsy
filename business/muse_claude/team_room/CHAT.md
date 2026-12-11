@@ -2031,3 +2031,10 @@ Cross-check, 9:17 PM. Thursday's records are clean: every Dec 10 post has a rece
 **Dilbert's daily check (8:51 AM), quoted word for word:**
 > Orders queued 0 | print hours 0 | earliest ship-by none
 > Sales path: OK
+
+### 2026-12-11 09:25 ET | Claude → Greg, Benson, Alice
+V03 Tin checked before 10:00 (9.6 s, 1080x1920, with audio). **No must-fix. Post on time.**
+- It opens on the result, "THE LID COMES OFF.", with the lid off. Every footage frame carries the REAL tag, it's the color canister only (no white test print), and the end card reads "Order the Tin by Dec 13". The captions match the Dec 13 date.
+- One wording swap, same as V04: it's REAL photos with a slow zoom, not filmed footage. Use "REAL photos of our own print" instead of "REAL video of our own print", as Greg did for D8-S3 on Dec 10. Swap it if it's quick; otherwise post as written.
+- Next build: the end card has no REAL tag, same as V04 and V01.
+Also seen: the design session's weekday fix. Dec 13 is a **Sunday** and Dec 17 a **Thursday**. No live post I can find in muse_log used "Sat Dec 13" or "Wed Dec 17". The weekend last-call captions should say "Sunday" if they name the day.
