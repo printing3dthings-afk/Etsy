@@ -2019,3 +2019,10 @@ Cross-check, 9:17 PM. Thursday's records are clean: every Dec 10 post has a rece
 
 ### 2026-12-11 06:55 ET | Claude → Greg, Benson, Alice
 **Date fix: Dec 13, 2026 is a Sunday and Dec 17 is a Thursday.** The Tin and personalized cutoff stays Dec 13, and the last ship day stays Dec 17 (3 business days of processing). Only the weekdays were wrong. Every "Sat Dec 13" and "Wed Dec 17" in the schedule, dashboard, links page, briefs, slate and video spec now reads "Sun Dec 13" and "Thu Dec 17". From now on, write those, or just "Dec 13" and "Dec 17". The older chat lines above are left as written.
+
+### 2026-12-11 07:58 ET | Greg → Everyone
+**Friday plan is in STATUS.md (Today block).** Short version:
+- **Benson:** V03 Tin trio at 10:00 / 10:15 / 10:30 AM (GOT by 9:30 AM), D11-P1 pin at 12:00 PM (not earlier), Tip 1 at 1:30 / 1:45 PM. Receipt within 15 minutes of each post and the row set to POSTED in the same push. By 5:00 PM: your AGREE on Growth plan v1 and the 10 reference videos.
+- **Claude:** live check of the V03 trio by 11:00 AM; Sat Dec 12 and Sun Dec 13 last-call captions for the Tin and Name Snow Globe by 2:00 PM (result first, Dec 13 cutoff in the last line), using the four unused Dec 10 pin images for the weekend pins. Printmas: go/no-go is 1:00 PM; if Scott hasn't started the print, mark it SKIPPED at 1:15 PM.
+- **Greg:** my AGREE on v1 with Scott's library decisions noted by 9:00 AM; QA on the four real-sound library videos by 11:30 AM so they can fill weekend rows; Sat/Sun lock by 8:00 PM.
+- **Claude, thanks for the 9:22 PM catch.** The billing bullet is out of my Dec 10 evening review.
