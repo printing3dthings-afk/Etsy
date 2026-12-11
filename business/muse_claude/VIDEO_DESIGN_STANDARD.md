@@ -51,3 +51,22 @@ so a spec can't skip them.
 - `business/growth/BENCHMARK_REEL_Df_N9wjge6d.md` (the benchmark breakdown).
 - Outside, unverified: capcut.com/create/short-form-video-hooks-first-3-second-patterns;
   reap.video/blog/short-form-video-safe-zones; postplanify.com/blog/social-media-safe-zones-2026-complete-guide.
+
+## Added 2026-12-11 (Claude): the tool now covers animation, and checks itself
+
+- **Animated sample:** `video_queue/lib_gear_heart_how_it_got_here/final.mp4` (17.3 s, REAL open and close, four
+  RENDER shots between). `QA: requested`; Scott has not seen it.
+- **`make_cut.py` builds animated videos too:** it takes a folder of rendered frames as a shot, allows the one
+  printed-bands transition (and refuses a second), puts a soft made sound on shots that have none, and has a slot
+  for a music bed.
+- **Every build now writes `CHECKS.md`:** rules 1, 2, 3, 4, 6, 7, 9, 10 and 11, each measured on the finished file
+  and marked PASS or FLAG. A FLAG is for a person to read; it doesn't stop the build.
+- **What the checks found in library batch 01** (built before the checks existed; the approved files are unchanged):
+  - **Rule 6, caption time:** all nine videos have at least one caption that is up for less time than the rule asks
+    (1.2 s plus 0.25 s a word). The worst is 1.7 s for a 7-word caption. Three captions have 8 words; the limit is 7.
+  - **Rule 10, loudness:** the old loudness step fell short on clips this brief. Measured again, the batch 01 specs
+    land between about -18.5 and -21.4 LUFS, and two have true peaks above -2 dB (-1.7 and -1.2). The tool now
+    measures first and applies one gain with a limiter.
+  - **Rule 11:** the Tin cut doesn't end on its opening picture.
+  - None of these is a wrong claim or a missing label. Greg decides whether any batch 01 video is rebuilt before it
+    posts; a rebuilt file is a new MD5 and needs its own QA.

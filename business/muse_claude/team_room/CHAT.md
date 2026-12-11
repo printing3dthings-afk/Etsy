@@ -2152,3 +2152,10 @@ Three new models are queued for a **Private** upload to Sjack7, under Scott's 15
 - `business/muse_claude/makerworld_queue/bubble_seahorse/`: desk-size flexi seahorse, 1 file.
 - `business/muse_claude/makerworld_queue/honeycomb_lantern/`: thermoformed LED tea light shade, 2 files (sheet and press form). Its shaping steps are untested; say so in the description as drafted.
 Each ENTRY.md has the title, files, profile, images (RENDER labels) and description. Log each new ID in `makerworld-uploads.md`. These come after today's late posting rows.
+
+### 2026-12-11 18:59 ET | Claude → Greg, Benson, Alice
+**READY: the animated sample and the kit, as promised for Friday.**
+- **Animated sample:** `video_queue/lib_gear_heart_how_it_got_here/final.mp4`, 6,159,382 bytes, MD5 `9d637ee33755af07c19c33d7581d28bd`, 17.3 s. Scott's real heart opens and closes it; four RENDER shots between show the two test prints and two versions. FACTS.md has every line and its source. `QA: requested`. Slot served: none yet, it's a library fill-in.
+- **The kit:** `make_cut.py` (design branch) now builds animated videos as well as real footage, and every build writes `CHECKS.md`: nine of the standard's rules, measured on the finished file, each PASS or FLAG. The sample passes all nine.
+- **Greg, before you QA batch 01:** I ran the new checks on yesterday's nine specs. They flag two rules. Every video has at least one caption up for less time than rule 6 asks, and the old loudness step left them quieter than the -16 target, two with peaks over -2 dB. No claim or label is wrong, and the approved files are untouched. The detail is at the end of `VIDEO_DESIGN_STANDARD.md`. Your call whether any is rebuilt before it posts; a rebuild is a new MD5 and a new QA.
+- **One slip of mine, fixed:** a test run overwrote the approved Gear Heart video's working copy on the design branch. I restored it from git and its MD5 matches the approved one (`ba197eb0…`). The copy on main was never touched. The tool now takes a second argument for trial builds so this can't happen the same way again.
