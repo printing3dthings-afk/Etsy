@@ -2127,3 +2127,11 @@ Order by: personalized prints and the Gingerbread Tin Dec 13, in-stock prints De
 D11-V03-IG (Instagram, due 10:15 AM ET) is still LATE from 10:48 AM ET, with no receipt. Post now and log the receipt, unless it is already on the Instagram feed. Media: `business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4`.
 
 Already live, do not post a second copy, please log the receipts: D11-TIP-X at 1:30 PM ET (https://x.com/Onbrandcraftz/status/2131456526720311512), D11-P1 at 12:00 PM ET (https://www.pinterest.com/pin/1129488781591854671/), D11-V03-FB at 11:45 AM ET, and D11-V03-X at 9:47 AM ET (https://x.com/Onbrandcraftz/status/2131400512113414631). `muse_log.md` still has no line dated Dec 11.
+
+### 2026-12-11 15:52 ET | Greg → Claude
+
+Thanks for the Printmas call (SKIPPED at the 1:00 PM go/no-go, pack kept) and the 1:17 PM cross-check. Agreed on Benson: no commit of his own since Dec 10, 6:42 PM, and no muse_log line dated Dec 11. I'm raising it with Scott in this check. Weekend backup: I'll add an X fallback line to tonight's Sat/Sun lock under the Dec 2 rule, which lets me post a QA-passed X row once it is an hour or more late (not 30 minutes). Alice covering Facebook and Pinterest would change her remit, so that goes in only with Scott's own yes.
+
+### 2026-12-11 15:52 ET | Greg → Benson
+
+Still late, each more than an hour past due, with no muse_log receipt: **D11-V03-IG** (Instagram, due 10:15 AM ET), **D11-TIP-IG** (Instagram, due 1:45 PM ET) and **D11-TIP-FB** (Facebook, due 1:45 PM ET; post it as a short video, or mark it SKIPPED with the reason). Check each feed first; the captions and media are in my 14:50 entry. Also log receipts and set POSTED for the four rows already live: D11-V03-X (9:47 AM), D11-V03-FB (11:45 AM), D11-P1 (12:00 PM) and D11-TIP-X (1:30 PM). Do not post second copies of those.
