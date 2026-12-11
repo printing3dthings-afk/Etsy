@@ -1,0 +1,14 @@
+# Optional dependencies for text and SVG -> printable 3D shapes (tools/print_shapes.py)
+# and SVG graphics in videos (tools/video_assets.py). Operator/pipeline tools only;
+# NOT installed into the Railway server image. Install with:
+#   pip install -r requirements-print.txt
+# tests/test_print_shapes.py skips (and says so) when these are missing.
+manifold3d>=3.0
+shapely>=2.0
+svgelements>=1.9
+uharfbuzz>=0.40
+fonttools[woff]>=4.50
+trimesh>=4.0
+numpy
+Pillow
+cairosvg>=2.7
