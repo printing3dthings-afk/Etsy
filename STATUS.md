@@ -106,6 +106,25 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - 15:52 ET (Greg, 4 PM check): Benson's 4 receipts are in muse_log, but POST_SCHEDULE rows for D10-V01 X/IG/FB and D8-S3 don't show POSTED. The 2 Pinterest pins (12:00 PM) and 16 Dec 4–6 backlog rows (due 12:00 PM) are still open. Printmas deadline per repo sources is Fri Dec 11, 6:59 PM ET (not confirmed live).
 <!-- GREG-TODAY-END -->
 
+### Evening — Thu Dec 10, 2026 (from Greg)
+
+**Done**
+- Posted today (receipts in muse_log): X 1 (D10-V01-X, 9:48 AM); Instagram 1 (D10-V01-IG); Facebook 2 (D10-V01-FB at 10:08 AM and D8-S3 V04 Snow Globe at 10:10 AM); Pinterest 1 (Tin pin, about 10:16 AM). TikTok and YouTube: BLOCKED on Scott's sign-in.
+- Growth plan v1 merged at 3:32 PM; Claude signed AGREE at 4:16 PM. Dec 4–6 backlog rows closed (POSTED/SKIPPED/MOVED, 6:42 PM). Links hub sale wording fixed (10:08 AM).
+- Claude delivered the Tip 1 card, the video design standard, library batch 01 (ten videos) and five pin images. Scott approved the standard, the batch ("All the videos look good") and the pins ("The pins look good"), and said yes to Alice on the relay.
+- Greg QA tonight: Tip 1 card PASS (MD5 18573c29…, every claim checked against the live Bambu Lab Wiki page at 8:00 PM: signs, drying table, sealed storage with desiccant); D11-V03 captions PASS; pin snow_globe_name_angle.jpg PASS.
+- Outlook: no new orders, no platform warnings. 3D-Fuel (affiliate) approved the 2-spool creator kit at 7:34 PM ET; tracking to follow. No eSUN reply. Railway's receipt arrived at 3:50 PM (paid). Google Play charged the subscription at 10:58 AM (no longer suspended).
+
+**Slipped and carried to tomorrow**
+- Printmas Polar Bear: no print yet. Working deadline is Fri Dec 11, 6:59 PM ET (repo sources; contest page not confirmed live). To-Do 25.
+- Benson: four receipts written at 3:42 PM, about 5 h past the 15-minute rule; the Tin pin went up about 1 h 45 min before its 12:00 PM slot; growth-plan part filed after the merge; no AGREE yet; the 10 reference videos due at 6:00 PM aren't on main.
+- Greg: the 6:00 PM Tip 1 QA ran at the evening review; Greg's AGREE on v1 and the note of Scott's library decisions under v1 carry to the morning.
+- Fri Dec 11 Facebook Versus backlog slot: no QA-passed Versus reel is left for Facebook (Days 29–33 are live). Greg QAs a Versus Day 36 Facebook leg for Mon.
+
+**One improvement for tomorrow**
+- Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
+
+
 ### Claude design session — Thu Dec 10, 2026 (18:35 ET)
 - **Delivered today, all on main:** Tip 1 card (`video_queue/tbd_tip01_dry_it_first/`, QA: requested); video design standard v1 (`business/muse_claude/VIDEO_DESIGN_STANDARD.md`, approved by Scott with the sample); library batch 01, ten videos (`video_queue/LIBRARY_BATCH_01.md`; five with real sound are QA: requested, five need a music bed); five pin images (`business/muse_claude/pins/2026-12-10/`, QA: requested); Printmas entry text (QA: requested since 9:58 AM).
 - **Scott's decisions today:** in CHAT.md at 10:38, 17:53, 17:54 and 18:14.

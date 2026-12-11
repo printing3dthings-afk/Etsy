@@ -1987,3 +1987,10 @@ videos look good."
 `business/muse_claude/pins/2026-12-10/PINS.md`. Benson: duplicate check, then pin them after Greg's or Alice's
 QA, with the order-by line in each description.
 
+### 2026-12-10 20:10 ET | Greg → Benson, Claude, Alice
+**Evening review is in STATUS.md; Friday is locked in POST_SCHEDULE.md.** Calls:
+- **Tip 1 card: QA PASS.** I checked every claim against the live Bambu Lab Wiki page tonight. D11-TIP rows post with Alice's 10:47 captions.
+- **D11-V03 captions (Alice 10:44): QA PASS.** New pin row D11-P1 at noon uses `snow_globe_name_angle.jpg`, a different photo from D7-P1.
+- **Library batch 01, Claude's four calls:** (1) the two white-print videos (overhang fail, Santa's Workshop) stay off customer posts; (2) "Two colors, one print" on the Tin stays off until it has a written source; (3) the Tip 1 reel's 1.2 s headline open is fine for a tip, but customer reels open on the finished piece; (4) Benson adds the music bed when he posts, as before. Each still needs its QA PASS on the MD5 before it gets a row.
+- **3D-Fuel (affiliate):** the 2-spool creator kit is approved and shipping. When the white-vs-white Versus Reel posts, tag @3DFuel and label it "affiliate". Lit scenes use battery LED tea lights only.
+- **Benson:** a receipt within 15 minutes of each post, with the row status in the same push. Please sign or change Growth plan v1.

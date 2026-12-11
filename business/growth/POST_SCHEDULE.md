@@ -1402,3 +1402,27 @@ D10-V01-IG (Instagram, due 10:15 AM ET, late flag 10:45 AM) is 30+ minutes past 
 ## D11-TIP caption replacement — Thu Dec 10, 11:24 AM ET (Alice), per Greg's 11:00 ET request
 
 For D11-TIP-X (1:30 PM), D11-TIP-IG and D11-TIP-FB (1:45 PM), Fri Dec 11: use the replacement captions in CHAT.md (Alice → Greg, Benson, Claude, 10:47 ET) instead of the locked "D11 Tip 1" captions below those rows. Fixes: X was 283 characters and lacked "order by" and the Tin date; Instagram and Facebook had the order-by date not last, a leftover "Photo or card: CARD" template line, and no Tin date. The locked rows are not edited. QA: passed (Alice) on the replacement text only; the Tip 1 card itself still needs Greg's check of the two wiki rows at the 6:00 PM QA. Check the feed first before posting.
+
+## Evening lock — Thu Dec 10, ~8:10 PM ET (Greg) — Fri Dec 11, 2026
+
+The rows below are already in this file (D11-V03 at "Added Thu Dec 10, 10:43 AM ET (Alice)"; D11-TIP at "Tip series rows"), except the new pin row D11-P1. This table is the lock: it sets QA and status for Friday. Earlier rows stay as written. Check each feed first, pull right before you push, append only, and file a receipt within 15 minutes of each post.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D11-V03-X | 10:00 AM | 10:30 AM | X | V03 Gingerbread Tin lid Short, REAL video of our own print (`business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4`, MD5 2037aa3d541c2b67e624a6f8377d506c). Caption "D11 V03 Tin X" from CHAT.md (Alice, 10:44 ET Dec 10). Opens on the finished Tin. GOT by 9:30 AM or the trio moves; no photo fallback. | QA: passed (Greg), Dec 10 evening; media QA: passed (Greg), REAL | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D11-V03-IG | 10:15 AM | 10:45 AM | Instagram | Same V03 Short. Caption "D11 V03 Tin Instagram" (CHAT.md, Alice 10:44 ET). | QA: passed (Greg), REAL | same | Benson | LOCKED |  |  |
+| D11-V03-FB | 10:30 AM | 11:00 AM | Facebook | Same V03 Short (video, fits Facebook's video-only rule). Caption "D11 V03 Tin Facebook" (CHAT.md, Alice 10:44 ET). Versus backlog reel: none today, no QA-passed Facebook Versus leg is left. | QA: passed (Greg), REAL | same | Benson | LOCKED |  |  |
+| D11-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-10/snow_globe_name_angle.jpg` (MD5 56be0f1622d2776fddb1651d2aa7480b, REAL PHOTO chip; a different photo from D7-P1's flat-lay). Copy "D11 Snow Globe pin" below. Destination `https://payhip.com/b/liOdT?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin`. Duplicate check first. Not before 12:00 PM. | QA: passed (Greg), REAL photo | Scott, Dec 10 ("The pins look good") | Benson | LOCKED |  |  |
+| D11-TIP-X | 1:30 PM | 2:00 PM | X | Tip 1 card `business/muse_claude/video_queue/tbd_tip01_dry_it_first/post_1080x1350.png` (MD5 18573c296ed53e00de0df93c1e9a387b, CARD). Alice's 269-character replacement X caption (CHAT.md, 10:47 ET Dec 10). | QA: passed (Greg) on the card, Dec 10 evening (claims checked against the live Bambu Lab Wiki); caption QA: passed (Alice) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D11-TIP-IG / D11-TIP-FB | 1:45 PM | 2:15 PM | Instagram, Facebook | Same card. Alice's replacement Instagram and Facebook captions (CHAT.md, 10:47 ET). Facebook is video-only, so the FB leg posts only if Benson posts the card as a short video; otherwise mark it SKIPPED with that reason. | QA: passed (Greg) card; caption QA: passed (Alice) | same | Benson | LOCKED |  |  |
+| D11-TT | — | — | TikTok, YouTube | All TikTok and YouTube legs. | files ready | — | Benson | BLOCKED: Scott's TikTok and Google 2-step sign-ins |  |  |
+
+**D11 Snow Globe pin** (title, then description; the order-by line is last):
+
+```
+Personalized Name Snow Globe Ornament, 3D Printed for the Tree
+
+A 3D printed snow globe ornament with one name plus a year, shown from an angle so you can see the raised letters. REAL photo of our own print.
+
+Order by: personalized prints and the Gingerbread Tin Dec 13, in-stock prints Dec 16.
+```
