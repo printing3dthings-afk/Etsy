@@ -12,7 +12,7 @@ import json
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
@@ -35,7 +35,9 @@ def cover(im, fx, fy, zoom):
 
 
 def pin(spec):
-    im = cover(Image.open(ROOT / spec["photo"]).convert("RGB"), spec.get("focus_x", 0.5), spec.get("focus_y", 0.5),
+    # phone photos carry their rotation in EXIF; apply it, or a portrait shot lands sideways
+    im = cover(ImageOps.exif_transpose(Image.open(ROOT / spec["photo"])).convert("RGB"), spec.get("focus_x", 0.5),
+               spec.get("focus_y", 0.5),
                spec.get("zoom", 1.0))
     top = spec.get("title_at") == "top"      # for photos whose subject sits low in the frame
     # a dark band behind the title so it reads on any photo

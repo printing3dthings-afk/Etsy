@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-11",
+ "pins": [
+  {
+   "name": "tin_lid_on",
+   "photo": "openscad_models/clickers/gingerbread_tin/real/photos/08-photo-canister-4.jpg",
+   "title": "Gingerbread Man\nChristmas Tin",
+   "sub": "3D printed, with a clicker lid",
+   "label": "REAL PHOTO",
+   "focus_y": 0.45,
+   "zoom": 1.2,
+   "title_at": "top",
+   "focus_x": 0.5
+  },
+  {
+   "name": "gear_heart_15_gears",
+   "photo": "business/social/library/pin_frames/gear_heart_hand_turn_0.1s.jpg",
+   "title": "3D Printed\nGear Heart",
+   "sub": "15 gears turn from one knob",
+   "label": "REAL · EDITED",
+   "focus_x": 0.5,
+   "focus_y": 0.05,
+   "zoom": 1.0,
+   "title_at": "top"
+  },
+  {
+   "name": "crescent_valet_nightstand",
+   "photo": "openscad_models/crescent_valet/real/photos/01_assembled_on_nightstand.jpg",
+   "title": "Crescent Valet\nTray",
+   "sub": "3D printed tray with a phone cradle",
+   "label": "REAL PHOTO",
+   "focus_y": 0.9,
+   "title_at": "top"
+  },
+  {
+   "name": "fuzzy_skin_four_cups",
+   "photo": "openscad_models/test_prints/fuzzy_skin_sampler/real/01_four_cups_on_plate_2026-11-26.jpg",
+   "title": "Fuzzy Skin\nTest Cups",
+   "sub": "Off, 0.06, 0.12 and 0.18 on one plate",
+   "label": "REAL PHOTO",
+   "focus_y": 0.95,
+   "title_at": "top"
+  },
+  {
+   "name": "ironing_test_tiles",
+   "photo": "business/social/library/pin_frames/ironing_tiles_off_plate_6.8s.jpg",
+   "title": "Ironing Test\nTiles",
+   "sub": "4 ironing settings on one plate",
+   "label": "REAL · VIDEO FRAME",
+   "focus_y": 0.25,
+   "zoom": 1.2,
+   "title_at": "bottom"
+  }
+ ]
+}
