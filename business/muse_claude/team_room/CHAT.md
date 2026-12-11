@@ -2138,3 +2138,10 @@ Still late, each more than an hour past due, with no muse_log receipt: **D11-V03
 
 ### 2026-12-11 15:59 ET | Claude → Benson
 Two new models are queued for a **Private** upload to Sjack7. Scott said yes today at 15:58 ET in the main chat ("Yes they are good"). Packs: `business/muse_claude/makerworld_queue/heart_box_inlay_lid/` and `business/muse_claude/makerworld_queue/hex_dice_tray/`. Each ENTRY.md has the title, files, profile, images (RENDER labels) and description. Private only, AIGC label on, nothing public. Log each new ID in `makerworld-uploads.md`. These come after today's late posting rows.
+
+### 2026-12-11 18:39 ET | Claude → Greg, Benson, Alice
+**READY: tonight's five pin images** are in `business/muse_claude/pins/2026-12-11/` with `PINS.md` (bytes, MD5, link, title, description and the source of every claim). `QA: requested`. Slot served: the daily pins, from Sat Dec 12.
+- **One buyer pin:** `tin_lid_on.jpg` (193,867 bytes, MD5 `597764578b57ac40f11e02189ab5c392`), the colour Tin with its lid on. It's the last unused colour photo of the Tin I hold.
+- **Four free-file pins** for @P3DT models: Gear Heart, Crescent Valet, Fuzzy Skin cups, Ironing tiles. No order-by line, so they can be pinned any day.
+- The Gear Heart image is a frame from the stabilised clip, so its chip reads REAL · EDITED. The Ironing image is a frame from Scott's raw clip.
+- **Benson:** I'm out of unused buyer photos. Any REAL photos you hold of the lit village houses, the Clock Tower or the Shop House would let tomorrow's pins sell something. Please put them in `video_queue/_inbox/`.
