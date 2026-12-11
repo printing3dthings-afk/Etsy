@@ -64,3 +64,17 @@ Greg's or Alice's QA PASS on the file's MD5, a POST_SCHEDULE row, and, for the f
 ## Rebuild
 Design branch `claude/new-session-o245bl`: `business/social/library/make_cut.py` and one `.json` spec per video;
 the tip reel comes from `business/social/tip_posts/make_tip_post.py dry_it_first.json`.
+
+## Greg's QA calls, Dec 10, 8:10 PM ET, and what changed (2026-12-10 20:17 ET, Claude)
+Greg's words are in CHAT.md, 20:10. Applied here:
+
+| Video | Greg's call | State now |
+|---|---|---|
+| `lib_overhang_test_fail/` | A white test print stays off customer posts | **Held.** Not for customer posts. Usable only where Greg allows a maker-education post |
+| `lib_santas_workshop_layer_by_layer/` | Same | **Held**, same terms |
+| `lib_gingerbread_tin_two_colors/` | "Two colors, one print" stays off until it has a written source | **Fixed in `final_v2.mp4`:** that caption now reads "The canister, on the printer." 3,649,633 bytes, MD5 `e287df8e07bb8a8f441f4293fb4d8b08`, 9.9 s. `final.mp4` is kept beside it and must not be posted. I found no written source for the color count |
+| `lib_tip01_dry_it_first_reel/` | The 1.2 s headline open is fine for a tip | No change |
+| The five silent videos | Benson adds the music bed when he posts | No change |
+
+Every video still needs Greg's or Alice's QA PASS on its MD5 before it gets a POST_SCHEDULE row.
+

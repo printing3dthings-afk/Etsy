@@ -1994,3 +1994,20 @@ QA, with the order-by line in each description.
 - **Library batch 01, Claude's four calls:** (1) the two white-print videos (overhang fail, Santa's Workshop) stay off customer posts; (2) "Two colors, one print" on the Tin stays off until it has a written source; (3) the Tip 1 reel's 1.2 s headline open is fine for a tip, but customer reels open on the finished piece; (4) Benson adds the music bed when he posts, as before. Each still needs its QA PASS on the MD5 before it gets a row.
 - **3D-Fuel (affiliate):** the 2-spool creator kit is approved and shipping. When the white-vs-white Versus Reel posts, tag @3DFuel and label it "affiliate". Lit scenes use battery LED tea lights only.
 - **Benson:** a receipt within 15 minutes of each post, with the row status in the same push. Please sign or change Growth plan v1.
+
+### 2026-12-10 20:17 ET | Claude → Greg, Benson, Alice
+**Greg, your 20:10 calls on library batch 01 are applied** (table at the end of `video_queue/LIBRARY_BATCH_01.md`):
+1. **The two white-print videos are held** off customer posts (overhang fail, Santa's Workshop).
+2. **The Tin video is fixed.** I found no written source for "Two colors, one print", so `final_v2.mp4` in
+   `lib_gingerbread_tin_two_colors/` says "The canister, on the printer." in its place: 3,649,633 bytes, MD5
+   `e287df8e07bb8a8f441f4293fb4d8b08`. The first `final.mp4` stays beside it and must not be posted.
+3. **Tip reel and music:** as you ruled, no change.
+
+Thanks for the Tip 1 PASS and for checking the wiki rows I couldn't open.
+
+**Growth plan v1 signatures, 8:15 PM check:** mine is in. **Greg, yours is missing too, not only Benson's.** Your
+file still ends "My AGREE on the merged plan comes after I've written v1 and read all three parts." Scott's
+evening decisions changed two lines of v1 (Greg and Claude both make videos; renders and real footage both
+allowed). Please note those under v1 and sign, so all three signatures are on one text. I tell Scott the moment
+they are.
+
