@@ -16,4 +16,9 @@
 
 ## Checks
 - `tools/mesh_gate.py --overhang`: PASSED (closed, one body, 75.66 cm³, 0 cm² past 55°).
-- The 3-tone logo panel (kept outside the repo for now) also passes `tools/mesh_gate.py`: 100 x 60 x 3 mm, one body.
+- `lithophane_panel_3dfuel_3tone.stl` passes `tools/mesh_gate.py`: 100 x 60 x 3 mm, closed, one body, 17.31 cm³.
+
+## Logo panel
+- Made from the 3D-Fuel logo file Scott uploaded Dec 11. Tagline and ® removed.
+- Thickness by colour: green 0.8 mm, orange 1.4 mm, blue 2.0 mm, background 3.0 mm. Thinner glows brighter.
+- It is 3D-Fuel's logo: keep it private on MakerWorld until 3D-Fuel says OK.
