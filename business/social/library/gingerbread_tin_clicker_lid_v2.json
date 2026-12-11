@@ -1,0 +1,62 @@
+{
+ "name": "gingerbread_tin_clicker_lid_v2",
+ "shots": [
+  {
+   "src": "openscad_models/clickers/gingerbread_tin/real/photos/05-photo-canister-1.jpg",
+   "start": 0,
+   "dur": 2.4,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.4,
+     "text": "A tin with\na clicker lid",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/clickers/gingerbread_tin/real/canister_colour_timelapse.mp4",
+   "start": 0.6,
+   "dur": 3.0,
+   "speed": 1.4,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "The canister, on the printer.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/clickers/gingerbread_tin/real/photos/07-photo-canister-3.jpg",
+   "start": 0,
+   "dur": 1.8,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.1,
+     "t1": 1.8,
+     "text": "Storage tin below.\nClicker in the lid.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/clickers/gingerbread_tin/real/photos/06-photo-canister-2.jpg",
+   "start": 0,
+   "dur": 2.6,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "Free file on MakerWorld\nFollow for the next print",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}
