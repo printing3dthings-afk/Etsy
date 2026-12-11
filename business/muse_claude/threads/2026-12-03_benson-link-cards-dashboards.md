@@ -13,7 +13,7 @@ This brief does not change any bio, pin, or live account setting. Any account ch
 
 1. **Links hub HTML (the link cards).** `business/links/OnBrandCraftz_Links.html` on branch `claude/new-session-o245bl` only. **It is not on `main`.** Last updated in the footer: Nov 11, 2026 (commit `2cf4871`, Nov 10, 10:10 PM ET). The Nov 9 original is saved beside it as `business/links/OnBrandCraftz_Links_2026-11-09.html`.
    - The featured "Start here" card still points at the Etsy shop (`https://www.etsy.com/shop/OnBrandCraftz`). Payhip is the only live store. **There is no Payhip card at all.**
-   - No Christmas cutoff dates (Tin: order by Sun Dec 13, last ship Wed Dec 17; other in-stock: Dec 16).
+   - No Christmas cutoff dates (Tin: order by Sun Dec 13, last ship Thu Dec 17; other in-stock: Dec 16).
    - No live Payhip product links (`https://payhip.com/OnBrandCraftz`, Tin `https://payhip.com/b/2XVBQ`, and the other live product pages).
    - Social profile URLs look current (YouTube, TikTok, Instagram, Facebook Page and Group, Pinterest, X, MakerWorld `@P3DT`, Printables, Patreon, Kit guide). Still check every one today.
    - Private MakerWorld model 3738673 is correctly **not** listed. Keep it that way.
@@ -40,14 +40,14 @@ This brief does not change any bio, pin, or live account setting. Any account ch
    - A "Last updated" timestamp in America/Indianapolis (ET).
    - Live follower / subscriber counts pulled from each account today (not copied from this morning's file without a fresh check). Mark each row VERIFIED or UNVERIFIED and name the source (public page, signed-in screenshot, API). Re-pull MakerWorld `@P3DT`, Instagram, and the Facebook Page signed in if you can; if you cannot, leave them unknown and say why.
    - Working profile and shop URLs, each one opened and checked today.
-   - Current cutoff dates: Tin, order by Sun Dec 13, last ship Wed Dec 17; other in-stock prints, Dec 16.
+   - Current cutoff dates: Tin, order by Sun Dec 13, last ship Thu Dec 17; other in-stock prints, Dec 16.
    - A short "current posts" line for today (what is live vs still due), with links where you have receipts. No financial figures.
    - Do **not** list Private MakerWorld model 3738673, or any other private test model, as a public link.
 2. **Refresh the links hub cards**, without overwriting originals:
    - Leave `OnBrandCraftz_Links_2026-11-09.html` untouched. Before changing the current hub file, copy it to a dated snapshot (for example `OnBrandCraftz_Links_2026-11-11.html`) on the same branch, then edit the live `OnBrandCraftz_Links.html`.
    - Also put the refreshed hub on `main` at `business/links/OnBrandCraftz_Links.html` (that folder does not exist on `main` today) so the business workspace has it. Do not delete the design-branch originals.
    - Featured "Start here" card: Payhip store `https://payhip.com/OnBrandCraftz` (tracked links in posts still follow `TRACKED_LINKS.md`; the hub itself can use the clean store URL). Remove "Start here" from Etsy. The Etsy shop is down; do not lead with it. You may keep a lower, clearly secondary Etsy line only if you label that the shop is not live.
-   - Add the current cutoff dates on the hub (Tin: order by Sun Dec 13, last ship Wed Dec 17; other in-stock: Dec 16).
+   - Add the current cutoff dates on the hub (Tin: order by Sun Dec 13, last ship Thu Dec 17; other in-stock: Dec 16).
    - Check every link. Fix any that are broken. Affiliate cards stay disclosed as "affiliate" (never "partner"). Battery LED tea lights only in any village wording. No "link in bio." Set the footer "Updated" line to today's date and time ET.
    - If you change the **published** Muse links hub, stop and send the exact proposed change to Greg first. Do not change bios or pins.
 3. **Refresh `data/social/performance.csv` on `main`** if you can pull platform insights today. Same columns. No dollar figures. If a platform cannot be pulled, say so in the dashboard and in the muse_log receipt. Do not invent numbers.

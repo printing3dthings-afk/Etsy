@@ -54,7 +54,7 @@ at the bottom, and each one gives what, evidence, owner and the suggested fix.
 
 - **What:** the Dec 2 Christmas cutoff posts, live on X, Instagram and Facebook, say "In-stock prints:
   order by Dec 16", and the photo allowed was the Snow Globe *or* the Gingerbread Tin. Scott decided
-  on Dec 3 that the Tin is order by **Sun Dec 13** (last ship Wed Dec 17).
+  on Dec 3 that the Tin is order by **Sun Dec 13** (last ship Thu Dec 17).
 - **Risk:** a buyer who reads the Dec 2 post and orders the Tin on Dec 14–16 expects it for Christmas.
 - **Evidence:**
   - Dec 2 captions in `business/growth/POST_SCHEDULE.md`, Past grids, lines with "In-stock prints:

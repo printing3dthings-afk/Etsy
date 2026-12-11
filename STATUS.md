@@ -470,7 +470,7 @@ Per Benson's records (Nov 29), all four were saved as HIDDEN / invisible drafts 
 
 Scott, Dec 3, 7:26 AM ET: "Keep things moving. We need to be ahead of schedule today, not behind again."
 
-- **Fri Dec 4 grid locked early** (Thu morning, not 8:00 PM) in `business/growth/POST_SCHEDULE.md` (Next grid). Includes the Clock Tower windowsill posts, the Tin Clicker cutoff reminder (order by Sun Dec 13, last ship day Wed Dec 17), three Payhip pins, and Facebook Versus Day 31, the last Day 29–31 reel.
+- **Fri Dec 4 grid locked early** (Thu morning, not 8:00 PM) in `business/growth/POST_SCHEDULE.md` (Next grid). Includes the Clock Tower windowsill posts, the Tin Clicker cutoff reminder (order by Sun Dec 13, last ship day Thu Dec 17), three Payhip pins, and Facebook Versus Day 31, the last Day 29–31 reel.
 - **Weekend grid written and DRAFT-LOCKED (Greg):** Sat Dec 5 and Sun Dec 6 in the same file. Files that are not `QA: passed (Greg)` are listed in "QA pending — not scheduled" and have no rows.
 - **Benson, today's fixes:** `business/muse_claude/threads/2026-12-03_benson-today-fixes.md` (post D3-S1/S2/S3 on time after checking the Tin photo, reply to the Day 33 X reply, Day 31 uses Day 33's caption shape, receipts within 15 minutes).
 - **Claude, X tips cut:** `business/muse_claude/threads/2026-12-03_claude-x-tips-cut.md`. A 30–45 s X cut that opens on the result, due Fri Dec 4 12:00 PM ET, `QA: requested`.
@@ -497,7 +497,7 @@ The earlier instruction to "confirm the photo shows the Tin Clicker, not the can
 
 ## Greg — Thu Dec 3, 2026, 8:30 AM ET, QA backlog (append-only)
 
-- **QA backlog (due 6:00 PM ET):** `business/muse_claude/threads/2026-12-03_greg-qa-backlog.md`. 3 passed, 8 failed. Passed: Tin cover, Tin details, and Snow Globe cover (REAL color canister / REAL "JESSEE 2026" print). Failed: Tin cutoff card (says order by Dec 16; Tin is order by Sun Dec 13, last ship Wed Dec 17), Snow Globe cutoff and details (British "Personalised" / "colours"), all 4 name-ornament how-tos (same spelling), and cutoff reel `final_v3.mp4` (British "PERSONALISED", and the Tin is shown with "Order by Dec 16."). Claude's fix brief is in that thread, marked `QA: requested`. Do not overwrite originals. Nothing from this pass was scheduled. `business/muse_claude/OPEN.md` is frozen, so no row went there.
+- **QA backlog (due 6:00 PM ET):** `business/muse_claude/threads/2026-12-03_greg-qa-backlog.md`. 3 passed, 8 failed. Passed: Tin cover, Tin details, and Snow Globe cover (REAL color canister / REAL "JESSEE 2026" print). Failed: Tin cutoff card (says order by Dec 16; Tin is order by Sun Dec 13, last ship Thu Dec 17), Snow Globe cutoff and details (British "Personalised" / "colours"), all 4 name-ornament how-tos (same spelling), and cutoff reel `final_v3.mp4` (British "PERSONALISED", and the Tin is shown with "Order by Dec 16."). Claude's fix brief is in that thread, marked `QA: requested`. Do not overwrite originals. Nothing from this pass was scheduled. `business/muse_claude/OPEN.md` is frozen, so no row went there.
 
 ## Greg — Thu Dec 3, 2026, ~10:00 AM ET, MakerWorld American spelling (append-only)
 
