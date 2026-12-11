@@ -1,0 +1,29 @@
+# 3D-Fuel glow test: tea-light stand (and logo lithophane panel)
+
+Made Dec 11, 2026 for the 3D-Fuel Versus Reel (Snow White vs Brightest White PLA+).
+
+## Files
+| File | What it is |
+|---|---|
+| `tealight_stand.stl` | Stand: 112 x 80 x 63 mm. Slot for a 100 x 60 x 3 mm panel, pocket for a 38 mm LED tea light, push-out hole, curved back reflector. |
+| `src/lithophane_kit.py`, `src/tiered_panel.py` | Python that builds the stand and the panels (trimesh + manifold3d). |
+
+The `.3mf` copy and the preview render are in the OnBrandCraftz project files (`versus_reel/`), because they could not be uploaded to this repo's large-file storage from the session that made them. The STL is all MakerWorld needs.
+
+The 3-tone 3D-Fuel logo panel is not in this folder yet (see MakerWorld below).
+
+## Print settings
+**Stand:** any opaque filament that is not from 3D-Fuel (so it can't change the test). 0.2 mm layers, 3 walls, 15% infill, no supports. Prints flat on its base.
+
+**Logo panel (when added):** print it twice, once in Snow White and once in Brightest White, with exactly the same profile:
+- flat, front face down on a smooth plate
+- 0.12 mm layers, 100% infill, 240 °C (3D-Fuel's starting point), no ironing
+- same plate position for both
+- thicknesses: green parts 0.8 mm (brightest), orange 1.4 mm, blue 2.0 mm, background 3.0 mm
+
+**Light:** battery LED tea light only, never a real flame. 3D-Fuel says its PLA+ softens around 55–60 °C. Use the same LED tea light in both stands.
+
+## MakerWorld
+Upload as **private** first (house rule).
+- Stand: fine to make public when Scott says.
+- Logo panel: it is 3D-Fuel's logo. Keep it private until 3D-Fuel says OK in writing.
