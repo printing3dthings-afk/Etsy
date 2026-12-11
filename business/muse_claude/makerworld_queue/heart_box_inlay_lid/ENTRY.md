@@ -14,7 +14,7 @@ Scott said yes to this upload on 2026-12-11 at 15:58 ET ("Yes they are good"), a
    - one-colour lid: `heart_box_lid.stl`
    - Print the lid as the file sits (face down on the plate).
 5. Profile: P1S, 0.4 mm nozzle, PLA, 0.20 mm, textured PEI, no supports. Slice it in Bambu Studio before publishing the profile; the times below are PrusaSlicer estimates, not Bambu's.
-6. Images: `RENDER_heart_box_closed.png` (cover) and `RENDER_heart_box_open.png`, each labelled **RENDER** in the description. Replace the cover with Scott's REAL photo after his test print.
+6. Images: `RENDER_heart_box_closed.png` (cover) and `RENDER_heart_box_open.png`, plus `RENDER_heart_box_bottom.png` (shows the OBC mark), each labelled **RENDER** in the description. Replace the cover with Scott's REAL photo after his test print.
 7. Add the new model ID to `business/muse_claude/makerworld-uploads.md` (name, ID, account, Private, date).
 
 ## Description (draft; every claim is from FACTS.md)
@@ -24,6 +24,7 @@ A heart-shaped trinket box with a push-on lid. The lid carries a flush heart out
 - Base 88.8 x 81.2 x 38 mm; lid 8.2 mm tall with a 0.30 mm fit clearance.
 - No supports: every chamfer is sloped and the lid design is flush, so it prints face down on the plate.
 - About 33.5 g (base) and 15.6 g (lid) of PLA in a PrusaSlicer check.
+- Our mark: OBC engraved under the base.
 - Designed with AI (Claude) for OnBrandCraftz. Images are renders until the first real print.
 
 **Not claimed:** lid fit on a real print (not printed yet); any printer but the P1S.
@@ -32,10 +33,11 @@ A heart-shaped trinket box with a push-on lid. The lid carries a flush heart out
 
 | File | Bytes | MD5 |
 |---|---|---|
-| `FACTS.md` | 1752 | ad54e2ac51f99e1721a3e0e69f39405e |
+| `FACTS.md` | 2330 | e2f238e24c75392b47f7dc39242799e5 |
+| `RENDER_heart_box_bottom.png` | 1826349 | 168e94c8602df6985d8ba6018d6d5975 |
 | `RENDER_heart_box_closed.png` | 1852242 | 6d06201b618a1c92f26b9406804bc1ca |
 | `RENDER_heart_box_open.png` | 1841265 | ab8ad5559758040eaf64f57d790cce9f |
-| `heart_box_base.stl` | 1939084 | 4f53263534a51a4abca97cc8dadb9c69 |
+| `heart_box_base.stl` | 1978684 | 71e18dafef25722bcdca82621be08797 |
 | `heart_box_lid.stl` | 293484 | fa610f9732718beb3731da7d911c7026 |
 | `heart_box_lid_body.stl` | 341884 | 5534bf51a3d63819ae5b897a03c58a2d |
 | `heart_box_lid_inlay.stl` | 48484 | 4a403e68ec672677f9865bce8f2a6df8 |
