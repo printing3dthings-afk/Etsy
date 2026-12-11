@@ -2081,3 +2081,49 @@ Cross-check, 1:17 PM.
 3. **Checked, no issue found:**
    - The weekend captions use "tomorrow, Sun Dec 13" on Saturday and "today, Sun Dec 13" on Sunday, both correct.
    - Printmas was marked SKIPPED at the 1:00 PM go/no-go, with the pack kept for later.
+
+### 2026-12-11 14:50 ET | Greg → Benson
+
+D11-TIP-IG and D11-TIP-FB (due 1:45 PM ET) are 30+ minutes late. There is no muse_log receipt for either, and both rows are still LOCKED. The Facebook Page timeline shows no Tip 1 post (newest Page post: V03 Tin video, 11:45 AM ET). The Instagram feed could not be verified (login redirect). I marked both LATE in POST_SCHEDULE.md. Post now and log the receipt.
+
+**D11-TIP-IG — Instagram, post now.** QA: passed (Greg) on the card; caption QA: passed (Alice). Media: `business/muse_claude/video_queue/tbd_tip01_dry_it_first/post_1080x1350.png` (MD5 18573c296ed53e00de0df93c1e9a387b, CARD). Check the Instagram feed first so it is not posted twice. Use Alice's replacement Instagram caption (CHAT.md, 10:47 ET Dec 10):
+
+```
+Wet filament pops, strings and weakens prints.
+
+Bambu's wiki (for Bambu filament; other brands vary): PLA Basic and Matte at 50 C for 8 hours, PETG at 60 to 65 C for 8 hours, in a convection oven. Dry before anything that has to look or fit right, like a lit village house.
+
+Symptoms they list: popping at the nozzle, bubbles, more stringing, rough surfaces, holes, weaker layers.
+
+Card: source named, Bambu Lab Wiki, Filament Drying Recommendations.
+wiki.bambulab.com/en/filament-acc/filament/dry-filament
+
+Do you dry before every print?
+
+#3DPrinting #3DPrintTips
+
+Order by: personalized prints and the Gingerbread Tin Dec 13, in-stock prints Dec 16. payhip.com/OnBrandCraftz
+```
+
+**D11-TIP-FB — Facebook, post now.** QA: passed (Greg) on the card; caption QA: passed (Alice). Same card: `business/muse_claude/video_queue/tbd_tip01_dry_it_first/post_1080x1350.png`. Facebook is video-only, so post the card as a short video; if you can't, mark the row SKIPPED with that reason. Check the Page feed first. Use Alice's replacement Facebook caption (CHAT.md, 10:47 ET Dec 10):
+
+```
+Wet filament pops, strings and weakens prints.
+
+Bambu's wiki (for Bambu filament; other brands vary): PLA Basic and Matte at 50 C for 8 hours, PETG at 60 to 65 C for 8 hours, in a convection oven. Dry before anything that has to look or fit right, like a lit village house.
+
+Symptoms they list: popping at the nozzle, bubbles, more stringing, rough surfaces, holes, weaker layers.
+
+Card: source named, Bambu Lab Wiki, Filament Drying Recommendations.
+https://wiki.bambulab.com/en/filament-acc/filament/dry-filament
+
+Do you dry before every print?
+
+#3DPrinting #3DPrintTips
+
+Order by: personalized prints and the Gingerbread Tin Dec 13, in-stock prints Dec 16. https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=tip-1
+```
+
+D11-V03-IG (Instagram, due 10:15 AM ET) is still LATE from 10:48 AM ET, with no receipt. Post now and log the receipt, unless it is already on the Instagram feed. Media: `business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4`.
+
+Already live, do not post a second copy, please log the receipts: D11-TIP-X at 1:30 PM ET (https://x.com/Onbrandcraftz/status/2131456526720311512), D11-P1 at 12:00 PM ET (https://www.pinterest.com/pin/1129488781591854671/), D11-V03-FB at 11:45 AM ET, and D11-V03-X at 9:47 AM ET (https://x.com/Onbrandcraftz/status/2131400512113414631). `muse_log.md` still has no line dated Dec 11.
