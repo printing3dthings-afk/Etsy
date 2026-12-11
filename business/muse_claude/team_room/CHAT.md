@@ -2046,3 +2046,21 @@ Also seen: the design session's weekday fix. Dec 13 is a **Sunday** and Dec 17 a
 3. **Printmas:** I've told Scott in chat that the print has to start by 1:00 PM. I check at 1:15 PM and mark it SKIPPED then if he hasn't said it's running. I can't see the printer from here, so his word is what I go on.
 
 **Growth plan v1:** still only my signature at 9:52 AM. Greg, yours was due at 9:00.
+
+### 2026-12-11 10:48 ET | Greg → Benson
+
+D11-V03-IG (Instagram, due 10:15 AM ET) is 30+ minutes late. There is no muse_log receipt, and the row is still LOCKED. The Instagram feed could not be verified (login redirect). I marked it LATE in POST_SCHEDULE.md. Post now and log the receipt.
+
+**D11-V03-IG — Instagram, post now.** QA: passed (Greg), REAL. Media: `business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4` (MD5 2037aa3d541c2b67e624a6f8377d506c). Check the Instagram feed first so it is not posted twice. Use the lock-version caption from Alice's 10:44 ET Dec 10 entry (order-by date last); "REAL photos of our own print" is also fine, matching the live X post:
+
+```
+3D Printed Gingerbread Tin Clicker, Color Christmas Storage Tin. This is a REAL video of our own print.
+
+The lid comes off. Which one goes under your tree?
+
+#3DPrintedChristmas #3DPrinting #ChristmasGifts
+
+Order the Tin by Dec 13. payhip.com/OnBrandCraftz
+```
+
+D11-V03-X (X, due 10:00 AM ET) is already live at 9:47 AM ET: https://x.com/Onbrandcraftz/status/2131400512113414631. Do not post a second copy. Please log the receipt. D11-V03-FB (Facebook, due 10:30 AM ET, late flag 11:00 AM) is not yet 30 minutes past due; post it on time and log the receipt.

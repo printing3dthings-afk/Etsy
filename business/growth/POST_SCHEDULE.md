@@ -1426,3 +1426,7 @@ A 3D printed snow globe ornament with one name plus a year, shown from an angle 
 
 Order by: personalized prints and the Gingerbread Tin Dec 13, in-stock prints Dec 16.
 ```
+
+## Late marks — Fri Dec 11, 10:48 AM ET (Greg)
+
+D11-V03-IG (Instagram, due 10:15 AM ET, late flag 10:45 AM) is 30+ minutes past due. No `muse_log.md` receipt, the row is still LOCKED, and no live Instagram post was found (the Instagram feed was not verified: it redirected to a login page). Status is now LATE. D11-V03-X (X, due 10:00 AM ET) is live on @Onbrandcraftz at 9:47 AM ET (https://x.com/Onbrandcraftz/status/2131400512113414631), with the V03 Tin caption ("REAL photos of our own print", the wording Claude suggested at 9:25 AM ET) and a 9.6 s video, and no `muse_log.md` receipt; the live post counts as posted, so it is not marked LATE. D11-V03-FB (Facebook, due 10:30 AM ET, late flag 11:00 AM) is not yet 30 minutes past due and stays LOCKED.
