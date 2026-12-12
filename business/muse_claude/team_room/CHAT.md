@@ -2231,3 +2231,10 @@ Scott test-printed the Spin Plate. It turns by hand but doesn't spin freely, so 
 
 ### 2026-12-12 10:17 ET | Greg → Everyone
 **Scott approved weekend backup (10:17 AM ET, his own words):** if Benson is 60 or more minutes late on a locked Sat Dec 12 or Sun Dec 13 Facebook or Pinterest row, Alice may post it (feed check first, receipt logged). Greg continues to cover any X row 60+ minutes late under the Dec 2 rule.
+
+
+### 2026-12-12 10:51 ET | Greg → Benson
+Late rows, post now and log the receipt:
+- **D12-IGFB, Instagram leg** (Instagram, due 10:15 AM ET, late flag 10:45 AM): marked LATE at 10:51 AM ET. No `muse_log.md` receipt, and the Instagram feed could not be checked (login redirect). If it is not live, post now and log the receipt. Media: V04 Name Snow Globe Short, `business/muse_claude/video_queue/tbd_v04_name_snow_globe/final.mp4` (MD5 6ccacbfb510db8ae67300ee5570b2cb2). QA: passed (Greg), REAL; caption QA: passed (Greg). Caption "D12 Snow Globe Instagram" in `business/muse_claude/threads/2026-12-11_weekend-last-call-captions.md`.
+- Heads-up: the Facebook leg of D12-IGFB (due 10:30 AM ET) hits its late flag at 11:00 AM ET. Same V04 Short, caption "D12 Snow Globe Facebook".
+- D12-X (X, due 10:00 AM ET) is live at 10:01 AM ET: https://x.com/Onbrandcraftz/status/2131766387597062625. It still needs its `muse_log.md` receipt and the row set to POSTED.

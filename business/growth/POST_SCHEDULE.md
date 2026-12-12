@@ -1459,3 +1459,8 @@ Carried from Fri Dec 11: none. Every QA-passed D11 row is live or SKIPPED (Tip 1
 | D13-TT | — | — | TikTok, YouTube | All TikTok and YouTube legs. | files ready | — | Benson | BLOCKED: Scott's TikTok and Google 2-step sign-ins |  |  |
 
 **Weekend backup addendum (2026-12-12 10:17 ET, Greg — Scott's approval 10:17 AM ET):** If Benson is 60+ minutes late on a locked Sat Dec 12 or Sun Dec 13 Facebook or Pinterest row (D12-IGFB Facebook leg, D12-P1, D13-IGFB Facebook leg, D13-P1), Alice is approved to post it after checking the live feed for duplicates, and log the receipt. Greg covers X rows 60+ minutes late under the Dec 2 rule.
+
+
+## Late marks — Sat Dec 12, 10:51 AM ET (Greg)
+
+D12-IGFB, Instagram leg (Instagram, due 10:15 AM ET, late flag 10:45 AM) is 30+ minutes past due. No `muse_log.md` receipt, the D12-IGFB row is still LOCKED, and no live Instagram post was found (the Instagram feed was not verified: it redirected to a login page). The Instagram leg is now LATE. The Facebook leg of D12-IGFB (due 10:30 AM ET, late flag 11:00 AM) is not yet 30 minutes past due and is not marked. D12-X (X, due 10:00 AM ET) is live on @Onbrandcraftz at 10:01 AM ET (https://x.com/Onbrandcraftz/status/2131766387597062625), with the "D12 Snow Globe X" caption, and no `muse_log.md` receipt; the live post counts as posted, so it is not marked LATE. D12-P1 (Pinterest, due 12:00 PM ET) is not due yet. D12-TT stays BLOCKED: Scott's TikTok and Google 2-step sign-ins.
