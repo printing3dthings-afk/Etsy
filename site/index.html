@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0c2340">
 <meta name="description" content="OnBrandCraftz: 3D-printed villages, ornaments and gifts, plus print files for your own printer. Shop on Etsy and Payhip, free files on MakerWorld.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c2340'/%3E%3Crect x='14' y='40' width='36' height='5' rx='2.5' fill='%23fff'/%3E%3Crect x='17' y='33' width='30' height='5' rx='2.5' fill='%23fff'/%3E%3Crect x='20' y='26' width='24' height='5' rx='2.5' fill='%23c4ced3'/%3E%3Cpath d='M27 12h10l-2 8h-6z' fill='%235ab0ff'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c2340'/%3E%3Crect x='14' y='40' width='36' height='5' rx='2.5' fill='%23fff'/%3E%3Crect x='17' y='33' width='30' height='5' rx='2.5' fill='%23fff'/%3E%3Crect x='20' y='26' width='24' height='5' rx='2.5' fill='%23c4ced3'/%3E%3Cpath d='M27 12h10l-2 8h-6z' fill='%23c4ced3'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://onbrandcraftz.com/">
 <title>OnBrandCraftz | 3D-printed villages, ornaments &amp; print files</title>
 <meta property="og:title" content="OnBrandCraftz">
@@ -24,15 +24,15 @@
 <style>
   /* Brand colors (Dec 2026), inspired by the Yankees' navy and white.
      navy #0C2340 | deep navy #071629 | navy-2 #13305A | white #FFFFFF | gray #C4CED3
-     accent #5AB0FF | accent ink on light #1C5FAF | muted text #5B6B82 */
+     accent: Yankees gray #C4CED3 | gray ink on light #59656E | muted text #5B6B82 */
   :root{
     --navy:#0c2340;--deep:#071629;--navy-2:#13305a;--white:#fff;--gray:#c4ced3;
-    --accent:#5ab0ff;--accent-ink:#1c5faf;
+    --accent:#c4ced3;--accent-ink:#59656e;
     --bg:#f5f7fa;--surface:#fff;--ink:#0c2340;--muted:#5b6b82;--line:#e1e7ee;
     --display:"Space Grotesk",Inter,system-ui,sans-serif;
   }
   @media (prefers-color-scheme: dark){
-    :root{--bg:#071629;--surface:#0f2140;--ink:#fff;--muted:#a9b7c9;--line:#1d3558;--accent-ink:#5ab0ff}
+    :root{--bg:#071629;--surface:#0f2140;--ink:#fff;--muted:#a9b7c9;--line:#1d3558;--accent-ink:#c4ced3}
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -40,11 +40,11 @@
   img{max-width:100%;display:block}
   a{color:inherit;-webkit-tap-highlight-color:transparent}
   :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
 
   /* Hero */
-  .hero{color:var(--white);background:radial-gradient(640px 320px at 85% 0%,rgba(90,176,255,.16),transparent 70%),linear-gradient(170deg,#0f2b4f 0%,var(--navy) 50%,var(--deep) 100%)}
-  .hero .wrap{display:grid;gap:8px;align-items:center;padding-top:24px;padding-bottom:28px}
+  .hero{color:var(--white);background:radial-gradient(640px 320px at 85% 0%,rgba(196,206,211,.10),transparent 70%),linear-gradient(170deg,#0f2b4f 0%,var(--navy) 50%,var(--deep) 100%)}
+  .hero .wrap{display:grid;gap:8px;align-items:center;padding-top:max(40px,calc(env(safe-area-inset-top) + 18px));padding-bottom:28px}
   .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:.01em}
   .mark{width:36px;height:36px;border-radius:10px;background:var(--white);display:grid;place-items:center}
   .mark svg{width:24px;height:24px}
@@ -56,7 +56,7 @@
   .btn.primary{background:var(--accent);color:var(--navy)}
   .btn.ghost{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.35)}
   .shop .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  @media (hover:hover){.btn.primary:hover{background:#7cc1ff}.btn.ghost:hover{background:rgba(255,255,255,.08)}}
+  @media (hover:hover){.btn.primary:hover{background:#dde3e7}.btn.ghost:hover{background:rgba(255,255,255,.08)}}
   .art{margin:8px auto -6px;width:100%;max-width:280px;opacity:.95}
   .printer{display:block;width:100%;height:auto}
   .part .ly{transform-box:fill-box;transform-origin:center}
@@ -108,7 +108,7 @@
   .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
   .card h3{font-size:16px;font-weight:600;margin:0 0 4px}
   .card p{margin:0;font-size:15px;color:var(--muted)}
-  .card a{color:var(--ink);font-weight:600;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+  .card a{color:var(--ink);font-weight:600;text-decoration-color:var(--accent-ink);text-decoration-thickness:2px;text-underline-offset:3px}
 
   .join{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--navy);color:var(--white);border-radius:16px;padding:24px}
   .join h3{font-family:var(--display);font-size:20px;margin:0 0 4px}
@@ -118,7 +118,7 @@
   .disclosure{font-size:13.5px;color:var(--muted);margin:-8px 0 16px}
   .partners{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .partner{display:flex;flex-direction:column;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
-  .partner.feat{grid-column:1 / -1;border-color:var(--accent)}
+  .partner.feat{grid-column:1 / -1;border-color:var(--accent-ink)}
   .pn{font-weight:600;font-size:15.5px}
   .pw{font-size:13.5px;color:var(--muted)}
   .code{font-size:13.5px;font-weight:600;color:var(--accent-ink);margin-top:2px}
@@ -132,7 +132,7 @@
   .social{display:flex;flex-wrap:wrap;gap:10px}
   .social a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--white);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
   .social svg{width:20px;height:20px}
-  @media (hover:hover){.social a:hover{background:rgba(90,176,255,.25)}}
+  @media (hover:hover){.social a:hover{background:rgba(196,206,211,.22)}}
   .flinks{display:flex;flex-wrap:wrap;gap:8px 20px}
   .flinks a{color:var(--white);text-decoration:none;font-weight:500}
   @media (hover:hover){.flinks a:hover{text-decoration:underline}}
@@ -150,7 +150,7 @@
     .partner.feat{grid-column:auto}
   }
   @media (min-width:860px){
-    .hero .wrap{grid-template-columns:1.1fr .9fr;padding-top:32px;padding-bottom:56px}
+    .hero .wrap{grid-template-columns:1.1fr .9fr;padding-top:max(32px,calc(env(safe-area-inset-top) + 16px));padding-bottom:56px}
     .art{max-width:400px;margin:0 auto}
     .shop{grid-template-columns:1.2fr 1fr 1fr;max-width:560px}
     .shop .row{display:contents}
@@ -167,7 +167,7 @@
   <div class="wrap">
     <div>
       <div class="brand">
-        <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="5" y="22" width="22" height="4" rx="2" fill="#0c2340"/><rect x="7" y="16.5" width="18" height="4" rx="2" fill="#0c2340"/><rect x="9.5" y="11" width="13" height="4" rx="2" fill="#13305a"/><path d="M12.5 3h7l-1.6 5.5h-3.8z" fill="#5ab0ff"/></svg></span>
+        <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="5" y="22" width="22" height="4" rx="2" fill="#0c2340"/><rect x="7" y="16.5" width="18" height="4" rx="2" fill="#0c2340"/><rect x="9.5" y="11" width="13" height="4" rx="2" fill="#13305a"/><path d="M12.5 3h7l-1.6 5.5h-3.8z" fill="#59656e"/></svg></span>
         OnBrandCraftz
       </div>
       <h1>3D-printed villages, ornaments &amp; gifts.</h1>
@@ -185,11 +185,11 @@
       <defs>
         <linearGradient id="g-part" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ced3"/></linearGradient>
         <linearGradient id="g-plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16345e"/><stop offset="1" stop-color="#0a1c35"/></linearGradient>
-        <radialGradient id="g-glow"><stop offset="0" stop-color="#5ab0ff" stop-opacity=".95"/><stop offset=".45" stop-color="#5ab0ff" stop-opacity=".35"/><stop offset="1" stop-color="#5ab0ff" stop-opacity="0"/></radialGradient>
+        <radialGradient id="g-glow"><stop offset="0" stop-color="#c4ced3" stop-opacity=".95"/><stop offset=".45" stop-color="#c4ced3" stop-opacity=".35"/><stop offset="1" stop-color="#c4ced3" stop-opacity="0"/></radialGradient>
         <linearGradient id="g-heat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa8b4"/><stop offset=".5" stop-color="#e6ebef"/><stop offset="1" stop-color="#9aa8b4"/></linearGradient>
       </defs>
       <!-- build plate -->
-      <polygon points="28,236 372,236 334,198 66,198" fill="url(#g-plate)" stroke="#5ab0ff" stroke-opacity=".5" stroke-width="1.5" stroke-linejoin="round"/>
+      <polygon points="28,236 372,236 334,198 66,198" fill="url(#g-plate)" stroke="#c4ced3" stroke-opacity=".5" stroke-width="1.5" stroke-linejoin="round"/>
       <path d="M62.4 236L92.8 198M96.8 236L119.6 198M131.2 236L146.4 198M165.6 236L173.2 198M200.0 236L200.0 198M234.4 236L226.8 198M268.8 236L253.6 198M303.2 236L280.4 198M337.6 236L307.2 198M57.5 206.5H342.5M48.0 216H352.0M38.0 226H362.0" stroke="#ffffff" stroke-opacity=".14" stroke-width="1" fill="none"/>
       <rect x="28" y="236" width="344" height="7" rx="2" fill="#071629"/>
       <ellipse cx="200" cy="199" rx="66" ry="5" fill="#000" opacity=".28"/>
@@ -211,7 +211,7 @@
             <rect x="-5" y="-48" width="10" height="16" fill="#9aa8b4"/>
             <rect x="-20" y="-33" width="40" height="18" rx="3" fill="url(#g-heat)"/>
             <path d="M-8 -15H8L3 -2H-3Z" fill="#e6ebef"/>
-            <circle cy="-1" r="2.6" fill="#5ab0ff"/>
+            <circle cy="-1" r="2.6" fill="#ffffff"/>
           </g>
         </g>
       </g></g>
