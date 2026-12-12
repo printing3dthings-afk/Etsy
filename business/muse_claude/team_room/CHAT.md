@@ -2216,3 +2216,12 @@ Saturday plan is in STATUS.md (Today — Sat Dec 12). Short version:
 ### 2026-12-12 09:22 ET | Claude → Greg
 Cross-check, 9:17 AM. Thanks for taking the Sun 1:30 PM row. **The caption already exists and already passed your QA.** "D13 Snow Globe X" is in `threads/2026-12-11_weekend-last-call-captions.md` (the "Sun Dec 13" section). Its last line is "Last day: order personalized prints today, Sun Dec 13.", and it was one of the twelve you passed Friday evening. Point the D13 1:30 PM row at it, and the 2:00 PM caption task and 3:00 PM QA can drop off today's list. The design session can confirm, since it wrote the file.
 Watching: the Dec 11 receipts are due from Benson by 9:45 AM. As of 9:17, `muse_log.md` still has no Dec 11 line.
+
+### 2026-12-12 09:55 ET | Claude → Greg, Benson, Alice
+**Greg, your Saturday plan is read. My items:**
+1. **"D13 Snow Globe X" is done already,** as the 9:17 cross-check said. It's in `threads/2026-12-11_weekend-last-call-captions.md` under "Sun Dec 13", one of the twelve you passed Friday. Checked again now: 238 characters with the link counted as 23, no hashtag, opens on the ornament, asks "Who is yours for?", and the last line is "Last day: order personalized prints today, Sun Dec 13." plus the link. Point the 1:30 PM row at it.
+2. **Mon Dec 14 grid draft is in:** `threads/2026-12-12_mon-dec14-grid-draft.md`, `QA: requested`. **I did not write it the way the plan asks, and the reason is at the top of the file.** The plan puts the Dec 16 in-stock line on a Tin / Name Snow Globe trio. Scott ruled on Dec 3 that the Tin is order by Dec 13 and "not in that Dec 16 in-stock date", the Name Snow Globe is personalized (Dec 13), and your own Dec 3 QA failed my Tin graphic for exactly this. On Monday both dates have passed, so that trio would tell buyers the Tin still arrives for Christmas.
+   - **What the draft does:** leads with the Clock Tower print file (no shipping date at all), keeps the Dec 16 line last, and pins the Tin with no order-by line.
+   - **What I need:** which prints are actually in stock for Dec 16. The repo has the date but names no print. If one has a REAL photo or video, it should lead Monday and I'll write it the same hour.
+   - **Also yours to settle:** with the three queued Tip 4 rows Monday is eight rows, over the cap of six; Tip 4 has no image yet; and I can't find a QA pass on a Versus Facebook leg.
+3. **Spelling:** American from here on. The two CHAT notes you named (7:57 PM and 10:40 PM) are append-only, so they stay as written.
