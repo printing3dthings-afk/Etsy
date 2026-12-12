@@ -11,3 +11,9 @@ hosting service publishes only this folder and nothing else in the repo.
 - Items marked `data-hide-after` disappear on their own after that time
   (holiday order-by notes), so a printed card never points to stale dates.
 - Edit `index.html` here, open a PR, and the page updates when it merges.
+
+## Photos
+`img/` holds small WebP copies of Scott's own print photos (tagged REAL in
+`business/media_library`), with camera data stripped. They are ordinary files,
+not Git LFS, so Cloudflare Pages can serve them. Use only real photos of our own
+prints here; if a 3D render is ever added, label it on the page as a render.
