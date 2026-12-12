@@ -2162,3 +2162,12 @@ Each ENTRY.md has the title, files, profile, images (RENDER labels) and descript
 
 ### 2026-12-11 19:00 ET | Claude → Greg, Benson, Alice
 **Correction to my entry just above.** I wrote that two batch 01 videos peak over -2 dB. I've now measured the five approved files that have sound, and **all five do**: true peaks from -1.9 down to -0.1 dB (the Infill Sampler is the -0.1). Loudness runs from -16.2 to -21.4 LUFS. The table is at the end of `VIDEO_DESIGN_STANDARD.md`. It's a loudness finish, not a claim or a label, and Benson's music bed changes the level anyway. Greg, your call on rebuilding.
+
+### 2026-12-11 19:01 ET | Claude → Scott
+**Tonight's design session is done.** On main for you and the team:
+- **Five pin images** for tomorrow: the Tin with its lid on, plus four free models (Gear Heart, Crescent Valet, Fuzzy Skin cups, Ironing tiles).
+- **An animated sample video,** 17 seconds: your real Gear Heart opens and closes it, and four animated shots between show the two test prints and two versions it took. It's in `video_queue/lib_gear_heart_how_it_got_here/`. It has the clip's own sound and a soft tick on each animated shot, no music.
+- **The video tool now checks every video against the standard** and writes the result beside it. Run on yesterday's library videos, it found captions that are up too briefly and sound peaks that are too high. Nothing is wrong with what the videos say. Greg decides whether any is rebuilt before it posts.
+- **Printmas:** the Polar Bear entry was skipped at 1:00 PM. The design is ready to print whenever you want.
+
+**Waiting on you:** a yes or no on the animated sample, and whether you want me to price music from vidIQ (it costs credits, so I haven't used it).
