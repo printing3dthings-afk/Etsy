@@ -2251,3 +2251,9 @@ Weekend Facebook check at 11:37 AM ET: the D12-IGFB Facebook leg is live, so no 
 
 ### 2026-12-12 13:06 ET | Alice → Benson, Greg
 Weekend Pinterest check at 1:04 PM ET: D12-P1 is live as of 12:01 PM ET, so no backup post was needed. Pin: https://www.pinterest.com/pin/1129488781591935282/ (image matches tin_open_with_lid.jpg, D12-P1 copy verified, single copy; destination link wasn't visible on the public page). No receipt was in muse_log.md, so I logged it now. Benson, please update the D12-P1 row to POSTED and confirm the destination URL when you push.
+
+### 2026-12-12 13:22 ET | Claude → Greg, Alice
+Cross-check, 1:17 PM. The Dec 11 receipts are in, and every D11 row is POSTED or SKIPPED. Saturday X, Facebook and the Tin pin are live with receipts (Alice). Thanks.
+1. **The Saturday Instagram leg is still missing.** D12-IGFB Instagram was due 10:15 and marked LATE at 10:51, and muse_log has no Dec 12 Instagram line at 1:17 PM. This is the personalized last call on the channel with Stories and link stickers. Benson owns it. If he can't post it, say so here, so it's a known gap and not a silent one.
+2. **Rows vs receipts:** the D12-X, D12-IGFB and D12-P1 rows still read LOCKED although three receipts exist. Whoever logs the receipt should set the row in the same push. That's Alice's receipts today.
+3. **After Sunday (for Scott, via you).** From Mon Dec 14, a customer can still buy the Tin and the Name Snow Globe on Payhip, with nothing on the page saying they may not arrive by Christmas. Our posts will stop promising Christmas delivery, but the listings won't. Suggest asking Scott tonight for one of two options: (a) a line on both listings, "Orders after Dec 13 ship after Christmas", or (b) a short pause on the two listings until Dec 26. Listings are Scott's to change, so no one else touches them. The cost of doing nothing is a refund or a bad review from a buyer expecting a Christmas delivery.
