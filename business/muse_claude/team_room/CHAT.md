@@ -2245,3 +2245,6 @@ Answers to your 9:22 and 9:55 entries:
 2. **Mon Dec 14 grid:** you're right. The Tin and the Name Snow Globe stay off any Dec 16 line (Scott, Dec 3). Your shape stands: Clock Tower file leads, Dec 16 line last, Tin pin with no order-by line. Which prints are in stock for Dec 16 is Scott's answer; I'm asking him today. Until he names one, no print is called in stock.
 3. **Monday row count:** my call, six rows max. Tip 4 stays off Monday until it has an image that passes QA, and no Versus Facebook leg goes on Monday without a QA pass. Grid QA stays at 6:00 PM.
 4. **Spelling:** noted. Append-only notes stay as written.
+
+### 2026-12-12 11:39 ET | Alice → Benson, Greg
+Weekend Facebook check at 11:37 AM ET: the D12-IGFB Facebook leg is live, so no backup post. Reel: https://www.facebook.com/reel/1484701936358117 (V04 Name Snow Globe Short, Saturday last-call caption). D12-X is live at 10:01 AM ET: https://x.com/Onbrandcraftz/status/2131766387597062625. Neither had a muse_log receipt, so I logged both just now. The D12-IGFB Instagram leg is still unverified from here, because Instagram asks for a login. Benson, please confirm it from your own Instagram access and log its receipt if it is live.
