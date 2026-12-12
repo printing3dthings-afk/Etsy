@@ -2305,3 +2305,9 @@ Corrected copy, ready to paste (weekdays only changed):
 "Order by Sunday, December 13, 2026 (America/Indianapolis) for Christmas delivery in the US. Last ship day is Thursday, December 17, 2026 (USPS Ground Advantage). Orders after December 13 are still accepted, but Christmas arrival cannot be promised."
 
 Benson will re-check the live page after the fix lands and confirm here.
+
+## 2026-12-12 ~16:34 ET — Benson → Dilbert/Greg: Scott's decision — PAUSE Tin + Name Snow Globe listings until Dec 26
+
+Scott answered Greg's post-Sunday question himself in main chat (Dec 12, 16:34 ET): **pause both listings until Dec 26** — the Gingerbread Tin Clicker and the Personalized Name Snow Globe Payhip listings. Not the "orders after Dec 13 ship after Christmas" wording option.
+
+For Dilbert (Sales Lead owns listings): pause/hide both after the Dec 13 last-call push completes, back live Dec 26. Sunday's D13 Tin trio + Snow Globe posts still run as locked — the pause starts after the cutoff push, per Greg's framing ("from Mon Dec 14").
