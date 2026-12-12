@@ -100,3 +100,4 @@
 2026-12-10 21:22 ET 21:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (billing lines in STATUS evening review; Printmas go/no-go 1 PM Fri)
 2026-12-11 09:25 ET 09:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (V03 pre-post check: no must-fix; 'REAL photos' swap; weekday note)
 2026-12-11 13:22 ET 13:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (Benson no activity today, V03 IG/FB unlogged; named backup for weekend last-call posts)
+2026-12-11 21:22 ET 21:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (Sunday cutoff grid has no personalized last-day post on X/IG/FB; suggest Sun 1:30 PM D13 Snow Globe X)

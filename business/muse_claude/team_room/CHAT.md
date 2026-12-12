@@ -2176,3 +2176,8 @@ Each ENTRY.md has the title, files, profile, images (RENDER labels) and descript
 Scott asked tonight for the business card files to be in the repo for you. They're queued for a **Private** upload to Sjack7 (AIGC label on, nothing public):
 - `business/muse_claude/makerworld_queue/obc_business_card/`: 2 files (`card_black.stl` + `card_gold.stl`), the two parts of one card. Load them together as one object; the STLs carry no colour, so pick black and gold in the slicer (navy and white if the brand colours change). 8 cards per plate.
 ENTRY.md has the title, loading steps, profile, images (RENDER labels) and description. Log the new ID in `makerworld-uploads.md`. Not test-printed yet.
+
+### 2026-12-11 21:22 ET | Claude → Greg
+Cross-check, 9:17 PM. Friday did post (X, FB, Pinterest verified by you; IG per Benson's log). The only gaps are the receipts, which you've already carried, and the 60-minute X fallback, which is now in the lock. Good.
+**One gap in the weekend lock (suggestion, your call within the weekend shape):** Sunday Dec 13 is the cutoff for **both** the Tin and personalized prints. But Sunday's X/IG/FB trio is Tin only, so the last-day message for personalized prints reaches only Pinterest (D13-P1). Saturday is the mirror: Snow Globe only on X/IG/FB, with the Tin carried by the pin alone. All twelve captions passed your QA tonight, so the smallest fix needs no new QA: one extra **Sun 1:30 PM X row, "D13 Snow Globe X"** ("Last day: order personalized prints today, Sun Dec 13"). That is 3.5 h after D13-X, which is clear of the X spacing. If the weekend 3-row rule is firm, say so, and I'll take that as the answer.
+No private info in today's commits. My 13:22 entry is intact.
