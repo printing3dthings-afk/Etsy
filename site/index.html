@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0c2340">
+<meta name="description" content="OnBrandCraftz: 3D-printed villages, ornaments and gifts, plus print files for your own printer. Shop on Etsy and Payhip, free files on MakerWorld.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c2340'/%3E%3Crect x='14' y='40' width='36' height='5' rx='2.5' fill='%23fff'/%3E%3Crect x='17' y='33' width='30' height='5' rx='2.5' fill='%23fff'/%3E%3Crect x='20' y='26' width='24' height='5' rx='2.5' fill='%23c4ced3'/%3E%3Cpath d='M27 12h10l-2 8h-6z' fill='%23c4ced3'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://onbrandcraftz.com/">
+<title>OnBrandCraftz | 3D-printed villages, ornaments &amp; print files</title>
+<meta property="og:title" content="OnBrandCraftz">
+<meta property="og:description" content="3D-printed villages, ornaments and gifts, plus print files for your own printer.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onbrandcraftz.com/">
+<meta property="og:image" content="https://onbrandcraftz.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A 3D-printed Haunted Town post office, painted, with warm light in the windows">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  /* Brand colors (Dec 2026), inspired by the Yankees' navy and white.
+     navy #0C2340 | deep navy #071629 | navy-2 #13305A | white #FFFFFF | gray #C4CED3
+     accent: Yankees gray #C4CED3 | gray ink on light #59656E | muted text #5B6B82 */
+  :root{
+    --navy:#0c2340;--deep:#071629;--navy-2:#13305a;--white:#fff;--gray:#c4ced3;
+    --accent:#c4ced3;--accent-ink:#59656e;
+    --bg:#f5f7fa;--surface:#fff;--ink:#0c2340;--muted:#5b6b82;--line:#e1e7ee;
+    --display:"Space Grotesk",Inter,system-ui,sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#071629;--surface:#0f2140;--ink:#fff;--muted:#a9b7c9;--line:#1d3558;--accent-ink:#c4ced3}
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5}
+  img{max-width:100%;display:block}
+  a{color:inherit;-webkit-tap-highlight-color:transparent}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
+
+  /* Hero */
+  .hero{color:var(--white);background:radial-gradient(640px 320px at 85% 0%,rgba(196,206,211,.10),transparent 70%),linear-gradient(170deg,#0f2b4f 0%,var(--navy) 50%,var(--deep) 100%)}
+  .hero .wrap{display:grid;gap:8px;align-items:center;padding-top:24px;padding-bottom:28px}
+  h1{font-family:var(--display);font-weight:700;font-size:clamp(32px,8.4vw,52px);line-height:1.04;letter-spacing:-.025em;margin:8px 0 0}
+
+  /* Top bar */
+  html{scroll-padding-top:calc(72px + env(safe-area-inset-top))}
+  .topbar{position:sticky;top:0;z-index:50;color:var(--white);background:rgba(12,35,64,.94);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid rgba(196,206,211,.14);padding-top:env(safe-area-inset-top)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:.01em;text-decoration:none;min-height:44px}
+  .brand svg{width:38px;height:38px;display:block}
+  .mbtn{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;margin-right:-6px;border-radius:12px;border:1px solid rgba(196,206,211,.35);background:none;color:var(--white);font:600 15px/1 Inter,system-ui,sans-serif;cursor:pointer}
+  .mbtn svg{width:20px;height:20px}
+  .mbtn .x{display:none}
+  .mbtn[aria-expanded="true"] .x{display:block}
+  .mbtn[aria-expanded="true"] .bars{display:none}
+  .menu{position:absolute;left:0;right:0;top:100%;background:var(--navy);border-bottom:1px solid rgba(196,206,211,.18);box-shadow:0 18px 32px rgba(7,22,41,.45)}
+  .menu[hidden]{display:none}
+  .menu ul{list-style:none;margin:0 auto;max-width:1040px;padding:6px max(20px,env(safe-area-inset-right)) 14px max(20px,env(safe-area-inset-left))}
+  .menu a{display:flex;align-items:center;min-height:52px;font-family:var(--display);font-weight:600;font-size:19px;text-decoration:none;border-bottom:1px solid rgba(196,206,211,.12)}
+  .menu li:last-child a{border-bottom:0}
+  @media (hover:hover){.menu a:hover{color:var(--gray)}.mbtn:hover{background:rgba(196,206,211,.12)}}
+  .lede{margin:14px 0 0;max-width:34ch;font-size:17px;line-height:1.5;color:#d3dce6}
+  .shop{display:grid;gap:10px;margin:26px 0 0;max-width:440px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 20px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;transition:background .15s ease}
+  .btn svg{width:20px;height:20px}
+  .btn.primary{background:var(--accent);color:var(--navy)}
+  .btn.ghost{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.35)}
+  .shop .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media (hover:hover){.btn.primary:hover{background:#dde3e7}.btn.ghost:hover{background:rgba(255,255,255,.08)}}
+  .art{margin:8px auto -6px;width:100%;max-width:340px}
+  .printer{display:block;width:100%;height:auto}
+  @keyframes l0{0%,2.00%{transform:scaleX(0)}6.59%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly0{animation:l0 18s linear infinite}
+  @keyframes l1{0%,6.59%{transform:scaleX(0)}11.18%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly1{animation:l1 18s linear infinite}
+  @keyframes l2{0%,11.18%{transform:scaleX(0)}15.76%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly2{animation:l2 18s linear infinite}
+  @keyframes l3{0%,15.76%{transform:scaleX(0)}20.35%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly3{animation:l3 18s linear infinite}
+  @keyframes l4{0%,20.35%{transform:scaleX(0)}24.94%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly4{animation:l4 18s linear infinite}
+  @keyframes l5{0%,24.94%{transform:scaleX(0)}29.53%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly5{animation:l5 18s linear infinite}
+  @keyframes l6{0%,29.53%{transform:scaleX(0)}34.12%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly6{animation:l6 18s linear infinite}
+  @keyframes l7{0%,34.12%{transform:scaleX(0)}38.71%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly7{animation:l7 18s linear infinite}
+  @keyframes l8{0%,38.71%{transform:scaleX(0)}43.29%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly8{animation:l8 18s linear infinite}
+  @keyframes l9{0%,43.29%{transform:scaleX(0)}47.88%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly9{animation:l9 18s linear infinite}
+  @keyframes l10{0%,47.88%{transform:scaleX(0)}52.47%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly10{animation:l10 18s linear infinite}
+  @keyframes l11{0%,52.47%{transform:scaleX(0)}57.06%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly11{animation:l11 18s linear infinite}
+  @keyframes l12{0%,57.06%{transform:scaleX(0)}61.65%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly12{animation:l12 18s linear infinite}
+  @keyframes l13{0%,61.65%{transform:scaleX(0)}66.24%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly13{animation:l13 18s linear infinite}
+  @keyframes l14{0%,66.24%{transform:scaleX(0)}70.82%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly14{animation:l14 18s linear infinite}
+  @keyframes l15{0%,70.82%{transform:scaleX(0)}75.41%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly15{animation:l15 18s linear infinite}
+  @keyframes l16{0%,75.41%{transform:scaleX(0)}80.00%,92%{transform:scaleX(1)}96%,100%{transform:scaleX(1);opacity:0}}.anim .ly16{animation:l16 18s linear infinite}
+  @keyframes nz{0%{transform:translate(145.0px,246.0px)}2.00%{transform:translate(145.0px,246.0px)}6.54%{transform:translate(255.0px,246.0px)}6.59%{transform:translate(255.0px,240.0px)}11.13%{transform:translate(145.0px,240.0px)}11.18%{transform:translate(145.0px,234.0px)}15.71%{transform:translate(255.0px,234.0px)}15.76%{transform:translate(255.0px,228.0px)}20.30%{transform:translate(145.0px,228.0px)}20.35%{transform:translate(145.0px,222.0px)}24.89%{transform:translate(255.0px,222.0px)}24.94%{transform:translate(255.0px,216.0px)}29.48%{transform:translate(145.0px,216.0px)}29.53%{transform:translate(145.0px,210.0px)}34.07%{transform:translate(255.0px,210.0px)}34.12%{transform:translate(255.0px,204.0px)}38.66%{transform:translate(145.0px,204.0px)}38.71%{transform:translate(145.0px,198.0px)}43.24%{transform:translate(255.0px,198.0px)}43.29%{transform:translate(255.0px,192.0px)}47.83%{transform:translate(145.0px,192.0px)}47.88%{transform:translate(145.0px,186.0px)}52.42%{transform:translate(255.0px,186.0px)}52.47%{transform:translate(247.1px,180.0px)}57.01%{transform:translate(152.9px,180.0px)}57.06%{transform:translate(160.7px,174.0px)}61.60%{transform:translate(240.0px,174.0px)}61.65%{transform:translate(240.0px,168.0px)}66.19%{transform:translate(168.6px,168.0px)}66.24%{transform:translate(176.4px,162.0px)}70.77%{transform:translate(240.0px,162.0px)}70.82%{transform:translate(240.0px,156.0px)}75.36%{transform:translate(184.3px,156.0px)}75.41%{transform:translate(192.1px,150.0px)}79.95%{transform:translate(207.9px,150.0px)}86%,94%{transform:translate(308.0px,156.0px)}100%{transform:translate(145.0px,246.0px)}}
+  .anim .head{animation:nz 18s linear infinite}
+  @keyframes glow{0%,82%{opacity:0}86%,92%{opacity:1}96%,100%{opacity:0}}.anim .lit{animation:glow 18s linear infinite}
+  .printer .ly{transform-box:fill-box}.printer .fan{transform-origin:0 0}
+  @keyframes spin{to{transform:rotate(360deg)}}.anim .fan{animation:spin .6s linear infinite}
+
+  /* Holiday line (removes itself after the last ship day) */
+  .holiday{background:var(--navy-2);color:#e8eef4;font-size:14px}
+  .holiday .wrap{padding-top:11px;padding-bottom:11px;text-align:center}
+  .holiday a{color:var(--white);font-weight:600;text-decoration-color:var(--accent);text-underline-offset:3px}
+
+  /* Sections */
+  section{padding:48px 0 0}
+  .eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 8px}
+  h2{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.15;letter-spacing:-.015em;margin:0 0 20px}
+
+  .gallery{max-width:520px}
+  .gtabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding-bottom:2px}
+  .gtabs::-webkit-scrollbar{display:none}
+  .gtabs button{flex:0 0 auto;font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 13px;cursor:pointer}
+  .gtabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .gtabs .ct{font-weight:500;opacity:.7;margin-left:2px}
+  .gtabs button:focus-visible,.th:focus-visible,.gtrack:focus-visible{outline:2px solid var(--accent-ink);outline-offset:2px}
+  .gpanel+.gpanel{margin-top:22px}
+  .gtrack{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border-radius:16px}
+  .gtrack::-webkit-scrollbar{display:none}
+  .gs{flex:0 0 100%;scroll-snap-align:start}
+  .gs .gimg{display:block}
+  .gs figure{margin:0;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+  .gs img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:var(--line)}
+  .gs figcaption{padding:10px 12px 10px 14px;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px}
+  .buy{flex:0 0 auto;display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;background:var(--navy);color:var(--white);font-size:14px;font-weight:600;text-decoration:none}
+  .buy:focus-visible{outline:2px solid var(--accent-ink);outline-offset:2px}
+  .thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none;padding:2px}
+  .thumbs::-webkit-scrollbar{display:none}
+  .th{flex:0 0 auto;width:60px;height:72px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:var(--line);cursor:pointer;opacity:.6}
+  .th img{width:100%;height:100%;object-fit:cover;display:block}
+  .th[aria-current="true"]{border-color:var(--accent-ink);opacity:1}
+  .small{font-size:13.5px;color:var(--muted);margin:14px 0 0}
+
+  .about{display:grid;gap:12px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:16px;font-weight:600;margin:0 0 4px}
+  .card p{margin:0;font-size:15px;color:var(--muted)}
+  .card a{color:var(--ink);font-weight:600;text-decoration-color:var(--accent-ink);text-decoration-thickness:2px;text-underline-offset:3px}
+
+  .join{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--navy);color:var(--white);border-radius:16px;padding:24px}
+  .join h3{font-family:var(--display);font-size:20px;margin:0 0 4px}
+  .join p{margin:0;color:#c9d3de;font-size:15px}
+  .join .btn{flex:0 0 auto}
+
+  .disclosure{font-size:13.5px;color:var(--muted);margin:-8px 0 16px}
+  .carousel{position:relative}
+  .track{list-style:none;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;
+    margin:0 calc(-1 * max(20px,env(safe-area-inset-right))) 0 calc(-1 * max(20px,env(safe-area-inset-left)));
+    padding:0 max(20px,env(safe-area-inset-right)) 4px max(20px,env(safe-area-inset-left));scroll-padding-inline:max(20px,env(safe-area-inset-left))}
+  .track::-webkit-scrollbar{display:none}
+  .track:focus-visible{outline:2px solid var(--accent-ink);outline-offset:4px}
+  .slide{flex:0 0 84%;scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;background:#071629;border:1px solid var(--line);aspect-ratio:16/15}
+  .bart{position:absolute;inset:0;width:100%;height:100%}
+  .cap{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;color:#fff;background:linear-gradient(to top,rgba(7,22,41,.97) 0%,rgba(7,22,41,.9) 55%,rgba(7,22,41,0) 100%)}
+  .cap h3{margin:0;font-size:22px;line-height:1.2;letter-spacing:-.01em}
+  .cap p{margin:0}
+  .pw{font-size:14px;color:#c9d3de}
+  .code{font-size:14px;font-weight:600;color:#fff;margin-top:6px!important;display:inline-block;background:rgba(196,206,211,.16);border:1px dashed #c4ced3;border-radius:8px;padding:3px 8px}
+  .pl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px!important}
+  .pl a{font-size:14px;font-weight:600;color:#0c2340;background:#c4ced3;text-decoration:none;border-radius:999px;padding:7px 14px;min-height:20px}
+  .pl a::after{content:" \2197"}
+  .dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+  .dot{width:24px;height:24px;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center}
+  .dot::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--line);transition:width .2s}
+  .dot[aria-current="true"]::before{width:22px;border-radius:4px;background:var(--accent-ink)}
+  @media (hover:hover){.pl a:hover{background:#fff}}
+
+  footer{margin-top:56px;background:var(--deep);color:#c9d3de;padding:36px 0 40px;font-size:14px}
+  footer .wrap{display:grid;gap:20px}
+  .social{display:flex;flex-wrap:wrap;gap:10px}
+  .social a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--white);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
+  .social svg{width:20px;height:20px}
+  @media (hover:hover){.social a:hover{background:rgba(196,206,211,.22)}}
+  .flinks{display:flex;flex-wrap:wrap;gap:8px 20px}
+  .flinks a{color:var(--white);text-decoration:none;font-weight:500}
+  @media (hover:hover){.flinks a:hover{text-decoration:underline}}
+  footer p{margin:0;line-height:1.6}
+  footer .fb{font-family:var(--display);font-weight:700;color:var(--white);font-size:16px}
+
+  .vwrap{position:relative;width:min(320px,76vw);margin:0 auto}
+  .vframe{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 12px 32px rgba(7,22,41,.25)}
+  .vtrack{list-style:none;margin:0;padding:0;display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+  .vtrack::-webkit-scrollbar{display:none}
+  .vtrack:focus-visible{outline:2px solid var(--accent-ink);outline-offset:-4px}
+  .vs{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always}
+  .vs video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+  .varr{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;cursor:pointer;color:#fff;background:rgba(7,22,41,.55)}
+  .varr svg{width:20px;height:20px}
+  .varr.prev{left:8px}.varr.next{right:8px}
+  .vplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;cursor:pointer;color:#0c2340;background:rgba(255,255,255,.92)}
+  .vplay[hidden]{display:none}
+  .vplay svg{width:26px;height:26px;margin-left:4px}
+  .vcap{text-align:center;font-weight:600;margin:14px 0 0;min-height:1.5em}
+  @media (hover:hover){.varr:hover{background:rgba(7,22,41,.8)}}
+
+  @media (min-width:700px){
+    .gallery{margin:0 auto}
+    .about{grid-template-columns:repeat(3,1fr)}
+    .slide{flex-basis:calc((100% - 24px)/3)}
+    .track{margin:0;padding:0 0 4px;scroll-padding-inline:0}
+  }
+  @media (min-width:860px){
+    .hero .wrap{grid-template-columns:1.1fr .9fr;padding-top:40px;padding-bottom:56px}
+    .art{max-width:400px;margin:0 auto}
+    .shop{grid-template-columns:1.2fr 1fr 1fr;max-width:560px}
+    .shop .row{display:contents}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .anim .ly,.anim .head,.anim .fan,.anim .lit{animation:none!important}
+    .btn{transition:none}
+    .dot::before{transition:none}
+    .vtrack{scroll-snap-type:x mandatory;scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="OnBrandCraftz, back to top"><svg viewBox="0 0 23.2 23.2" aria-hidden="true"><rect width="23.2" height="23.2" rx="4.6" fill="#13305a"/><g transform="translate(1.6 8.4516)"><defs><linearGradient id="hg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="6.2968"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ced3"/></linearGradient><clipPath id="hc"><path clip-rule="nonzero" d="M17.12,6.2932 17.5173,6.2919 17.9855,6.245 18.4217,6.1484 18.7825,6.0208 19.117,5.8558 19.458,5.6308 19.7297,5.3959 20,5.0925 18.7183,3.9484 18.5815,4.1067 18.4006,4.2782 18.2088,4.4202 18.0471,4.5122 17.8756,4.5815 17.6939,4.6278 17.5019,4.6509 17.3235,4.6522 17.1352,4.634 16.9247,4.5856 16.7624,4.5233 16.586,4.4237 16.4547,4.3203 16.3163,4.1724 16.2006,4.001 16.1217,3.8407 16.0402,3.591 15.9978,3.3164 15.9978,2.9804 16.0402,2.7058 16.1217,2.4561 16.2366,2.2361 16.4062,2.023 16.586,1.8731 16.8258,1.7462 17.0989,1.6688 17.2849,1.6466 17.4524,1.6437 17.7403,1.6784 18.0052,1.7651 18.248,1.9026 18.5104,2.1179 18.7183,2.3484 20,1.2043 19.793,0.9616 19.5633,0.7452 19.3485,0.5806 19.0768,0.4132 18.7825,0.2722 18.4681,0.16 18.1344,0.0774 17.8329,0.0302 17.5173,0.0048 17.12,0.0036 16.7721,0.0321 16.4377,0.089 16.1167,0.1745 15.8101,0.288 15.523,0.4261 15.2563,0.5885 15.0101,0.7751 14.7324,1.0409 14.5382,1.2759 14.3692,1.5302 14.2255,1.8038 14.1088,2.0956 14.023,2.4026 13.9684,2.7247 13.9451,3.0618 13.9529,3.4054 13.9918,3.735 14.062,4.0495 14.1633,4.349 14.2942,4.6322 14.4505,4.8962 14.6815,5.1989 14.9517,5.4713 15.1928,5.6639 15.4544,5.8323 15.7364,5.9765 16.1167,6.1222 16.4377,6.2077 16.7721,6.2647ZM10.83,0.1381 7.5355,0.1376 7.5355,6.1591 11.0021,6.1587 11.4418,6.1381 11.7761,6.0974 12.0226,6.0495 12.3044,5.9702 12.5088,5.8914 12.738,5.7736 12.9002,5.6642 13.0746,5.512 13.1913,5.3782 13.3086,5.1957 13.3638,5.0782 13.4196,4.912 13.4551,4.7351 13.4703,4.5475 13.4666,4.3701 13.4437,4.1857 13.4011,4.0118 13.3388,3.8486 13.1914,3.6 13.0784,3.4659 12.9491,3.3442 12.6972,3.1688 12.3594,3.0116 12.6226,2.8441 12.8302,2.6533 12.9928,2.4339 13.1068,2.1934 13.1712,1.9336 13.1848,1.6268 13.15,1.3831 13.0567,1.1205 12.9066,0.8815 12.7327,0.6952 12.5168,0.527 12.2559,0.3868 11.9491,0.2778 11.6582,0.2107 11.2671,0.1588ZM10.794,4.7393 9.5312,4.7398 9.5312,3.7935 10.8726,3.7978 11.077,3.8317 11.1871,3.8731 11.2559,3.914 11.3581,4.02 11.4132,4.1575 11.4178,4.3498 11.3706,4.4926 11.2762,4.6039 11.1616,4.672 11.0141,4.7167ZM10.5197,2.4512 9.5312,2.4516 9.5312,1.557 10.6379,1.564 10.8631,1.6098 10.938,1.6426 11.0179,1.6985 11.1,1.8086 11.1373,1.9501 11.1298,2.1056 11.0776,2.2345 10.9806,2.3355 10.8631,2.3967 10.7095,2.4353ZM3.22,6.2931 3.5842,6.2931 3.9374,6.2641 4.1928,6.2233 4.5206,6.1434 4.8338,6.0347 5.1281,5.9005 5.402,5.742 5.6555,5.5593 5.8885,5.3526 6.0975,5.1256 6.2812,4.8799 6.4397,4.6153 6.5727,4.3321 6.6758,4.0339 6.7471,3.7223 6.7798,3.4796 6.7957,3.1443 6.7798,2.8094 6.7323,2.4887 6.6757,2.2575 6.5726,1.9617 6.4396,1.6812 6.2812,1.4184 6.0974,1.1734 5.8884,0.9462 5.6555,0.7387 5.402,0.5554 5.1281,0.3965 4.8338,0.2621 4.5205,0.1533 4.192,0.0735 3.8485,0.0227 3.4899,0.0009 3.127,0.0082 2.7779,0.0445 2.4425,0.1098 2.1207,0.2041 1.8146,0.3262 1.5292,0.4729 1.2647,0.644 1.0211,0.8395 0.7996,1.0575 0.6033,1.2936 0.3933,1.6138 0.2538,1.89 0.1428,2.1822 0.0634,2.4887 0.0159,2.8094 -0,3.1443 0.0159,3.4796 0.0634,3.8014 0.1427,4.1097 0.2538,4.4045 0.3933,4.6832 0.5581,4.9431 0.7996,5.2415 1.08,5.5099 1.329,5.6986 1.5989,5.8631 1.8897,6.0034 2.2007,6.119 2.5265,6.206 2.8663,6.2641ZM3.4679,4.6522 3.1898,4.6392 2.9302,4.5747 2.8082,4.5233 2.6657,4.4429 2.4621,4.2776 2.2925,4.0679 2.1638,3.8153 2.08,3.522 2.0489,3.2354 2.0618,2.8942 2.1155,2.6235 2.223,2.3498 2.3722,2.1186 2.5602,1.9309 2.6934,1.8364 2.8085,1.7735 3.0582,1.6833 3.3278,1.6446 3.6059,1.6575 3.8655,1.722 3.9875,1.7735 4.13,1.8538 4.3336,2.0192 4.5032,2.2288 4.6319,2.4815 4.7157,2.7747 4.7468,3.0614 4.7339,3.4026 4.6802,3.6732 4.5727,3.947 4.4235,4.1782 4.2355,4.3659 4.1023,4.4604 3.9872,4.5233 3.7375,4.6134Z"/></clipPath></defs><g clip-path="url(#hc)" fill="url(#hg)"><rect x="-0.5" y="-0.5000" width="21" height="1.9242"/><rect x="-0.5" y="1.7242" width="21" height="1.2442"/><rect x="-0.5" y="3.3284" width="21" height="1.1842"/><rect x="-0.5" y="4.9326" width="21" height="1.8642"/></g></g></svg><span>OnBrandCraftz</span></a>
+    <button type="button" class="mbtn" aria-expanded="false" aria-controls="menu"><svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>Menu</button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Page sections" hidden>
+    <ul>
+      <li><a href="#top">Shop</a></li>
+      <li><a href="#work">Our work</a></li>
+      <li><a href="#watch">Videos</a></li>
+      <li><a href="#partners">What we print with</a></li>
+      <li><a href="#contact">Contact &amp; socials</a></li>
+    </ul>
+  </nav>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>3D-printed villages, ornaments &amp; gifts.</h1>
+      <p class="lede">Designed in-house and printed to order. Buy a finished piece, or the file to print your own.</p>
+      <nav class="shop" aria-label="Shops">
+        <a class="btn primary" href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">Shop on Etsy</a>
+        <div class="row">
+          <a class="btn ghost" href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">Payhip</a>
+          <a class="btn ghost" href="https://makerworld.com/en/@P3DT" target="_blank" rel="noopener">MakerWorld</a>
+        </div>
+      </nav>
+    </div>
+    <div class="art">
+    <svg class="printer" viewBox="0 6 400 276" role="img" aria-label="Drawing of a 3D printer hotend printing a small village house one layer at a time">
+      <defs>
+        <linearGradient id="g-wall" gradientUnits="userSpaceOnUse" x1="145" y1="0" x2="255" y2="0"><stop offset="0" stop-color="#aab6bf"/><stop offset=".45" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ced3"/></linearGradient>
+        <linearGradient id="g-roof" gradientUnits="userSpaceOnUse" x1="145" y1="0" x2="255" y2="0"><stop offset="0" stop-color="#6f7d88"/><stop offset=".45" stop-color="#c4ced3"/><stop offset="1" stop-color="#8d9ba6"/></linearGradient>
+        <linearGradient id="g-plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16345e"/><stop offset="1" stop-color="#0a1c35"/></linearGradient>
+        <linearGradient id="g-alu" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d9ba6"/><stop offset=".5" stop-color="#eef2f5"/><stop offset="1" stop-color="#8d9ba6"/></linearGradient>
+        <linearGradient id="g-blk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6ebef"/><stop offset="1" stop-color="#9aa8b4"/></linearGradient>
+        <linearGradient id="g-brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a7802f"/><stop offset=".5" stop-color="#e6c46e"/><stop offset="1" stop-color="#a7802f"/></linearGradient>
+        <radialGradient id="g-hot"><stop offset="0" stop-color="#ffb066" stop-opacity=".9"/><stop offset=".5" stop-color="#ff8a3d" stop-opacity=".3"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient>
+        
+      </defs>
+      <polygon points="30,272 370,272 330,234 70,234" fill="url(#g-plate)" stroke="#c4ced3" stroke-opacity=".45" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M58.3 272L91.7 234M86.7 272L113.3 234M115.0 272L135.0 234M143.3 272L156.7 234M171.7 272L178.3 234M200.0 272L200.0 234M228.3 272L221.7 234M256.7 272L243.3 234M285.0 272L265.0 234M313.3 272L286.7 234M341.7 272L308.3 234M62.1 241.5H337.9M52.1 251H347.9M41.1 261.5H358.9" stroke="#ffffff" stroke-opacity=".12" stroke-width="1" fill="none"/>
+      <rect x="30" y="272" width="340" height="7" rx="2" fill="#071629"/>
+      <ellipse cx="200" cy="254" rx="64" ry="4.5" fill="#000" opacity=".3"/>
+      <path class="lit" d="M155 204H175V222H155ZM225 204H245V222H225ZM194 168H206V180H194Z" fill="#ffc46b"/>
+      <g>
+        <path class="ly ly0" style="transform-origin:left" d="M145 252H190V246.6H145ZM210 252H255V246.6H210Z" fill="url(#g-wall)"/><path class="ly ly1" style="transform-origin:right" d="M145 246H190V240.6H145ZM210 246H255V240.6H210Z" fill="url(#g-wall)"/><path class="ly ly2" style="transform-origin:left" d="M145 240H190V234.6H145ZM210 240H255V234.6H210Z" fill="url(#g-wall)"/><path class="ly ly3" style="transform-origin:right" d="M145 234H193V228.6H145ZM207 234H255V228.6H207Z" fill="url(#g-wall)"/><path class="ly ly4" style="transform-origin:left" d="M145 228H255V222.6H145Z" fill="url(#g-wall)"/><path class="ly ly5" style="transform-origin:right" d="M145 222H155V216.6H145ZM164 222H166V216.6H164ZM175 222H225V216.6H175ZM234 222H236V216.6H234ZM245 222H255V216.6H245Z" fill="url(#g-wall)"/><path class="ly ly6" style="transform-origin:left" d="M145 216H155V210.6H145ZM164 216H166V210.6H164ZM175 216H225V210.6H175ZM234 216H236V210.6H234ZM245 216H255V210.6H245Z" fill="url(#g-wall)"/><path class="ly ly7" style="transform-origin:right" d="M145 210H155V204.6H145ZM164 210H166V204.6H164ZM175 210H225V204.6H175ZM234 210H236V204.6H234ZM245 210H255V204.6H245Z" fill="url(#g-wall)"/><path class="ly ly8" style="transform-origin:left" d="M145 204H255V198.6H145Z" fill="url(#g-wall)"/><path class="ly ly9" style="transform-origin:right" d="M145 198H255V192.6H145Z" fill="url(#g-wall)"/><path class="ly ly10" style="transform-origin:left" d="M145.00 192H255.00L247.93 186.6H152.07Z" fill="url(#g-roof)"/><path class="ly ly11" style="transform-origin:right" d="M152.86 186H247.14L240.07 180.6H159.93Z" fill="url(#g-roof)"/><path class="ly ly12" style="transform-origin:left" d="M160.71 180H194.00L194.00 174.6H167.79ZM199.00 180H201.00L201.00 174.6H199.00ZM206.00 180H239.29L232.21 174.6H206.00ZM228 180H240V174.6H228Z" fill="url(#g-roof)"/><path class="ly ly13" style="transform-origin:right" d="M168.57 174H194.00L194.00 168.6H175.64ZM199.00 174H201.00L201.00 168.6H199.00ZM206.00 174H231.43L224.36 168.6H206.00ZM228 174H240V168.6H228Z" fill="url(#g-roof)"/><path class="ly ly14" style="transform-origin:left" d="M176.43 168H223.57L216.50 162.6H183.50ZM228 168H240V162.6H228Z" fill="url(#g-roof)"/><path class="ly ly15" style="transform-origin:right" d="M184.29 162H215.71L208.64 156.6H191.36ZM228 162H240V156.6H228Z" fill="url(#g-roof)"/><path class="ly ly16" style="transform-origin:left" d="M192.14 156H207.86L200.79 150.6H199.21Z" fill="url(#g-roof)"/>
+      </g>
+      <g class="head" style="transform:translate(308.0px,156.0px)">
+        <g transform="scale(1.15)">
+          <line x1="0" y1="-400" x2="0" y2="-118" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M-13 -41C-32 -41 -36 -62 -34 -100" fill="none" stroke="#ff8a3d" stroke-width="1.4"/>
+          <path d="M-13 -38C-36 -36 -40 -62 -38 -100" fill="none" stroke="#c4ced3" stroke-width="1.1"/>
+          <path d="M6 -33C-26 -28 -44 -60 -42 -100" fill="none" stroke="#9aa8b4" stroke-width="1"/>
+          <rect x="-25" y="-130" width="50" height="26" rx="4" fill="#13305a" stroke="#c4ced3" stroke-opacity=".7"/>
+          <circle cx="-6.5" cy="-117" r="6.2" fill="#9aa8b4" stroke="#e6ebef" stroke-width="1.6" stroke-dasharray="1.3 1.3"/>
+          <circle cx="8.2" cy="-117" r="4.8" fill="#c4ced3"/><circle cx="-6.5" cy="-117" r="1.6" fill="#13305a"/><circle cx="8.2" cy="-117" r="1.3" fill="#13305a"/>
+          <line x1="0" y1="-130" x2="0" y2="-104" stroke="#fff" stroke-width="2" opacity=".9"/>
+          <rect x="-5" y="-104" width="10" height="42" fill="#8d9ba6"/>
+          <rect x="-19" y="-104.0" width="38" height="3.2" rx="1" fill="url(#g-alu)"/><rect x="-19" y="-98.8" width="38" height="3.2" rx="1" fill="url(#g-alu)"/><rect x="-19" y="-93.6" width="38" height="3.2" rx="1" fill="url(#g-alu)"/><rect x="-19" y="-88.4" width="38" height="3.2" rx="1" fill="url(#g-alu)"/><rect x="-19" y="-83.2" width="38" height="3.2" rx="1" fill="url(#g-alu)"/><rect x="-19" y="-78.0" width="38" height="3.2" rx="1" fill="url(#g-alu)"/><rect x="-19" y="-72.8" width="38" height="3.2" rx="1" fill="url(#g-alu)"/><rect x="-19" y="-67.6" width="38" height="3.2" rx="1" fill="url(#g-alu)"/>
+          <rect x="-3" y="-62" width="6" height="10" fill="#7d8b96"/>
+          <rect x="-17" y="-52" width="32" height="22" rx="2" fill="url(#g-blk)"/>
+          <circle cx="-9" cy="-41" r="4.6" fill="#24344a" stroke="#e6ebef" stroke-width="1"/><circle cx="-9" cy="-41" r="1.8" fill="#ff8a3d"/>
+          <circle cx="8" cy="-46" r="1.7" fill="#5b6b82"/><circle cx="7" cy="-35" r="2.3" fill="#e6ebef" stroke="#5b6b82" stroke-width=".8"/>
+          <rect x="-9" y="-30" width="18" height="8" rx="1" fill="url(#g-brass)"/>
+          <path d="M-7 -22H7L2.2 -2.2H-2.2Z" fill="url(#g-brass)"/>
+          <rect x="-1.6" y="-2.4" width="3.2" height="2.4" fill="#b98f3e"/>
+          <circle cx="0" cy="0" r="9" fill="url(#g-hot)"/>
+          <path d="M24 -68H48L31 -12Q28 -5 19 -5H9L20 -16Z" fill="#13305a" stroke="#c4ced3" stroke-opacity=".8" stroke-linejoin="round"/>
+          <rect x="21" y="-98" width="30" height="30" rx="4" fill="#13305a" stroke="#c4ced3" stroke-opacity=".8"/>
+          <circle cx="36" cy="-83" r="12" fill="#0a1c35"/>
+          <g transform="translate(36 -83)"><g class="fan"><path d="M0 0C2 -4 6 -9 1 -10.5C-1 -7 -1.5 -3 0 0Z" fill="#c4ced3" transform="rotate(0)"/><path d="M0 0C2 -4 6 -9 1 -10.5C-1 -7 -1.5 -3 0 0Z" fill="#c4ced3" transform="rotate(72)"/><path d="M0 0C2 -4 6 -9 1 -10.5C-1 -7 -1.5 -3 0 0Z" fill="#c4ced3" transform="rotate(144)"/><path d="M0 0C2 -4 6 -9 1 -10.5C-1 -7 -1.5 -3 0 0Z" fill="#c4ced3" transform="rotate(216)"/><path d="M0 0C2 -4 6 -9 1 -10.5C-1 -7 -1.5 -3 0 0Z" fill="#c4ced3" transform="rotate(288)"/></g><circle r="3.4" fill="#e6ebef"/></g>
+        </g>
+      </g>
+    </svg>
+    </div>
+  </div>
+</header>
+
+<div class="holiday" role="note" data-hide-after="2026-12-17T05:00:00Z">
+  <div class="wrap">Christmas: order the <a href="https://payhip.com/b/2XVBQ" target="_blank" rel="noopener">Gingerbread Tin</a> by Sun Dec 13. Other in-stock prints by Dec 16.</div>
+</div>
+
+<main class="wrap">
+  <section id="work" aria-labelledby="work-h">
+    <p class="eyebrow">Our work</p>
+    <h2 id="work-h">Real prints, photographed by us</h2>
+    <div class="gallery">
+      <div class="gtabs" role="tablist" aria-label="Photo sections"><button type="button" role="tab" id="gt0" aria-controls="gp0" aria-selected="true">Villages &amp; holiday</button><button type="button" role="tab" id="gt1" aria-controls="gp1" aria-selected="false" tabindex="-1">Home &amp; desk</button><button type="button" role="tab" id="gt2" aria-controls="gp2" aria-selected="false" tabindex="-1">Behind the build</button></div>
+      <div class="gpanel" role="tabpanel" id="gp0" aria-labelledby="gt0"><ul class="gtrack" tabindex="0" aria-label="Villages &amp; holiday photos"><li class="gs"><figure><a class="gimg" href="img/haunted-post-office-lit-900.webp"><img src="img/haunted-post-office-lit-900.webp" width="900" height="1200" alt="Haunted Town post office, painted dark brick, with warm light glowing through its windows" decoding="async"></a><figcaption><span>Haunted Town post office</span></figcaption></figure></li><li class="gs"><figure><a class="gimg" href="img/name-globe-ornament-studio-900.webp"><img src="img/name-globe-ornament-studio-480.webp" srcset="img/name-globe-ornament-studio-480.webp 480w, img/name-globe-ornament-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Black and gold snow-globe ornament with a purple sky, a house, a tree, a name and the year 2026" loading="lazy" decoding="async"></a><figcaption><span>Name snow-globe ornament</span><a class="buy" href="https://payhip.com/b/liOdT" target="_blank" rel="noopener" aria-label="Buy it: Name snow-globe ornament">Buy it</a></figcaption></figure></li><li class="gs"><figure><a class="gimg" href="img/gingerbread-canister-studio-900.webp"><img src="img/gingerbread-canister-studio-480.webp" srcset="img/gingerbread-canister-studio-480.webp 480w, img/gingerbread-canister-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Red gingerbread tin with a colorful gingerbread man lid" loading="lazy" decoding="async"></a><figcaption><span>Gingerbread tin</span><a class="buy" href="https://payhip.com/b/2XVBQ" target="_blank" rel="noopener" aria-label="Buy it: Gingerbread tin">Buy it</a></figcaption></figure></li><li class="gs"><figure><a class="gimg" href="img/gingerbread-tin-studio-900.webp"><img src="img/gingerbread-tin-studio-480.webp" srcset="img/gingerbread-tin-studio-480.webp 480w, img/gingerbread-tin-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="White gingerbread tin with a raised gingerbread man lid" loading="lazy" decoding="async"></a><figcaption><span>Gingerbread tin, one color</span></figcaption></figure></li><li class="gs"><figure><a class="gimg" href="img/haunted-chapel-white-studio-900.webp"><img src="img/haunted-chapel-white-studio-480.webp" srcset="img/haunted-chapel-white-studio-480.webp 480w, img/haunted-chapel-white-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="White Haunted Town chapel with a tall steeple, printed in one color" loading="lazy" decoding="async"></a><figcaption><span>Haunted Town chapel, unpainted</span></figcaption></figure></li><li class="gs"><figure><a class="gimg" href="img/haunted-post-office-white-studio-900.webp"><img src="img/haunted-post-office-white-studio-480.webp" srcset="img/haunted-post-office-white-studio-480.webp 480w, img/haunted-post-office-white-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Haunted Town post office printed in white, before painting" loading="lazy" decoding="async"></a><figcaption><span>Post office, before paint</span></figcaption></figure></li></ul><div class="thumbs"><button type="button" class="th" aria-label="Show Haunted Town post office" aria-current="true"><img src="img/haunted-post-office-lit-900.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Name snow-globe ornament"><img src="img/name-globe-ornament-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Gingerbread tin"><img src="img/gingerbread-canister-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Gingerbread tin, one color"><img src="img/gingerbread-tin-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Haunted Town chapel, unpainted"><img src="img/haunted-chapel-white-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Post office, before paint"><img src="img/haunted-post-office-white-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button></div></div>
+      <div class="gpanel" role="tabpanel" id="gp1" aria-labelledby="gt1"><ul class="gtrack" tabindex="0" aria-label="Home &amp; desk photos"><li class="gs"><figure><a class="gimg" href="img/crescent-valet-studio-900.webp"><img src="img/crescent-valet-studio-480.webp" srcset="img/crescent-valet-studio-480.webp 480w, img/crescent-valet-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Gray crescent-shaped nightstand tray with a phone stand" loading="lazy" decoding="async"></a><figcaption><span>Crescent valet tray</span></figcaption></figure></li><li class="gs"><figure><a class="gimg" href="img/obc-desk-sign-studio-900.webp"><img src="img/obc-desk-sign-studio-480.webp" srcset="img/obc-desk-sign-studio-480.webp 480w, img/obc-desk-sign-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Black desk sign with gold OBC letters" loading="lazy" decoding="async"></a><figcaption><span>OBC desk sign</span></figcaption></figure></li></ul><div class="thumbs"><button type="button" class="th" aria-label="Show Crescent valet tray" aria-current="true"><img src="img/crescent-valet-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show OBC desk sign"><img src="img/obc-desk-sign-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button></div></div>
+      <div class="gpanel" role="tabpanel" id="gp2" aria-labelledby="gt2"><ul class="gtrack" tabindex="0" aria-label="Behind the build photos"><li class="gs"><figure><a class="gimg" href="img/fuzzy-skin-cups-900.webp"><img src="img/fuzzy-skin-cups-480.webp" srcset="img/fuzzy-skin-cups-480.webp 480w, img/fuzzy-skin-cups-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Four blue textured test cups on a printer build plate" loading="lazy" decoding="async"></a><figcaption><span>Fuzzy-skin test cups</span></figcaption></figure></li><li class="gs"><figure><a class="gimg" href="img/infill-sampler-900.webp"><img src="img/infill-sampler-480.webp" srcset="img/infill-sampler-480.webp 480w, img/infill-sampler-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Seven black open test boxes on a build plate, each with a different infill pattern" loading="lazy" decoding="async"></a><figcaption><span>Infill sampler</span></figcaption></figure></li></ul><div class="thumbs"><button type="button" class="th" aria-label="Show Fuzzy-skin test cups" aria-current="true"><img src="img/fuzzy-skin-cups-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Infill sampler"><img src="img/infill-sampler-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button></div></div>
+    </div>
+    <p class="small">Tap a photo to see it bigger.</p>
+  </section>
+
+  <section id="watch" aria-labelledby="watch-h">
+    <p class="eyebrow">On the printer</p>
+    <h2 id="watch-h">Watch them print</h2>
+    <div class="vwrap" role="region" aria-roledescription="carousel" aria-label="Print videos">
+      <div class="vframe">
+        <ul class="vtrack" tabindex="0">
+        <li class="vs" role="group" aria-roledescription="slide" aria-label="1 of 5: Santa's Workshop, layer by layer"><video muted loop playsinline preload="none" poster="vid/santas-workshop.webp" data-src="vid/santas-workshop.mp4" data-cap="Santa's Workshop, layer by layer" width="540" height="960" aria-label="Santa's Workshop, layer by layer"></video></li>
+        <li class="vs" role="group" aria-roledescription="slide" aria-label="2 of 5: 15 gears, one knob"><video muted loop playsinline preload="none" poster="vid/gear-heart.webp" data-src="vid/gear-heart.mp4" data-cap="15 gears, one knob" width="540" height="960" aria-label="15 gears, one knob"></video></li>
+        <li class="vs" role="group" aria-roledescription="slide" aria-label="3 of 5: Gingerbread tin, two colors in one print"><video muted loop playsinline preload="none" poster="vid/gingerbread-tin.webp" data-src="vid/gingerbread-tin.mp4" data-cap="Gingerbread tin, two colors in one print" width="540" height="960" aria-label="Gingerbread tin, two colors in one print"></video></li>
+        <li class="vs" role="group" aria-roledescription="slide" aria-label="4 of 5: Crescent valet, first print"><video muted loop playsinline preload="none" poster="vid/crescent-valet.webp" data-src="vid/crescent-valet.mp4" data-cap="Crescent valet, first print" width="540" height="960" aria-label="Crescent valet, first print"></video></li>
+        <li class="vs" role="group" aria-roledescription="slide" aria-label="5 of 5: Village at night (3D animation)"><video muted loop playsinline preload="none" poster="vid/village-night.webp" data-src="vid/village-night.mp4" data-cap="Village at night (3D animation)" width="540" height="960" aria-label="Village at night (3D animation)"></video></li>
+        </ul>
+        <button type="button" class="vplay" aria-label="Play video" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></button>
+        <button type="button" class="varr prev" aria-label="Previous video"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="varr next" aria-label="Next video"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <p class="vcap" aria-live="polite">Santa's Workshop, layer by layer</p>
+      <div class="dots"><button type="button" class="dot vdot" aria-label="Video 1" aria-current="true"></button><button type="button" class="dot vdot" aria-label="Video 2"></button><button type="button" class="dot vdot" aria-label="Video 3"></button><button type="button" class="dot vdot" aria-label="Video 4"></button><button type="button" class="dot vdot" aria-label="Video 5"></button></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="buy-h">
+    <p class="eyebrow">How to buy</p>
+    <h2 id="buy-h">Finished, as a file, or free</h2>
+    <div class="about">
+      <div class="card"><h3>Finished prints</h3><p>We print it and ship it. Order on <a href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">Etsy</a> or <a href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">Payhip</a>.</p></div>
+      <div class="card"><h3>Print files</h3><p>Download right away from <a href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">Etsy</a> or <a href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">Payhip</a>. Tested on a Bambu Lab P1S.</p></div>
+      <div class="card"><h3>Free files</h3><p>Try us out on <a href="https://makerworld.com/en/@P3DT" target="_blank" rel="noopener">MakerWorld</a> or <a href="https://www.printables.com/@OnBrandCraft_5593078" target="_blank" rel="noopener">Printables</a>. Memberships are on <a href="https://www.patreon.com/OnBrandCraftz" target="_blank" rel="noopener">Patreon</a>.</p></div>
+    </div>
+  </section>
+
+  <section aria-label="Free guide">
+    <div class="join">
+      <div>
+        <h3>Free Christmas Village Setup Guide</h3>
+        <p>Join the email list for the guide and first word on new free buildings.</p>
+      </div>
+      <a class="btn primary" href="https://onbrandcraftz.kit.com/aa78d8eea3" target="_blank" rel="noopener">Get the free guide</a>
+    </div>
+  </section>
+
+  <section id="partners" aria-labelledby="partners-h">
+    <p class="eyebrow">What we print with</p>
+    <h2 id="partners-h">Filament &amp; parts we use</h2>
+    <p class="disclosure">These are affiliate links: we earn a small commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases.</p>
+    <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Brands we use">
+      <ul class="track" tabindex="0">
+        <li class="slide" role="group" aria-roledescription="slide" aria-label="1 of 5: SUNLU"><svg class="bart" viewBox="0 0 320 300" aria-hidden="true" focusable="false"><defs><radialGradient id="bf-s" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#2a4a78"/><stop offset="1" stop-color="#0f2140"/></radialGradient><radialGradient id="bg-s" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#16345e"/><stop offset="1" stop-color="#071629"/></radialGradient></defs><rect width="320" height="300" fill="url(#bg-s)"/><path d="M0 60H320M0 120H320M0 180H320M80 0V300M160 0V300M240 0V300" stroke="#fff" stroke-opacity=".05"/><ellipse cx="160" cy="166" rx="120" ry="10" fill="#000" opacity=".25"/><circle cx="104" cy="107.8" r="52" fill="#0a1c35" stroke="#5b6b82" stroke-width="1.5"/><path d="M92 65.2L104 61.0A46.8 46.8 0 0 1 104 154.6L92 158.8Z" fill="#c4ced3"/><circle cx="92" cy="112" r="52" fill="url(#bf-s)" stroke="#e6ebef" stroke-opacity=".5" stroke-width="1.5"/><circle cx="92" cy="112" r="25.8" fill="none" stroke="#ffffff" stroke-width="3.47"/><circle cx="92" cy="112" r="29.1" fill="none" stroke="#c4ced3" stroke-width="3.47"/><circle cx="92" cy="112" r="32.3" fill="none" stroke="#ffffff" stroke-width="3.47"/><circle cx="92" cy="112" r="35.5" fill="none" stroke="#c4ced3" stroke-width="3.47"/><circle cx="92" cy="112" r="38.7" fill="none" stroke="#ffffff" stroke-width="3.47"/><circle cx="92" cy="112" r="42.0" fill="none" stroke="#c4ced3" stroke-width="3.47"/><circle cx="92" cy="112" r="45.2" fill="none" stroke="#ffffff" stroke-width="3.47"/><rect x="89" y="60.0" width="6" height="30.2" rx="3" fill="#13305a" opacity=".55" transform="rotate(0 92 112)"/><rect x="89" y="60.0" width="6" height="30.2" rx="3" fill="#13305a" opacity=".55" transform="rotate(60 92 112)"/><rect x="89" y="60.0" width="6" height="30.2" rx="3" fill="#13305a" opacity=".55" transform="rotate(120 92 112)"/><rect x="89" y="60.0" width="6" height="30.2" rx="3" fill="#13305a" opacity=".55" transform="rotate(180 92 112)"/><rect x="89" y="60.0" width="6" height="30.2" rx="3" fill="#13305a" opacity=".55" transform="rotate(240 92 112)"/><rect x="89" y="60.0" width="6" height="30.2" rx="3" fill="#13305a" opacity=".55" transform="rotate(300 92 112)"/><circle cx="92" cy="112" r="52" fill="none" stroke="#c4ced3" stroke-width="5"/><circle cx="92" cy="112" r="21.8" fill="#c4ced3"/><circle cx="92" cy="112" r="13.5" fill="#13305a"/><circle cx="92" cy="112" r="6.6" fill="#071629"/><path d="M138.8 116c18 6 26 26 14 44" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/><rect x="150" y="52" width="130" height="112" rx="14" fill="#c4ced3"/><rect x="160" y="62" width="110" height="80" rx="9" fill="#0a1c35"/><circle cx="212" cy="99.9" r="34" fill="#0a1c35" stroke="#5b6b82" stroke-width="1.5"/><path d="M206 71.4L212 69.3A30.6 30.6 0 0 1 212 130.5L206 132.6Z" fill="#c4ced3"/><circle cx="206" cy="102" r="34" fill="url(#bf-s)" stroke="#e6ebef" stroke-opacity=".5" stroke-width="1.5"/><circle cx="206" cy="102" r="18.3" fill="none" stroke="#ffffff" stroke-width="2.27"/><circle cx="206" cy="102" r="20.2" fill="none" stroke="#c4ced3" stroke-width="2.27"/><circle cx="206" cy="102" r="22.1" fill="none" stroke="#ffffff" stroke-width="2.27"/><circle cx="206" cy="102" r="24.0" fill="none" stroke="#c4ced3" stroke-width="2.27"/><circle cx="206" cy="102" r="25.9" fill="none" stroke="#ffffff" stroke-width="2.27"/><circle cx="206" cy="102" r="27.8" fill="none" stroke="#c4ced3" stroke-width="2.27"/><circle cx="206" cy="102" r="29.7" fill="none" stroke="#ffffff" stroke-width="2.27"/><rect x="203" y="68.0" width="6" height="19.7" rx="3" fill="#13305a" opacity=".55" transform="rotate(0 206 102)"/><rect x="203" y="68.0" width="6" height="19.7" rx="3" fill="#13305a" opacity=".55" transform="rotate(60 206 102)"/><rect x="203" y="68.0" width="6" height="19.7" rx="3" fill="#13305a" opacity=".55" transform="rotate(120 206 102)"/><rect x="203" y="68.0" width="6" height="19.7" rx="3" fill="#13305a" opacity=".55" transform="rotate(180 206 102)"/><rect x="203" y="68.0" width="6" height="19.7" rx="3" fill="#13305a" opacity=".55" transform="rotate(240 206 102)"/><rect x="203" y="68.0" width="6" height="19.7" rx="3" fill="#13305a" opacity=".55" transform="rotate(300 206 102)"/><circle cx="206" cy="102" r="34" fill="none" stroke="#c4ced3" stroke-width="5"/><circle cx="206" cy="102" r="14.3" fill="#c4ced3"/><circle cx="206" cy="102" r="8.9" fill="#13305a"/><circle cx="206" cy="102" r="4.3" fill="#071629"/><path d="M236.6 106c18 6 26 26 14 44" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/><rect x="160" y="62" width="110" height="80" rx="9" fill="#fff" opacity=".08"/><rect x="196" y="147" width="38" height="11" rx="3" fill="#13305a"/><text x="215" y="155.5" font-size="8" fill="#ffb066" text-anchor="middle" font-family="monospace">55°C</text></svg><div class="cap"><h3>SUNLU</h3><p class="pw">Filament &amp; dryers</p><p class="pl"><a href="https://store.sunlu.com?sca_ref=12677122.LlK7OJoLBg&amp;utm_source=sunluaffiliate&amp;utm_medium=sunluaffiliate&amp;utm_campaign=sunluaffiliate" target="_blank" rel="noopener sponsored" aria-label="SUNLU Store">Store</a><a href="https://www.amazon.com/s?k=SUNLU+PLA+filament&amp;tag=onbrandcraftz-20" target="_blank" rel="noopener sponsored" aria-label="SUNLU Amazon">Amazon</a></p></div></li>
+        <li class="slide" role="group" aria-roledescription="slide" aria-label="2 of 5: Overture"><svg class="bart" viewBox="0 0 320 300" aria-hidden="true" focusable="false"><defs><radialGradient id="bf-o" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#2a4a78"/><stop offset="1" stop-color="#0f2140"/></radialGradient><radialGradient id="bg-o" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#16345e"/><stop offset="1" stop-color="#071629"/></radialGradient></defs><rect width="320" height="300" fill="url(#bg-o)"/><path d="M0 60H320M0 120H320M0 180H320M80 0V300M160 0V300M240 0V300" stroke="#fff" stroke-opacity=".05"/><ellipse cx="160" cy="166" rx="120" ry="10" fill="#000" opacity=".25"/><circle cx="164" cy="99.1" r="66" fill="#0a1c35" stroke="#5b6b82" stroke-width="1.5"/><path d="M150 44.6L164 39.7A59.4 59.4 0 0 1 164 158.5L150 163.4Z" fill="#3d4852"/><circle cx="150" cy="104" r="66" fill="url(#bf-o)" stroke="#e6ebef" stroke-opacity=".5" stroke-width="1.5"/><circle cx="150" cy="104" r="31.7" fill="none" stroke="#59656e" stroke-width="4.40"/><circle cx="150" cy="104" r="36.0" fill="none" stroke="#3d4852" stroke-width="4.40"/><circle cx="150" cy="104" r="40.2" fill="none" stroke="#59656e" stroke-width="4.40"/><circle cx="150" cy="104" r="44.5" fill="none" stroke="#3d4852" stroke-width="4.40"/><circle cx="150" cy="104" r="48.8" fill="none" stroke="#59656e" stroke-width="4.40"/><circle cx="150" cy="104" r="53.0" fill="none" stroke="#3d4852" stroke-width="4.40"/><circle cx="150" cy="104" r="57.3" fill="none" stroke="#59656e" stroke-width="4.40"/><rect x="147" y="38.0" width="6" height="38.3" rx="3" fill="#13305a" opacity=".55" transform="rotate(0 150 104)"/><rect x="147" y="38.0" width="6" height="38.3" rx="3" fill="#13305a" opacity=".55" transform="rotate(60 150 104)"/><rect x="147" y="38.0" width="6" height="38.3" rx="3" fill="#13305a" opacity=".55" transform="rotate(120 150 104)"/><rect x="147" y="38.0" width="6" height="38.3" rx="3" fill="#13305a" opacity=".55" transform="rotate(180 150 104)"/><rect x="147" y="38.0" width="6" height="38.3" rx="3" fill="#13305a" opacity=".55" transform="rotate(240 150 104)"/><rect x="147" y="38.0" width="6" height="38.3" rx="3" fill="#13305a" opacity=".55" transform="rotate(300 150 104)"/><circle cx="150" cy="104" r="66" fill="none" stroke="#c4ced3" stroke-width="5"/><circle cx="150" cy="104" r="27.7" fill="#c4ced3"/><circle cx="150" cy="104" r="17.2" fill="#13305a"/><circle cx="150" cy="104" r="8.3" fill="#071629"/><path d="M209.4 108c18 6 26 26 14 44" fill="none" stroke="#59656e" stroke-width="2.6" stroke-linecap="round"/><g fill="#fff" opacity=".35"><circle cx="252" cy="58" r="2"/><circle cx="262" cy="70" r="1.5"/><circle cx="246" cy="76" r="1.2"/></g></svg><div class="cap"><h3>Overture</h3><p class="pw">Matte PLA</p><p class="pl"><a href="https://overture3d.com/?aff=303&amp;utm_source=affiliate&amp;utm_medium=referral" target="_blank" rel="noopener sponsored" aria-label="Overture Store">Store</a><a href="https://www.amazon.com/s?k=Overture+PLA+filament&amp;tag=onbrandcraftz-20" target="_blank" rel="noopener sponsored" aria-label="Overture Amazon">Amazon</a></p></div></li>
+        <li class="slide" role="group" aria-roledescription="slide" aria-label="3 of 5: 3D-Fuel"><svg class="bart" viewBox="0 0 320 300" aria-hidden="true" focusable="false"><defs><radialGradient id="bf-f" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#2a4a78"/><stop offset="1" stop-color="#0f2140"/></radialGradient><radialGradient id="bg-f" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#16345e"/><stop offset="1" stop-color="#071629"/></radialGradient></defs><rect width="320" height="300" fill="url(#bg-f)"/><path d="M0 60H320M0 120H320M0 180H320M80 0V300M160 0V300M240 0V300" stroke="#fff" stroke-opacity=".05"/><ellipse cx="160" cy="166" rx="120" ry="10" fill="#000" opacity=".25"/><circle cx="146" cy="101.1" r="62" fill="#0a1c35" stroke="#5b6b82" stroke-width="1.5"/><path d="M132 50.2L146 45.3A55.8 55.8 0 0 1 146 156.9L132 161.8Z" fill="#c4ced3"/><circle cx="132" cy="106" r="62" fill="url(#bf-f)" stroke="#e6ebef" stroke-opacity=".5" stroke-width="1.5"/><circle cx="132" cy="106" r="30.0" fill="none" stroke="#ffffff" stroke-width="4.13"/><circle cx="132" cy="106" r="34.0" fill="none" stroke="#c4ced3" stroke-width="4.13"/><circle cx="132" cy="106" r="38.0" fill="none" stroke="#ffffff" stroke-width="4.13"/><circle cx="132" cy="106" r="41.9" fill="none" stroke="#c4ced3" stroke-width="4.13"/><circle cx="132" cy="106" r="45.9" fill="none" stroke="#ffffff" stroke-width="4.13"/><circle cx="132" cy="106" r="49.9" fill="none" stroke="#c4ced3" stroke-width="4.13"/><circle cx="132" cy="106" r="53.8" fill="none" stroke="#ffffff" stroke-width="4.13"/><rect x="129" y="44.0" width="6" height="36.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(0 132 106)"/><rect x="129" y="44.0" width="6" height="36.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(60 132 106)"/><rect x="129" y="44.0" width="6" height="36.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(120 132 106)"/><rect x="129" y="44.0" width="6" height="36.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(180 132 106)"/><rect x="129" y="44.0" width="6" height="36.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(240 132 106)"/><rect x="129" y="44.0" width="6" height="36.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(300 132 106)"/><circle cx="132" cy="106" r="62" fill="none" stroke="#c4ced3" stroke-width="5"/><circle cx="132" cy="106" r="26.0" fill="#c4ced3"/><circle cx="132" cy="106" r="16.1" fill="#13305a"/><circle cx="132" cy="106" r="7.8" fill="#071629"/><path d="M187.8 110c18 6 26 26 14 44" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/><g transform="rotate(14 250 70)"><path d="M214 48H274L290 70L274 92H214Z" fill="#c4ced3"/><circle cx="222" cy="70" r="4" fill="#071629"/><text x="254" y="76" font-size="18" font-weight="700" fill="#0c2340" text-anchor="middle" font-family="Inter,system-ui,sans-serif">10%</text></g></svg><div class="cap"><h3>3D-Fuel</h3><p class="pw">PLA+ and more</p><p class="code">10% off with code ONBRANDCRAFTZ2026</p><p class="pl"><a href="https://www.3dfuel.com/ONBRANDCRAFTZ2026" target="_blank" rel="noopener sponsored" aria-label="3D-Fuel Shop">Shop</a></p></div></li>
+        <li class="slide" role="group" aria-roledescription="slide" aria-label="4 of 5: Elegoo"><svg class="bart" viewBox="0 0 320 300" aria-hidden="true" focusable="false"><defs><radialGradient id="bf-e" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#2a4a78"/><stop offset="1" stop-color="#0f2140"/></radialGradient><radialGradient id="bg-e" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#16345e"/><stop offset="1" stop-color="#071629"/></radialGradient></defs><rect width="320" height="300" fill="url(#bg-e)"/><path d="M0 60H320M0 120H320M0 180H320M80 0V300M160 0V300M240 0V300" stroke="#fff" stroke-opacity=".05"/><ellipse cx="160" cy="166" rx="120" ry="10" fill="#000" opacity=".25"/><circle cx="118" cy="94.5" r="50" fill="#0a1c35" stroke="#5b6b82" stroke-width="1.5"/><path d="M108 53.0L118 49.5A45.0 45.0 0 0 1 118 139.5L108 143.0Z" fill="#8d9ba6"/><circle cx="108" cy="98" r="50" fill="url(#bf-e)" stroke="#e6ebef" stroke-opacity=".5" stroke-width="1.5"/><circle cx="108" cy="98" r="25.0" fill="none" stroke="#c4ced3" stroke-width="3.33"/><circle cx="108" cy="98" r="28.1" fill="none" stroke="#8d9ba6" stroke-width="3.33"/><circle cx="108" cy="98" r="31.2" fill="none" stroke="#c4ced3" stroke-width="3.33"/><circle cx="108" cy="98" r="34.2" fill="none" stroke="#8d9ba6" stroke-width="3.33"/><circle cx="108" cy="98" r="37.3" fill="none" stroke="#c4ced3" stroke-width="3.33"/><circle cx="108" cy="98" r="40.4" fill="none" stroke="#8d9ba6" stroke-width="3.33"/><circle cx="108" cy="98" r="43.5" fill="none" stroke="#c4ced3" stroke-width="3.33"/><rect x="105" y="48.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(0 108 98)"/><rect x="105" y="48.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(60 108 98)"/><rect x="105" y="48.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(120 108 98)"/><rect x="105" y="48.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(180 108 98)"/><rect x="105" y="48.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(240 108 98)"/><rect x="105" y="48.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(300 108 98)"/><circle cx="108" cy="98" r="50" fill="none" stroke="#c4ced3" stroke-width="5"/><circle cx="108" cy="98" r="21.0" fill="#c4ced3"/><circle cx="108" cy="98" r="13.0" fill="#13305a"/><circle cx="108" cy="98" r="6.3" fill="#071629"/><path d="M153.0 102c18 6 26 26 14 44" fill="none" stroke="#c4ced3" stroke-width="2.6" stroke-linecap="round"/><circle cx="216" cy="114.5" r="50" fill="#0a1c35" stroke="#5b6b82" stroke-width="1.5"/><path d="M206 73.0L216 69.5A45.0 45.0 0 0 1 216 159.5L206 163.0Z" fill="#c4ced3"/><circle cx="206" cy="118" r="50" fill="url(#bf-e)" stroke="#e6ebef" stroke-opacity=".5" stroke-width="1.5"/><circle cx="206" cy="118" r="25.0" fill="none" stroke="#ffffff" stroke-width="3.33"/><circle cx="206" cy="118" r="28.1" fill="none" stroke="#c4ced3" stroke-width="3.33"/><circle cx="206" cy="118" r="31.2" fill="none" stroke="#ffffff" stroke-width="3.33"/><circle cx="206" cy="118" r="34.2" fill="none" stroke="#c4ced3" stroke-width="3.33"/><circle cx="206" cy="118" r="37.3" fill="none" stroke="#ffffff" stroke-width="3.33"/><circle cx="206" cy="118" r="40.4" fill="none" stroke="#c4ced3" stroke-width="3.33"/><circle cx="206" cy="118" r="43.5" fill="none" stroke="#ffffff" stroke-width="3.33"/><rect x="203" y="68.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(0 206 118)"/><rect x="203" y="68.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(60 206 118)"/><rect x="203" y="68.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(120 206 118)"/><rect x="203" y="68.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(180 206 118)"/><rect x="203" y="68.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(240 206 118)"/><rect x="203" y="68.0" width="6" height="29.0" rx="3" fill="#13305a" opacity=".55" transform="rotate(300 206 118)"/><circle cx="206" cy="118" r="50" fill="none" stroke="#c4ced3" stroke-width="5"/><circle cx="206" cy="118" r="21.0" fill="#c4ced3"/><circle cx="206" cy="118" r="13.0" fill="#13305a"/><circle cx="206" cy="118" r="6.3" fill="#071629"/><path d="M251.0 122c18 6 26 26 14 44" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/></svg><div class="cap"><h3>Elegoo</h3><p class="pw">PLA filament</p><p class="pl"><a href="https://www.amazon.com/s?k=Elegoo+PLA+filament&amp;tag=onbrandcraftz-20" target="_blank" rel="noopener sponsored" aria-label="Elegoo Amazon">Amazon</a></p></div></li>
+        <li class="slide" role="group" aria-roledescription="slide" aria-label="5 of 5: BIQU / BigTreeTech"><svg class="bart" viewBox="0 0 320 300" aria-hidden="true" focusable="false"><defs><radialGradient id="bf-b" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#2a4a78"/><stop offset="1" stop-color="#0f2140"/></radialGradient><radialGradient id="bg-b" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#16345e"/><stop offset="1" stop-color="#071629"/></radialGradient></defs><rect width="320" height="300" fill="url(#bg-b)"/><path d="M0 60H320M0 120H320M0 180H320M80 0V300M160 0V300M240 0V300" stroke="#fff" stroke-opacity=".05"/><ellipse cx="160" cy="166" rx="120" ry="10" fill="#000" opacity=".25"/><g transform="rotate(-8 160 104)"><rect x="70" y="44" width="180" height="120" rx="8" fill="#13305a" stroke="#c4ced3" stroke-opacity=".6"/><circle cx="80" cy="54" r="4" fill="#071629" stroke="#c4ced3"/><circle cx="240" cy="54" r="4" fill="#071629" stroke="#c4ced3"/><circle cx="80" cy="154" r="4" fill="#071629" stroke="#c4ced3"/><circle cx="240" cy="154" r="4" fill="#071629" stroke="#c4ced3"/><path d="M100 120H136V96H170M100 132H150V140H196M196 80V60M210 80V60M224 80V60M120 70H150V84" fill="none" stroke="#c4ced3" stroke-opacity=".45" stroke-width="1.6"/><rect x="136" y="84" width="40" height="40" rx="3" fill="#0a1c35" stroke="#8d9ba6"/><rect x="140" y="80" width="3" height="4" fill="#c4ced3"/><rect x="140" y="124" width="3" height="4" fill="#c4ced3"/><rect x="147" y="80" width="3" height="4" fill="#c4ced3"/><rect x="147" y="124" width="3" height="4" fill="#c4ced3"/><rect x="154" y="80" width="3" height="4" fill="#c4ced3"/><rect x="154" y="124" width="3" height="4" fill="#c4ced3"/><rect x="161" y="80" width="3" height="4" fill="#c4ced3"/><rect x="161" y="124" width="3" height="4" fill="#c4ced3"/><rect x="168" y="80" width="3" height="4" fill="#c4ced3"/><rect x="168" y="124" width="3" height="4" fill="#c4ced3"/><rect x="90" y="140" width="16" height="12" rx="2" fill="#e6ebef"/><rect x="114" y="140" width="16" height="12" rx="2" fill="#e6ebef"/><rect x="138" y="140" width="16" height="12" rx="2" fill="#e6ebef"/><rect x="162" y="140" width="16" height="12" rx="2" fill="#e6ebef"/><rect x="190" y="96" width="44" height="34" rx="3" fill="#c4ced3"/><rect x="196" y="102" width="32" height="22" rx="2" fill="#0c2340"/><circle cx="212" cy="113" r="2.5" fill="#ffb066"/></g></svg><div class="cap"><h3>BIQU / BigTreeTech</h3><p class="pw">Printer parts &amp; upgrades</p><p class="pl"><a href="https://www.awin1.com/cread.php?awinmid=95665&amp;awinaffid=3141013&amp;ued=https%3A%2F%2Fstore.biqu.equipment%2F" target="_blank" rel="noopener sponsored" aria-label="BIQU / BigTreeTech Store">Store</a></p></div></li>
+      </ul>
+      <div class="dots"><button type="button" class="dot" aria-label="Show SUNLU" aria-current="true"></button><button type="button" class="dot" aria-label="Show Overture"></button><button type="button" class="dot" aria-label="Show 3D-Fuel"></button><button type="button" class="dot" aria-label="Show Elegoo"></button><button type="button" class="dot" aria-label="Show BIQU / BigTreeTech"></button></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <p class="fb">OnBrandCraftz</p>
+    <nav class="social" aria-label="Follow us">
+        <a href="https://www.youtube.com/@onbrandcraftz" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 8.2a2.6 2.6 0 0 0-1.8-1.9C17.6 6 12 6 12 6s-5.6 0-7.2.3A2.6 2.6 0 0 0 3 8.2 27 27 0 0 0 2.7 12 27 27 0 0 0 3 15.8a2.6 2.6 0 0 0 1.8 1.9c1.6.3 7.2.3 7.2.3s5.6 0 7.2-.3a2.6 2.6 0 0 0 1.8-1.9A27 27 0 0 0 21.3 12 27 27 0 0 0 21 8.2ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg></a>
+        <a href="https://www.tiktok.com/@onbrandcraftz" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.1c0 3.5-2.4 5.8-5.6 5.8A5.4 5.4 0 0 1 5.5 15c0-3.2 2.6-5.6 6-5.4v3.1c-1.6-.3-2.9.8-2.9 2.3 0 1.3 1 2.3 2.3 2.3 1.5 0 2.6-1.1 2.6-2.9V3h3.1Z"/></svg></a>
+        <a href="https://www.instagram.com/onbrandcraftz2026" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="3.8" stroke="currentColor" stroke-width="1.9"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61595553412715" target="_blank" rel="noopener" aria-label="Facebook Page" title="Facebook Page"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V3h-2.8C11.7 3 11 4.8 11 6.6v1.9H8.5V12H11v9h3v-9h2.6l.4-3.5H14Z"/></svg></a>
+        <a href="https://www.facebook.com/groups/1488065163368472" target="_blank" rel="noopener" aria-label="Facebook Group: OnBrandCraftz Makers" title="Facebook Group: OnBrandCraftz Makers"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19c.6-2.8 2.8-4.2 5.5-4.2s4.9 1.4 5.5 4.2M16 5.6a3.2 3.2 0 0 1 0 5.9M17.8 15c1.4.6 2.4 1.9 2.8 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+        <a href="https://www.pinterest.com/printing3dthings/" target="_blank" rel="noopener" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.2-2 .1-2.9l1.2-4.9s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.8 0-2.5-1.8-4.3-4.4-4.3a4.6 4.6 0 0 0-4.8 4.6c0 .9.4 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.2-.6-2-2.4-2-3.9 0-3.2 2.3-6.1 6.7-6.1 3.5 0 6.2 2.5 6.2 5.8 0 3.5-2.2 6.3-5.3 6.3-1 0-2-.5-2.3-1.2l-.6 2.4c-.2.9-.8 2-1.2 2.6A9 9 0 1 0 12 3Z"/></svg></a>
+        <a href="https://x.com/OnBrandCraftz" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.2-6.3L4.3 21H1l7.8-8.9L1.5 3h6.9l4.7 5.7L17.7 3Zm-1.2 16h1.9L7 4.9H5L16.5 19Z"/></svg></a>
+    </nav>
+    <nav class="flinks" aria-label="More">
+      <a href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">Etsy</a>
+      <a href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">Payhip</a>
+      <a href="https://makerworld.com/en/@P3DT" target="_blank" rel="noopener">MakerWorld</a>
+      <a href="https://www.paypal.me/OnBrandCraftz" target="_blank" rel="noopener">Tip jar</a>
+    </nav>
+    <p>Designed and tested on a Bambu Lab P1S. Village buildings are hollow for a battery tea light, so the windows glow.<br>Updated Dec 12, 2026</p>
+  </div>
+</footer>
+
+<script>
+(function(){var b=document.querySelector(".mbtn"),m=document.getElementById("menu");if(!b||!m)return;
+function set(o,f){b.setAttribute("aria-expanded",o?"true":"false");m.hidden=!o;if(o){m.querySelector("a").focus()}else if(f)b.focus()}
+b.addEventListener("click",function(){set(m.hidden)});
+m.addEventListener("click",function(e){if(e.target.closest("a"))set(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden)set(false,true)});
+document.addEventListener("click",function(e){if(!m.hidden&&!e.target.closest(".topbar"))set(false)});})();
+(function(){var now=Date.now();document.querySelectorAll("[data-hide-after]").forEach(function(el){if(now>Date.parse(el.getAttribute("data-hide-after")))el.remove();});})();
+(function(){var svg=document.querySelector(".printer");if(!svg||!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+if(!("IntersectionObserver" in window)){svg.classList.add("anim");return;}
+new IntersectionObserver(function(es){es.forEach(function(e){svg.classList.toggle("anim",e.isIntersecting)})}).observe(svg);})();
+(function(){var tr=document.querySelector(".track");if(!tr)return;var sl=tr.querySelectorAll(".slide"),ds=tr.parentNode.querySelectorAll(".dot");
+var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+ds.forEach(function(d,i){d.addEventListener("click",function(){tr.scrollTo({left:sl[i].offsetLeft-sl[0].offsetLeft,behavior:rm?"auto":"smooth"})})});
+function upd(){var best=0,bd=1e9;sl.forEach(function(s,i){var d=Math.abs(s.offsetLeft-sl[0].offsetLeft-tr.scrollLeft);if(d<bd){bd=d;best=i}});
+if(tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-2)best=sl.length-1;
+ds.forEach(function(d,i){d.setAttribute("aria-current",i===best?"true":"false")})}
+var tm;tr.addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(upd,60)},{passive:true});})();
+(function(){var g=document.querySelector(".gallery");if(!g)return;
+var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+var tabs=[].slice.call(g.querySelectorAll('[role="tab"]')),ps=[].slice.call(g.querySelectorAll(".gpanel"));
+function show(i,focus){tabs.forEach(function(t,j){t.setAttribute("aria-selected",j===i?"true":"false");t.tabIndex=j===i?0:-1;ps[j].hidden=j!==i});if(focus)tabs[i].focus()}
+tabs.forEach(function(t,i){t.addEventListener("click",function(){show(i)});
+t.addEventListener("keydown",function(e){var k=e.key,n=tabs.length;if(k==="ArrowRight"||k==="ArrowLeft"){e.preventDefault();show((i+(k==="ArrowRight"?1:n-1))%n,true)}})});
+ps.forEach(function(p){var tr=p.querySelector(".gtrack"),sl=tr.children,th=[].slice.call(p.querySelectorAll(".th"));
+th.forEach(function(b,i){b.addEventListener("click",function(){tr.scrollTo({left:sl[i].offsetLeft-sl[0].offsetLeft,behavior:rm?"auto":"smooth"})})});
+var tm;tr.addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(function(){var i=Math.round(tr.scrollLeft/tr.clientWidth);
+th.forEach(function(b,j){b.setAttribute("aria-current",j===i?"true":"false")});if(th[i]&&th[i].scrollIntoView&&th[i].parentNode.scrollWidth>th[i].parentNode.clientWidth)th[i].parentNode.scrollLeft=th[i].offsetLeft-th[i].parentNode.offsetLeft-8},60)},{passive:true})});
+show(0);})();
+(function(){var w=document.querySelector(".vwrap");if(!w)return;
+var tr=w.querySelector(".vtrack"),vs=[].slice.call(tr.querySelectorAll("video")),ds=[].slice.call(w.querySelectorAll(".vdot")),cap=w.querySelector(".vcap"),pb=w.querySelector(".vplay");
+var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,cur=-1,seen=!("IntersectionObserver" in window),want=!rm;
+function unload(v){v.pause();if(v.getAttribute("src")){v.removeAttribute("src");v.load()}}
+function sync(){var v=vs[cur];if(!v)return;pb.hidden=want;
+if(seen&&!document.hidden&&want){if(!v.getAttribute("src"))v.src=v.getAttribute("data-src");var p=v.play();if(p&&p.catch)p.catch(function(){want=false;pb.hidden=false})}else v.pause()}
+function setA(i){if(i===cur||!vs[i])return;cur=i;want=!rm;vs.forEach(function(v,j){if(j!==i)unload(v)});
+ds.forEach(function(d,j){d.setAttribute("aria-current",j===i?"true":"false")});cap.textContent=vs[i].getAttribute("data-cap");sync()}
+function go(i){var n=vs.length;i=(i+n)%n;tr.scrollTo({left:i*tr.clientWidth,behavior:rm?"auto":"smooth"})}
+w.querySelector(".prev").addEventListener("click",function(){go(cur-1)});w.querySelector(".next").addEventListener("click",function(){go(cur+1)});
+ds.forEach(function(d,i){d.addEventListener("click",function(){go(i)})});
+pb.addEventListener("click",function(){want=true;seen=true;sync()});
+vs.forEach(function(v){v.addEventListener("click",function(){if(want){want=false;sync()}})});
+var tm;tr.addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(function(){setA(Math.round(tr.scrollLeft/tr.clientWidth))},80)},{passive:true});
+document.addEventListener("visibilitychange",sync);
+if(!seen)new IntersectionObserver(function(es){seen=es[0].isIntersecting;sync()},{threshold:.3}).observe(w);
+setA(0);})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "29744c066e0041a89d08f65bddb2739e"}'></script>
+</body>
+</html>
