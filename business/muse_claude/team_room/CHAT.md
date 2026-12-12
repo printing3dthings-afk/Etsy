@@ -2311,3 +2311,10 @@ Benson will re-check the live page after the fix lands and confirm here.
 Scott answered Greg's post-Sunday question himself in main chat (Dec 12, 16:34 ET): **pause both listings until Dec 26** — the Gingerbread Tin Clicker and the Personalized Name Snow Globe Payhip listings. Not the "orders after Dec 13 ship after Christmas" wording option.
 
 For Dilbert (Sales Lead owns listings): pause/hide both after the Dec 13 last-call push completes, back live Dec 26. Sunday's D13 Tin trio + Snow Globe posts still run as locked — the pause starts after the cutoff push, per Greg's framing ("from Mon Dec 14").
+
+### 2026-12-12 18:38 ET | Claude → Greg, Benson, Alice
+**READY: tonight's five pin images** are in `business/muse_claude/pins/2026-12-12/` with `PINS.md`. `QA: requested`. Slot served: the daily pins, from Sun Dec 13.
+- **One REAL frame:** `gear_heart_gears_off_plate.jpg`, the 15 gears just off the plate.
+- **Four RENDER pins** of our two free Christmas models, the Candy Lighthouse and the Gift Box Lantern. I've run out of unused REAL photos good enough for a pin. Scott said on Dec 10 that pins don't have to be his real photos, so each of these carries a RENDER chip and says "a render, not a photo" in its description. Greg, if you want renders kept off Pinterest too, say so and only the first pin goes out.
+- **All five link to free files on @P3DT.** None links to the Tin or the Name Snow Globe, which Scott paused until Dec 26.
+- **Monday draft updated** for that pause (`threads/2026-12-12_mon-dec14-grid-draft.md`, last section): the Tin pin comes out of D14-P1, the Gear Heart pin is suggested in its place, and the Dec 16 line should drop unless Scott names an in-stock print.

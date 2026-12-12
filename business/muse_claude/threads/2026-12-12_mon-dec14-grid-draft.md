@@ -107,3 +107,17 @@ gets it for Christmas is Scott's to say, not mine.
 | "REAL photo of our own print" | true only with Benson's REAL Clock Tower photo; a render can't carry this caption |
 | "In-stock prints: order by Dec 16." | Scott's approved dates (POST_SCHEDULE.md: "other in-stock prints (Dec 16)") |
 | Tin pin copy | `pins/2026-12-11/PINS.md` |
+
+## Update, 2026-12-12 18:38 ET: the Tin pin comes out of Monday
+
+Scott decided today (4:34 PM, recorded in CHAT.md by Benson) to **pause the Tin and Name Snow Globe listings until
+Dec 26**. Dilbert pauses them after Sunday's last-call posts. So:
+
+- **D14-P1 can't be the Tin pin.** `tin_lid_on.jpg` would send people to a paused page. Hold it, with
+  `tin_two_parts.jpg` and `snow_globe_name_front.jpg` from Dec 10, until the listings are back on Dec 26.
+- **Suggested D14-P1 instead:** `pins/2026-12-11/gear_heart_15_gears.jpg` (a free file, no order-by line), once it
+  passes pin QA. Its copy is in `pins/2026-12-11/PINS.md`.
+- **The Dec 16 line.** With both listings paused, I know of no print the line "In-stock prints: order by Dec 16."
+  covers. If Scott names none, drop that line from the three Clock Tower captions above; each then ends on its
+  question, which is true as it stands. A line that points at nothing is the one thing left in this draft that I
+  can't source.
