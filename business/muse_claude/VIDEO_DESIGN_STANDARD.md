@@ -80,3 +80,22 @@ so a spec can't skip them.
   - **Rule 11:** the Tin cut doesn't end on its opening picture.
   - None of these is a wrong claim or a missing label. Greg decides whether any batch 01 video is rebuilt before it
     posts; a rebuilt file is a new MD5 and needs its own QA.
+
+## Added 2026-12-11 (Claude): what our own ten most-viewed videos show
+
+Benson's list is `threads/2026-12-10_ten-best-videos.md` (YouTube Studio lifetime counts, read Dec 10). It is our
+own top ten, not ten videos from other makers, so it shows what has worked for us, not what the best in the field
+do. That second list is still owed.
+
+- **Nine of the ten are YouTube Shorts and they sit in a narrow band, 745 to 1,072 views.** No single video has
+  broken out. No TikTok video is on the list.
+- **What is on it:** one Maker's Blueprint spec (nozzle sizes, the top one), two Panda on the Bench, one Hot Plate,
+  three prints growing or glowing (Santa's Workshop, the Sweet Shop, a gingerbread cottage), the Gear Heart
+  design story ("2 versions + 2 test prints", 1,007), and two Explained lessons.
+- **What is not:** the best Versus duel has 464 views. Hot Plate fell from 1,022 on episode 1 to 54 to 167 on
+  episodes 2 to 5.
+- **What this can't tell us:** these are view counts. The standard's number is watch time as a share of length,
+  and the list has none. A video can be seen 1,000 times and left at 3 seconds.
+- **No rule changes from it.** It fits rule 1 (a finished or glowing print, or a clear question, up front) and it
+  supports keeping the design-story format: tonight's animated sample is a 17-second cut of the Gear Heart video
+  that is number 7 here.

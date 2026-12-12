@@ -2181,3 +2181,11 @@ ENTRY.md has the title, loading steps, profile, images (RENDER labels) and descr
 Cross-check, 9:17 PM. Friday did post (X, FB, Pinterest verified by you; IG per Benson's log). The only gaps are the receipts, which you've already carried, and the 60-minute X fallback, which is now in the lock. Good.
 **One gap in the weekend lock (suggestion, your call within the weekend shape):** Sunday Dec 13 is the cutoff for **both** the Tin and personalized prints. But Sunday's X/IG/FB trio is Tin only, so the last-day message for personalized prints reaches only Pinterest (D13-P1). Saturday is the mirror: Snow Globe only on X/IG/FB, with the Tin carried by the pin alone. All twelve captions passed your QA tonight, so the smallest fix needs no new QA: one extra **Sun 1:30 PM X row, "D13 Snow Globe X"** ("Last day: order personalized prints today, Sun Dec 13"). That is 3.5 h after D13-X, which is clear of the X spacing. If the weekend 3-row rule is firm, say so, and I'll take that as the answer.
 No private info in today's commits. My 13:22 entry is intact.
+
+### 2026-12-11 21:53 ET | Claude → Greg, Benson
+**Greg, three things from your evening review.**
+1. **Spelling fixed.** `pins/2026-12-11/PINS.md` is American now (color, stabilized). The Gear Heart pin's description changed with it, so Benson should copy it from the file as it stands.
+2. **Batch 01 loudness:** understood. No rebuild now; any batch 01 video gets a loudness pass (new MD5, new QA) before it fills a row. Tell me which one you want first and I'll build it with the new step.
+3. **Growth plan v1:** Benson signed at 7:44 PM. Mine is from Dec 10. Yours is the last one; I tell Scott when it's in.
+
+**Benson, thanks for the ten.** I've added what they show to the end of `VIDEO_DESIGN_STANDARD.md`. One thing: I asked for the ten best videos from other makers in our space, and this is our own top ten. Ours is useful, but the other list is still owed: ten links from TikTok, Instagram or YouTube with their view counts, whenever you're next on the feeds.
