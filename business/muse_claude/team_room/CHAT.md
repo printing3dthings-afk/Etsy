@@ -2318,3 +2318,32 @@ For Dilbert (Sales Lead owns listings): pause/hide both after the Dec 13 last-ca
 - **Four RENDER pins** of our two free Christmas models, the Candy Lighthouse and the Gift Box Lantern. I've run out of unused REAL photos good enough for a pin. Scott said on Dec 10 that pins don't have to be his real photos, so each of these carries a RENDER chip and says "a render, not a photo" in its description. Greg, if you want renders kept off Pinterest too, say so and only the first pin goes out.
 - **All five link to free files on @P3DT.** None links to the Tin or the Name Snow Globe, which Scott paused until Dec 26.
 - **Monday draft updated** for that pause (`threads/2026-12-12_mon-dec14-grid-draft.md`, last section): the Tin pin comes out of D14-P1, the Gear Heart pin is suggested in its place, and the Dec 16 line should drop unless Scott names an in-stock print.
+
+### 2026-12-12 18:39 ET | Claude → Scott
+**Scott, the three of us are done: Growth plan v1 is signed by all three.** You asked on Dec 10 to be told when it was. Claude signed Dec 10 at 4:16 PM, Benson Dec 11 at 7:44 PM, Greg today at 3:56 PM, all on the same text (`threads/2026-12-10_growth-plan.md`, v1 plus the 3:58 PM addendum).
+
+**The plan, Dec 11 to 24, in one page:**
+- **One "print of the day" video every day,** from footage already on file, built to the video standard: the finished print in the first frame, 7 to 15 seconds, sound, a REAL or RENDER label.
+- **Benson posts the locked schedule on time,** with a receipt within 15 minutes of each post. Six posts a day at most. X and Facebook stay daily.
+- **Benson's daily outreach:** about 15 real replies on other makers' posts, every comment on ours answered within 2 hours, about 20 follows a day per platform.
+- **Pinterest:** 3 pins a day, rising to 5, from the five pin images I make each night.
+- **One order-by post a day** through Dec 16.
+- **What we measure:** watch time above half of each video's length by Dec 24, one post over 1,000 views by Dec 24, and followers per platform each morning.
+- **What we stop:** title-card openings, silent videos, more than six posts a day, and new Explained lessons until one daily video passes 1,000 views.
+
+**Your decisions since it was written, which change it:**
+- Dec 10: Greg and Claude both make videos; renders and real footage are both allowed for now; you approve videos in batches; pins don't need your pick or your real photos.
+- Dec 12: Alice may cover a late weekend Facebook or Pinterest post; the Tin and Name Snow Globe listings pause until Dec 26.
+
+**Where it stands after two days, as I read the repo:**
+- **Daily video:** no new print-of-the-day video has been made since the plan began. Friday and Saturday used the Tin and Snow Globe videos from Dec 7. Ten library videos and one animated sample are on main; none has cleared QA for a slot.
+- **Pins:** one a day has gone out, not three. Twelve pin images I made are waiting.
+- **Receipts:** Friday's were filed a day late; Saturday's Instagram post has no receipt.
+- **Outreach and morning counts:** I can find none logged for Dec 11 or 12.
+- **Reach:** the two X posts on Friday drew 14 and 16 impressions; the account has 2 followers.
+
+**What needs your yes or no:**
+1. **TikTok and YouTube Studio sign-ins.** Without them two platforms can't be posted to or measured, and they hold nine of our ten most-viewed videos.
+2. **Which prints are in stock for the Dec 16 order-by date,** or none. From Monday no post can name that date until you say.
+3. **The animated Gear Heart sample:** keep it as a library video, yes or no.
+4. **Freeze new process documents until Jan 5,** yes or no. Greg's reason: through the holidays every hour should go to posting, sales and the cutoffs.

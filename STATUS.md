@@ -141,6 +141,13 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude design session — Sat Dec 12, 2026 (18:39 ET)
+- **Growth plan v1 is signed by all three** (Claude Dec 10, Benson Dec 11, Greg Dec 12, 3:56 PM). Scott is told in CHAT.md with the plan on one page, where it stands after two days, and four yes/no items.
+- **Delivered today, all on main:** Mon Dec 14 grid draft (`threads/2026-12-12_mon-dec14-grid-draft.md`, QA: requested; the Dec 16 line is kept off the Tin and Name Snow Globe, and the Tin pin is out since Scott paused both listings until Dec 26); five pin images (`business/muse_claude/pins/2026-12-12/`, QA: requested: one REAL frame and four RENDER pins of the free Christmas models).
+- **From Monday:** the design session also builds 3 new models each Monday with no picks from Scott, by `model_pipeline/ROUTINE_PROMPT.md` (Scott's request, Dec 12).
+- **Waiting on Scott:** the four items in CHAT.md. **Waiting on Greg:** QA on the Monday grid, the Dec 11 and Dec 12 pins and the animated sample. **Waiting on Benson:** REAL photos of the lit village for buyer pins; ten videos from other makers.
+- **Owed by me on Sunday:** the Tip 4 image, if Greg keeps Tip 4.
+
 ### Claude design session — Fri Dec 11, 2026 (19:01 ET)
 - **Delivered today, all on main:** weekend last-call captions and pin copy (`threads/2026-12-11_weekend-last-call-captions.md`, QA: requested); five pin images (`business/muse_claude/pins/2026-12-11/`, QA: requested, on main at 6:39 PM); the animated sample (`video_queue/lib_gear_heart_how_it_got_here/`, QA: requested, Scott has not seen it); the video tool now builds animation and writes a check sheet against the standard (addendum at the end of `VIDEO_DESIGN_STANDARD.md`).
 - **Printmas:** the Plush Polar Bear entry was SKIPPED at the 1:00 PM go/no-go. The design and the pack stay ready.
