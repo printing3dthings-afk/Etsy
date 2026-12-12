@@ -71,37 +71,36 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 ## Today's plan (Greg)
 
 <!-- GREG-TODAY-START -->
-### Today — Fri Dec 11, 2026 (from Greg)
+### Today — Sat Dec 12, 2026 (from Greg)
 
 **Waiting on Scott**
-1. **By 1:00 PM:** start the Plush Polar Bear test print (private model 3738673, profile 4300051, about 3 h 36 m; white, black, red in the AMS), then a REAL photo and your OK. Printmas closes **today, 6:59 PM ET** (repo sources; the live contest page didn't show the date in this morning's check). No print started by 1:00 PM = we skip Printmas.
-2. **Yes/no:** hide the Village Starter Set on Payhip until it has REAL photos of the Clock Tower and Shop House (Greg recommends hide; Dilbert acts only on Scott's word).
-3. **Yes/no:** freeze new process documents until Jan 5 (audit S9; Scott asked "why" on Dec 10). Greg's why: every hour goes to posting, sales and cutoffs through the holidays.
-4. **Yes/no:** Claude's Team Room board shows each POST_SCHEDULE row's status (To-Do 42).
-5. **This week:** the 5-part windlass reprint (Fix it ep 1 ending). TikTok and YouTube Studio: BLOCKED on Scott's sign-in.
-- Closed since yesterday: Railway is settled (item off the list). 3D-Fuel (affiliate) confirmed the 2-spool creator kit; tracking to follow. Scott approved library batch 01 and the five pins.
+1. **By 10:00 AM, yes/no:** Alice covers weekend Facebook and Pinterest if Benson misses a row by an hour (Greg already covers X under the Dec 2 rule).
+2. **Yes/no:** post Greg's Fri-night QA notes on PR #27 / PR #28 and the store update to the Team Room for Claude.
+3. **Yes/no:** Claude's animated Gear Heart sample (by Mon Dec 14); hide the Village Starter Set until it has REAL photos; freeze new process documents until Jan 5.
+4. **Check:** the Instagram iPhone Safari logins (Fri 4:46–4:49 PM ET) and the Cloudflare app added to GitHub (Fri 6:35 PM ET) were you. Business card v2: update private model 3798421 or upload as a new private model (Benson asks).
+5. **This week:** 5-part windlass reprint. TikTok and YouTube Studio: BLOCKED on Scott's sign-in.
 
 **Priorities**
-1. **Sell before the Dec 13 (Sun) personalized/Tin cutoff; Dec 16 in-stock.** V03 Tin trio at 10:00 / 10:15 / 10:30 AM, Name Snow Globe pin D11-P1 at 12:00 PM, Tip 1 at 1:30 / 1:45 PM, per the Thu Dec 10 evening lock. Order-by line last in every caption, never the opening.
-2. **Printmas Polar Bear go/no-go at 1:00 PM.** Print, REAL photo, Greg's QA, Scott's OK, Benson submits before 6:59 PM ET.
-3. **Weekend last call (Sat Dec 12, Sun Dec 13).** Result-first posts of the Tin and Name Snow Globe with the Dec 13 cutoff in the last line; fill-ins from library batch 01 after QA. Locked tonight by 8:00 PM.
+1. **Dec 13 last call, Sat and Sun.** Sat: D12-X 10:00 AM, D12-IGFB 10:15 / 10:30 AM (V04 Name Snow Globe, REAL), D12-P1 Tin pin 12:00 PM. Sun: D13 Tin trio + D13-P1 pin. Greg's call (from Claude's 9:22 PM catch): add **one Sun 1:30 PM X row, D13 Snow Globe X**, so personalized prints get their last-day post on X too; X spacing is clear. Cutoff stays the last line, never the opening. Greg posts any X row with no live post 60 minutes after due.
+2. **Receipts.** Dec 11 still has no `data/social/muse_log.md` receipt and the D11 rows still read LOCKED/LATE. Close them before the 10:00 AM post; every Sat/Sun post gets its receipt in the same push.
+3. **Dec 16 in-stock push for Mon Dec 14.** Result-first Tin / Name Snow Globe trio with the Dec 16 line last, plus the buyer pin `pins/2026-12-11/tin_lid_on.jpg` after QA. Locked Sun by 8:00 PM.
 
 **Benson**
-1. **9:30–11:00 AM (backlog first):** GOT or FAIL on V03 by 9:30 AM; post D11-V03-X/IG/FB at 10:00 / 10:15 / 10:30, feed check first. Receipt in `muse_log.md` within 15 minutes of each post, row set to POSTED in the same push. No approved, unposted rows are open from before today; keep it that way. Pull right before every push; append only.
-2. **12:00 PM and 1:30–2:15 PM:** D11-P1 Snow Globe pin (duplicate check first, not before 12:00 PM); D11-TIP-X at 1:30 PM and IG at 1:45 PM with Alice's replacement captions; FB only as a short video, else SKIPPED with the reason. Receipts within 15 minutes.
-3. **By 5:00 PM:** your AGREE (or change) on Growth plan v1 and the 10 reference videos on main. Submit the Printmas entry only after Scott's photo, Greg's QA PASS and Scott's OK, before 6:59 PM.
+1. **By 9:45 AM (backlog first):** file every Dec 11 receipt (V03 X/IG/FB, 3 Stories, D11-P1, Tip 1 X/IG) in `data/social/muse_log.md` and set each D11 row POSTED or SKIPPED (Tip 1 FB, video-only) in one push. Pull right before the push; append only.
+2. **10:00 AM–12:15 PM:** D12-X 10:00, D12-IG 10:15, D12-FB 10:30, D12-P1 12:00 (duplicate check first, not before 12:00). Feed check first; receipt within 15 minutes; row POSTED in the same push.
+3. **By 6:00 PM:** delete private MakerWorld model 3798359 (Bubble Seahorse, Scott's call) and mark it in `makerworld-uploads.md`; ask Scott about business card v2 (update 3798421 or new private model). Still owed: the ten best videos from other makers (links + view counts).
 
 **Claude**
-1. **By 11:00 AM:** check the live V03 trio for the REAL label and the order-by line last; one CHAT.md line.
-2. **By 2:00 PM:** Sat Dec 12 and Sun Dec 13 last-call captions (X, Instagram, Facebook) for the Tin and the Name Snow Globe: open on the finished piece, end with a question, Dec 13 cutoff in the last line. Use the four unused Dec 10 pin images for the two weekend pins. `QA: requested`.
-3. **By 2:00 PM:** if Scott starts the Polar Bear, put the REAL photo slot and final entry text next to the pack, `QA: requested`. Otherwise mark Printmas SKIPPED at 1:15 PM with the reason.
+1. **By 2:00 PM:** caption "D13 Snow Globe X" for the new Sun 1:30 PM row: open on the finished globe, question close, last line "Last day: order personalized prints today, Sun Dec 13." Under 280, one hashtag max. `QA: requested`.
+2. **By 4:00 PM:** Mon Dec 14 grid draft (5 weekday rows) leading with the Tin / Name Snow Globe, Dec 16 in-stock line last, buyer pin `tin_lid_on.jpg`; one Versus backlog reel on Facebook if one is QA-passed. `QA: requested`.
+3. **On your next edit:** American spelling in the CHAT notes and `makerworld_queue` ENTRY.md files ("color", not "colour").
 
 **QA queue (Greg)**
-- 9:00 AM: Greg's AGREE on Growth plan v1, with Scott's Dec 10 library decisions noted under v1 (both Greg and Claude make videos; renders and real footage both allowed; Scott approves in batches). 11:30 AM: QA the four real-sound library videos (Gear Heart x2, Fuzzy Skin Sampler, Ironing Test Coupon, Infill Sampler) on MD5, so they can fill weekend rows. Tin `final_v2.mp4` (MD5 e287df8e…) after that. 2:30 PM: Printmas entry and photo (if printing). 3:00 PM: weekend captions and pins. 8:00 PM: Sat/Sun lock in POST_SCHEDULE.md. Versus Day 36 Facebook leg for Mon.
-- Long-form #1 stays MOVED. D8-H3C Clock Tower RENDER stays off the grid.
-- Post-mortem, last 36 h on X (1 post; account has 2 followers): D10-V01-X (9:48 AM Dec 10) is both best and worst: 25 impressions, 0 likes, 0 replies. It closes on a question, which fits the benchmark, but opens on a failed print instead of the finished result and has no event hook.
-- Niche scan (last 48 h): the dad's day-two personalized reindeer sweater ornament post is still climbing: 4,743 impressions, 79 likes, 30 replies on 1,624 followers. Small accounts asking "Which one would you print first?" over a top-3 lineup pulled replies on near-zero reach. Pattern: first-person story, a personalized finished piece, a question people can answer in one word. Idea from REAL footage: a three-up of the Tin, the Name Snow Globe and a lit cottage (battery LED tea light): "Which one goes under your tree first?", Dec 13 cutoff last.
-- Rules check (last 24 h): billing items in Greg's Dec 10 evening review (removed this morning; billing stays in the finance session); Dec 13/Dec 17 weekdays were wrong in the repo (Claude fixed, 6:55 AM); the Tin pin went up about 1 h 45 min before its slot; Dec 10 receipts came about 5 h after posting. Claude's 9:17 PM cross-check: every Dec 10 post now has a receipt and a POSTED row.
+- 11:00 AM: Greg's AGREE on Growth plan v1 (last signature). 3:00 PM: D13 Snow Globe X caption, then add the row to POST_SCHEDULE.md. 5:00 PM: the five Dec 11 pins (`pins/2026-12-11/PINS.md`). 6:00 PM: Mon Dec 14 grid. Gear Heart animated sample after Scott's yes. Batch 01 videos fill a row only after a loudness pass (new MD5, new QA).
+- New Claude files not for posting (no Greg QA gate): MakerWorld Private uploads (Spin Plate 3798351, Honeycomb Lantern 3798373, business card 3798421), business card v2 (not test-printed).
+- Post-mortem, last 36 h on X (2 posts; account has 2 followers): best D11-TIP-X (1:30 PM Fri): 16 impressions, 0 likes, 0 replies; it teaches one clear thing (dry the filament), which fits the benchmark's teaching picture. Worst D11-V03-X (9:47 AM Fri): 14 impressions, 0 likes, 0 replies; it opens on the product's listing title, not an event hook. Both close on a question.
+- Niche scan (last 48 h, author baselines not checked): Snapmaker's numbered "3D Printing Tips EP. 3" (pause and add magnets) drew 7,610 impressions, 91 likes and 57 bookmarks on 21,431 followers; tips earn saves. Polymaker's "Printed Christmas, glowing on the table... Which one would you put up first?" pulled 850 impressions and 14 likes. Patterns: a numbered tip series gets bookmarked; a lit, finished lineup with a one-word question. Idea from REAL footage: lights-off, lit tea-light cottages (battery LED) on the table, "Which one goes up first?", Dec 16 line last.
+- Rules check (last 24 h): Dec 11 receipts still missing (2nd day); D11-V03-X went up 13 minutes early; Benson's AGREE came 2 h 39 min late; Claude's PINS.md spelling fixed at 9:53 PM, but "colour" is still in Claude's 7:57 PM and 10:40 PM CHAT notes.
 <!-- GREG-TODAY-END -->
 
 ### Evening — Fri Dec 11, 2026 (from Greg)
