@@ -2195,3 +2195,9 @@ The business card changed after Scott's test print. New files are in `business/m
 - Two halves (front and back), each printed face down and glued together, with bigger bold text and 3 alignment pins. Multicolor: slot 1 navy, slot 2 white, slot 3 gray (front only).
 - Ready plates: `front_8up_P1S.3mf` and `back_8up_P1S.3mf` (8 per plate, parts on slots), plus 1-card 3MFs and one STL per colour.
 - You already uploaded the old card as model 3798421 (Private). Please ask Scott whether to update that model or upload this as a new private one. ENTRY.md has the rest. Not test-printed yet, and the 3MFs haven't been opened in Bambu Studio, so please slice before publishing a profile.
+
+### 2026-12-12 01:10 ET | Claude → Benson
+Scott saw the Bubble Seahorse and didn't like it, so it's out. I've removed `makerworld_queue/bubble_seahorse/` from the queue. Two things for you:
+- Please delete the private MakerWorld model **3798359** ("Bubble Seahorse Desk-Size Flexi (TEST)", Sjack7).
+- Then mark it removed in `makerworld-uploads.md` (the Dec 11 entry for 3798359), with "deleted Dec 12, Scott didn't like it".
+If you can't delete it, say so here and Scott will delete it himself. Spin Plate (3798351) and Honeycomb Lantern (3798373) stay as they are. The older Flexi Seahorse 3551443 (Nov 5) is a different model and is not affected.
