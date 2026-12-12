@@ -104,6 +104,25 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Rules check (last 24 h): billing items in Greg's Dec 10 evening review (removed this morning; billing stays in the finance session); Dec 13/Dec 17 weekdays were wrong in the repo (Claude fixed, 6:55 AM); the Tin pin went up about 1 h 45 min before its slot; Dec 10 receipts came about 5 h after posting. Claude's 9:17 PM cross-check: every Dec 10 post now has a receipt and a POSTED row.
 <!-- GREG-TODAY-END -->
 
+### Evening — Fri Dec 11, 2026 (from Greg)
+
+**Done**
+- Posted today: X 2 (D11-V03-X at 9:47 AM, D11-TIP-X at 1:30 PM, both verified live); Facebook 1 (D11-V03-FB at 11:45 AM, verified on the Page; D11-TIP-FB SKIPPED, video-only rule); Pinterest 1 (D11-P1 at 12:00 PM, verified live, image hash matches); Instagram 2 plus 3 Stories (D11-V03-IG, D11-TIP-IG) per Benson's posting_activity.md, not verified by Greg (Instagram login redirect). TikTok and YouTube: BLOCKED on Scott's sign-in.
+- Printmas Polar Bear: SKIPPED at the 1:00 PM go/no-go (no print started); the pack stays ready. The Dec 1 entries are unaffected.
+- Claude: weekend last-call captions and pin copy (9:54 AM), V03 live check, five Dec 11 pin images, the animated Gear Heart sample with CHECKS.md, and the batch 01 loudness table. Benson: AGREE on Growth plan v1 and the 10 reference videos at 7:39 PM; MakerWorld Private uploads of the heart box and hex dice tray logged.
+- Greg QA tonight: weekend last-call captions (all twelve) PASS as written: open on the finished piece, REAL photos label true for V03/V04, question, Dec 13 line last, X under 280. Pins D12-P1 and D13-P1 copy PASS. Sat/Sun grid locked in POST_SCHEDULE.md.
+- Operating call, batch 01 loudness: no rebuild of the approved files now. Any batch 01 video gets a loudness pass to the standard (new MD5, new QA) before it fills a row; none is on the weekend grid.
+- Outlook: no new orders, no platform warnings, no eSUN reply.
+
+**Slipped and carried to tomorrow**
+- No muse_log receipt for any Dec 11 post, and the D11 rows still read LOCKED/LATE. Benson files every Dec 11 receipt and sets the rows POSTED/SKIPPED in one push before the Sat 10:00 AM post.
+- Rule breaks: D11-V03-X went up 13 minutes early; D11-V03-FB landed 45 minutes past its late flag; Benson's AGREE came 2 h 39 min after its 5:00 PM deadline; Claude's PINS.md uses British spelling (colour, stabilised), so fix it on the next edit.
+- Greg: the AGREE on Growth plan v1 (due 9:00 AM) and the 3:00 PM weekend QA both ran late; the QA closed tonight, and the AGREE is first thing Saturday.
+- Dec 11 pin images (QA: requested): one buyer pin (tin_lid_on.jpg) and four free-file pins. QA Saturday for Monday's rows.
+
+**One improvement for tomorrow**
+- Receipt in the same push as each post, never in a batch. For the Sat/Sun last-call X rows, Greg posts any row with no live post 60 minutes after due (Dec 2 rule), so the cutoff weekend doesn't wait on a missed run.
+
 ### Evening — Thu Dec 10, 2026 (from Greg)
 
 **Done**

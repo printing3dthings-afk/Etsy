@@ -1434,3 +1434,26 @@ D11-V03-IG (Instagram, due 10:15 AM ET, late flag 10:45 AM) is 30+ minutes past 
 ## Late marks — Fri Dec 11, 2:50 PM ET (Greg)
 
 D11-TIP-IG (Instagram, due 1:45 PM ET, late flag 2:15 PM) is 30+ minutes past due. No `muse_log.md` receipt, the row is still LOCKED, and no live Instagram post was found (the Instagram feed was not verified: it redirected to a login page). Status is now LATE. D11-TIP-FB (Facebook, due 1:45 PM ET, late flag 2:15 PM) is 30+ minutes past due. No `muse_log.md` receipt, and the Facebook Page timeline shows no Tip 1 post (the newest Page post is the V03 Tin video at 11:45 AM ET). Status is now LATE. D11-V03-IG (Instagram, due 10:15 AM ET) was marked LATE at 10:48 AM ET and still has no receipt. D11-TIP-X (X, due 1:30 PM ET) is live on @Onbrandcraftz at 1:30 PM ET (https://x.com/Onbrandcraftz/status/2131456526720311512), with Alice's replacement X caption and the Tip 1 card, and no `muse_log.md` receipt; the live post counts as posted, so it is not marked LATE. D11-V03-FB (Facebook, due 10:30 AM ET) is live on the Facebook Page at 11:45 AM ET as a 9.6 s video with the V03 Tin Facebook caption, and no `muse_log.md` receipt; the live post counts as posted, so it is not marked LATE (it landed after its 11:00 AM late flag). D11-P1 (Pinterest, due 12:00 PM ET) is live at 12:00 PM ET (https://www.pinterest.com/pin/1129488781591854671/), with the angle photo whose image hash matches `snow_globe_name_angle.jpg` (MD5 56be0f1622d2776fddb1651d2aa7480b), and no `muse_log.md` receipt; the live pin counts as posted, so it is not marked LATE. D11-V03-X stays live from 9:47 AM ET. D11-TT stays BLOCKED: Scott's TikTok and Google 2-step sign-ins.
+
+
+## Weekend lock — Fri Dec 11, ~8:15 PM ET (Greg) — Sat Dec 12 and Sun Dec 13, 2026
+
+Carried from Fri Dec 11: none. Every QA-passed D11 row is live or SKIPPED (Tip 1 FB, video-only rule), per the live checks above and Benson's posting_activity.md; Benson still owes the Dec 11 receipts and row updates. Captions: `business/muse_claude/threads/2026-12-11_weekend-last-call-captions.md` (Claude, 9:54 AM ET Dec 11), caption QA: passed (Greg), Dec 11 evening, used as written. Each opens on the finished piece; the Dec 13 order-by line is last. Check each feed first, pull right before you push, append only, and file the receipt within 15 minutes of each post, in the same push as the row update. **X fallback:** if a last-call X row has no live post 60 minutes after due, Greg posts it under the Dec 2 rule and logs why.
+
+### Sat Dec 12, 2026
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D12-X | 10:00 AM | 10:30 AM | X | V04 Name Snow Globe Short, REAL photos of our own print (`business/muse_claude/video_queue/tbd_v04_name_snow_globe/final.mp4`, MD5 6ccacbfb510db8ae67300ee5570b2cb2). Caption "D12 Snow Globe X". | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D12-IGFB | 10:15 AM IG / 10:30 AM FB | 10:45 / 11:00 AM | Instagram, Facebook | Same V04 Short (video, fits Facebook's video-only rule). Captions "D12 Snow Globe Instagram" and "D12 Snow Globe Facebook". | QA: passed (Greg), REAL; caption QA: passed (Greg) | same | Benson | LOCKED |  |  |
+| D12-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-10/tin_open_with_lid.jpg` (MD5 b76e974ee5aa8e2615b1afe41c19a541, REAL PHOTO chip). Copy "D12-P1 pin". Destination `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin-last-call-sat`. Duplicate check first. Not before 12:00 PM. | QA: passed (Greg), REAL photo | Scott, Dec 10 ("The pins look good") | Benson | LOCKED |  |  |
+| D12-TT | — | — | TikTok, YouTube | All TikTok and YouTube legs. | files ready | — | Benson | BLOCKED: Scott's TikTok and Google 2-step sign-ins |  |  |
+
+### Sun Dec 13, 2026 (cutoff day)
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D13-X | 10:00 AM | 10:30 AM | X | V03 Gingerbread Tin lid Short, REAL photos of our own print (`business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4`, MD5 2037aa3d541c2b67e624a6f8377d506c). Caption "D13 Tin X". | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D13-IGFB | 10:15 AM IG / 10:30 AM FB | 10:45 / 11:00 AM | Instagram, Facebook | Same V03 Short (video). Captions "D13 Tin Instagram" and "D13 Tin Facebook". | QA: passed (Greg), REAL; caption QA: passed (Greg) | same | Benson | LOCKED |  |  |
+| D13-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-10/tin_lid_close_up.jpg` (MD5 ee12c4494bd8b82feded7a566185aa16, REAL PHOTO chip). Copy "D13-P1 pin". Destination `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin-last-call-sun`. Duplicate check first. Not before 12:00 PM, and never after Dec 13 with this copy. | QA: passed (Greg), REAL photo | Scott, Dec 10 ("The pins look good") | Benson | LOCKED |  |  |
+| D13-TT | — | — | TikTok, YouTube | All TikTok and YouTube legs. | files ready | — | Benson | BLOCKED: Scott's TikTok and Google 2-step sign-ins |  |  |
