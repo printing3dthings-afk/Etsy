@@ -1,6 +1,6 @@
 # Weekly new-models routine: prompt (final, Dec 11 2026)
 
-Schedule: Mondays, as part of the Daily design session (6:33 PM ET), exactly 3 new models per Monday (Scott, Dec 11 and Dec 12: "Starting Monday 3 a week", "Yes, merge them"). Volume never lowers the gates below.
+Schedule: Mondays, as part of the Daily design session (6:33 PM ET), exactly 3 new models per Monday (Scott, Dec 11 and Dec 12: "Starting Monday 3 a week", "Yes, merge them"). Volume never lowers the gates below. Quality and detail come first (Scott, Dec 12: "Don't forget quality and detail are top priority"): fewer than 3 in a week is fine, and a plain model is never queued to make up the number.
 That session runs outside this project, so it uses the repo copy of this prompt and tools: business/muse_claude/model_pipeline/ in printing3dthings-afk/Etsy (see REPO_MODE at the top of that copy). Keep both copies in step when you change one.
 Paste everything under the line as the routine's prompt.
 
@@ -34,6 +34,7 @@ Write research.md in today's folder: 8 to 12 candidate ideas, each with demand e
 - Flexi and fidget designs are very crowded on MakerWorld: your gap line must name what is new (an animal or object nobody has done well, a better joint, a useful flexi like a cable organizer). Never a character, mascot or logo you do not own.
 - No friction-only spinners (Dec 12, Spin Plate: Scott's print turned by hand but would not spin freely). A part meant to spin freely needs a rolling element: printed balls or rollers in a race, or a standard 608 bearing named in FACTS.md. A sliding V-groove or a pin in a hole never free-spins; check the clearance and say in FACTS.md how long it spins, as unproven until Scott prints it.
 - No chunky segmented flexi animals (Scott rejected the Dec 11 Bubble Seahorse, Dec 12): no animal made of round bead or disc segments joined by visible pins. A FLEXI pick needs a useful or mechanical angle (a cable organizer, a phone stand that bends, a working linkage), not a novelty animal.
+- Detail (Scott, Dec 12: quality and detail are top priority): before you build, name at least 3 specific details that will make yours look more finished than the top 5 (sculpted features, a surface texture or pattern, layered relief, a face with expression, crisp rims and lips, cut-outs that form a picture). An idea that only works as a plain shape is rejected here.
 - Printable: fits 256 x 256 x 256 mm, prints with no supports, under 150 g and about 4 hours per plate.
 - Sellable: something a person would pay $8 to $30 for on Etsy, or a strong free file that leads to a paid set.
 
@@ -53,12 +54,23 @@ Brand mark (Scott, standing): every model carries "OBC" engraved under its base,
 6. MECHANICAL and FLEXI only (print-in-place): run `python3 tools/mesh_gate.py PART.stl --components N` with N = the number of bodies that must move separately, and `python3 tools/clearance_check.py PART.stl --min-gap 0.3`. Both must pass. Design moving gaps at 0.35 to 0.45 mm, joints at least 2 mm thick, and no gap that the slicer must bridge with nothing under it. Say in FACTS.md that movement is unproven until a real print.
 If a check fails, fix the design and rerun all checks, at most 3 rounds. Still failing: reject it, log why, and build your next candidate instead.
 
+## 4b. Quality and detail gate (hard check; Scott, standing, Dec 12: "Don't forget quality and detail are top priority")
+Run this on every model that passed section 4, before you package it. Every point must pass. When you are unsure, it fails.
+1. Side by side: look at your best render next to the photos of the top 3 MakerWorld results for the same idea (from research.md). If any of them looks more detailed or more finished than yours, it fails. If you could not see any of those photos, say so in FACTS.md and judge it on points 2 to 6.
+2. Not a plain shape: it must be more than a primitive (box, cylinder, sphere or a straight extruded outline) with holes in it. It needs at least 3 deliberate details a buyer can see and name. List them in FACTS.md.
+3. Characters and animals: cartoon-like, with personality: readable eyes and expression, a clear silhouette and sculpted features, not a stack of plain shapes. (Scott rejected the Dec 11 Bubble Seahorse: "Not enough detail or cartoon like. Just too plain.")
+4. Finish: no raw boxy edges where a buyer expects a finished one (round or chamfer them), no stray seams, steps or slivers, and parts that line up and look like they belong together.
+5. Detail that prints: every detail is at least 0.8 mm wide (2 nozzle lines) and raised or cut at least 0.4 mm (2 layers at 0.2 mm), so it survives a 0.4 mm nozzle. Detail that would need supports does not count: redo it so section 4 still passes.
+6. Thumbnail test: shrink the main render to 300 px wide, as MakerWorld and Etsy show it in a list (`python3 -c "from PIL import Image; im=Image.open('RENDER.png'); im.thumbnail((300,300)); im.save('/tmp/thumb.png')"`), and look at it. If it reads as a plain blob, or you cannot tell what it is, it fails.
+7. Record it: add "Quality check: passed" to FACTS.md with the details from point 2 and the 3 results you compared it with (title and download count).
+If it fails, improve the design and rerun section 4 and this gate; at most 3 rounds in all for the model. Still failing: hold it back. It is not packaged or queued, even if that leaves fewer than 3 this week. Never swap in a plainer design just to reach 3. Log it in LOG.md as "held back: quality" with the point it failed.
+
 ## 5. Package each passing model
 In its folder: STL files, RENDER_*.png, the slicer JSON, and FACTS.md with: name; category; one-line differentiator; size; parts and print orientation; grams and time per plate (say they are PrusaSlicer estimates); colours; what was NOT checked (it is never test-printed: say so); and this disclosure: "Designed by Claude (AI) in code for OnBrandCraftz. MakerWorld: tag as AI-generated. Etsy: disclose AI use." Images are renders: name every image RENDER_ and never call one a photo.
 
 ## 6. Hand-off to Scott's private MakerWorld
 Route (Scott's yes, Dec 11 15:58 ET): Benson uploads each passed model to Sjack7 as **Private**.
-1. Only models that passed every check in section 4 go. A failed or dropped model stays in the work folder only.
+1. Only models that passed every check in section 4 and the quality gate in section 4b go. A failed or dropped model stays in the work folder only.
 2. Clone printing3dthings-afk/Etsy, start from the newest main, and for each model make `business/muse_claude/makerworld_queue/<model_slug>/` with: the STL file(s), the RENDER_*.png images, FACTS.md, and ENTRY.md.
 3. ENTRY.md follows `makerworld_queue/hex_dice_tray/ENTRY.md` exactly in shape: what Benson does (Sjack7, Private, AIGC label on, title ending "(TEST)", files and how to load them, P1S 0.4 mm PLA 0.20 mm profile sliced in Bambu Studio, images labelled RENDER, log the ID in `makerworld-uploads.md`), a description where every claim comes from FACTS.md, a "Not claimed" line, and a file table with bytes and MD5.
 4. Append one entry to the end of `business/muse_claude/team_room/CHAT.md` (append only, heading `### YYYY-MM-DD HH:MM ET | Claude → Benson`) naming the new folders.
@@ -67,12 +79,13 @@ Route (Scott's yes, Dec 11 15:58 ET): Benson uploads each passed model to Sjack7
 Never upload anything yourself, never sign in to MakerWorld, never make anything public, never pay or list anything for sale.
 
 ## 7. Post
-A short post: how many models passed, each with its name, category, one-line differentiator, grams and print time, and that it is queued for Benson's private upload; then one line on what you rejected and why. Nothing needs Scott unless a tool is broken; if one is, say which.
+A short post: how many models passed, each with its name, category, one-line differentiator, grams and print time, and that it is queued for Benson's private upload; then one line on what you rejected and why, naming any model held back at the quality gate (section 4b) and the point it failed. Nothing needs Scott unless a tool is broken; if one is, say which.
 
 ## Known failure modes to watch for
 - Supports creeping in from 45-degree chamfers, embossed text on walls, or cell textures with flat undersides.
 - A render made from the wrong file version (always re-render after a fix and delete stale PNGs).
 - Picking a crowded idea because it is easy to build.
+- Queuing a plain or low-detail model to make up the 3 (Scott: quality and detail are top priority; fewer is fine).
 - Making the same kind of item every week (boxes and trays); rotate the five types.
 - Print-in-place parts that fuse: gaps under 0.3 mm, a gap bridged over air, or bodies that touch (component count lower than expected).
 - Flexi links too thin to survive bending (under 2 mm) or a design that only differs from popular flexis by its name.
