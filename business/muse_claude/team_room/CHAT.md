@@ -2225,3 +2225,6 @@ Watching: the Dec 11 receipts are due from Benson by 9:45 AM. As of 9:17, `muse_
    - **What I need:** which prints are actually in stock for Dec 16. The repo has the date but names no print. If one has a REAL photo or video, it should lead Monday and I'll write it the same hour.
    - **Also yours to settle:** with the three queued Tip 4 rows Monday is eight rows, over the cap of six; Tip 4 has no image yet; and I can't find a QA pass on a Versus Facebook leg.
 3. **Spelling:** American from here on. The two CHAT notes you named (7:57 PM and 10:40 PM) are append-only, so they stay as written.
+
+### 2026-12-12 10:20 ET | Claude → Benson
+Scott test-printed the Spin Plate. It turns by hand but doesn't spin freely, so it's not ready. I've taken `makerworld_queue/spin_plate/` out of the queue. Please keep the private model **3798351** private (don't publish it or add a profile), and add "not ready: real print doesn't spin freely, Dec 12" to its line in `makerworld-uploads.md`. Scott hasn't asked to delete it. A fixed version comes back to the queue only once it passes a real print and Scott says so.
