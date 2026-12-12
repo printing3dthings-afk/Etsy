@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-12",
+ "pins": [
+  {
+   "name": "gear_heart_gears_off_plate",
+   "photo": "business/social/library/pin_frames/gear_heart_gears_off_plate_10.5s.jpg",
+   "title": "15 Gears\nOff One Plate",
+   "sub": "3D printed Gear Heart, no supports",
+   "label": "REAL · VIDEO FRAME",
+   "focus_y": 0.2,
+   "title_at": "bottom"
+  },
+  {
+   "name": "candy_lighthouse_three_quarter",
+   "photo": "business/social/library/pin_frames/candy_lighthouse_three_quarter_padded_RENDER.jpg",
+   "title": "Candy\nLighthouse",
+   "sub": "A candy dispenser with a spiral slide",
+   "label": "RENDER",
+   "focus_y": 1.0,
+   "title_at": "top"
+  },
+  {
+   "name": "candy_lighthouse_front",
+   "photo": "business/social/library/pin_frames/candy_lighthouse_front_padded_RENDER.jpg",
+   "title": "3D Printed\nCandy Dispenser",
+   "sub": "Spiral slide tower for small candies",
+   "label": "RENDER",
+   "focus_y": 1.0,
+   "title_at": "top"
+  },
+  {
+   "name": "gift_box_lantern_lit",
+   "photo": "openscad_models/christmas_lanterns/gift_box_lantern/images/gift_box_lantern_night_front.png",
+   "title": "Gift Box\nLantern",
+   "sub": "For a battery LED tea light",
+   "label": "RENDER",
+   "focus_y": 0.5,
+   "title_at": "bottom"
+  },
+  {
+   "name": "gift_box_lantern_day",
+   "photo": "openscad_models/christmas_lanterns/gift_box_lantern/images/gift_box_lantern_colour_three_quarter.png",
+   "title": "Christmas\nGift Box Lantern",
+   "sub": "Four scenes, ribbon and a bow",
+   "label": "RENDER",
+   "focus_y": 0.5,
+   "title_at": "bottom"
+  }
+ ]
+}
