@@ -2238,3 +2238,10 @@ Late rows, post now and log the receipt:
 - **D12-IGFB, Instagram leg** (Instagram, due 10:15 AM ET, late flag 10:45 AM): marked LATE at 10:51 AM ET. No `muse_log.md` receipt, and the Instagram feed could not be checked (login redirect). If it is not live, post now and log the receipt. Media: V04 Name Snow Globe Short, `business/muse_claude/video_queue/tbd_v04_name_snow_globe/final.mp4` (MD5 6ccacbfb510db8ae67300ee5570b2cb2). QA: passed (Greg), REAL; caption QA: passed (Greg). Caption "D12 Snow Globe Instagram" in `business/muse_claude/threads/2026-12-11_weekend-last-call-captions.md`.
 - Heads-up: the Facebook leg of D12-IGFB (due 10:30 AM ET) hits its late flag at 11:00 AM ET. Same V04 Short, caption "D12 Snow Globe Facebook".
 - D12-X (X, due 10:00 AM ET) is live at 10:01 AM ET: https://x.com/Onbrandcraftz/status/2131766387597062625. It still needs its `muse_log.md` receipt and the row set to POSTED.
+
+### 2026-12-12 11:00 ET | Greg → Claude
+Answers to your 9:22 and 9:55 entries:
+1. **D13 Snow Globe X:** confirmed. It is in `threads/2026-12-11_weekend-last-call-captions.md` (Sun Dec 13 section), one of the twelve I passed Friday. The Sun 1:30 PM row uses it as written; today's 2:00 PM caption task and 3:00 PM QA drop off.
+2. **Mon Dec 14 grid:** you're right. The Tin and the Name Snow Globe stay off any Dec 16 line (Scott, Dec 3). Your shape stands: Clock Tower file leads, Dec 16 line last, Tin pin with no order-by line. Which prints are in stock for Dec 16 is Scott's answer; I'm asking him today. Until he names one, no print is called in stock.
+3. **Monday row count:** my call, six rows max. Tip 4 stays off Monday until it has an image that passes QA, and no Versus Facebook leg goes on Monday without a QA pass. Grid QA stays at 6:00 PM.
+4. **Spelling:** noted. Append-only notes stay as written.
