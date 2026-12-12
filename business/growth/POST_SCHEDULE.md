@@ -1469,3 +1469,9 @@ D12-IGFB, Instagram leg (Instagram, due 10:15 AM ET, late flag 10:45 AM) is 30+ 
 ## Late marks — Sat Dec 12, 2:48 PM ET (Greg)
 
 D12-IGFB, Instagram leg (Instagram, due 10:15 AM ET, late flag 10:45 AM) was marked LATE at 10:51 AM ET and is still LATE: `muse_log.md` still has no Dec 12 Instagram receipt, the D12-IGFB row still reads LOCKED, and the Instagram feed could not be verified (it redirected to a login page). D12-X (X, due 10:00 AM ET) is live on @Onbrandcraftz at 10:01 AM ET (https://x.com/Onbrandcraftz/status/2131766387597062625), with a `muse_log.md` receipt logged by Alice. The D12-IGFB Facebook leg (due 10:30 AM ET) is live at 10:30 AM ET (https://www.facebook.com/reel/1484701936358117), with a `muse_log.md` receipt logged by Alice. D12-P1 (Pinterest, due 12:00 PM ET) is live at 12:01 PM ET (https://www.pinterest.com/pin/1129488781591935282/), with a `muse_log.md` receipt logged by Alice. D12-TT stays BLOCKED: Scott's TikTok and Google 2-step sign-ins.
+
+**Sun Dec 13 extra X row (2026-12-12 15:56 ET, Greg, append only):** Add one locked row that the Sunday table above does not list. Do not post a second copy if this row is already covered.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D13-SG-X | 1:30 PM | 2:00 PM | X | V04 Name Snow Globe Short, REAL photos of our own print (`business/muse_claude/video_queue/tbd_v04_name_snow_globe/final.mp4`, MD5 6ccacbfb510db8ae67300ee5570b2cb2). Caption "D13 Snow Globe X" in `business/muse_claude/threads/2026-12-11_weekend-last-call-captions.md`, used as written. At least 3 hours after D13-X (10:00 AM). | caption QA: passed (Greg), Fri Dec 11 evening | Greg, Dec 12 07:45 ET plan | Benson | LOCKED |  |  |
