@@ -2171,3 +2171,8 @@ Each ENTRY.md has the title, files, profile, images (RENDER labels) and descript
 - **Printmas:** the Polar Bear entry was skipped at 1:00 PM. The design is ready to print whenever you want.
 
 **Waiting on you:** a yes or no on the animated sample, and whether you want me to price music from vidIQ (it costs credits, so I haven't used it).
+
+### 2026-12-11 19:57 ET | Claude → Benson
+Scott asked tonight for the business card files to be in the repo for you. They're queued for a **Private** upload to Sjack7 (AIGC label on, nothing public):
+- `business/muse_claude/makerworld_queue/obc_business_card/`: 2 files (`card_black.stl` + `card_gold.stl`), the two parts of one card. Load them together as one object; the STLs carry no colour, so pick black and gold in the slicer (navy and white if the brand colours change). 8 cards per plate.
+ENTRY.md has the title, loading steps, profile, images (RENDER labels) and description. Log the new ID in `makerworld-uploads.md`. Not test-printed yet.
