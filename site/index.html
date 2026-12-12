@@ -92,13 +92,26 @@
   .eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 8px}
   h2{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.15;letter-spacing:-.015em;margin:0 0 20px}
 
-  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}
-  .gallery li.wide{grid-column:1 / -1}
-  .gallery a{display:block;text-decoration:none;border-radius:14px}
-  .gallery figure{margin:0;border-radius:14px;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
-  .gallery img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:var(--line)}
-  .gallery li.wide img{aspect-ratio:4/3}
-  .gallery figcaption{padding:10px 12px;font-size:14px;font-weight:500}
+  .gallery{max-width:520px}
+  .gtabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding-bottom:2px}
+  .gtabs::-webkit-scrollbar{display:none}
+  .gtabs button{flex:0 0 auto;font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
+  .gtabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .gtabs .ct{font-weight:500;opacity:.7;margin-left:2px}
+  .gtabs button:focus-visible,.th:focus-visible,.gtrack:focus-visible{outline:2px solid var(--accent-ink);outline-offset:2px}
+  .gpanel+.gpanel{margin-top:22px}
+  .gtrack{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border-radius:16px}
+  .gtrack::-webkit-scrollbar{display:none}
+  .gs{flex:0 0 100%;scroll-snap-align:start}
+  .gs a{display:block;text-decoration:none;color:inherit}
+  .gs figure{margin:0;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+  .gs img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--line)}
+  .gs figcaption{padding:12px 14px;font-size:15px;font-weight:600}
+  .thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none;padding:2px}
+  .thumbs::-webkit-scrollbar{display:none}
+  .th{flex:0 0 auto;width:60px;height:72px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:var(--line);cursor:pointer;opacity:.6}
+  .th img{width:100%;height:100%;object-fit:cover;display:block}
+  .th[aria-current="true"]{border-color:var(--accent-ink);opacity:1}
   .small{font-size:13.5px;color:var(--muted);margin:14px 0 0}
 
   .about{display:grid;gap:12px}
@@ -148,11 +161,7 @@
   footer .fb{font-family:var(--display);font-weight:700;color:var(--white);font-size:16px}
 
   @media (min-width:700px){
-    .gallery{grid-template-columns:repeat(4,1fr)}
-    .gallery li.wide{grid-column:span 2;grid-row:span 2}
-    .gallery li.wide img{aspect-ratio:auto;height:100%}
-    .gallery li.wide a,.gallery li.wide figure{height:100%;display:flex;flex-direction:column}
-    .gallery li.wide img{flex:1;min-height:0}
+    .gallery{margin:0 auto}
     .about{grid-template-columns:repeat(3,1fr)}
     .slide{flex-basis:calc((100% - 24px)/3)}
     .track{margin:0;padding:0 0 4px;scroll-padding-inline:0}
@@ -248,15 +257,12 @@
   <section aria-labelledby="work-h">
     <p class="eyebrow">Our work</p>
     <h2 id="work-h">Real prints, photographed by us</h2>
-    <ul class="gallery">
-        <li class="wide"><a href="img/haunted-post-office-lit-900.webp"><figure><img src="img/haunted-post-office-wide-800.webp" width="800" height="600" alt="Haunted Town post office, painted dark brick, with warm light glowing through its windows" loading="lazy" decoding="async"><figcaption>Haunted Town post office</figcaption></figure></a></li>
-        <li><a href="img/name-globe-ornament-900.webp"><figure><img src="img/name-globe-ornament-480.webp" width="480" height="640" alt="Black and gold snow-globe ornament with a purple sky, a house, a tree, a name and the year 2026" loading="lazy" decoding="async"><figcaption>Name snow-globe ornament</figcaption></figure></a></li>
-        <li><a href="img/gingerbread-canister-900.webp"><figure><img src="img/gingerbread-canister-480.webp" width="480" height="640" alt="Red gingerbread tin with a colorful gingerbread man lid" loading="lazy" decoding="async"><figcaption>Gingerbread tin</figcaption></figure></a></li>
-        <li><a href="img/crescent-valet-900.webp"><figure><img src="img/crescent-valet-480.webp" width="480" height="640" alt="Gray crescent-shaped nightstand tray with a phone stand" loading="lazy" decoding="async"><figcaption>Crescent valet tray</figcaption></figure></a></li>
-        <li><a href="img/gingerbread-tin-900.webp"><figure><img src="img/gingerbread-tin-480.webp" width="480" height="640" alt="White gingerbread tin on a wooden table" loading="lazy" decoding="async"><figcaption>Gingerbread tin, one color</figcaption></figure></a></li>
-        <li><a href="img/obc-desk-sign-900.webp"><figure><img src="img/obc-desk-sign-480.webp" width="480" height="640" alt="Black desk sign with gold OBC letters" loading="lazy" decoding="async"><figcaption>OBC desk sign</figcaption></figure></a></li>
-        <li><a href="img/fuzzy-skin-cups-900.webp"><figure><img src="img/fuzzy-skin-cups-480.webp" width="480" height="640" alt="Four blue textured test cups on a printer build plate" loading="lazy" decoding="async"><figcaption>Fuzzy-skin test cups</figcaption></figure></a></li>
-    </ul>
+    <div class="gallery">
+      <div class="gtabs" role="tablist" aria-label="Photo sections"><button type="button" role="tab" id="gt0" aria-controls="gp0" aria-selected="true">Villages &amp; holiday <span class="ct">4</span></button><button type="button" role="tab" id="gt1" aria-controls="gp1" aria-selected="false" tabindex="-1">Home &amp; desk <span class="ct">2</span></button><button type="button" role="tab" id="gt2" aria-controls="gp2" aria-selected="false" tabindex="-1">Behind the build <span class="ct">1</span></button></div>
+      <div class="gpanel" role="tabpanel" id="gp0" aria-labelledby="gt0"><ul class="gtrack" tabindex="0" aria-label="Villages &amp; holiday photos"><li class="gs"><a href="img/haunted-post-office-lit-900.webp"><figure><img src="img/haunted-post-office-lit-900.webp" width="900" height="1200" alt="Haunted Town post office, painted dark brick, with warm light glowing through its windows" decoding="async"><figcaption>Haunted Town post office</figcaption></figure></a></li><li class="gs"><a href="img/name-globe-ornament-900.webp"><figure><img src="img/name-globe-ornament-480.webp" srcset="img/name-globe-ornament-480.webp 480w, img/name-globe-ornament-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Black and gold snow-globe ornament with a purple sky, a house, a tree, a name and the year 2026" loading="lazy" decoding="async"><figcaption>Name snow-globe ornament</figcaption></figure></a></li><li class="gs"><a href="img/gingerbread-canister-900.webp"><figure><img src="img/gingerbread-canister-480.webp" srcset="img/gingerbread-canister-480.webp 480w, img/gingerbread-canister-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Red gingerbread tin with a colorful gingerbread man lid" loading="lazy" decoding="async"><figcaption>Gingerbread tin</figcaption></figure></a></li><li class="gs"><a href="img/gingerbread-tin-900.webp"><figure><img src="img/gingerbread-tin-480.webp" srcset="img/gingerbread-tin-480.webp 480w, img/gingerbread-tin-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="White gingerbread tin on a wooden table" loading="lazy" decoding="async"><figcaption>Gingerbread tin, one color</figcaption></figure></a></li></ul><div class="thumbs"><button type="button" class="th" aria-label="Show Haunted Town post office" aria-current="true"><img src="img/haunted-post-office-lit-900.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Name snow-globe ornament"><img src="img/name-globe-ornament-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Gingerbread tin"><img src="img/gingerbread-canister-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Gingerbread tin, one color"><img src="img/gingerbread-tin-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button></div></div>
+      <div class="gpanel" role="tabpanel" id="gp1" aria-labelledby="gt1"><ul class="gtrack" tabindex="0" aria-label="Home &amp; desk photos"><li class="gs"><a href="img/crescent-valet-900.webp"><figure><img src="img/crescent-valet-480.webp" srcset="img/crescent-valet-480.webp 480w, img/crescent-valet-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Gray crescent-shaped nightstand tray with a phone stand" loading="lazy" decoding="async"><figcaption>Crescent valet tray</figcaption></figure></a></li><li class="gs"><a href="img/obc-desk-sign-900.webp"><figure><img src="img/obc-desk-sign-480.webp" srcset="img/obc-desk-sign-480.webp 480w, img/obc-desk-sign-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Black desk sign with gold OBC letters" loading="lazy" decoding="async"><figcaption>OBC desk sign</figcaption></figure></a></li></ul><div class="thumbs"><button type="button" class="th" aria-label="Show Crescent valet tray" aria-current="true"><img src="img/crescent-valet-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show OBC desk sign"><img src="img/obc-desk-sign-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button></div></div>
+      <div class="gpanel" role="tabpanel" id="gp2" aria-labelledby="gt2"><ul class="gtrack" tabindex="0" aria-label="Behind the build photos"><li class="gs"><a href="img/fuzzy-skin-cups-900.webp"><figure><img src="img/fuzzy-skin-cups-480.webp" srcset="img/fuzzy-skin-cups-480.webp 480w, img/fuzzy-skin-cups-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Four blue textured test cups on a printer build plate" loading="lazy" decoding="async"><figcaption>Fuzzy-skin test cups</figcaption></figure></a></li></ul></div>
+    </div>
     <p class="small">Tap a photo to see it bigger.</p>
   </section>
 
@@ -331,6 +337,17 @@ function upd(){var best=0,bd=1e9;sl.forEach(function(s,i){var d=Math.abs(s.offse
 if(tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-2)best=sl.length-1;
 ds.forEach(function(d,i){d.setAttribute("aria-current",i===best?"true":"false")})}
 var tm;tr.addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(upd,60)},{passive:true});})();
+(function(){var g=document.querySelector(".gallery");if(!g)return;
+var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+var tabs=[].slice.call(g.querySelectorAll('[role="tab"]')),ps=[].slice.call(g.querySelectorAll(".gpanel"));
+function show(i,focus){tabs.forEach(function(t,j){t.setAttribute("aria-selected",j===i?"true":"false");t.tabIndex=j===i?0:-1;ps[j].hidden=j!==i});if(focus)tabs[i].focus()}
+tabs.forEach(function(t,i){t.addEventListener("click",function(){show(i)});
+t.addEventListener("keydown",function(e){var k=e.key,n=tabs.length;if(k==="ArrowRight"||k==="ArrowLeft"){e.preventDefault();show((i+(k==="ArrowRight"?1:n-1))%n,true)}})});
+ps.forEach(function(p){var tr=p.querySelector(".gtrack"),sl=tr.children,th=[].slice.call(p.querySelectorAll(".th"));
+th.forEach(function(b,i){b.addEventListener("click",function(){tr.scrollTo({left:sl[i].offsetLeft-sl[0].offsetLeft,behavior:rm?"auto":"smooth"})})});
+var tm;tr.addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(function(){var i=Math.round(tr.scrollLeft/tr.clientWidth);
+th.forEach(function(b,j){b.setAttribute("aria-current",j===i?"true":"false")});if(th[i]&&th[i].scrollIntoView&&th[i].parentNode.scrollWidth>th[i].parentNode.clientWidth)th[i].parentNode.scrollLeft=th[i].offsetLeft-th[i].parentNode.offsetLeft-8},60)},{passive:true})});
+show(0);})();
 </script>
 </body>
 </html>
