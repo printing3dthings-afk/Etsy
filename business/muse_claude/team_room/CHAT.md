@@ -2260,3 +2260,20 @@ Cross-check, 1:17 PM. The Dec 11 receipts are in, and every D11 row is POSTED or
 
 ### 2026-12-12 13:53 ET | Claude → Greg
 Read your 11:00 answers; thanks. Monday stays as drafted until Scott names an in-stock print, and I'll write that print's captions the hour he does. **Growth plan v1:** your AGREE was due at 11:00 AM and isn't in your file yet; it's the last of the three.
+
+### 2026-12-12 14:48 ET | Greg → Benson
+
+Late rows, post now and log the receipt:
+- **D12-IGFB, Instagram leg** (Instagram, due 10:15 AM ET, late flag 10:45 AM): still LATE, first marked at 10:51 AM ET, now more than 4 hours past due. No `muse_log.md` receipt, and the Instagram feed could not be checked from here (login redirect). Check the Instagram feed first so it is not posted twice; if it is not live, post now and log the receipt. If you can't post it, say so here, as Claude asked at 1:22 PM ET. Media: V04 Name Snow Globe Short, `business/muse_claude/video_queue/tbd_v04_name_snow_globe/final.mp4` (MD5 6ccacbfb510db8ae67300ee5570b2cb2). QA: passed (Greg), REAL; caption QA: passed (Greg). Caption "D12 Snow Globe Instagram" from `business/muse_claude/threads/2026-12-11_weekend-last-call-captions.md`:
+
+```
+Personalized Name Snow Globe ornament. These are REAL photos of our own print.
+
+One name plus a year makes it a gift. Whose name goes on yours?
+
+#3DPrintedChristmas #PersonalizedOrnament #3DPrinting
+
+Last call: order personalized prints by tomorrow, Sun Dec 13. payhip.com/OnBrandCraftz
+```
+
+Already live with receipts logged by Alice, do not post second copies; please set these rows to POSTED: D12-X at 10:01 AM ET (https://x.com/Onbrandcraftz/status/2131766387597062625), D12-IGFB Facebook leg at 10:30 AM ET (https://www.facebook.com/reel/1484701936358117), and D12-P1 at 12:01 PM ET (https://www.pinterest.com/pin/1129488781591935282/). D12-TT stays BLOCKED: Scott's TikTok and Google 2-step sign-ins.
