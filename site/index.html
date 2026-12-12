@@ -22,237 +22,172 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 <style>
-  /* Brand colors (Dec 2026): navy + white, inspired by the Yankees' navy and white.
-     navy #0C2340 | deep navy #071629 | white #FFFFFF | gray #C4CED3 | accent "filament blue" #5AB0FF
-     accent ink (on light backgrounds) #1C5FAF | muted text #5B6B82 */
+  /* Brand colors (Dec 2026), inspired by the Yankees' navy and white.
+     navy #0C2340 | deep navy #071629 | navy-2 #13305A | white #FFFFFF | gray #C4CED3
+     accent #5AB0FF | accent ink on light #1C5FAF | muted text #5B6B82 */
   :root{
-    --navy:#0c2340;--deep:#071629;--navy-2:#13305a;--white:#ffffff;--gray:#c4ced3;
+    --navy:#0c2340;--deep:#071629;--navy-2:#13305a;--white:#fff;--gray:#c4ced3;
     --accent:#5ab0ff;--accent-ink:#1c5faf;
-    --bg:#f3f5f8;--surface:#ffffff;--ink:#0c2340;--muted:#5b6b82;--line:#dfe5ec;
-    --shadow:0 1px 2px rgba(12,35,64,.06),0 12px 32px -12px rgba(12,35,64,.18);
-    --radius:20px;
-    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    --bg:#f5f7fa;--surface:#fff;--ink:#0c2340;--muted:#5b6b82;--line:#e1e7ee;
     --display:"Space Grotesk",Inter,system-ui,sans-serif;
   }
   @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#071629;--surface:#0f2140;--ink:#ffffff;--muted:#a9b7c9;--line:#1d3558;--accent-ink:#5ab0ff;
-      --shadow:0 1px 2px rgba(0,0,0,.3),0 14px 34px -14px rgba(0,0,0,.6);
-    }
+    :root{--bg:#071629;--surface:#0f2140;--ink:#fff;--muted:#a9b7c9;--line:#1d3558;--accent-ink:#5ab0ff}
   }
   *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);min-height:100dvh;counter-reset:layer}
-  a{-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5}
   img{max-width:100%;display:block}
+  a{color:inherit;-webkit-tap-highlight-color:transparent}
   :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 
-  /* ---------- Hero ---------- */
-  .hero{position:relative;overflow:hidden;color:var(--white);background:radial-gradient(700px 360px at 85% 10%,rgba(90,176,255,.20),transparent 65%),linear-gradient(170deg,#0f2b4f 0%,var(--navy) 45%,var(--deep) 100%)}
-  .hero::before{ /* build-plate grid */
-    content:"";position:absolute;inset:0;pointer-events:none;opacity:.09;
-    background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:28px 28px;
-    -webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 10%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 30%,#000 10%,transparent 75%)}
-  .hero::after{ /* stepped "layer" edge into the page */
-    content:"";position:absolute;left:0;right:0;bottom:0;height:18px;
-    background:linear-gradient(var(--bg),var(--bg)) center bottom/100% 6px no-repeat,linear-gradient(var(--bg),var(--bg)) center bottom 6px/84% 6px no-repeat,linear-gradient(var(--bg),var(--bg)) center bottom 12px/62% 6px no-repeat}
-  .hero-in{position:relative;max-width:1040px;margin:0 auto;padding:28px 20px 30px;display:grid;gap:8px;align-items:center}
-  .brand{display:flex;align-items:center;gap:10px}
-  .mark{width:44px;height:44px;border-radius:12px;background:var(--white);display:grid;place-items:center;flex:0 0 auto;box-shadow:0 8px 24px rgba(0,0,0,.3)}
-  .mark svg{width:30px;height:30px}
-  .brand-name{font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.02em}
-  .brand-name small{display:block;font-family:var(--mono);font-weight:500;font-size:10.5px;letter-spacing:.14em;color:var(--gray);text-transform:uppercase;margin-top:2px}
-  h1{font-family:var(--display);font-weight:700;font-size:clamp(34px,9.6vw,58px);line-height:1;letter-spacing:-.025em;margin:22px 0 0}
-  h1 .soft{color:var(--gray)}
-  .tagline{margin:14px 0 0;max-width:36ch;font-size:16px;line-height:1.55;color:#d6dee6}
-  .tagline strong{color:var(--white);font-weight:600}
-  .chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0;list-style:none}
-  .chips li{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:#d6dee6;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);border-radius:999px;padding:6px 10px}
-  .chips li b{color:var(--accent);font-weight:600}
-
-  .shop{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:8px;margin:22px 0 0;max-width:520px}
-  .shop a{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:10px;min-height:92px;padding:13px 13px 12px;border-radius:16px;text-decoration:none;color:var(--white);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);transition:transform .15s ease,background .15s ease}
-  .shop a.primary{background:var(--accent);border-color:var(--accent);color:var(--navy);box-shadow:0 10px 28px -8px rgba(90,176,255,.6)}
-  @media (hover:hover){.shop a:hover{transform:translateY(-2px);background:rgba(255,255,255,.12)}.shop a.primary:hover{background:#7cc1ff}}
-  .shop a:active{transform:scale(.98)}
-  .shop svg{width:24px;height:24px}
-  .shop b{display:block;font-size:16px;font-weight:600;line-height:1.1}
-  .shop small{display:block;font-size:12px;line-height:1.25;opacity:.85;margin-top:3px}
-  .shop a.primary small{opacity:1}
-
-  .art{position:relative;margin:6px -6px -10px}
-  .printer{display:block;width:100%;max-width:460px;height:auto;margin:0 auto}
+  /* Hero */
+  .hero{color:var(--white);background:radial-gradient(640px 320px at 85% 0%,rgba(90,176,255,.16),transparent 70%),linear-gradient(170deg,#0f2b4f 0%,var(--navy) 50%,var(--deep) 100%)}
+  .hero .wrap{display:grid;gap:8px;align-items:center;padding-top:24px;padding-bottom:28px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:.01em}
+  .mark{width:36px;height:36px;border-radius:10px;background:var(--white);display:grid;place-items:center}
+  .mark svg{width:24px;height:24px}
+  h1{font-family:var(--display);font-weight:700;font-size:clamp(32px,8.4vw,52px);line-height:1.04;letter-spacing:-.025em;margin:36px 0 0}
+  .lede{margin:14px 0 0;max-width:34ch;font-size:17px;line-height:1.5;color:#d3dce6}
+  .shop{display:grid;gap:10px;margin:26px 0 0;max-width:440px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 20px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;transition:background .15s ease}
+  .btn svg{width:20px;height:20px}
+  .btn.primary{background:var(--accent);color:var(--navy)}
+  .btn.ghost{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.35)}
+  .shop .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media (hover:hover){.btn.primary:hover{background:#7cc1ff}.btn.ghost:hover{background:rgba(255,255,255,.08)}}
+  .art{margin:8px auto -6px;width:100%;max-width:280px;opacity:.95}
+  .printer{display:block;width:100%;height:auto}
   .part .ly{transform-box:fill-box;transform-origin:center}
-  .nz-y,.nz-x{will-change:transform}
   @keyframes l0{0%,3%{opacity:0;transform:scaleX(.15)}8%,86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(1)}}
-  .anim .ly0{animation:l0 10s linear infinite}
+  .anim .ly0{animation:l0 16s linear infinite}
   @keyframes l1{0%,10%{opacity:0;transform:scaleX(.15)}15%,86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(1)}}
-  .anim .ly1{animation:l1 10s linear infinite}
+  .anim .ly1{animation:l1 16s linear infinite}
   @keyframes l2{0%,17%{opacity:0;transform:scaleX(.15)}22%,86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(1)}}
-  .anim .ly2{animation:l2 10s linear infinite}
+  .anim .ly2{animation:l2 16s linear infinite}
   @keyframes l3{0%,24%{opacity:0;transform:scaleX(.15)}29%,86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(1)}}
-  .anim .ly3{animation:l3 10s linear infinite}
+  .anim .ly3{animation:l3 16s linear infinite}
   @keyframes l4{0%,31%{opacity:0;transform:scaleX(.15)}36%,86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(1)}}
-  .anim .ly4{animation:l4 10s linear infinite}
+  .anim .ly4{animation:l4 16s linear infinite}
   @keyframes l5{0%,38%{opacity:0;transform:scaleX(.15)}43%,86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(1)}}
-  .anim .ly5{animation:l5 10s linear infinite}
+  .anim .ly5{animation:l5 16s linear infinite}
   @keyframes l6{0%,45%{opacity:0;transform:scaleX(.15)}50%,86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(1)}}
-  .anim .ly6{animation:l6 10s linear infinite}
+  .anim .ly6{animation:l6 16s linear infinite}
   @keyframes l7{0%,52%{opacity:0;transform:scaleX(.15)}57%,86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(1)}}
-  .anim .ly7{animation:l7 10s linear infinite}
+  .anim .ly7{animation:l7 16s linear infinite}
   @keyframes l8{0%,59%{opacity:0;transform:scaleX(.15)}64%,86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(1)}}
-  .anim .ly8{animation:l8 10s linear infinite}
+  .anim .ly8{animation:l8 16s linear infinite}
   @keyframes l9{0%,66%{opacity:0;transform:scaleX(.15)}71%,86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(1)}}
-  .anim .ly9{animation:l9 10s linear infinite}
+  .anim .ly9{animation:l9 16s linear infinite}
   @keyframes nz{0%{transform:translateY(46px)}3%,10%{transform:translateY(46px)}10%,17%{transform:translateY(37px)}17%,24%{transform:translateY(28px)}24%,31%{transform:translateY(19px)}31%,38%{transform:translateY(10px)}38%,45%{transform:translateY(1px)}45%,52%{transform:translateY(-8px)}52%,59%{transform:translateY(-17px)}59%,66%{transform:translateY(-26px)}66%,86%{transform:translateY(-35px)}93%{transform:translateY(-6px)}100%{transform:translateY(46px)}}
-  .anim .nz-y{animation:nz 10s ease-in-out infinite}
-  @keyframes sweep{from{transform:translateX(-34px)}to{transform:translateX(34px)}}
-  .anim .nz-x{animation:sweep .7s ease-in-out infinite alternate}
+  .anim .nz-y{animation:nz 16s ease-in-out infinite}
+  @keyframes sweep{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+  .anim .nz-x{animation:sweep 1.2s ease-in-out infinite alternate}
 
-  @media (min-width:860px){
-    .hero-in{grid-template-columns:1.1fr .9fr;padding:40px 28px 48px;gap:24px}
-    .art{margin:0}
-    .printer{max-width:480px}
-  }
+  /* Holiday line (removes itself after the last ship day) */
+  .holiday{background:var(--navy-2);color:#e8eef4;font-size:14px}
+  .holiday .wrap{padding-top:11px;padding-bottom:11px;text-align:center}
+  .holiday a{color:var(--white);font-weight:600;text-decoration-color:var(--accent);text-underline-offset:3px}
 
-  /* ---------- Page ---------- */
-  .wrap{max-width:620px;margin:0 auto;padding:6px 18px 40px}
-  section{margin-top:34px;counter-increment:layer}
-  .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 2px 12px}
-  h2{font-family:var(--display);font-size:22px;line-height:1.1;letter-spacing:-.01em;margin:0;font-weight:700;color:var(--ink)}
-  h2::before{content:"LAYER " counter(layer,decimal-leading-zero);display:block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;font-weight:600;color:var(--accent-ink);margin-bottom:6px}
-  .section-head span{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--muted);white-space:nowrap;padding-bottom:2px}
+  /* Sections */
+  section{padding:48px 0 0}
+  .eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 8px}
+  h2{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.15;letter-spacing:-.015em;margin:0 0 20px}
 
-  .note{margin:22px 0 0;display:flex;gap:11px;align-items:flex-start;background:var(--navy);color:#e8eef4;border-radius:16px;padding:14px 15px;box-shadow:var(--shadow)}
-  .note svg{flex:0 0 auto;margin-top:1px;color:var(--accent)}
-  .note p{margin:0;font-size:13.5px;line-height:1.5}
-  .note p strong{color:var(--white)}
-
-  .feature{display:grid;grid-template-columns:42% 1fr;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
-  .feature img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
-  .feature .body{padding:16px;display:flex;flex-direction:column;justify-content:center;gap:6px}
-  .feature .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--accent-ink)}
-  .feature .title{font-family:var(--display);font-size:20px;font-weight:700;line-height:1.15}
-  .feature .desc{font-size:13.5px;line-height:1.45;color:var(--muted)}
-  .feature .cta{margin-top:6px;align-self:flex-start;font-size:13.5px;font-weight:600;background:var(--navy);color:var(--white);padding:9px 14px;border-radius:999px}
-  @media (prefers-color-scheme: dark){.feature .cta{background:var(--accent);color:var(--navy)}}
-
-  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0;padding:0;list-style:none}
-  .gallery li{margin:0}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}
   .gallery li.wide{grid-column:1 / -1}
-  .gallery a{display:block;text-decoration:none;color:inherit;border-radius:16px}
-  .gallery figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);transition:transform .15s ease}
-  @media (hover:hover){.gallery a:hover figure{transform:translateY(-3px)}}
+  .gallery a{display:block;text-decoration:none;border-radius:14px}
+  .gallery figure{margin:0;border-radius:14px;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
   .gallery img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;background:var(--line)}
   .gallery li.wide img{aspect-ratio:4/3}
-  .gallery figcaption{padding:10px 11px 11px;font-size:12.5px;line-height:1.4;color:var(--muted)}
-  .gallery figcaption b{display:block;color:var(--ink);font-weight:600;font-size:13.5px}
-  .real-note{display:flex;gap:8px;align-items:center;margin:12px 2px 0;font-size:12.5px;line-height:1.45;color:var(--muted)}
-  .real-note svg{flex:0 0 auto;color:var(--accent-ink)}
+  .gallery figcaption{padding:10px 12px;font-size:14px;font-weight:500}
+  .small{font-size:13.5px;color:var(--muted);margin:14px 0 0}
 
-  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .tile{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px;box-shadow:var(--shadow)}
-  .tile::after{ /* faint layer lines */
-    content:"";position:absolute;right:-10px;bottom:-10px;width:90px;height:60px;opacity:.5;pointer-events:none;
-    background:repeating-linear-gradient(0deg,var(--line) 0 3px,transparent 3px 7px);border-radius:12px}
-  .tile .ti{position:relative;z-index:1;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--navy);color:var(--white);margin-bottom:10px}
-  .tile .ti svg{width:21px;height:21px}
-  .tile h3{position:relative;z-index:1;margin:0 0 4px;font-size:14.5px;font-weight:600;line-height:1.25}
-  .tile p{position:relative;z-index:1;margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+  .about{display:grid;gap:12px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:16px;font-weight:600;margin:0 0 4px}
+  .card p{margin:0;font-size:15px;color:var(--muted)}
+  .card a{color:var(--ink);font-weight:600;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
 
-  .steps{margin:0;padding:0;list-style:none;display:grid;gap:10px}
-  .steps li{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 15px;box-shadow:var(--shadow)}
-  .steps .n{flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--navy);color:var(--white);font-family:var(--mono);font-weight:600;font-size:13px}
-  .steps b{display:block;font-size:14.5px;font-weight:600;line-height:1.3}
-  .steps span{display:block;font-size:13px;line-height:1.45;color:var(--muted);margin-top:2px}
-  .steps a{color:var(--ink);font-weight:600;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:2px}
+  .join{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--navy);color:var(--white);border-radius:16px;padding:24px}
+  .join h3{font-family:var(--display);font-size:20px;margin:0 0 4px}
+  .join p{margin:0;color:#c9d3de;font-size:15px}
+  .join .btn{flex:0 0 auto}
 
-  .list{display:grid;gap:10px}
-  .link{display:flex;align-items:center;gap:14px;min-height:66px;padding:13px 14px;background:var(--surface);border:1px solid var(--line);border-radius:18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
-  .link:active{transform:scale(.99)}
-  @media (hover:hover){.link:hover{border-color:var(--accent);transform:translateY(-1px)}}
-  .icon{width:44px;height:44px;flex:0 0 44px;border-radius:13px;display:grid;place-items:center;background:var(--navy);color:var(--white)}
-  .icon svg{width:22px;height:22px;display:block}
-  .icon.teal,.icon.plum{background:#e6edf5;color:var(--navy)}
-  .icon.rust{background:var(--navy-2);color:var(--white)}
-  @media (prefers-color-scheme: dark){.icon{background:#183863}.icon.teal,.icon.plum{background:#c4ced3;color:var(--navy)}.icon.rust{background:#24497a}}
-  .text{min-width:0;flex:1}
-  .label{display:block;font-size:16px;font-weight:600;line-height:1.25;letter-spacing:-.01em}
-  .desc{display:block;font-size:13.5px;line-height:1.4;color:var(--muted);margin-top:2px}
-  .url{display:block;font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:3px;word-break:break-all}
-  .disc{display:block;font-size:11.5px;line-height:1.4;color:var(--muted);margin-top:4px;font-style:italic}
-  .arrow{flex:0 0 auto;color:var(--muted);display:grid;place-items:center;width:28px;height:28px}
-  .arrow svg{width:18px;height:18px}
-  .badge{display:inline-block;vertical-align:2px;margin-left:8px;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;background:var(--navy);color:var(--white);padding:3px 7px;border-radius:999px;white-space:nowrap}
-  @media (prefers-color-scheme: dark){.badge{background:var(--accent);color:var(--navy)}}
+  .disclosure{font-size:13.5px;color:var(--muted);margin:-8px 0 16px}
+  .partners{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .partner{display:flex;flex-direction:column;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .partner.feat{grid-column:1 / -1;border-color:var(--accent)}
+  .pn{font-weight:600;font-size:15.5px}
+  .pw{font-size:13.5px;color:var(--muted)}
+  .code{font-size:13.5px;font-weight:600;color:var(--accent-ink);margin-top:2px}
+  .pl{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px}
+  .pl a{font-size:14px;font-weight:600;color:var(--accent-ink);text-decoration:none}
+  .pl a::after{content:" \2197"}
+  @media (hover:hover){.pl a:hover{text-decoration:underline}}
 
-  footer{margin-top:40px;text-align:center;padding-top:22px;border-top:1px solid var(--line)}
-  footer p{margin:0;font-size:12.5px;line-height:1.6;color:var(--muted)}
-  footer .foot-brand{font-family:var(--display);font-weight:700;letter-spacing:.02em;font-size:15px;color:var(--ink)}
+  footer{margin-top:56px;background:var(--deep);color:#c9d3de;padding:36px 0 40px;font-size:14px}
+  footer .wrap{display:grid;gap:20px}
+  .social{display:flex;flex-wrap:wrap;gap:10px}
+  .social a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--white);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
+  .social svg{width:20px;height:20px}
+  @media (hover:hover){.social a:hover{background:rgba(90,176,255,.25)}}
+  .flinks{display:flex;flex-wrap:wrap;gap:8px 20px}
+  .flinks a{color:var(--white);text-decoration:none;font-weight:500}
+  @media (hover:hover){.flinks a:hover{text-decoration:underline}}
+  footer p{margin:0;line-height:1.6}
+  footer .fb{font-family:var(--display);font-weight:700;color:var(--white);font-size:16px}
 
-  @media (min-width:600px){.gallery{grid-template-columns:repeat(3,1fr)}.gallery li.wide{grid-column:span 2}}
-  @media (max-width:360px){
-    .wrap{padding-left:14px;padding-right:14px}.hero-in{padding-left:16px;padding-right:16px}
-    .shop{grid-template-columns:1fr 1fr}.shop a.primary{grid-column:1 / -1;min-height:72px}
-    .label{font-size:15.5px}.tiles{grid-template-columns:1fr}
+  @media (min-width:700px){
+    .gallery{grid-template-columns:repeat(4,1fr)}
+    .gallery li.wide{grid-column:span 2;grid-row:span 2}
+    .gallery li.wide img{aspect-ratio:auto;height:100%}
+    .gallery li.wide a,.gallery li.wide figure{height:100%;display:flex;flex-direction:column}
+    .gallery li.wide img{flex:1;min-height:0}
+    .about{grid-template-columns:repeat(3,1fr)}
+    .partners{grid-template-columns:repeat(3,1fr)}
+    .partner.feat{grid-column:auto}
+  }
+  @media (min-width:860px){
+    .hero .wrap{grid-template-columns:1.1fr .9fr;padding-top:32px;padding-bottom:56px}
+    .art{max-width:400px;margin:0 auto}
+    .shop{grid-template-columns:1.2fr 1fr 1fr;max-width:560px}
+    .shop .row{display:contents}
   }
   @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto}
     .anim .ly,.anim .nz-y,.anim .nz-x{animation:none!important}
-    .link,.shop a,.gallery figure{transition:none}
+    .btn{transition:none}
   }
 </style>
 </head>
 <body>
 
 <header class="hero">
-  <div class="hero-in">
+  <div class="wrap">
     <div>
       <div class="brand">
         <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="5" y="22" width="22" height="4" rx="2" fill="#0c2340"/><rect x="7" y="16.5" width="18" height="4" rx="2" fill="#0c2340"/><rect x="9.5" y="11" width="13" height="4" rx="2" fill="#13305a"/><path d="M12.5 3h7l-1.6 5.5h-3.8z" fill="#5ab0ff"/></svg></span>
-        <span class="brand-name">OnBrandCraftz<small>3D print studio</small></span>
+        OnBrandCraftz
       </div>
-      <h1>Printed layer<br>by layer. <span class="soft">Made to keep.</span></h1>
-      <p class="tagline"><strong>3D-printed villages, ornaments &amp; gifts.</strong> Finished prints, and the files to print your own.</p>
-
+      <h1>3D-printed villages, ornaments &amp; gifts.</h1>
+      <p class="lede">Designed in-house and printed to order. Buy a finished piece, or the file to print your own.</p>
       <nav class="shop" aria-label="Shops">
-        <a class="primary" href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5h14v3.2h-2.1V7H8.4v4h5.2v2.6H8.4V17h8.6v-1.4h2V19H5V5Z" fill="currentColor"/></svg>
-          <span><b>Shop on Etsy</b><small>Prints &amp; files</small></span>
-        </a>
-        <a href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.5 8h13l-1.1 11a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.8L5.5 8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 10V6.8a3.2 3.2 0 0 1 6.4 0V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-          <span><b>Payhip</b><small>Files &amp; prints</small></span>
-        </a>
-        <a href="https://makerworld.com/en/@P3DT" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 7.5 12 12l8-4.5M12 12v9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-          <span><b>MakerWorld</b><small>Free files</small></span>
-        </a>
+        <a class="btn primary" href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">Shop on Etsy</a>
+        <div class="row">
+          <a class="btn ghost" href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">Payhip</a>
+          <a class="btn ghost" href="https://makerworld.com/en/@P3DT" target="_blank" rel="noopener">MakerWorld</a>
+        </div>
       </nav>
-
-      <ul class="chips" aria-label="About our prints">
-        <li><b>//</b> Designed in-house</li>
-        <li><b>//</b> Printed to order</li>
-        <li><b>//</b> Tested on a Bambu Lab P1S</li>
-      </ul>
     </div>
-
     <div class="art">
-    <svg class="printer" viewBox="0 0 400 260" role="img" aria-label="Drawing of a 3D printer nozzle laying down a white print one layer at a time on a build plate">
+    <svg class="printer" viewBox="0 24 400 224" role="img" aria-label="Drawing of a 3D printer nozzle laying down a white print one layer at a time on a build plate">
       <defs>
         <linearGradient id="g-part" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ced3"/></linearGradient>
         <linearGradient id="g-plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16345e"/><stop offset="1" stop-color="#0a1c35"/></linearGradient>
         <radialGradient id="g-glow"><stop offset="0" stop-color="#5ab0ff" stop-opacity=".95"/><stop offset=".45" stop-color="#5ab0ff" stop-opacity=".35"/><stop offset="1" stop-color="#5ab0ff" stop-opacity="0"/></radialGradient>
         <linearGradient id="g-heat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa8b4"/><stop offset=".5" stop-color="#e6ebef"/><stop offset="1" stop-color="#9aa8b4"/></linearGradient>
       </defs>
-      <!-- spool and loose filament -->
-      <g class="spool" transform="translate(330 46)">
-        <circle r="30" fill="#0f2a4d" stroke="#5ab0ff" stroke-opacity=".55" stroke-width="2"/>
-        <circle r="23" fill="none" stroke="#ffffff" stroke-opacity=".85" stroke-width="7" stroke-dasharray="2 2.2"/>
-        <circle r="9" fill="#071629" stroke="#c4ced3" stroke-width="2"/>
-        <circle r="3" fill="#c4ced3"/>
-      </g>
-      <path d="M306 60C268 80 250 4 200 -2" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
       <!-- build plate -->
       <polygon points="28,236 372,236 334,198 66,198" fill="url(#g-plate)" stroke="#5ab0ff" stroke-opacity=".5" stroke-width="1.5" stroke-linejoin="round"/>
       <path d="M62.4 236L92.8 198M96.8 236L119.6 198M131.2 236L146.4 198M165.6 236L173.2 198M200.0 236L200.0 198M234.4 236L226.8 198M268.8 236L253.6 198M303.2 236L280.4 198M337.6 236L307.2 198M57.5 206.5H342.5M48.0 216H352.0M38.0 226H362.0" stroke="#ffffff" stroke-opacity=".14" stroke-width="1" fill="none"/>
@@ -265,7 +200,7 @@
       <!-- toolhead -->
       <g transform="translate(200 0)"><g class="nz-y" style="transform:translateY(-35px)">
         <g class="nz-x">
-          <line x1="0" y1="-120" x2="0" y2="66" stroke="#ffffff" stroke-opacity=".75" stroke-width="2"/>
+          <line x1="0" y1="-160" x2="0" y2="66" stroke="#ffffff" stroke-opacity=".75" stroke-width="2"/>
           <g transform="translate(0 140)">
             <circle cy="0" r="16" fill="url(#g-glow)"/>
           </g>
@@ -285,293 +220,86 @@
   </div>
 </header>
 
+<div class="holiday" role="note" data-hide-after="2026-12-18T05:00:00Z">
+  <div class="wrap">Christmas: order the <a href="https://payhip.com/b/2XVBQ" target="_blank" rel="noopener">Gingerbread Tin</a> by Sun Dec 13. Other in-stock prints by Dec 16.</div>
+</div>
+
 <main class="wrap">
-
-  <div class="note" role="note" data-hide-after="2026-12-18T05:00:00Z">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4.4l2.8 1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <p><strong>Christmas ordering:</strong> Gingerbread Tin — order by Sun Dec 13, last ship day Thu Dec 17. Other in-stock prints — order by Dec 16.</p>
-  </div>
-
-  <section aria-labelledby="feat-h" data-hide-after="2026-12-18T05:00:00Z">
-    <div class="section-head"><h2 id="feat-h">For Christmas</h2><span>Made to order</span></div>
-    <a class="feature" href="https://payhip.com/b/2XVBQ" target="_blank" rel="noopener">
-      <img src="img/gingerbread-canister-480.webp" width="480" height="640" alt="Red 3D-printed gingerbread tin with a gingerbread man on the lid, lid off to one side" loading="lazy" decoding="async">
-      <span class="body">
-        <span class="kicker">Gingerbread Tin</span>
-        <span class="title">Color Christmas Storage Tin</span>
-        <span class="desc">A finished printed tin with a clicker lid, made to order. Order by Sun Dec 13 for Christmas.</span>
-        <span class="cta">See it on Payhip</span>
-      </span>
-    </a>
-  </section>
-
-  <section aria-labelledby="gallery-h">
-    <div class="section-head"><h2 id="gallery-h">Our Prints</h2><span>Real photos</span></div>
+  <section aria-labelledby="work-h">
+    <p class="eyebrow">Our work</p>
+    <h2 id="work-h">Real prints, photographed by us</h2>
     <ul class="gallery">
-      <li class="wide"><a href="img/haunted-post-office-lit-900.webp"><figure>
-        <img src="img/haunted-post-office-wide-800.webp" width="800" height="600" alt="Haunted Town post office, painted dark brick, with warm light glowing through its windows" loading="lazy" decoding="async">
-        <figcaption><b>Haunted Town post office</b>Painted, with a battery tea light inside. Village buildings are hollow so the windows glow.</figcaption>
-      </figure></a></li>
-      <li><a href="img/gingerbread-canister-900.webp"><figure>
-        <img src="img/gingerbread-canister-480.webp" width="480" height="640" alt="Red gingerbread tin with a colorful gingerbread man lid" loading="lazy" decoding="async">
-        <figcaption><b>Gingerbread tin</b>Color version</figcaption>
-      </figure></a></li>
-      <li><a href="img/name-globe-ornament-900.webp"><figure>
-        <img src="img/name-globe-ornament-480.webp" width="480" height="640" alt="Black and gold snow-globe ornament with a purple sky, a house, a tree, a name and the year 2026" loading="lazy" decoding="async">
-        <figcaption><b>Name snow-globe ornament</b>Personalized with a name and year</figcaption>
-      </figure></a></li>
-      <li><a href="img/gingerbread-tin-900.webp"><figure>
-        <img src="img/gingerbread-tin-480.webp" width="480" height="640" alt="White gingerbread tin on a wooden table" loading="lazy" decoding="async">
-        <figcaption><b>Gingerbread tin</b>Single color</figcaption>
-      </figure></a></li>
-      <li><a href="img/obc-desk-sign-900.webp"><figure>
-        <img src="img/obc-desk-sign-480.webp" width="480" height="640" alt="Black desk sign with gold OBC letters" loading="lazy" decoding="async">
-        <figcaption><b>OBC desk sign</b>Gold on black, two colors</figcaption>
-      </figure></a></li>
-      <li><a href="img/crescent-valet-900.webp"><figure>
-        <img src="img/crescent-valet-480.webp" width="480" height="640" alt="Gray crescent-shaped nightstand tray with a phone stand" loading="lazy" decoding="async">
-        <figcaption><b>Crescent valet</b>Nightstand tray and phone stand</figcaption>
-      </figure></a></li>
-      <li><a href="img/fuzzy-skin-cups-900.webp"><figure>
-        <img src="img/fuzzy-skin-cups-480.webp" width="480" height="640" alt="Four blue textured test cups on a printer build plate" loading="lazy" decoding="async">
-        <figcaption><b>Straight off the printer</b>Testing a fuzzy-skin texture</figcaption>
-      </figure></a></li>
+        <li class="wide"><a href="img/haunted-post-office-lit-900.webp"><figure><img src="img/haunted-post-office-wide-800.webp" width="800" height="600" alt="Haunted Town post office, painted dark brick, with warm light glowing through its windows" loading="lazy" decoding="async"><figcaption>Haunted Town post office</figcaption></figure></a></li>
+        <li><a href="img/name-globe-ornament-900.webp"><figure><img src="img/name-globe-ornament-480.webp" width="480" height="640" alt="Black and gold snow-globe ornament with a purple sky, a house, a tree, a name and the year 2026" loading="lazy" decoding="async"><figcaption>Name snow-globe ornament</figcaption></figure></a></li>
+        <li><a href="img/gingerbread-canister-900.webp"><figure><img src="img/gingerbread-canister-480.webp" width="480" height="640" alt="Red gingerbread tin with a colorful gingerbread man lid" loading="lazy" decoding="async"><figcaption>Gingerbread tin</figcaption></figure></a></li>
+        <li><a href="img/crescent-valet-900.webp"><figure><img src="img/crescent-valet-480.webp" width="480" height="640" alt="Gray crescent-shaped nightstand tray with a phone stand" loading="lazy" decoding="async"><figcaption>Crescent valet tray</figcaption></figure></a></li>
+        <li><a href="img/gingerbread-tin-900.webp"><figure><img src="img/gingerbread-tin-480.webp" width="480" height="640" alt="White gingerbread tin on a wooden table" loading="lazy" decoding="async"><figcaption>Gingerbread tin, one color</figcaption></figure></a></li>
+        <li><a href="img/obc-desk-sign-900.webp"><figure><img src="img/obc-desk-sign-480.webp" width="480" height="640" alt="Black desk sign with gold OBC letters" loading="lazy" decoding="async"><figcaption>OBC desk sign</figcaption></figure></a></li>
+        <li><a href="img/fuzzy-skin-cups-900.webp"><figure><img src="img/fuzzy-skin-cups-480.webp" width="480" height="640" alt="Four blue textured test cups on a printer build plate" loading="lazy" decoding="async"><figcaption>Fuzzy-skin test cups</figcaption></figure></a></li>
     </ul>
-    <p class="real-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h3l1.6-2.4h6.8L17 8h3v11H4V8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.2" r="3.3" stroke="currentColor" stroke-width="1.8"/></svg>Every photo here is a real print, photographed by us. Tap one to see it bigger.</p>
-  </section>
-
-  <section aria-labelledby="make-h">
-    <div class="section-head"><h2 id="make-h">What We Make</h2><span>Designed in-house</span></div>
-    <div class="tiles">
-      <div class="tile">
-        <span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 20V11l5-4 5 4v9M13 20v-6l4-3 4 3v6M2 20h20" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M7 14h2v2H7z" fill="currentColor"/></svg></span>
-        <h3>Village buildings</h3>
-        <p>Christmas village, Haunted Town and fairy houses. Hollow for a battery LED tea light.</p>
-      </div>
-      <div class="tile">
-        <span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="14" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="M10 5.5h4v2h-4zM12 3v2.5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-        <h3>Holiday decor</h3>
-        <p>Ornaments, tins and seasonal pieces, some personalized.</p>
-      </div>
-      <div class="tile">
-        <span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 17c0-4 3.6-7 8-7s8 3 8 7H4ZM14 10V5h3v5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-        <h3>Home &amp; desk</h3>
-        <p>Useful pieces like trays, signs and storage.</p>
-      </div>
-      <div class="tile">
-        <span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 7.5 12 12l8-4.5M12 12v9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-        <h3>Print files</h3>
-        <p>Files to print our designs at home, tested on a Bambu Lab P1S.</p>
-      </div>
-    </div>
+    <p class="small">Tap a photo to see it bigger.</p>
   </section>
 
   <section aria-labelledby="buy-h">
-    <div class="section-head"><h2 id="buy-h">How To Get One</h2><span>Three ways</span></div>
-    <ol class="steps">
-      <li><span class="n">1</span><span><b>Want it finished?</b><span>Order a printed piece on <a href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">Etsy</a> or <a href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">Payhip</a>. We print it and ship it.</span></span></li>
-      <li><span class="n">2</span><span><b>Have a 3D printer?</b><span>Buy the print file on <a href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">Etsy</a> or <a href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">Payhip</a> and download it right away.</span></span></li>
-      <li><span class="n">3</span><span><b>Just trying us out?</b><span>Grab free files on <a href="https://makerworld.com/en/@P3DT" target="_blank" rel="noopener">MakerWorld</a> or <a href="https://www.printables.com/@OnBrandCraft_5593078" target="_blank" rel="noopener">Printables</a>.</span></span></li>
-    </ol>
-  </section>
-
-  <section aria-labelledby="guide-h">
-    <div class="section-head"><h2 id="guide-h">Free Guide</h2><span>Join the email list</span></div>
-    <div class="list">
-      <a class="link" href="https://onbrandcraftz.kit.com/aa78d8eea3" target="_blank" rel="noopener">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5.5" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 7 12 13l8.5-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span class="text">
-          <span class="label">Free Christmas Village Setup Guide <span class="badge">Free</span></span>
-          <span class="desc">Join the email list for the free guide and first word on new free buildings.</span>
-          <span class="url">onbrandcraftz.kit.com</span>
-        </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
+    <p class="eyebrow">How to buy</p>
+    <h2 id="buy-h">Finished, as a file, or free</h2>
+    <div class="about">
+      <div class="card"><h3>Finished prints</h3><p>We print it and ship it. Order on <a href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">Etsy</a> or <a href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">Payhip</a>.</p></div>
+      <div class="card"><h3>Print files</h3><p>Download right away from <a href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">Etsy</a> or <a href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">Payhip</a>. Tested on a Bambu Lab P1S.</p></div>
+      <div class="card"><h3>Free files</h3><p>Try us out on <a href="https://makerworld.com/en/@P3DT" target="_blank" rel="noopener">MakerWorld</a> or <a href="https://www.printables.com/@OnBrandCraft_5593078" target="_blank" rel="noopener">Printables</a>. Memberships are on <a href="https://www.patreon.com/OnBrandCraftz" target="_blank" rel="noopener">Patreon</a>.</p></div>
     </div>
   </section>
 
-  <section aria-labelledby="files-h">
-    <div class="section-head"><h2 id="files-h">Free Files &amp; Membership</h2><span>Print your own</span></div>
-    <div class="list">
-      <a class="link" href="https://makerworld.com/en/@P3DT" target="_blank" rel="noopener">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 7.5 12 12l8-4.5M12 12v9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-        <span class="text"><span class="label">MakerWorld</span><span class="desc">Free print files — @P3DT, Printing3DThings</span><span class="url">makerworld.com/en/@P3DT</span></span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.printables.com/@OnBrandCraft_5593078" target="_blank" rel="noopener">
-        <span class="icon teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7v-7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-        <span class="text"><span class="label">Printables</span><span class="desc">Free print files — same designs, another home</span><span class="url">printables.com/@OnBrandCraft_5593078</span></span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.patreon.com/OnBrandCraftz" target="_blank" rel="noopener">
-        <span class="icon rust" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h2.8v16H4V4Zm11.2 0c3 0 5 2.1 5 4.9 0 2.9-2 5-5 5a5.2 5.2 0 0 1-3.4-1.3v-3.4a3.3 3.3 0 1 0 3.4-3.3V4Z"/></svg></span>
-        <span class="text"><span class="label">Patreon</span><span class="desc">Membership: see what each tier includes</span><span class="url">patreon.com/OnBrandCraftz</span></span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
+  <section aria-label="Free guide">
+    <div class="join">
+      <div>
+        <h3>Free Christmas Village Setup Guide</h3>
+        <p>Join the email list for the guide and first word on new free buildings.</p>
+      </div>
+      <a class="btn primary" href="https://onbrandcraftz.kit.com/aa78d8eea3" target="_blank" rel="noopener">Get the free guide</a>
     </div>
   </section>
 
-  <section aria-labelledby="social-h">
-    <div class="section-head"><h2 id="social-h">Follow Along</h2><span>Timelapses &amp; new drops</span></div>
-    <div class="list">
-      <a class="link" href="https://www.youtube.com/@onbrandcraftz" target="_blank" rel="noopener">
-        <span class="icon rust" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 8.2a2.6 2.6 0 0 0-1.8-1.9C17.6 6 12 6 12 6s-5.6 0-7.2.3A2.6 2.6 0 0 0 3 8.2 27 27 0 0 0 2.7 12 27 27 0 0 0 3 15.8a2.6 2.6 0 0 0 1.8 1.9c1.6.3 7.2.3 7.2.3s5.6 0 7.2-.3a2.6 2.6 0 0 0 1.8-1.9A27 27 0 0 0 21.3 12 27 27 0 0 0 21 8.2ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg></span>
-        <span class="text"><span class="label">YouTube</span><span class="desc">Print timelapses &amp; 3D Printing, Explained</span><span class="url">youtube.com/@onbrandcraftz</span></span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.tiktok.com/@onbrandcraftz" target="_blank" rel="noopener">
-        <span class="icon plum" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.4 2.1 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.1c0 3.5-2.4 5.8-5.6 5.8A5.4 5.4 0 0 1 5.5 15c0-3.2 2.6-5.6 6-5.4v3.1c-1.6-.3-2.9.8-2.9 2.3 0 1.3 1 2.3 2.3 2.3 1.5 0 2.6-1.1 2.6-2.9V3h3.1Z"/></svg></span>
-        <span class="text"><span class="label">TikTok</span><span class="desc">Short prints, reveals &amp; village builds</span><span class="url">tiktok.com/@onbrandcraftz</span></span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.instagram.com/onbrandcraftz2026" target="_blank" rel="noopener">
-        <span class="icon plum" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="3.8" stroke="currentColor" stroke-width="1.9"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor"/></svg></span>
-        <span class="text"><span class="label">Instagram</span><span class="desc">Posts, carousels &amp; village photos</span><span class="url">instagram.com/onbrandcraftz2026</span></span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.facebook.com/profile.php?id=61595553412715" target="_blank" rel="noopener">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V3h-2.8C11.7 3 11 4.8 11 6.6v1.9H8.5V12H11v9h3v-9h2.6l.4-3.5H14Z"/></svg></span>
-        <span class="text"><span class="label">Facebook Page</span><span class="desc">OnBrandCraftz — posts &amp; updates</span><span class="url">facebook.com — OnBrandCraftz</span></span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.facebook.com/groups/1488065163368472" target="_blank" rel="noopener">
-        <span class="icon teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8.5" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19c.6-2.8 2.8-4.2 5.5-4.2s4.9 1.4 5.5 4.2M16 5.6a3.2 3.2 0 0 1 0 5.9M17.8 15c1.4.6 2.4 1.9 2.8 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span class="text"><span class="label">Facebook Group — OnBrandCraftz Makers</span><span class="desc">Community for buyers &amp; makers — share your prints</span><span class="url">facebook.com/groups — OnBrandCraftz Makers</span></span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.pinterest.com/printing3dthings/" target="_blank" rel="noopener">
-        <span class="icon rust" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.2-2 .1-2.9l1.2-4.9s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.8 0-2.5-1.8-4.3-4.4-4.3a4.6 4.6 0 0 0-4.8 4.6c0 .9.4 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.2-.6-2-2.4-2-3.9 0-3.2 2.3-6.1 6.7-6.1 3.5 0 6.2 2.5 6.2 5.8 0 3.5-2.2 6.3-5.3 6.3-1 0-2-.5-2.3-1.2l-.6 2.4c-.2.9-.8 2-1.2 2.6A9 9 0 1 0 12 3Z"/></svg></span>
-        <span class="text"><span class="label">Pinterest</span><span class="desc">Village ideas &amp; print inspiration</span><span class="url">pinterest.com/printing3dthings</span></span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://x.com/OnBrandCraftz" target="_blank" rel="noopener">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.2-6.3L4.3 21H1l7.8-8.9L1.5 3h6.9l4.7 5.7L17.7 3Zm-1.2 16h1.9L7 4.9H5L16.5 19Z"/></svg></span>
-        <span class="text"><span class="label">X (Twitter)</span><span class="desc">@OnBrandCraftz</span><span class="url">x.com/OnBrandCraftz</span></span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-    </div>
+  <section aria-labelledby="partners-h">
+    <p class="eyebrow">What we print with</p>
+    <h2 id="partners-h">Filament &amp; parts we use</h2>
+    <p class="disclosure">These are affiliate links: we earn a small commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases.</p>
+    <ul class="partners">
+        <li class="partner"><span class="pn">SUNLU</span><span class="pw">Filament &amp; dryers</span><span class="pl"><a href="https://store.sunlu.com?sca_ref=12677122.LlK7OJoLBg&amp;utm_source=sunluaffiliate&amp;utm_medium=sunluaffiliate&amp;utm_campaign=sunluaffiliate" target="_blank" rel="noopener sponsored" aria-label="SUNLU Store">Store</a><a href="https://www.amazon.com/s?k=SUNLU+PLA+filament&amp;tag=onbrandcraftz-20" target="_blank" rel="noopener sponsored" aria-label="SUNLU Amazon">Amazon</a></span></li>
+        <li class="partner feat"><span class="pn">3D-Fuel</span><span class="pw">PLA+ and more</span><span class="code">10% off with code ONBRANDCRAFTZ2026</span><span class="pl"><a href="https://www.3dfuel.com/ONBRANDCRAFTZ2026" target="_blank" rel="noopener sponsored" aria-label="3D-Fuel Shop">Shop</a></span></li>
+        <li class="partner"><span class="pn">Overture</span><span class="pw">Matte PLA</span><span class="pl"><a href="https://overture3d.com/?aff=303&amp;utm_source=affiliate&amp;utm_medium=referral" target="_blank" rel="noopener sponsored" aria-label="Overture Store">Store</a><a href="https://www.amazon.com/s?k=Overture+PLA+filament&amp;tag=onbrandcraftz-20" target="_blank" rel="noopener sponsored" aria-label="Overture Amazon">Amazon</a></span></li>
+        <li class="partner"><span class="pn">Elegoo</span><span class="pw">PLA filament</span><span class="pl"><a href="https://www.amazon.com/s?k=Elegoo+PLA+filament&amp;tag=onbrandcraftz-20" target="_blank" rel="noopener sponsored" aria-label="Elegoo Amazon">Amazon</a></span></li>
+        <li class="partner"><span class="pn">BIQU / BigTreeTech</span><span class="pw">Printer parts &amp; upgrades</span><span class="pl"><a href="https://www.awin1.com/cread.php?awinmid=95665&amp;awinaffid=3141013&amp;ued=https%3A%2F%2Fstore.biqu.equipment%2F" target="_blank" rel="noopener sponsored" aria-label="BIQU / BigTreeTech Store">Store</a></span></li>
+    </ul>
   </section>
-
-  <section aria-labelledby="gear-h">
-    <div class="section-head"><h2 id="gear-h">What We Print With</h2><span>Filament &amp; parts</span></div>
-    <div class="list">
-      <a class="link" href="https://store.sunlu.com?sca_ref=12677122.LlK7OJoLBg&utm_source=sunluaffiliate&utm_medium=sunluaffiliate&utm_campaign=sunluaffiliate" target="_blank" rel="noopener sponsored">
-        <span class="icon teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8v3M12 17.2v3M3.8 12h3M17.2 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span class="text">
-          <span class="label">SUNLU — the filament we use most</span>
-          <span class="desc">Filament &amp; filament dryers, direct from SUNLU.</span>
-          <span class="url">store.sunlu.com</span>
-          <span class="disc">Affiliate link — we earn a small commission at no extra cost to you.</span>
-        </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.amazon.com/s?k=SUNLU+PLA+filament&tag=onbrandcraftz-20" target="_blank" rel="noopener sponsored">
-        <span class="icon teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8v3M12 17.2v3M3.8 12h3M17.2 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span class="text">
-          <span class="label">SUNLU filament on Amazon</span>
-          <span class="desc">The same SUNLU PLA, on Amazon.</span>
-          <span class="url">amazon.com</span>
-          <span class="disc">Affiliate link — we earn a small commission at no extra cost to you.</span>
-        </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.3dfuel.com/ONBRANDCRAFTZ2026" target="_blank" rel="noopener sponsored">
-        <span class="icon teal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8v3M12 17.2v3M3.8 12h3M17.2 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span class="text">
-          <span class="label">3D-Fuel — 10% off with our code</span>
-          <span class="desc">PLA+ and more, direct from 3D-Fuel. Code ONBRANDCRAFTZ2026 takes 10% off your order.</span>
-          <span class="url">3dfuel.com</span>
-          <span class="disc">Affiliate link — we earn a small commission at no extra cost to you.</span>
-        </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://overture3d.com/?aff=303&utm_source=affiliate&utm_medium=referral" target="_blank" rel="noopener sponsored">
-        <span class="icon plum" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8v3M12 17.2v3M3.8 12h3M17.2 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span class="text">
-          <span class="label">Overture matte PLA</span>
-          <span class="desc">Matte PLA, direct from Overture.</span>
-          <span class="url">overture3d.com</span>
-          <span class="disc">Affiliate link — we earn a small commission at no extra cost to you.</span>
-        </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.amazon.com/s?k=Overture+PLA+filament&tag=onbrandcraftz-20" target="_blank" rel="noopener sponsored">
-        <span class="icon plum" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8v3M12 17.2v3M3.8 12h3M17.2 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span class="text">
-          <span class="label">Overture filament on Amazon</span>
-          <span class="desc">Overture matte PLA, on Amazon.</span>
-          <span class="url">amazon.com</span>
-          <span class="disc">Affiliate link — we earn a small commission at no extra cost to you.</span>
-        </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.amazon.com/s?k=Elegoo+PLA+filament&tag=onbrandcraftz-20" target="_blank" rel="noopener sponsored">
-        <span class="icon rust" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8v3M12 17.2v3M3.8 12h3M17.2 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span class="text">
-          <span class="label">Elegoo filament on Amazon</span>
-          <span class="desc">Elegoo PLA, on Amazon.</span>
-          <span class="url">amazon.com</span>
-          <span class="disc">Affiliate link — we earn a small commission at no extra cost to you.</span>
-        </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-
-      <a class="link" href="https://www.awin1.com/cread.php?awinmid=95665&awinaffid=3141013&ued=https%3A%2F%2Fstore.biqu.equipment%2F" target="_blank" rel="noopener sponsored">
-        <span class="icon rust" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5v2.6M12 17.9v2.6M3.5 12h2.6M17.9 12h2.6M6 6l1.8 1.8M16.2 16.2 18 18M18 6l-1.8 1.8M7.8 16.2 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span class="text">
-          <span class="label">BIQU / BigTreeTech — Printer Parts &amp; Upgrades</span>
-          <span class="desc">Hotends, build plates &amp; printer upgrades from BIQU and BigTreeTech.</span>
-          <span class="url">store.biqu.equipment</span>
-          <span class="disc">Affiliate link — we earn a small commission at no extra cost to you.</span>
-        </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-    </div>
-    <p style="margin:10px 2px 0;font-size:12px;line-height:1.5;color:var(--muted)">As an Amazon Associate I earn from qualifying purchases.</p>
-  </section>
-
-  <section aria-labelledby="support-h">
-    <div class="section-head"><h2 id="support-h">Support</h2><span>Tip jar</span></div>
-    <div class="list">
-      <a class="link" href="https://www.paypal.me/OnBrandCraftz" target="_blank" rel="noopener">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 3.5c0 5.4-7.5 10-7.5 10Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
-        <span class="text">
-          <span class="label">Support / Tip Jar <span class="badge">PayPal</span></span>
-          <span class="desc">Tips keep the tea lights on — if a free file made your shelf happy, chip in here.</span>
-          <span class="url">paypal.me/OnBrandCraftz</span>
-        </span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-    </div>
-  </section>
-
-  <footer>
-    <p class="foot-brand">OnBrandCraftz</p>
-    <p style="margin-top:6px">Designed and tested on a Bambu Lab P1S.<br>Villages are hollow for a battery LED tea light, so the windows glow from within.</p>
-    <p style="margin-top:10px">Got this link in a text? Tap any link: it opens in your browser or the app.</p>
-    <p style="margin-top:10px">Updated Dec 12, 2026</p>
-  </footer>
-
 </main>
+
+<footer>
+  <div class="wrap">
+    <p class="fb">OnBrandCraftz</p>
+    <nav class="social" aria-label="Follow us">
+        <a href="https://www.youtube.com/@onbrandcraftz" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 8.2a2.6 2.6 0 0 0-1.8-1.9C17.6 6 12 6 12 6s-5.6 0-7.2.3A2.6 2.6 0 0 0 3 8.2 27 27 0 0 0 2.7 12 27 27 0 0 0 3 15.8a2.6 2.6 0 0 0 1.8 1.9c1.6.3 7.2.3 7.2.3s5.6 0 7.2-.3a2.6 2.6 0 0 0 1.8-1.9A27 27 0 0 0 21.3 12 27 27 0 0 0 21 8.2ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg></a>
+        <a href="https://www.tiktok.com/@onbrandcraftz" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.1c0 3.5-2.4 5.8-5.6 5.8A5.4 5.4 0 0 1 5.5 15c0-3.2 2.6-5.6 6-5.4v3.1c-1.6-.3-2.9.8-2.9 2.3 0 1.3 1 2.3 2.3 2.3 1.5 0 2.6-1.1 2.6-2.9V3h3.1Z"/></svg></a>
+        <a href="https://www.instagram.com/onbrandcraftz2026" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="3.8" stroke="currentColor" stroke-width="1.9"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61595553412715" target="_blank" rel="noopener" aria-label="Facebook Page" title="Facebook Page"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V3h-2.8C11.7 3 11 4.8 11 6.6v1.9H8.5V12H11v9h3v-9h2.6l.4-3.5H14Z"/></svg></a>
+        <a href="https://www.facebook.com/groups/1488065163368472" target="_blank" rel="noopener" aria-label="Facebook Group: OnBrandCraftz Makers" title="Facebook Group: OnBrandCraftz Makers"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19c.6-2.8 2.8-4.2 5.5-4.2s4.9 1.4 5.5 4.2M16 5.6a3.2 3.2 0 0 1 0 5.9M17.8 15c1.4.6 2.4 1.9 2.8 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+        <a href="https://www.pinterest.com/printing3dthings/" target="_blank" rel="noopener" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.2-2 .1-2.9l1.2-4.9s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.8 0-2.5-1.8-4.3-4.4-4.3a4.6 4.6 0 0 0-4.8 4.6c0 .9.4 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.2-.6-2-2.4-2-3.9 0-3.2 2.3-6.1 6.7-6.1 3.5 0 6.2 2.5 6.2 5.8 0 3.5-2.2 6.3-5.3 6.3-1 0-2-.5-2.3-1.2l-.6 2.4c-.2.9-.8 2-1.2 2.6A9 9 0 1 0 12 3Z"/></svg></a>
+        <a href="https://x.com/OnBrandCraftz" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.7 3H21l-7.3 8.3L22.2 21h-6.7l-5.2-6.3L4.3 21H1l7.8-8.9L1.5 3h6.9l4.7 5.7L17.7 3Zm-1.2 16h1.9L7 4.9H5L16.5 19Z"/></svg></a>
+    </nav>
+    <nav class="flinks" aria-label="More">
+      <a href="https://www.etsy.com/shop/OnBrandCraftz" target="_blank" rel="noopener">Etsy</a>
+      <a href="https://payhip.com/OnBrandCraftz" target="_blank" rel="noopener">Payhip</a>
+      <a href="https://makerworld.com/en/@P3DT" target="_blank" rel="noopener">MakerWorld</a>
+      <a href="https://www.paypal.me/OnBrandCraftz" target="_blank" rel="noopener">Tip jar</a>
+    </nav>
+    <p>Designed and tested on a Bambu Lab P1S. Village buildings are hollow for a battery tea light, so the windows glow.<br>Updated Dec 12, 2026</p>
+  </div>
+</footer>
+
 <script>
-/* Hide dated holiday notes once their last ship day has passed. */
 (function(){var now=Date.now();document.querySelectorAll("[data-hide-after]").forEach(function(el){if(now>Date.parse(el.getAttribute("data-hide-after")))el.remove();});})();
-/* Start the printer drawing only when motion is OK and it's on screen. */
 (function(){var svg=document.querySelector(".printer");if(!svg||!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-var start=function(){svg.classList.add("anim")};if(!("IntersectionObserver" in window)){start();return;}
+if(!("IntersectionObserver" in window)){svg.classList.add("anim");return;}
 new IntersectionObserver(function(es){es.forEach(function(e){svg.classList.toggle("anim",e.isIntersecting)})}).observe(svg);})();
 </script>
 </body>
