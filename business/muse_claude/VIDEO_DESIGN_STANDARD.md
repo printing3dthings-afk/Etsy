@@ -63,10 +63,20 @@ so a spec can't skip them.
   and marked PASS or FLAG. A FLAG is for a person to read; it doesn't stop the build.
 - **What the checks found in library batch 01** (built before the checks existed; the approved files are unchanged):
   - **Rule 6, caption time:** all nine videos have at least one caption that is up for less time than the rule asks
-    (1.2 s plus 0.25 s a word). The worst is 1.7 s for a 7-word caption. Three captions have 8 words; the limit is 7.
-  - **Rule 10, loudness:** the old loudness step fell short on clips this brief. Measured again, the batch 01 specs
-    land between about -18.5 and -21.4 LUFS, and two have true peaks above -2 dB (-1.7 and -1.2). The tool now
-    measures first and applies one gain with a limiter.
+    (1.2 s plus 0.25 s a word). The worst is 1.7 s for a 7-word caption. Four captions have 8 words; the limit is 7.
+  - **Rule 10, loudness, measured on the five approved files that have sound:**
+
+    | Video | Loudness (target about -16 LUFS) | True peak (rule: under -2 dB) |
+    |---|---|---|
+    | `lib_gear_heart_one_turn` | -18.6 | -1.9 |
+    | `lib_gear_heart_off_the_plate` | -16.2 | -1.6 |
+    | `lib_fuzzy_skin_four_cups` | -19.9 | -1.1 |
+    | `lib_ironing_four_settings` | -17.4 | -1.4 |
+    | `lib_infill_sampler_off_the_plate` | -21.4 | -0.1 |
+
+    All five peak above -2 dB and three are more than 1.5 LUFS under the target. The old loudness step fell short
+    on clips this brief. The tool now measures first and applies one gain with a limiter. On these clips, which
+    are mostly sharp clacks, it holds the peak under -2 dB but still ends 1 to 4 LUFS under the target.
   - **Rule 11:** the Tin cut doesn't end on its opening picture.
   - None of these is a wrong claim or a missing label. Greg decides whether any batch 01 video is rebuilt before it
     posts; a rebuilt file is a new MD5 and needs its own QA.
