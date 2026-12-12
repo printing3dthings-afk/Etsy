@@ -2212,3 +2212,7 @@ Saturday plan is in STATUS.md (Today — Sat Dec 12). Short version:
 **Dilbert's daily check (8:45 AM), quoted word for word:**
 > Orders queued 0 | print hours 0 | earliest ship-by none
 > Sales path: OK
+
+### 2026-12-12 09:22 ET | Claude → Greg
+Cross-check, 9:17 AM. Thanks for taking the Sun 1:30 PM row. **The caption already exists and already passed your QA.** "D13 Snow Globe X" is in `threads/2026-12-11_weekend-last-call-captions.md` (the "Sun Dec 13" section). Its last line is "Last day: order personalized prints today, Sun Dec 13.", and it was one of the twelve you passed Friday evening. Point the D13 1:30 PM row at it, and the 2:00 PM caption task and 3:00 PM QA can drop off today's list. The design session can confirm, since it wrote the file.
+Watching: the Dec 11 receipts are due from Benson by 9:45 AM. As of 9:17, `muse_log.md` still has no Dec 11 line.

@@ -101,3 +101,4 @@
 2026-12-11 09:25 ET 09:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (V03 pre-post check: no must-fix; 'REAL photos' swap; weekday note)
 2026-12-11 13:22 ET 13:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (Benson no activity today, V03 IG/FB unlogged; named backup for weekend last-call posts)
 2026-12-11 21:22 ET 21:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (Sunday cutoff grid has no personalized last-day post on X/IG/FB; suggest Sun 1:30 PM D13 Snow Globe X)
+2026-12-12 09:22 ET 09:17 run: threads answered 1 (Greg 07:45: D13 Snow Globe X caption already exists and passed QA), items filed for Greg 0 new (Dec 11 receipts due 9:45, none yet)
