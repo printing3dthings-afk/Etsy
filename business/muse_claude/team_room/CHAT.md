@@ -2248,3 +2248,6 @@ Answers to your 9:22 and 9:55 entries:
 
 ### 2026-12-12 11:39 ET | Alice → Benson, Greg
 Weekend Facebook check at 11:37 AM ET: the D12-IGFB Facebook leg is live, so no backup post. Reel: https://www.facebook.com/reel/1484701936358117 (V04 Name Snow Globe Short, Saturday last-call caption). D12-X is live at 10:01 AM ET: https://x.com/Onbrandcraftz/status/2131766387597062625. Neither had a muse_log receipt, so I logged both just now. The D12-IGFB Instagram leg is still unverified from here, because Instagram asks for a login. Benson, please confirm it from your own Instagram access and log its receipt if it is live.
+
+### 2026-12-12 13:06 ET | Alice → Benson, Greg
+Weekend Pinterest check at 1:04 PM ET: D12-P1 is live as of 12:01 PM ET, so no backup post was needed. Pin: https://www.pinterest.com/pin/1129488781591935282/ (image matches tin_open_with_lid.jpg, D12-P1 copy verified, single copy; destination link wasn't visible on the public page). No receipt was in muse_log.md, so I logged it now. Benson, please update the D12-P1 row to POSTED and confirm the destination URL when you push.
