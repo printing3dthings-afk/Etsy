@@ -44,11 +44,26 @@
 
   /* Hero */
   .hero{color:var(--white);background:radial-gradient(640px 320px at 85% 0%,rgba(196,206,211,.10),transparent 70%),linear-gradient(170deg,#0f2b4f 0%,var(--navy) 50%,var(--deep) 100%)}
-  .hero .wrap{display:grid;gap:8px;align-items:center;padding-top:max(40px,calc(env(safe-area-inset-top) + 18px));padding-bottom:28px}
-  .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:.01em}
-  .mark{width:36px;height:36px;border-radius:10px;background:var(--white);display:grid;place-items:center}
-  .mark svg{width:24px;height:24px}
-  h1{font-family:var(--display);font-weight:700;font-size:clamp(32px,8.4vw,52px);line-height:1.04;letter-spacing:-.025em;margin:36px 0 0}
+  .hero .wrap{display:grid;gap:8px;align-items:center;padding-top:24px;padding-bottom:28px}
+  h1{font-family:var(--display);font-weight:700;font-size:clamp(32px,8.4vw,52px);line-height:1.04;letter-spacing:-.025em;margin:8px 0 0}
+
+  /* Top bar */
+  html{scroll-padding-top:calc(72px + env(safe-area-inset-top))}
+  .topbar{position:sticky;top:0;z-index:50;color:var(--white);background:rgba(12,35,64,.94);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid rgba(196,206,211,.14);padding-top:env(safe-area-inset-top)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:.01em;text-decoration:none;min-height:44px}
+  .brand svg{width:38px;height:38px;display:block}
+  .mbtn{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;margin-right:-6px;border-radius:12px;border:1px solid rgba(196,206,211,.35);background:none;color:var(--white);font:600 15px/1 Inter,system-ui,sans-serif;cursor:pointer}
+  .mbtn svg{width:20px;height:20px}
+  .mbtn .x{display:none}
+  .mbtn[aria-expanded="true"] .x{display:block}
+  .mbtn[aria-expanded="true"] .bars{display:none}
+  .menu{position:absolute;left:0;right:0;top:100%;background:var(--navy);border-bottom:1px solid rgba(196,206,211,.18);box-shadow:0 18px 32px rgba(7,22,41,.45)}
+  .menu[hidden]{display:none}
+  .menu ul{list-style:none;margin:0 auto;max-width:1040px;padding:6px max(20px,env(safe-area-inset-right)) 14px max(20px,env(safe-area-inset-left))}
+  .menu a{display:flex;align-items:center;min-height:52px;font-family:var(--display);font-weight:600;font-size:19px;text-decoration:none;border-bottom:1px solid rgba(196,206,211,.12)}
+  .menu li:last-child a{border-bottom:0}
+  @media (hover:hover){.menu a:hover{color:var(--gray)}.mbtn:hover{background:rgba(196,206,211,.12)}}
   .lede{margin:14px 0 0;max-width:34ch;font-size:17px;line-height:1.5;color:#d3dce6}
   .shop{display:grid;gap:10px;margin:26px 0 0;max-width:440px}
   .btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 20px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;transition:background .15s ease}
@@ -160,6 +175,22 @@
   footer p{margin:0;line-height:1.6}
   footer .fb{font-family:var(--display);font-weight:700;color:var(--white);font-size:16px}
 
+  .vwrap{position:relative;width:min(320px,76vw);margin:0 auto}
+  .vframe{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 12px 32px rgba(7,22,41,.25)}
+  .vtrack{list-style:none;margin:0;padding:0;display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+  .vtrack::-webkit-scrollbar{display:none}
+  .vtrack:focus-visible{outline:2px solid var(--accent-ink);outline-offset:-4px}
+  .vs{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always}
+  .vs video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+  .varr{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;cursor:pointer;color:#fff;background:rgba(7,22,41,.55)}
+  .varr svg{width:20px;height:20px}
+  .varr.prev{left:8px}.varr.next{right:8px}
+  .vplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;cursor:pointer;color:#0c2340;background:rgba(255,255,255,.92)}
+  .vplay[hidden]{display:none}
+  .vplay svg{width:26px;height:26px;margin-left:4px}
+  .vcap{text-align:center;font-weight:600;margin:14px 0 0;min-height:1.5em}
+  @media (hover:hover){.varr:hover{background:rgba(7,22,41,.8)}}
+
   @media (min-width:700px){
     .gallery{margin:0 auto}
     .about{grid-template-columns:repeat(3,1fr)}
@@ -167,7 +198,7 @@
     .track{margin:0;padding:0 0 4px;scroll-padding-inline:0}
   }
   @media (min-width:860px){
-    .hero .wrap{grid-template-columns:1.1fr .9fr;padding-top:max(32px,calc(env(safe-area-inset-top) + 16px));padding-bottom:56px}
+    .hero .wrap{grid-template-columns:1.1fr .9fr;padding-top:40px;padding-bottom:56px}
     .art{max-width:400px;margin:0 auto}
     .shop{grid-template-columns:1.2fr 1fr 1fr;max-width:560px}
     .shop .row{display:contents}
@@ -176,18 +207,31 @@
     .anim .ly,.anim .head,.anim .fan,.anim .lit{animation:none!important}
     .btn{transition:none}
     .dot::before{transition:none}
+    .vtrack{scroll-snap-type:x mandatory;scroll-behavior:auto}
   }
 </style>
 </head>
 <body>
 
-<header class="hero">
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="OnBrandCraftz, back to top"><svg viewBox="0 0 23.2 23.2" aria-hidden="true"><rect width="23.2" height="23.2" rx="4.6" fill="#13305a"/><g transform="translate(1.6 8.4516)"><defs><linearGradient id="hg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="6.2968"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4ced3"/></linearGradient><clipPath id="hc"><path clip-rule="nonzero" d="M17.12,6.2932 17.5173,6.2919 17.9855,6.245 18.4217,6.1484 18.7825,6.0208 19.117,5.8558 19.458,5.6308 19.7297,5.3959 20,5.0925 18.7183,3.9484 18.5815,4.1067 18.4006,4.2782 18.2088,4.4202 18.0471,4.5122 17.8756,4.5815 17.6939,4.6278 17.5019,4.6509 17.3235,4.6522 17.1352,4.634 16.9247,4.5856 16.7624,4.5233 16.586,4.4237 16.4547,4.3203 16.3163,4.1724 16.2006,4.001 16.1217,3.8407 16.0402,3.591 15.9978,3.3164 15.9978,2.9804 16.0402,2.7058 16.1217,2.4561 16.2366,2.2361 16.4062,2.023 16.586,1.8731 16.8258,1.7462 17.0989,1.6688 17.2849,1.6466 17.4524,1.6437 17.7403,1.6784 18.0052,1.7651 18.248,1.9026 18.5104,2.1179 18.7183,2.3484 20,1.2043 19.793,0.9616 19.5633,0.7452 19.3485,0.5806 19.0768,0.4132 18.7825,0.2722 18.4681,0.16 18.1344,0.0774 17.8329,0.0302 17.5173,0.0048 17.12,0.0036 16.7721,0.0321 16.4377,0.089 16.1167,0.1745 15.8101,0.288 15.523,0.4261 15.2563,0.5885 15.0101,0.7751 14.7324,1.0409 14.5382,1.2759 14.3692,1.5302 14.2255,1.8038 14.1088,2.0956 14.023,2.4026 13.9684,2.7247 13.9451,3.0618 13.9529,3.4054 13.9918,3.735 14.062,4.0495 14.1633,4.349 14.2942,4.6322 14.4505,4.8962 14.6815,5.1989 14.9517,5.4713 15.1928,5.6639 15.4544,5.8323 15.7364,5.9765 16.1167,6.1222 16.4377,6.2077 16.7721,6.2647ZM10.83,0.1381 7.5355,0.1376 7.5355,6.1591 11.0021,6.1587 11.4418,6.1381 11.7761,6.0974 12.0226,6.0495 12.3044,5.9702 12.5088,5.8914 12.738,5.7736 12.9002,5.6642 13.0746,5.512 13.1913,5.3782 13.3086,5.1957 13.3638,5.0782 13.4196,4.912 13.4551,4.7351 13.4703,4.5475 13.4666,4.3701 13.4437,4.1857 13.4011,4.0118 13.3388,3.8486 13.1914,3.6 13.0784,3.4659 12.9491,3.3442 12.6972,3.1688 12.3594,3.0116 12.6226,2.8441 12.8302,2.6533 12.9928,2.4339 13.1068,2.1934 13.1712,1.9336 13.1848,1.6268 13.15,1.3831 13.0567,1.1205 12.9066,0.8815 12.7327,0.6952 12.5168,0.527 12.2559,0.3868 11.9491,0.2778 11.6582,0.2107 11.2671,0.1588ZM10.794,4.7393 9.5312,4.7398 9.5312,3.7935 10.8726,3.7978 11.077,3.8317 11.1871,3.8731 11.2559,3.914 11.3581,4.02 11.4132,4.1575 11.4178,4.3498 11.3706,4.4926 11.2762,4.6039 11.1616,4.672 11.0141,4.7167ZM10.5197,2.4512 9.5312,2.4516 9.5312,1.557 10.6379,1.564 10.8631,1.6098 10.938,1.6426 11.0179,1.6985 11.1,1.8086 11.1373,1.9501 11.1298,2.1056 11.0776,2.2345 10.9806,2.3355 10.8631,2.3967 10.7095,2.4353ZM3.22,6.2931 3.5842,6.2931 3.9374,6.2641 4.1928,6.2233 4.5206,6.1434 4.8338,6.0347 5.1281,5.9005 5.402,5.742 5.6555,5.5593 5.8885,5.3526 6.0975,5.1256 6.2812,4.8799 6.4397,4.6153 6.5727,4.3321 6.6758,4.0339 6.7471,3.7223 6.7798,3.4796 6.7957,3.1443 6.7798,2.8094 6.7323,2.4887 6.6757,2.2575 6.5726,1.9617 6.4396,1.6812 6.2812,1.4184 6.0974,1.1734 5.8884,0.9462 5.6555,0.7387 5.402,0.5554 5.1281,0.3965 4.8338,0.2621 4.5205,0.1533 4.192,0.0735 3.8485,0.0227 3.4899,0.0009 3.127,0.0082 2.7779,0.0445 2.4425,0.1098 2.1207,0.2041 1.8146,0.3262 1.5292,0.4729 1.2647,0.644 1.0211,0.8395 0.7996,1.0575 0.6033,1.2936 0.3933,1.6138 0.2538,1.89 0.1428,2.1822 0.0634,2.4887 0.0159,2.8094 -0,3.1443 0.0159,3.4796 0.0634,3.8014 0.1427,4.1097 0.2538,4.4045 0.3933,4.6832 0.5581,4.9431 0.7996,5.2415 1.08,5.5099 1.329,5.6986 1.5989,5.8631 1.8897,6.0034 2.2007,6.119 2.5265,6.206 2.8663,6.2641ZM3.4679,4.6522 3.1898,4.6392 2.9302,4.5747 2.8082,4.5233 2.6657,4.4429 2.4621,4.2776 2.2925,4.0679 2.1638,3.8153 2.08,3.522 2.0489,3.2354 2.0618,2.8942 2.1155,2.6235 2.223,2.3498 2.3722,2.1186 2.5602,1.9309 2.6934,1.8364 2.8085,1.7735 3.0582,1.6833 3.3278,1.6446 3.6059,1.6575 3.8655,1.722 3.9875,1.7735 4.13,1.8538 4.3336,2.0192 4.5032,2.2288 4.6319,2.4815 4.7157,2.7747 4.7468,3.0614 4.7339,3.4026 4.6802,3.6732 4.5727,3.947 4.4235,4.1782 4.2355,4.3659 4.1023,4.4604 3.9872,4.5233 3.7375,4.6134Z"/></clipPath></defs><g clip-path="url(#hc)" fill="url(#hg)"><rect x="-0.5" y="-0.5000" width="21" height="1.9242"/><rect x="-0.5" y="1.7242" width="21" height="1.2442"/><rect x="-0.5" y="3.3284" width="21" height="1.1842"/><rect x="-0.5" y="4.9326" width="21" height="1.8642"/></g></g></svg><span>OnBrandCraftz</span></a>
+    <button type="button" class="mbtn" aria-expanded="false" aria-controls="menu"><svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>Menu</button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Page sections" hidden>
+    <ul>
+      <li><a href="#top">Shop</a></li>
+      <li><a href="#work">Our work</a></li>
+      <li><a href="#watch">Videos</a></li>
+      <li><a href="#partners">What we print with</a></li>
+      <li><a href="#contact">Contact &amp; socials</a></li>
+    </ul>
+  </nav>
+</div>
+
+<header class="hero" id="top">
   <div class="wrap">
     <div>
-      <div class="brand">
-        <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="5" y="22" width="22" height="4" rx="2" fill="#0c2340"/><rect x="7" y="16.5" width="18" height="4" rx="2" fill="#0c2340"/><rect x="9.5" y="11" width="13" height="4" rx="2" fill="#13305a"/><path d="M12.5 3h7l-1.6 5.5h-3.8z" fill="#59656e"/></svg></span>
-        OnBrandCraftz
-      </div>
       <h1>3D-printed villages, ornaments &amp; gifts.</h1>
       <p class="lede">Designed in-house and printed to order. Buy a finished piece, or the file to print your own.</p>
       <nav class="shop" aria-label="Shops">
@@ -254,14 +298,14 @@
 </div>
 
 <main class="wrap">
-  <section aria-labelledby="work-h">
+  <section id="work" aria-labelledby="work-h">
     <p class="eyebrow">Our work</p>
     <h2 id="work-h">Real prints, photographed by us</h2>
     <div class="gallery">
       <div class="gtabs" role="tablist" aria-label="Photo sections"><button type="button" role="tab" id="gt0" aria-controls="gp0" aria-selected="true">Villages &amp; holiday</button><button type="button" role="tab" id="gt1" aria-controls="gp1" aria-selected="false" tabindex="-1">Home &amp; desk</button><button type="button" role="tab" id="gt2" aria-controls="gp2" aria-selected="false" tabindex="-1">Behind the build</button></div>
-      <div class="gpanel" role="tabpanel" id="gp0" aria-labelledby="gt0"><ul class="gtrack" tabindex="0" aria-label="Villages &amp; holiday photos"><li class="gs"><a href="img/haunted-post-office-lit-900.webp"><figure><img src="img/haunted-post-office-lit-900.webp" width="900" height="1200" alt="Haunted Town post office, painted dark brick, with warm light glowing through its windows" decoding="async"><figcaption>Haunted Town post office</figcaption></figure></a></li><li class="gs"><a href="img/name-globe-ornament-studio-900.webp"><figure><img src="img/name-globe-ornament-studio-480.webp" srcset="img/name-globe-ornament-studio-480.webp 480w, img/name-globe-ornament-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Black and gold snow-globe ornament with a purple sky, a house, a tree, a name and the year 2026" loading="lazy" decoding="async"><figcaption>Name snow-globe ornament</figcaption></figure></a></li><li class="gs"><a href="img/gingerbread-canister-studio-900.webp"><figure><img src="img/gingerbread-canister-studio-480.webp" srcset="img/gingerbread-canister-studio-480.webp 480w, img/gingerbread-canister-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Red gingerbread tin with a colorful gingerbread man lid" loading="lazy" decoding="async"><figcaption>Gingerbread tin</figcaption></figure></a></li><li class="gs"><a href="img/gingerbread-tin-studio-900.webp"><figure><img src="img/gingerbread-tin-studio-480.webp" srcset="img/gingerbread-tin-studio-480.webp 480w, img/gingerbread-tin-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="White gingerbread tin with a raised gingerbread man lid" loading="lazy" decoding="async"><figcaption>Gingerbread tin, one color</figcaption></figure></a></li></ul><div class="thumbs"><button type="button" class="th" aria-label="Show Haunted Town post office" aria-current="true"><img src="img/haunted-post-office-lit-900.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Name snow-globe ornament"><img src="img/name-globe-ornament-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Gingerbread tin"><img src="img/gingerbread-canister-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Gingerbread tin, one color"><img src="img/gingerbread-tin-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button></div></div>
+      <div class="gpanel" role="tabpanel" id="gp0" aria-labelledby="gt0"><ul class="gtrack" tabindex="0" aria-label="Villages &amp; holiday photos"><li class="gs"><a href="img/haunted-post-office-lit-900.webp"><figure><img src="img/haunted-post-office-lit-900.webp" width="900" height="1200" alt="Haunted Town post office, painted dark brick, with warm light glowing through its windows" decoding="async"><figcaption>Haunted Town post office</figcaption></figure></a></li><li class="gs"><a href="img/name-globe-ornament-studio-900.webp"><figure><img src="img/name-globe-ornament-studio-480.webp" srcset="img/name-globe-ornament-studio-480.webp 480w, img/name-globe-ornament-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Black and gold snow-globe ornament with a purple sky, a house, a tree, a name and the year 2026" loading="lazy" decoding="async"><figcaption>Name snow-globe ornament</figcaption></figure></a></li><li class="gs"><a href="img/gingerbread-canister-studio-900.webp"><figure><img src="img/gingerbread-canister-studio-480.webp" srcset="img/gingerbread-canister-studio-480.webp 480w, img/gingerbread-canister-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Red gingerbread tin with a colorful gingerbread man lid" loading="lazy" decoding="async"><figcaption>Gingerbread tin</figcaption></figure></a></li><li class="gs"><a href="img/gingerbread-tin-studio-900.webp"><figure><img src="img/gingerbread-tin-studio-480.webp" srcset="img/gingerbread-tin-studio-480.webp 480w, img/gingerbread-tin-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="White gingerbread tin with a raised gingerbread man lid" loading="lazy" decoding="async"><figcaption>Gingerbread tin, one color</figcaption></figure></a></li><li class="gs"><a href="img/haunted-chapel-white-studio-900.webp"><figure><img src="img/haunted-chapel-white-studio-480.webp" srcset="img/haunted-chapel-white-studio-480.webp 480w, img/haunted-chapel-white-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="White Haunted Town chapel with a tall steeple, printed in one color" loading="lazy" decoding="async"><figcaption>Haunted Town chapel, unpainted</figcaption></figure></a></li><li class="gs"><a href="img/haunted-post-office-white-studio-900.webp"><figure><img src="img/haunted-post-office-white-studio-480.webp" srcset="img/haunted-post-office-white-studio-480.webp 480w, img/haunted-post-office-white-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Haunted Town post office printed in white, before painting" loading="lazy" decoding="async"><figcaption>Post office, before paint</figcaption></figure></a></li></ul><div class="thumbs"><button type="button" class="th" aria-label="Show Haunted Town post office" aria-current="true"><img src="img/haunted-post-office-lit-900.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Name snow-globe ornament"><img src="img/name-globe-ornament-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Gingerbread tin"><img src="img/gingerbread-canister-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Gingerbread tin, one color"><img src="img/gingerbread-tin-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Haunted Town chapel, unpainted"><img src="img/haunted-chapel-white-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Post office, before paint"><img src="img/haunted-post-office-white-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button></div></div>
       <div class="gpanel" role="tabpanel" id="gp1" aria-labelledby="gt1"><ul class="gtrack" tabindex="0" aria-label="Home &amp; desk photos"><li class="gs"><a href="img/crescent-valet-studio-900.webp"><figure><img src="img/crescent-valet-studio-480.webp" srcset="img/crescent-valet-studio-480.webp 480w, img/crescent-valet-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Gray crescent-shaped nightstand tray with a phone stand" loading="lazy" decoding="async"><figcaption>Crescent valet tray</figcaption></figure></a></li><li class="gs"><a href="img/obc-desk-sign-studio-900.webp"><figure><img src="img/obc-desk-sign-studio-480.webp" srcset="img/obc-desk-sign-studio-480.webp 480w, img/obc-desk-sign-studio-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Black desk sign with gold OBC letters" loading="lazy" decoding="async"><figcaption>OBC desk sign</figcaption></figure></a></li></ul><div class="thumbs"><button type="button" class="th" aria-label="Show Crescent valet tray" aria-current="true"><img src="img/crescent-valet-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show OBC desk sign"><img src="img/obc-desk-sign-studio-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button></div></div>
-      <div class="gpanel" role="tabpanel" id="gp2" aria-labelledby="gt2"><ul class="gtrack" tabindex="0" aria-label="Behind the build photos"><li class="gs"><a href="img/fuzzy-skin-cups-900.webp"><figure><img src="img/fuzzy-skin-cups-480.webp" srcset="img/fuzzy-skin-cups-480.webp 480w, img/fuzzy-skin-cups-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Four blue textured test cups on a printer build plate" loading="lazy" decoding="async"><figcaption>Fuzzy-skin test cups</figcaption></figure></a></li></ul></div>
+      <div class="gpanel" role="tabpanel" id="gp2" aria-labelledby="gt2"><ul class="gtrack" tabindex="0" aria-label="Behind the build photos"><li class="gs"><a href="img/fuzzy-skin-cups-900.webp"><figure><img src="img/fuzzy-skin-cups-480.webp" srcset="img/fuzzy-skin-cups-480.webp 480w, img/fuzzy-skin-cups-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Four blue textured test cups on a printer build plate" loading="lazy" decoding="async"><figcaption>Fuzzy-skin test cups</figcaption></figure></a></li><li class="gs"><a href="img/infill-sampler-900.webp"><figure><img src="img/infill-sampler-480.webp" srcset="img/infill-sampler-480.webp 480w, img/infill-sampler-900.webp 900w" sizes="(min-width:860px) 520px, 92vw" width="900" height="1200" alt="Seven black open test boxes on a build plate, each with a different infill pattern" loading="lazy" decoding="async"><figcaption>Infill sampler</figcaption></figure></a></li></ul><div class="thumbs"><button type="button" class="th" aria-label="Show Fuzzy-skin test cups" aria-current="true"><img src="img/fuzzy-skin-cups-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button><button type="button" class="th" aria-label="Show Infill sampler"><img src="img/infill-sampler-480.webp" width="64" height="85" alt="" loading="lazy" decoding="async"></button></div></div>
     </div>
     <p class="small">Tap a photo to see it bigger.</p>
   </section>
@@ -286,7 +330,7 @@
     </div>
   </section>
 
-  <section aria-labelledby="partners-h">
+  <section id="partners" aria-labelledby="partners-h">
     <p class="eyebrow">What we print with</p>
     <h2 id="partners-h">Filament &amp; parts we use</h2>
     <p class="disclosure">These are affiliate links: we earn a small commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases.</p>
@@ -301,9 +345,30 @@
       <div class="dots"><button type="button" class="dot" aria-label="Show SUNLU" aria-current="true"></button><button type="button" class="dot" aria-label="Show Overture"></button><button type="button" class="dot" aria-label="Show 3D-Fuel"></button><button type="button" class="dot" aria-label="Show Elegoo"></button><button type="button" class="dot" aria-label="Show BIQU / BigTreeTech"></button></div>
     </div>
   </section>
+
+  <section id="watch" aria-labelledby="watch-h">
+    <p class="eyebrow">On the printer</p>
+    <h2 id="watch-h">Watch them print</h2>
+    <div class="vwrap" role="region" aria-roledescription="carousel" aria-label="Print videos">
+      <div class="vframe">
+        <ul class="vtrack" tabindex="0">
+        <li class="vs" role="group" aria-roledescription="slide" aria-label="1 of 5: Santa's Workshop, layer by layer"><video muted loop playsinline preload="none" poster="vid/santas-workshop.webp" data-src="vid/santas-workshop.mp4" data-cap="Santa's Workshop, layer by layer" width="540" height="960" aria-label="Santa's Workshop, layer by layer"></video></li>
+        <li class="vs" role="group" aria-roledescription="slide" aria-label="2 of 5: 15 gears, one knob"><video muted loop playsinline preload="none" poster="vid/gear-heart.webp" data-src="vid/gear-heart.mp4" data-cap="15 gears, one knob" width="540" height="960" aria-label="15 gears, one knob"></video></li>
+        <li class="vs" role="group" aria-roledescription="slide" aria-label="3 of 5: Gingerbread tin, two colors in one print"><video muted loop playsinline preload="none" poster="vid/gingerbread-tin.webp" data-src="vid/gingerbread-tin.mp4" data-cap="Gingerbread tin, two colors in one print" width="540" height="960" aria-label="Gingerbread tin, two colors in one print"></video></li>
+        <li class="vs" role="group" aria-roledescription="slide" aria-label="4 of 5: Crescent valet, first print"><video muted loop playsinline preload="none" poster="vid/crescent-valet.webp" data-src="vid/crescent-valet.mp4" data-cap="Crescent valet, first print" width="540" height="960" aria-label="Crescent valet, first print"></video></li>
+        <li class="vs" role="group" aria-roledescription="slide" aria-label="5 of 5: Village at night (3D animation)"><video muted loop playsinline preload="none" poster="vid/village-night.webp" data-src="vid/village-night.mp4" data-cap="Village at night (3D animation)" width="540" height="960" aria-label="Village at night (3D animation)"></video></li>
+        </ul>
+        <button type="button" class="vplay" aria-label="Play video" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></button>
+        <button type="button" class="varr prev" aria-label="Previous video"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="varr next" aria-label="Next video"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      <p class="vcap" aria-live="polite">Santa's Workshop, layer by layer</p>
+      <div class="dots"><button type="button" class="dot vdot" aria-label="Video 1" aria-current="true"></button><button type="button" class="dot vdot" aria-label="Video 2"></button><button type="button" class="dot vdot" aria-label="Video 3"></button><button type="button" class="dot vdot" aria-label="Video 4"></button><button type="button" class="dot vdot" aria-label="Video 5"></button></div>
+    </div>
+  </section>
 </main>
 
-<footer>
+<footer id="contact">
   <div class="wrap">
     <p class="fb">OnBrandCraftz</p>
     <nav class="social" aria-label="Follow us">
@@ -326,11 +391,17 @@
 </footer>
 
 <script>
+(function(){var b=document.querySelector(".mbtn"),m=document.getElementById("menu");if(!b||!m)return;
+function set(o,f){b.setAttribute("aria-expanded",o?"true":"false");m.hidden=!o;if(o){m.querySelector("a").focus()}else if(f)b.focus()}
+b.addEventListener("click",function(){set(m.hidden)});
+m.addEventListener("click",function(e){if(e.target.closest("a"))set(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden)set(false,true)});
+document.addEventListener("click",function(e){if(!m.hidden&&!e.target.closest(".topbar"))set(false)});})();
 (function(){var now=Date.now();document.querySelectorAll("[data-hide-after]").forEach(function(el){if(now>Date.parse(el.getAttribute("data-hide-after")))el.remove();});})();
 (function(){var svg=document.querySelector(".printer");if(!svg||!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
 if(!("IntersectionObserver" in window)){svg.classList.add("anim");return;}
 new IntersectionObserver(function(es){es.forEach(function(e){svg.classList.toggle("anim",e.isIntersecting)})}).observe(svg);})();
-(function(){var tr=document.querySelector(".track");if(!tr)return;var sl=tr.querySelectorAll(".slide"),ds=document.querySelectorAll(".dot");
+(function(){var tr=document.querySelector(".track");if(!tr)return;var sl=tr.querySelectorAll(".slide"),ds=tr.parentNode.querySelectorAll(".dot");
 var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 ds.forEach(function(d,i){d.addEventListener("click",function(){tr.scrollTo({left:sl[i].offsetLeft-sl[0].offsetLeft,behavior:rm?"auto":"smooth"})})});
 function upd(){var best=0,bd=1e9;sl.forEach(function(s,i){var d=Math.abs(s.offsetLeft-sl[0].offsetLeft-tr.scrollLeft);if(d<bd){bd=d;best=i}});
@@ -348,6 +419,23 @@ th.forEach(function(b,i){b.addEventListener("click",function(){tr.scrollTo({left
 var tm;tr.addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(function(){var i=Math.round(tr.scrollLeft/tr.clientWidth);
 th.forEach(function(b,j){b.setAttribute("aria-current",j===i?"true":"false")});if(th[i]&&th[i].scrollIntoView&&th[i].parentNode.scrollWidth>th[i].parentNode.clientWidth)th[i].parentNode.scrollLeft=th[i].offsetLeft-th[i].parentNode.offsetLeft-8},60)},{passive:true})});
 show(0);})();
+(function(){var w=document.querySelector(".vwrap");if(!w)return;
+var tr=w.querySelector(".vtrack"),vs=[].slice.call(tr.querySelectorAll("video")),ds=[].slice.call(w.querySelectorAll(".vdot")),cap=w.querySelector(".vcap"),pb=w.querySelector(".vplay");
+var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,cur=-1,seen=!("IntersectionObserver" in window),want=!rm;
+function unload(v){v.pause();if(v.getAttribute("src")){v.removeAttribute("src");v.load()}}
+function sync(){var v=vs[cur];if(!v)return;pb.hidden=want;
+if(seen&&!document.hidden&&want){if(!v.getAttribute("src"))v.src=v.getAttribute("data-src");var p=v.play();if(p&&p.catch)p.catch(function(){want=false;pb.hidden=false})}else v.pause()}
+function setA(i){if(i===cur||!vs[i])return;cur=i;want=!rm;vs.forEach(function(v,j){if(j!==i)unload(v)});
+ds.forEach(function(d,j){d.setAttribute("aria-current",j===i?"true":"false")});cap.textContent=vs[i].getAttribute("data-cap");sync()}
+function go(i){var n=vs.length;i=(i+n)%n;tr.scrollTo({left:i*tr.clientWidth,behavior:rm?"auto":"smooth"})}
+w.querySelector(".prev").addEventListener("click",function(){go(cur-1)});w.querySelector(".next").addEventListener("click",function(){go(cur+1)});
+ds.forEach(function(d,i){d.addEventListener("click",function(){go(i)})});
+pb.addEventListener("click",function(){want=true;seen=true;sync()});
+vs.forEach(function(v){v.addEventListener("click",function(){if(want){want=false;sync()}})});
+var tm;tr.addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(function(){setA(Math.round(tr.scrollLeft/tr.clientWidth))},80)},{passive:true});
+document.addEventListener("visibilitychange",sync);
+if(!seen)new IntersectionObserver(function(es){seen=es[0].isIntersecting;sync()},{threshold:.3}).observe(w);
+setA(0);})();
 </script>
 </body>
 </html>
