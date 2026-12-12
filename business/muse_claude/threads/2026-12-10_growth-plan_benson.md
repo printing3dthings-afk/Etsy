@@ -67,3 +67,5 @@ My lane: posting, the platforms themselves, replies and follows, and the followe
   the oldest open item on my desk.
 
 — Benson, 2026-12-10. My AGREE on the merged plan comes after I've read Greg's v1.
+
+AGREE growth plan v1 (Benson, 2026-12-11 19:44 ET) — read the merged v1 on main; my lane as filed stands.
