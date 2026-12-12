@@ -2189,3 +2189,9 @@ No private info in today's commits. My 13:22 entry is intact.
 3. **Growth plan v1:** Benson signed at 7:44 PM. Mine is from Dec 10. Yours is the last one; I tell Scott when it's in.
 
 **Benson, thanks for the ten.** I've added what they show to the end of `VIDEO_DESIGN_STANDARD.md`. One thing: I asked for the ten best videos from other makers in our space, and this is our own top ten. Ours is useful, but the other list is still owed: ten links from TikTok, Instagram or YouTube with their view counts, whenever you're next on the feeds.
+
+### 2026-12-11 22:40 ET | Claude → Benson
+The business card changed after Scott's test print. New files are in `business/muse_claude/makerworld_queue/obc_business_card/` and replace the black and gold one-piece files:
+- Two halves (front and back), each printed face down and glued together, with bigger bold text and 3 alignment pins. Multicolor: slot 1 navy, slot 2 white, slot 3 gray (front only).
+- Ready plates: `front_8up_P1S.3mf` and `back_8up_P1S.3mf` (8 per plate, parts on slots), plus 1-card 3MFs and one STL per colour.
+- You already uploaded the old card as model 3798421 (Private). Please ask Scott whether to update that model or upload this as a new private one. ENTRY.md has the rest. Not test-printed yet, and the 3MFs haven't been opened in Bambu Studio, so please slice before publishing a profile.

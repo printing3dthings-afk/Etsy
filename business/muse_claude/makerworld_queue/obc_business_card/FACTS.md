@@ -1,58 +1,74 @@
-# OnBrandCraftz business card (Dec 11 2026)
+# OnBrandCraftz business card v2: two glued halves, multicolour (Dec 11 2026, ET)
 
-Status: FINAL (Dec 11 2026, ET). QR opens https://onbrandcraftz.com/card (checked live Dec 12).
-Not test-printed. Images are RENDERS.
+Status: FINAL v2. Replaces the one-piece card after Scott's test print (small words mushy, back face rough).
+Not test-printed yet. Images are RENDERS. QR opens https://onbrandcraftz.com/card.
 
 ## What it is
-- One piece, two colours (black + gold), printed face down. No gluing needed: the front logo is a flush
-  colour inlay in the first 3 layers, the back panel is a flush inlay in the last 3 layers.
-- Size 89 x 51 x 1.6 mm, 3 mm round corners.
-- Front (on the bed): gold striped "OBC" mark on black, small gold "ONBRANDCRAFTZ" under it. The mark is a
-  redraw of the Instagram profile logo in Montserrat Bold (OFL, commercial use OK), widened and thickened,
-  with black stripes cut through it. Not a trace of the original image. Mirrored in the file so it reads
-  right once the card is flipped.
-- Back (top face): gold panel with a 2 mm black border, black QR code on the left, "SCAN TO / SHOP /
-  ALL OUR LINKS" on the right. The @handle was dropped: at the width available it is too thin to print.
-- "OBC" mark: the logo itself is OBC, so no extra engraving.
+- Two halves, each 89 x 51 x 0.8 mm, glued back to back into one 1.6 mm card. 3 mm round corners.
+- Each half prints FACE DOWN on the plate, so both faces get the smooth plate finish.
+- Front: white striped OBC mark on navy, ONBRANDCRAFTZ in gray under it.
+- Back: white panel inside a 2 mm navy border, navy QR on the left, navy "SCAN TO / SHOP / ALL OUR / LINKS" on the right.
+- Multicolour: each colour is its own body. The face artwork is a flush inlay 0.6 mm (3 layers) deep, with one
+  white backing layer (0.2 mm) behind it. White is never printed thin over navy, so no navy shows through.
+- Alignment: 3 pins (2.4 mm wide, 0.4 mm tall) on the back half's glue side drop into 3 holes (2.9 mm, 0.4 mm
+  deep) in the front half's glue side. Uneven layout, so the halves fit only the right way round. Both are on
+  the top surface, so no supports. Checked: with the pins in the holes, the halves do not overlap anywhere.
+- The edge: navy, with a thin white line around the middle where the white backing layers meet.
 
-## Layers (0.2 mm)
-0.0-0.6 front inlay (gold logo in black) | 0.6-1.0 black core | 1.0-1.6 back inlay (black QR/text in gold).
-Gold is 0.6 mm (3 layers) thick on both faces so the black core does not show through.
+## Text (fix for the mushy small words)
+- Small words: 3.6 mm capital height (was about 2.4 mm for ALL OUR LINKS), in Archivo Black (OFL), a heavy
+  font. Its upright strokes are about 1.16 mm wide (old: about 0.74 mm). No letter piece is thinner than 0.8 mm.
+- "ALL OUR LINKS" is split over two lines so it can be that big.
+- SHOP: 7 mm capitals. ONBRANDCRAFTZ: 3.6 mm capitals.
+- Logo stripes widened from 0.7 to 0.8 mm.
+
+## Colours and slots
+Slot 1 navy, slot 2 white, slot 3 gray. The STLs and 3MFs store which slot each body uses, not the colour itself.
+- Front: front_navy (slot 1), front_white (slot 2), front_gray (slot 3).
+- Back: back_navy (slot 1), back_white (slot 2). The back uses no gray.
 
 ## Files
-- card_black.stl + card_gold.stl: geometry only, no colour is stored in them. Select BOTH and drag into
-  Bambu Studio together, answer Yes to loading them as one object with multiple parts, then pick the
-  filament for each part in the slicer: card_black = filament 1 (black), card_gold = filament 2 (gold).
-- The colours are a slicer choice, so the same files print in any two colours. OnBrandCraftz may move
-  to navy and white brand colours; if so, give card_black the navy and card_gold the white.
-  Keep card_black the darker colour: it forms the QR modules, and a dark-on-light QR is the safe
-  choice for phone scanning. White is untested here; check the QR scans after the first print.
-- RENDER_*.png: Blender renders, not photos.
-- The builder script and QR checker are kept in the project folder, not in this repo.
+- front_8up_P1S.3mf / back_8up_P1S.3mf: a full plate of 8 halves (2 x 4), parts split and on slots 1-3, placed
+  clear of the P1S's front-left keep-out corner and the prime tower corner.
+- front_1card_P1S.3mf / back_1card_P1S.3mf: one card each, for a test.
+- front_navy.stl, front_white.stl, front_gray.stl, back_navy.stl, back_white.stl: one STL per colour body.
+  To use the STLs: select all of one half's STLs, drag into Bambu Studio together, answer Yes to one object
+  with multiple parts, set each part's filament.
+- build_card_halves.py rebuilds everything: python3 build_card_halves.py --url https://onbrandcraftz.com/card --out DIR
 
-## Checks (final, onbrandcraftz.com/card)
-- Mesh gate: both parts watertight, PASSED. Black is one body; gold is many islands (letters, stripes, panel), expected.
-- Slicer (PrusaSlicer, P1S-equivalent profile, 0.2 mm): the two parts together print with 0 supports,
-  0 overhang walls, full height (8 layers). Each part alone shows bridges or supports only because the
-  other colour is missing; together they are a solid slab.
-- Thin-feature check (0.42 mm line): front gold 0.9% too thin, back black 1.8%, back gold 0.2%. All under 2%.
-- QR: version 3, ECC M, 29 modules at 1.24 mm, 4.5-module gold quiet zone. Decodes to exactly
-  https://onbrandcraftz.com/card (zbar and OpenCV) from the flat artwork and from the Blender renders, including blurred, low-contrast, tilted and
-  small-image versions.
-- Address length matters: a ~25-35 character address gives 1.2-1.4 mm modules. The current Instagram
-  link (96 characters) would need version 6 with 0.88 mm modules, which fails the thin check. Keep the
-  address short.
+## Checks
+- QR: version 3, ECC M, 29 modules at 1.24 mm, 4.5-module white quiet zone. Decodes to exactly
+  https://onbrandcraftz.com/card (zbar and OpenCV) from the flat artwork and the Blender render, including
+  blurred, low-contrast, tilted and small-image copies.
+- Mesh gate: every colour body is watertight and PASSED. Each half as one object PASSED with 0 overhang.
+- Slicer (PrusaSlicer, P1S-equivalent, 0.2 mm): both halves print clean, no supports, full height.
+- Bambu Studio could not be run here, so the 3MFs were built by our own tool (the same one used to send jobs
+  to Bambu Studio before) and have not been opened in Bambu Studio for this card.
 
-## Estimates (not measured)
-- Filament per card: about 6.3 g black + 2.7 g gold = 9 g, plus colour-change waste.
-- Colour changes: about 6 per plate whatever the card count (2 colours in layers 1-3 and 6-8). Purge waste
-  roughly 4-8 g per plate. Print 8 per plate (2 x 4) to spread it.
-- Time: PrusaSlicer says about 12 min per card in one colour. Add roughly 10-15 min per plate for colour
-  changes on the P1S. Bambu Studio's own estimate will differ.
+## Grams and time (estimates)
+| | Front half | Back half |
+|---|---|---|
+| Filament per card | 4.5 g (navy 3.0, white 1.4, gray 0.1) | 4.5 g (navy 1.1, white 3.4) |
+| Plate of 8, filament | 36.1 g (navy 23.9, white 11.3, gray 0.7) | 36.2 g (navy 8.7, white 27.3) |
+| Filament swaps per plate | about 7 | about 3 |
+| Purge + prime tower per plate | about 4-6 g | about 2-3 g |
+| Print time, plate of 8 | about 2 to 2.5 h | about 1 h 45 min to 2 h |
+- Filament is PrusaSlicer. PrusaSlicer's one-colour time is 1 h 7 min (8 fronts) and 1 h 5 min (8 backs),
+  but on the old one-piece card Bambu Studio's estimate (Benson's MakerWorld profile: 6 cards, 2.4 h, 61 g)
+  was about twice PrusaSlicer's, because of the swaps, the prime tower and the shop's slower outer walls.
+  The times above use that ratio. Bambu Studio will show the real number when the plate is sliced.
+- Purge is worked out from Bambu's flush volumes on an earlier 3-colour job of ours (dark to white about
+  550 mm3 per swap), and matches the old card (about 7 g over plain filament for 6 cards).
+- Swaps don't grow with the number of cards: a plate of 8 costs the same swaps as 1 card.
+- Gray costs 4 of the front's 7 swaps and about 2 g of purge per plate, for 0.7 g of gray text.
+
+## Gluing
+- Thin, even layer of CA gel or 2-part epoxy, kept a few mm in from the edges so nothing squeezes out onto the edge.
+- Pins into holes, press flat under something heavy until set.
 
 ## Finish
-- Textured PEI gives the front a matte textured finish. A smooth PEI plate gives a glossy front.
-- Use plain or matte gold PLA, not silk: silk gold can glare under a phone light and make the QR harder to scan.
+- Textured PEI gives a matte textured face; a smooth plate gives a glossy face.
+- Plain or matte PLA, not silk: silk can glare under a phone light and make the QR harder to scan.
 
 ## Disclosure
 Designed by Claude (AI) in code for OnBrandCraftz.
