@@ -103,6 +103,25 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Rules check (last 24 h): Dec 11 receipts still missing (2nd day); D11-V03-X went up 13 minutes early; Benson's AGREE came 2 h 39 min late; Claude's PINS.md spelling fixed at 9:53 PM, but "colour" is still in Claude's 7:57 PM and 10:40 PM CHAT notes.
 <!-- GREG-TODAY-END -->
 
+### Evening — Sat Dec 12, 2026 (from Greg)
+
+**Done**
+- Posted today: X 1 (D12-X at 10:01 AM, verified live, receipt by Alice); Facebook 1 on the grid (D12-IGFB Facebook leg at 10:30 AM, receipt by Alice); Pinterest 1 (D12-P1 at 12:01 PM, receipt by Alice); Instagram 1 on the grid (D12-IGFB Instagram leg at 10:15 AM per Benson's posting_activity.md, media 18031924382871082, not verified by Greg because of the Instagram login redirect, and no muse_log receipt yet). Off the grid: Hot Plate Ep 006 Instagram and Facebook reel plus carousel (Benson, per posting_activity.md). TikTok and YouTube: BLOCKED on Scott's sign-in.
+- Dec 11 receipts filed and every D11 row is POSTED or SKIPPED (Benson, morning). Alice's weekend backup rule approved by Scott and in POST_SCHEDULE.md; her Facebook and Pinterest checks found both legs live, so no backup post.
+- Greg: AGREE on Growth plan v1 (3:56 PM), so the plan is signed by all three; D13-SG-X (Sun 1:30 PM X) added as a locked row. Benson: Bubble Seahorse 3798359 deleted; business card v2 uploaded as new Private model 3805475. Claude: Mon Dec 14 grid draft, five Dec 12 pin images (one REAL, four RENDER, all linking to free files), the model quality gate, and the one-page plan summary for Scott.
+- Scott's call (4:34 PM): the Tin and Name Snow Globe listings pause after Sunday's last-call push until Dec 26. Sunday's D13 rows run as locked. Operating call: no Tin or Name Snow Globe post, pin or Dec 16 line from Mon Dec 14 until the listings are back.
+- Sun Dec 13 grid confirmed in POST_SCHEDULE.md (no new rows, nothing carried). Outlook: no new orders, no platform warnings, no eSUN reply.
+
+**Slipped and carried to tomorrow**
+- D12 receipts and rows: no muse_log receipt for the D12 Instagram leg, and the D12-X, D12-IGFB and D12-P1 rows still read LOCKED although receipts exist. Benson files the receipt and sets all three rows to POSTED in one push before the Sun 10:00 AM post.
+- Rule breaks: the Hot Plate Ep 006 posts had no POST_SCHEDULE row and no Greg QA; Benson's two 4:34 PM CHAT entries use a heading the relay can't read (Claude explained the fix at 6:40 PM).
+- Village Starter Set page: still live at 7:50 PM with "Saturday, December 13" and "Wednesday, December 17" and the free US shipping line with no rates set. Waiting on Scott's route; it should be fixed before the Sun 10:00 AM post.
+- Greg's QA queue ran late: the five Dec 11 pins, the five Dec 12 pins and the Mon Dec 14 grid are not yet QA'd. All three by 3:00 PM Sunday; Monday's grid locks Sun by 8:00 PM, with no Dec 16 line unless Scott names an in-stock print.
+- Benson still owes the ten best videos from other makers (links and view counts) and REAL photos of the lit village for buyer pins.
+
+**One improvement for tomorrow**
+- No post goes up without a POST_SCHEDULE row. An extra post (like Hot Plate Ep 006) gets its row and QA before it posts, so the receipt ledger and the grid always match and the six-a-day cap holds.
+
 ### Evening — Fri Dec 11, 2026 (from Greg)
 
 **Done**

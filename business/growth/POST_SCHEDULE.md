@@ -1475,3 +1475,12 @@ D12-IGFB, Instagram leg (Instagram, due 10:15 AM ET, late flag 10:45 AM) was mar
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
 | D13-SG-X | 1:30 PM | 2:00 PM | X | V04 Name Snow Globe Short, REAL photos of our own print (`business/muse_claude/video_queue/tbd_v04_name_snow_globe/final.mp4`, MD5 6ccacbfb510db8ae67300ee5570b2cb2). Caption "D13 Snow Globe X" in `business/muse_claude/threads/2026-12-11_weekend-last-call-captions.md`, used as written. At least 3 hours after D13-X (10:00 AM). | caption QA: passed (Greg), Fri Dec 11 evening | Greg, Dec 12 07:45 ET plan | Benson | LOCKED |  |  |
+
+
+## Evening lock — Sat Dec 12, ~7:55 PM ET (Greg) — Sun Dec 13, 2026
+
+Carried from Sat Dec 12: none. Every D12 row is live: D12-X at 10:01 AM ET (https://x.com/Onbrandcraftz/status/2131766387597062625), D12-IGFB Facebook leg at 10:30 AM ET (https://www.facebook.com/reel/1484701936358117), D12-P1 at 12:01 PM ET (https://www.pinterest.com/pin/1129488781591935282/), and the D12-IGFB Instagram leg at 10:15 AM ET per Benson's posting_activity.md (media 18031924382871082; not verified by Greg, Instagram login redirect). Benson files the D12 Instagram receipt and sets D12-X, D12-IGFB and D12-P1 to POSTED in one push before 10:00 AM Sunday.
+
+Sunday's lock is the "Sun Dec 13, 2026 (cutoff day)" table under the weekend lock above, plus the appended **D13-SG-X** row (1:30 PM). No new rows tonight and no second copies: D13-X 10:00 AM, D13-IGFB 10:15 / 10:30 AM, D13-P1 12:00 PM, D13-SG-X 1:30 PM, D13-TT BLOCKED. Each opens on the finished print; the Dec 13 order-by line stays last. All are QA: passed (Greg) with REAL media. Greg posts any X row with no live post 60 minutes after due (Dec 2 rule); Alice covers a Facebook or Pinterest leg 60+ minutes late (Scott, Dec 12).
+
+**After Sunday:** Scott paused the Gingerbread Tin and Personalized Name Snow Globe listings from after the Dec 13 push until Dec 26. From Mon Dec 14, no row names either product or links to its listing, and no Dec 16 in-stock line runs until Scott names an in-stock print. Every post needs a row here before it goes up.
