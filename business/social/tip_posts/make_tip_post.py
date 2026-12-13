@@ -215,6 +215,45 @@ def diagram(kind, w, h):
         d.rounded_rectangle([W * 0.62, H * 0.5, W * 0.78, H * 0.78], radius=10, outline=GOLD2, width=4)
         for k in range(3):
             d.ellipse([W * 0.685, H * (0.56 + 0.07 * k), W * 0.715, H * (0.56 + 0.07 * k) + W * 0.03], fill=GOLD2)
+    elif kind.startswith("fig:"):    # "fig:83 g:of waste" = one big figure with a short line under it
+        _, label, under = kind.split(":")
+        fs = int(H * 0.44)
+        while fs > 20 and d.textlength(label, font=HEAD(fs)) > W * 0.86:
+            fs -= 4
+        d.text((W * 0.5, H * 0.38), label, font=HEAD(fs), fill=GOLD2, anchor="mm")
+        d.text((W * 0.5, H * 0.78), under, font=BOLD(int(H * 0.13)), fill=WHITE, anchor="mm")
+    elif kind.startswith("towers:"):  # "towers:14.76 g:9.05 g" = a tall prime tower beside a short one
+        _, a, b = kind.split(":")
+        base = H * 0.72
+        d.line([W * 0.08, base, W * 0.92, base], fill=WHITE, width=4)
+        for cx, top, lab, col in ((W * 0.28, H * 0.1, a, LAYER + (255,)), (W * 0.72, H * 0.34, b, GOLD2)):
+            d.rectangle([cx - W * 0.09, top, cx + W * 0.09, base - 3], fill=col)
+            for y in range(int(top) + 14, int(base) - 6, 14):       # layer lines, so it reads as printed
+                d.line([cx - W * 0.09, y, cx + W * 0.09, y], fill=BG + (255,), width=2)
+            d.text((cx, H * 0.87), lab, font=BOLD(int(H * 0.13)), fill=WHITE, anchor="mm")
+    elif kind == "offlayers":     # a printed wall where two layers came out the wrong shade
+        x0, x1, y0, n, step = W * 0.2, W * 0.8, H * 0.88, 11, H * 0.07
+        for i in range(n):
+            y = y0 - i * step
+            off = i in (5, 6)
+            d.rectangle([x0, y - step + 4, x1, y], fill=(150, 118, 60, 255) if off else LAYER + (255,))
+        d.line([W * 0.84, y0 - 6.5 * step, W * 0.95, y0 - 6.5 * step], fill=GOLD2, width=6)
+        d.line([W * 0.84, y0 - 4.6 * step, W * 0.95, y0 - 4.6 * step], fill=GOLD2, width=6)
+    elif kind == "plate":         # four identical parts sharing one build plate
+        d.rounded_rectangle([W * 0.08, H * 0.12, W * 0.92, H * 0.9], radius=22, outline=WHITE, width=lw)
+        for cx in (0.3, 0.7):
+            for cy in (0.34, 0.68):
+                d.rounded_rectangle([W * (cx - 0.13), H * (cy - 0.12), W * (cx + 0.13), H * (cy + 0.12)],
+                                    radius=12, fill=LAYER + (255,))
+                d.rectangle([W * (cx - 0.13), H * (cy - 0.03), W * (cx + 0.13), H * (cy + 0.03)], fill=GOLD2)
+    elif kind == "darklight":     # dark to light needs the bigger flush; light to dark the smaller
+        for cy, c0, c1, wd in ((0.3, (40, 42, 48), WHITE, 16), (0.74, WHITE, (40, 42, 48), 6)):
+            y = H * cy
+            for cx, col in ((W * 0.18, c0), (W * 0.82, c1)):
+                d.ellipse([cx - H * 0.15, y - H * 0.15, cx + H * 0.15, y + H * 0.15], fill=col, outline=WHITE, width=4)
+            d.line([W * 0.36, y, W * 0.6, y], fill=GOLD2, width=wd)
+            k = 10 + wd * 1.6
+            d.polygon([(W * 0.66, y), (W * 0.6, y - k), (W * 0.6, y + k)], fill=GOLD2)
     return im.resize((w, h), Image.LANCZOS)
 
 

@@ -1,0 +1,47 @@
+{
+  "headline": [
+    [
+      "Cut multi-color waste",
+      "white"
+    ],
+    [
+      "before you print",
+      "gold"
+    ]
+  ],
+  "sub": "Bambu Studio habits. Bambu's examples, not our tests.",
+  "tips": [
+    {
+      "title": "Why it adds up",
+      "text": "Bambu's example cube: 153 filament changes, 83 g of waste for an 11 g part.",
+      "picture": "fig:83 g:waste, 11 g part"
+    },
+    {
+      "title": "Put the changes low",
+      "text": "Bambu turned one part upside down. Its prime tower went from 14.76 g to 9.05 g.",
+      "picture": "towers:14.76 g:9.05 g"
+    },
+    {
+      "title": "Try a lower multiplier",
+      "text": "In Flushing Volumes, try 0.8 or 0.9. Then run a test print.",
+      "picture": "fig:0.8-0.9:multiplier"
+    },
+    {
+      "title": "Watch for odd layers",
+      "text": "A flush that is too low shows as discolored layers. Test before a long print.",
+      "picture": "offlayers"
+    },
+    {
+      "title": "Print copies together",
+      "text": "Identical parts on one plate share the same waste.",
+      "picture": "plate"
+    },
+    {
+      "title": "Dark to light costs more",
+      "text": "Darker colors need a bigger flush to switch to lighter ones.",
+      "picture": "darklight"
+    }
+  ],
+  "cta": "SAVE THIS FOR YOUR NEXT COLOR PRINT",
+  "source": "CARD. Source: Bambu Lab Wiki, Reduce Waste during Filament Change."
+}
