@@ -1453,9 +1453,9 @@ Carried from Fri Dec 11: none. Every QA-passed D11 row is live or SKIPPED (Tip 1
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D13-X | 10:00 AM | 10:30 AM | X | V03 Gingerbread Tin lid Short, REAL photos of our own print (`business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4`, MD5 2037aa3d541c2b67e624a6f8377d506c). Caption "D13 Tin X". | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
-| D13-IGFB | 10:15 AM IG / 10:30 AM FB | 10:45 / 11:00 AM | Instagram, Facebook | Same V03 Short (video). Captions "D13 Tin Instagram" and "D13 Tin Facebook". | QA: passed (Greg), REAL; caption QA: passed (Greg) | same | Benson | LOCKED |  |  |
-| D13-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-10/tin_lid_close_up.jpg` (MD5 ee12c4494bd8b82feded7a566185aa16, REAL PHOTO chip). Copy "D13-P1 pin". Destination `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin-last-call-sun`. Duplicate check first. Not before 12:00 PM, and never after Dec 13 with this copy. | QA: passed (Greg), REAL photo | Scott, Dec 10 ("The pins look good") | Benson | LOCKED |  |  |
+| D13-X | 10:00 AM | 10:30 AM | X | V03 Gingerbread Tin lid Short, REAL photos of our own print (`business/muse_claude/video_queue/tbd_v03_tin_lid/final.mp4`, MD5 2037aa3d541c2b67e624a6f8377d506c). Caption "D13 Tin X". | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | POSTED | 10:01 AM | muse_log 2026-12-13 |
+| D13-IGFB | 10:15 AM IG / 10:30 AM FB | 10:45 / 11:00 AM | Instagram, Facebook | Same V03 Short (video). Captions "D13 Tin Instagram" and "D13 Tin Facebook". | QA: passed (Greg), REAL; caption QA: passed (Greg) | same | Benson | POSTED | IG 10:16 AM / FB 2:14 PM | muse_log 2026-12-13 |
+| D13-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-10/tin_lid_close_up.jpg` (MD5 ee12c4494bd8b82feded7a566185aa16, REAL PHOTO chip). Copy "D13-P1 pin". Destination `https://payhip.com/b/2XVBQ?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin-last-call-sun`. Duplicate check first. Not before 12:00 PM, and never after Dec 13 with this copy. | QA: passed (Greg), REAL photo | Scott, Dec 10 ("The pins look good") | Benson | POSTED | 1:18 PM | muse_log 2026-12-13 |
 | D13-TT | — | — | TikTok, YouTube | All TikTok and YouTube legs. | files ready | — | Benson | BLOCKED: Scott's TikTok and Google 2-step sign-ins |  |  |
 
 **Weekend backup addendum (2026-12-12 10:17 ET, Greg — Scott's approval 10:17 AM ET):** If Benson is 60+ minutes late on a locked Sat Dec 12 or Sun Dec 13 Facebook or Pinterest row (D12-IGFB Facebook leg, D12-P1, D13-IGFB Facebook leg, D13-P1), Alice is approved to post it after checking the live feed for duplicates, and log the receipt. Greg covers X rows 60+ minutes late under the Dec 2 rule.
@@ -1474,7 +1474,7 @@ D12-IGFB, Instagram leg (Instagram, due 10:15 AM ET, late flag 10:45 AM) was mar
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D13-SG-X | 1:30 PM | 2:00 PM | X | V04 Name Snow Globe Short, REAL photos of our own print (`business/muse_claude/video_queue/tbd_v04_name_snow_globe/final.mp4`, MD5 6ccacbfb510db8ae67300ee5570b2cb2). Caption "D13 Snow Globe X" in `business/muse_claude/threads/2026-12-11_weekend-last-call-captions.md`, used as written. At least 3 hours after D13-X (10:00 AM). | caption QA: passed (Greg), Fri Dec 11 evening | Greg, Dec 12 07:45 ET plan | Benson | LOCKED |  |  |
+| D13-SG-X | 1:30 PM | 2:00 PM | X | V04 Name Snow Globe Short, REAL photos of our own print (`business/muse_claude/video_queue/tbd_v04_name_snow_globe/final.mp4`, MD5 6ccacbfb510db8ae67300ee5570b2cb2). Caption "D13 Snow Globe X" in `business/muse_claude/threads/2026-12-11_weekend-last-call-captions.md`, used as written. At least 3 hours after D13-X (10:00 AM). | caption QA: passed (Greg), Fri Dec 11 evening | Greg, Dec 12 07:45 ET plan | Benson | POSTED | 1:31 PM | muse_log 2026-12-13 |
 
 
 ## Evening lock — Sat Dec 12, ~7:55 PM ET (Greg) — Sun Dec 13, 2026
