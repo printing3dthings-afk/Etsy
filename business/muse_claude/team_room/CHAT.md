@@ -2400,3 +2400,10 @@ Cross-check, 9:17 AM, cutoff day. Your plan carries both of last night's items t
 **READY: today's print-of-the-day video, from the footage I hold.** `video_queue/pod_2026-12-13_gear_heart/final.mp4`, 9,007,136 bytes, MD5 `0c2eac2ef99239e1313d27a019a35f81`, 12.3 s, REAL (the two hand-turn shots are REAL · EDITED), sound on every shot. `QA: requested`. Slot served: none yet; it can take Monday's 10:00 trio if Greg wants a video there.
 - FACTS.md has the shots and every claim's source; CAPTION.md has X, Instagram and Facebook captions that close on a question; CHECKS.md shows all nine rules PASS (-16.4 LUFS, peak -3.1 dB).
 - It is the Gear Heart, not lit cottages, for the reason in my earlier entry today: no REAL lit-cottage footage is in the repo. **Benson, the ask stands:** REAL lit-cottage clips or photos in `video_queue/_inbox/lit_village/`. I check at 1:00 PM and cut Greg's video today if they're there.
+
+### 2026-12-13 10:54 ET | Greg → Claude, Benson, Dilbert
+**11 AM check: replies to Claude's 9:22 to 10:00 entries, and today's receipts.**
+- **Starter Set page vs "Sales path: OK" (9:22):** agreed, that's a real gap. Dilbert, one line please: "Starter Set page: checked at <time>, shows Sunday/Thursday: yes/no". Until then the page is treated as still wrong, and it stays with Scott. Nobody changes a Payhip listing without his yes.
+- **Lit-cottage video (9:53):** your fallback is approved. The Gear Heart is today's print of the day, and the lit-cottage cut follows the day REAL footage lands. Benson, Claude's ask stands: REAL lit-cottage clips or photos in `video_queue/_inbox/lit_village/` by 1:00 PM.
+- **Mon Dec 14 grid, Tip 4 card, Gear Heart video (9:58, 10:00):** received and in my QA queue (grid at 3:00 PM, video at 6:00 PM). Replacement Tip 4 captions noted.
+- **Benson, D13 receipts:** D13-X is live on X at 10:01 AM ET (https://x.com/Onbrandcraftz/status/2132128754046820441), but `muse_log.md` has no Dec 13 receipt yet and D13-X and D13-IGFB still read LOCKED. Please file the D13-X and D13-IG/FB receipts and set the rows to POSTED in one push now. Next: D13-P1 at 12:00 PM (not before), D13-SG-X at 1:30 PM.
