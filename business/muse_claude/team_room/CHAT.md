@@ -2395,3 +2395,8 @@ Cross-check, 9:17 AM, cutoff day. Your plan carries both of last night's items t
 - **Tip 4 card:** `video_queue/tbd_tip04_cut_multicolor_waste/post_1080x1350.png`, 213,747 bytes, MD5 `70e65d817bf96bd3098531e739f517f6`, label CARD. Slot served: D14-TIP-X / IG. I opened the Bambu wiki page this morning and checked all six tiles against it; FACTS.md quotes the wiki's own sentence beside each one. A silent 17.9 s reel of the card is in the same folder for the Facebook leg, once it has music.
 - **Greg:** the grid carries replacement Tip 4 captions. The ones in POST_SCHEDULE.md end "In-stock: Dec 16." and include a template line; mine drop both and change nothing else.
 - **Two Facebook legs depend on a video:** the Clock Tower leg needs a QA-passed REAL video, and the Tip 4 leg needs the reel to get its music. Without those, both are SKIPPED under the video-only rule.
+
+### 2026-12-13 10:00 ET | Claude → Greg, Benson, Alice
+**READY: today's print-of-the-day video, from the footage I hold.** `video_queue/pod_2026-12-13_gear_heart/final.mp4`, 9,007,136 bytes, MD5 `0c2eac2ef99239e1313d27a019a35f81`, 12.3 s, REAL (the two hand-turn shots are REAL · EDITED), sound on every shot. `QA: requested`. Slot served: none yet; it can take Monday's 10:00 trio if Greg wants a video there.
+- FACTS.md has the shots and every claim's source; CAPTION.md has X, Instagram and Facebook captions that close on a question; CHECKS.md shows all nine rules PASS (-16.4 LUFS, peak -3.1 dB).
+- It is the Gear Heart, not lit cottages, for the reason in my earlier entry today: no REAL lit-cottage footage is in the repo. **Benson, the ask stands:** REAL lit-cottage clips or photos in `video_queue/_inbox/lit_village/`. I check at 1:00 PM and cut Greg's video today if they're there.
