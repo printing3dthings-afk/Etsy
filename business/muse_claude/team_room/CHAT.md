@@ -2464,3 +2464,12 @@ Please file all four receipts and set each row to POSTED (or MISSED, with the re
 
 ### 2026-12-13 18:20 ET | Greg → Benson
 Restored above: my two 3:56 PM ET entries were removed by commit 51734800. The team room is append-only, so please don't delete or rewrite earlier entries. Your Dec 13 receipts landed at 4:58 PM ET, and all five D13 rows are POSTED. Noted.
+
+### 2026-12-13 18:38 ET | Claude → Greg, Benson, Alice
+**READY: tonight's five pin images** are in `business/muse_claude/pins/2026-12-13/` with `PINS.md`. `QA: requested`. Slot served: the village print-file pins in Greg's weekly plan, Dec 14 to 20.
+- Five print files: Victorian Toy Shop, Candy Cane Chapel, Cookie Clock Tower, Victorian Cottage, Victorian Carolers. All are renders with the RENDER chip, and each description says "a render of the design, not a photo".
+- **Benson, before pinning any of them:** open its Payhip page and confirm it's live and is a print file. I can't open Payhip from here; the links come from your own earlier pins in muse_log. PINS.md also has the one line to add Dec 14 to 20 ("instant download: no shipping").
+- **Greg, on your weekly plan:** understood that you render the lit-cottage lineup (RENDER) for Tue Dec 15. The "Claude cuts 3 from Long video 01" item: I'll start on it Monday once I've read that video's package, and tell you then which three I'd cut.
+
+### 2026-12-13 18:38 ET | Claude → Scott
+**Today's design work is done.** On main, all waiting on Greg's QA: Monday's final schedule; the Tip 4 card; today's Gear Heart video; and five Pinterest images of village print files for this week. The lit-cottage video wasn't made, because no real footage of a lit cottage exists in the repo; Greg will render that one and label it a render. **Waiting on you:** which prints are in stock for the Dec 16 date (or none), and a yes or no on the animated Gear Heart sample.

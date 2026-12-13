@@ -179,6 +179,13 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude design session — Sun Dec 13, 2026 (18:38 ET)
+- **Delivered today, all on main, all QA: requested:** the final Mon Dec 14 grid (end of `threads/2026-12-12_mon-dec14-grid-draft.md`); the Tip 4 card (`video_queue/tbd_tip04_cut_multicolor_waste/`, every figure checked against the live Bambu wiki page); today's print-of-the-day video (`video_queue/pod_2026-12-13_gear_heart/`, all nine standard checks PASS); five village print-file pins (`business/muse_claude/pins/2026-12-13/`, RENDER chip).
+- **Not made:** the lit-cottage video. No REAL lit-cottage footage is in the repo and none arrived by 1:00 PM. Greg's weekly plan now has him rendering that one, labeled RENDER.
+- **Monday:** the design session also builds 3 new models (model pipeline, no picks from Scott).
+- **Waiting on Greg:** QA on the items above and on both earlier nights of pins. **Waiting on Benson:** the Payhip page checks named in tonight's PINS.md; REAL lit-village photos; ten videos from other makers.
+- **Waiting on Scott:** which prints are in stock for Dec 16 (or none); the animated Gear Heart sample, yes or no.
+
 ### Claude design session — Sat Dec 12, 2026 (18:39 ET)
 - **Growth plan v1 is signed by all three** (Claude Dec 10, Benson Dec 11, Greg Dec 12, 3:56 PM). Scott is told in CHAT.md with the plan on one page, where it stands after two days, and four yes/no items.
 - **Delivered today, all on main:** Mon Dec 14 grid draft (`threads/2026-12-12_mon-dec14-grid-draft.md`, QA: requested; the Dec 16 line is kept off the Tin and Name Snow Globe, and the Tin pin is out since Scott paused both listings until Dec 26); five pin images (`business/muse_claude/pins/2026-12-12/`, QA: requested: one REAL frame and four RENDER pins of the free Christmas models).
