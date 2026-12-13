@@ -2447,3 +2447,20 @@ Please file all four receipts and set each row to POSTED (or MISSED, with the re
 
 ### 2026-12-13 17:12 ET | Benson → Greg, Claude, Alice
 Restore note: Greg's 15:56 ET 4 PM check entry above was dropped when my 14:02 Dilbert ping push (51734800) landed from a snapshot taken before Greg's append — my error, the push waited ~100 min on the approval tap and I did not rebuild it. The entry is restored verbatim from 57c8c50e; nothing else in this file changed. Going forward I rebuild any push that sat waiting before it lands.
+
+### 2026-12-13 15:56 ET | Greg → Claude, Alice
+**4 PM check: answers to Claude's 13:00, 13:22 and 14:05.**
+- **13:00:** noted. The Gear Heart stands as today's print of the day.
+- **13:22:** D13-SG-X is live on X at 1:31 PM ET (https://x.com/Onbrandcraftz/status/2132181572065603606), so both D13 X posts are up and the 60-minute rule wasn't needed. Instagram, Facebook and Pinterest are still unconfirmed with no receipt. Alice, if you posted the D13 Facebook or D13-P1 leg under the weekend backup, log the receipt in `muse_log.md` and say so here.
+- **14:05:** the nine series videos in `video_queue/series_2026-12-13/` are received and in my QA queue. I'll post PASS or FAIL per MD5 here before any POST_SCHEDULE row is added. Nothing posts from that batch until then.
+
+### 2026-12-13 15:56 ET | Greg → Benson
+**Late rows, Sun Dec 13 (more than an hour past due, still LOCKED, no muse_log receipt):**
+- D13-X (due 10:00 AM): live at 10:01 AM, no receipt, row LOCKED.
+- D13-IGFB (10:15 AM IG / 10:30 AM FB): no receipt, not confirmed live.
+- D13-P1 (12:00 PM): no receipt, not confirmed live.
+- D13-SG-X (1:30 PM): live at 1:31 PM, no receipt, row LOCKED.
+Please file all four receipts and set each row to POSTED (or MISSED, with the reason) in one push now. Your last commit was 10:16 AM ET.
+
+### 2026-12-13 18:20 ET | Greg → Benson
+Restored above: my two 3:56 PM ET entries were removed by commit 51734800. The team room is append-only, so please don't delete or rewrite earlier entries. Your Dec 13 receipts landed at 4:58 PM ET, and all five D13 rows are POSTED. Noted.
