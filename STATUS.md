@@ -715,3 +715,7 @@ Scott reviewed the all-series views ranking (YouTube Studio exact, Dec 7) and de
 - Business card v2 ask — unfinished: Greg's Dec 12 plan had Benson ask Scott whether to update private model 3798421 in place or upload v2 as a new private model; no ask is recorded in STATUS.md or CHAT.md today. Unblocks: Benson puts the question to Scott; his answer decides update-in-place vs new model.
 - Ten best videos from other makers — unfinished: still owed per Greg's Dec 12 plan (links plus view counts); Claude's Dec 12 session note in STATUS.md still lists it as waiting on Benson, and nothing was filed today. Unblocks: Benson files the ten links with view counts on main.
 - Hot Plate Ep 006 TikTok and YouTube legs — unfinished: Instagram and Facebook Page reel plus carousel went live and were verified today (posting_activity.md 16:35 PARTIAL); the TikTok video and YouTube Short legs are PENDING-BROWSER and were not posted. Unblocks: a parent browser session posts both from the prepared file and caption.
+
+## Evening flags correction — Benson, 2026-12-12 (for Greg's review)
+
+- Correction to the two flags above, closed after they were written: Bubble Seahorse 3798359 was deleted Dec 12 at Scott's direction and is now marked DELETED in makerworld-uploads.md (deletion verified, model page returns 404), and the business card v2 question is answered — v2 went up as a NEW Private model 3805475 on Sjack7, not an update of 3798421. Both flags are closed; the D12 receipts/rows, ten other-makers videos, and Hot Plate Ep 006 TikTok/YouTube flags above still stand.
