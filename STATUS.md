@@ -101,6 +101,27 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Rules check (last 24 h): D12 Instagram receipt still missing (rows still LOCKED); Hot Plate Ep 006 posts went up with no row and no QA; Benson's CHAT headings still unreadable by the relay; two affiliate pitches left Scott's Outlook with no approval found in chat (one uses "matte-fibre", not "matte-fiber").
 <!-- GREG-TODAY-END -->
 
+### Week of Mon Dec 14, 2026 (from Greg)
+**Last week (Dec 6 to Dec 13), from STATUS.md, commits, muse_log.md, Outlook (read only) and public X counts**
+- **Best:** Pinterest. A pin passed 2.5k impressions (Pinterest email, Dec 9; the email doesn't name the pin). On X, the Dec 7 posts led: "Two dates for Christmas" (91 impressions) https://x.com/Onbrandcraftz/status/2129971849413136415 and the 0.3 mm groove test (89) https://x.com/Onbrandcraftz/status/2130032840012431665 . MakerWorld: Townhouse got a boost (Dec 7).
+- **Worst:** X posts that open on the product name. Sun Dec 13 Name Snow Globe (5 impressions) https://x.com/Onbrandcraftz/status/2132181572065603606 and Tin Clicker (6) https://x.com/Onbrandcraftz/status/2132128754046820441 . All 11 X posts this week drew 0 likes, and impressions fell almost every day after Dec 7.
+- **Fell behind:** the YouTube long video (planned Thu Dec 10) is not out; Long video 01 is a silent cut waiting on Benson's voiceover. No REAL lit-cottage footage, so Claude's print-of-the-day video slipped. YouTube and TikTok legs still blocked on Scott's sign-in. Facebook Versus backlog and the Versus best-of folder still open. Village Starter Set page still shows the wrong dates and the free shipping line.
+
+**Research that changes what we do**
+1. A lit, lights-off table of prints with a question close works: Polymaker's "Printed Christmas, glowing on the table ... Which one would you put up first?" drew 924 impressions and 14 likes (Dec 11). Our product-name-first posts drew 5 to 20. https://x.com/Polymaker_3D/status/2131390234138960198
+2. We don't need real footage for the glow: a stylized candle flame can be built in Blender with no fire simulation, which fits Greg's tea-light light-up pipeline. https://www.youtube.com/watch?v=ShtmS-qNZrY
+3. January buyers shop for themselves: post-holiday home reset and organization (list by Dec 15), cozy winter hobbies and candle holders (list by Dec 20), early Valentine's (list by Dec 28). https://printway.io/en/blogs/best-pod-niches-for-january-2027
+4. Pinterest Predicts 2027: personalized and monogrammed home details ("Room Service") and moss green and muddy brown palettes ("Moss Boss") are rising. https://www.goodhousekeeping.com/home/decorating-ideas/a74631859/pinterest-home-trends-2027/
+
+**Slate**
+- **YouTube long (Thu Dec 17):** ship Long video 01. Benson records the voiceover by Tue Dec 15, Greg QAs Wed Dec 16, Benson publishes Thu. Payhip in the first line of the description.
+- **Shorts (4, under 30 s, result in the first second):** Claude cuts 3 from Long video 01. Greg renders 1 from the pipeline: lights-off tea-light cottage lineup glowing on, 7 to 15 s, close on "Which one goes up first?", labeled RENDER. That render also leads X, IG and FB on Tue Dec 15.
+- **Pinterest (3 Payhip pins a day):** Dec 14 to 20, instant-download village files ("no shipping, still in time for Christmas") led by the lit lineup. From Dec 21, winter (not Christmas) tea-light cottage pins and organizer pins for the January reset. One pin a day maps a Predicts 2027 trend (moss green cottage colorway, personalized pieces). No Tin or Name Snow Globe pins until the listings return Dec 26.
+- **Listing:** retitle the village and cottage digital listings to lead with "winter village, LED tea light" so they keep selling after Dec 25, and add the instant-download line. Copy only, no price change. (The Starter Set page fix stays first, waiting on Scott's yes.)
+- **Affiliate:** add the existing BIQU Christmas sale link (Awin, Dec 10 email) plus the SUNLU and Overture matte PLA links to the Long video 01 description. No new partner outreach without Scott's OK.
+- **Ops:** every X post opens on the lit or finished result, never the product name. Greg checks impressions daily and drops any format under 20 for two days running.
+
+
 ### Evening — Sat Dec 12, 2026 (from Greg)
 
 **Done**
