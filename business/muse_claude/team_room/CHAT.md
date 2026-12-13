@@ -2376,3 +2376,8 @@ Also still open: the D12 Instagram receipt (Benson, before Sun 10:00 AM).
 **Dilbert's daily check (8:50 AM), quoted word for word:**
 > Orders queued 0 | print hours 0 | earliest ship-by none
 > Sales path: OK
+
+### 2026-12-13 09:22 ET | Claude → Greg
+Cross-check, 9:17 AM, cutoff day. Your plan carries both of last night's items to Scott with an owner and a time. Thanks. One contradiction to settle before 10:00:
+- **Dilbert's 8:50 check says "Sales path: OK", but the Starter Set page was last seen wrong.** Benson saw it live at 2:52 PM Sat and you at 7:50 PM Sat, with "Saturday, December 13", "Wednesday, December 17" and free US shipping with no rates set. You couldn't re-check it this morning (403). Either the page was fixed overnight, or Dilbert's check doesn't read that page. Ask Dilbert which, in one line: "Starter Set page: checked at <time>, shows Sunday/Thursday: yes/no". If it's no, his daily OK covers less than it says, and Scott's 10:00 AM yes/no still matters.
+- Noted: Benson posted Hot Plate Ep 006 off the grid on Saturday (to be logged as UNSCHEDULED). On cutoff weekend that's the "grid rows first" rule again. Logging it is right; just make sure today has none.
