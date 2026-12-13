@@ -302,8 +302,7 @@ def main():
             vmap = ["-map", "[v]", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "5M",
                     "-bufsize", "10M", "-pix_fmt", "yuv420p"]
         # Loudness (changed 2026-12-11). The mix is measured, then ONE gain takes it to -16 LUFS and a
-        # limiter holds the peaks at -5 dB, which leaves the true peak under -2 dB after AAC. Clips that are
-        # all sharp clacks end a few LUFS short of -16: the peak ceiling wins, and CHECKS.md says so. The loudnorm filter this replaces was measured on the finished batch 01
+        # limiter holds the peaks at -5 dB, which leaves the true peak under -2 dB after AAC. The loudnorm filter this replaces was measured on the finished batch 01
         # files: on clips this short it landed between -18.5 and -21.4 LUFS with true peaks up to -1.2 dB,
         # and it rode the gain up in quiet stretches, lifting made tocks above the real sound beside them.
         mix = str(Path(td) / "mix.wav")
@@ -313,12 +312,23 @@ def main():
                      "[1:a]volume=0.25[m];[0:a][m]amix=inputs=2:normalize=0:duration=first[a]", "-map", "[a]"]
         subprocess.run(mcmd + ["-vn", "-ar", "48000", "-ac", "2", mix], check=True)
         lufs, _ = loudness(mix)
-        cmd += ["-i", mix]
         k = 2 if cuts else 1
         if lufs is None or lufs < -60:          # nothing to hear: leave it silent, and the check says so
-            fc.append(f"[{k}:a]anull[a]")
+            cmd += ["-i", mix]
         else:
-            fc.append(f"[{k}:a]volume={-16.0 - lufs:.2f}dB,alimiter=limit=0.56:attack=3:release=60:level=false[a]")
+            # Clips that are all sharp clacks lose loudness to the limiter, so the gain is tried, measured and
+            # raised (2026-12-13), up to 8 dB over the first figure. The limiter then shaves the clack peaks.
+            done, gain = str(Path(td) / "done.wav"), -16.0 - lufs
+            for _ in range(4):
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mix, "-af",
+                                f"volume={gain:.2f}dB,alimiter=limit=0.56:attack=3:release=60:level=false", done],
+                               check=True)
+                got, _ = loudness(done)
+                if got is None or abs(-16.0 - got) <= 0.6 or gain + (-16.0 - got) > (-16.0 - lufs) + 8.0:
+                    break
+                gain += -16.0 - got
+            cmd += ["-i", done]
+        fc.append(f"[{k}:a]anull[a]")
         cmd += ["-filter_complex", ";".join(fc)] + vmap + ["-map", "[a]", "-c:a", "aac", "-b:a", "192k",
                                                            "-ar", "48000", "-movflags", "+faststart", str(final)]
         subprocess.run(cmd, check=True)

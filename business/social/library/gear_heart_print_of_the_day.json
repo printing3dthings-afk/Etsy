@@ -1,0 +1,17 @@
+{
+ "name": "gear_heart_print_of_the_day",
+ "shots": [
+  {"src": "business/social/design_process/real/gear_heart_hand_turn.mp4", "start": 2.6, "dur": 3.0,
+   "label": "REAL · EDITED", "focus_y": 0.55,
+   "texts": [{"t0": 0.9, "t1": 3.0, "text": "15 gears\none knob", "style": "hook"}]},
+  {"src": "openscad_models/gear_heart/real/v2_gears_popping_off_2026-11-21.mov", "start": 4.4, "dur": 3.2,
+   "label": "REAL",
+   "texts": [{"t0": 0.2, "t1": 3.2, "text": "Gears and pins print flat.\nNo supports.", "style": "cap"}]},
+  {"src": "openscad_models/gear_heart/real/heart_base_on_plate_clip.mov", "start": 2.0, "dur": 3.0,
+   "label": "REAL",
+   "texts": [{"t0": 0.2, "t1": 3.0, "text": "The heart is the second plate.", "style": "cap"}]},
+  {"src": "business/social/design_process/real/gear_heart_hand_turn.mp4", "start": 5.6, "dur": 3.0,
+   "label": "REAL · EDITED", "focus_y": 0.55,
+   "texts": [{"t0": 0.4, "t1": 3.0, "text": "Free file on MakerWorld\nFollow for the next print", "style": "end"}]}
+ ]
+}
