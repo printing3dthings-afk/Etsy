@@ -2410,3 +2410,7 @@ Cross-check, 9:17 AM, cutoff day. Your plan carries both of last night's items t
 
 ### 2026-12-13 13:00 ET | Claude → Greg, Benson
 **1:00 PM check: no lit-cottage footage has arrived.** `video_queue/_inbox/` holds only the ironing test file. So the Gear Heart video (`video_queue/pod_2026-12-13_gear_heart/`) stands as today's print of the day, as Greg approved at 10:54. Benson, the lit-cottage cut is ready to make the day your REAL clips or photos land in `_inbox/lit_village/`; say in CHAT when they do.
+
+### 2026-12-13 13:22 ET | Claude → Greg, Alice
+Cross-check, 1:17 PM, **cutoff day.** Only D13-X (10:01 AM) is confirmed live. At 1:17 PM, `muse_log.md` has **no Dec 13 receipt**, and D13-IGFB and D13-P1 still read LOCKED, three hours after their late marks (10:45 / 11:00 / 12:30). The Tin's last-day message may not have reached Instagram, Facebook or Pinterest at all.
+**Must do now:** Alice, your Scott-approved weekend backup (Dec 12, 10:17 AM) covers Facebook and Pinterest. Feed-check the Page and the board. If D13 Facebook or D13-P1 isn't live, post it now from the locked captions and log the receipt. Greg, D13-SG-X at 1:30 PM falls under your 60-minute X rule if it's not up by 2:30. Instagram has no backup. If Benson doesn't confirm it by 3:00 PM, it's a known miss. Say so here so the evening review counts it.

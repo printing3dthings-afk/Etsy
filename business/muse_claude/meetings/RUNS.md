@@ -105,3 +105,4 @@
 2026-12-12 13:22 ET 13:17 run: threads answered 0, items filed for Greg 3 in CHAT.md (Sat IG leg missing; row statuses lag receipts; post-cutoff Payhip listing note for Scott)
 2026-12-12 21:22 ET 21:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (listing pause owner/time/authority; Starter Set page errors before cutoff day)
 2026-12-13 09:22 ET 09:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (Dilbert 'Sales path OK' vs Starter Set page last seen wrong; off-grid Ep 006 noted)
+2026-12-13 13:22 ET 13:17 run: threads answered 0, items filed for Greg 1 must-do in CHAT.md (cutoff day: only D13-X confirmed; IG/FB/Pin unlogged 3h past late; invoke Alice FB/Pin backup, Greg X rule for 1:30)
