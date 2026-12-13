@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-13",
+ "pins": [
+  {
+   "name": "victorian_toy_shop_print_file",
+   "photo": "openscad_models/christmas_village/videos/renders/victorian_toy_shop.png",
+   "title": "Victorian\nToy Shop",
+   "sub": "Tea light village house, 3D print file",
+   "label": "RENDER",
+   "title_at": "top",
+   "mark": "dark",
+   "headroom": 0.5,
+   "focus_y": 1.0,
+   "sidepad": 0.05
+  },
+  {
+   "name": "candy_cane_chapel_print_file",
+   "photo": "openscad_models/christmas_village/videos/renders/gingerbread_candy_cane_chapel.png",
+   "title": "Candy Cane\nChapel",
+   "sub": "Gingerbread village, 3D print file",
+   "label": "RENDER",
+   "title_at": "top",
+   "mark": "dark",
+   "headroom": 0.5,
+   "focus_y": 1.0,
+   "sidepad": 0.05
+  },
+  {
+   "name": "cookie_clock_tower_print_file",
+   "photo": "openscad_models/christmas_village/videos/renders/gingerbread_cookie_clock_tower.png",
+   "title": "Cookie\nClock Tower",
+   "sub": "Tea light house, 3D print file",
+   "label": "RENDER",
+   "title_at": "top",
+   "mark": "dark",
+   "headroom": 0.5,
+   "focus_y": 1.0,
+   "sidepad": 0.05
+  },
+  {
+   "name": "victorian_cottage_print_file",
+   "photo": "openscad_models/christmas_village/videos/renders/victorian_cottage.png",
+   "title": "Victorian\nCottage",
+   "sub": "Christmas village, 3D print file",
+   "label": "RENDER",
+   "title_at": "top",
+   "mark": "dark",
+   "headroom": 0.5,
+   "focus_y": 1.0,
+   "sidepad": 0.05
+  },
+  {
+   "name": "victorian_carolers_print_file",
+   "photo": "openscad_models/christmas_village/accessories/carolers/images/victorian_carolers_colour_three_quarter.png",
+   "title": "Victorian\nCarolers",
+   "sub": "Christmas village figures, 3D print file",
+   "label": "RENDER",
+   "focus_y": 1.0,
+   "title_at": "top",
+   "mark": "dark",
+   "headroom": 0.75,
+   "zoom": 1.35
+  }
+ ]
+}

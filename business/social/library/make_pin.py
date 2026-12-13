@@ -36,7 +36,21 @@ def cover(im, fx, fy, zoom):
 
 def pin(spec):
     # phone photos carry their rotation in EXIF; apply it, or a portrait shot lands sideways
-    im = cover(ImageOps.exif_transpose(Image.open(ROOT / spec["photo"])).convert("RGB"), spec.get("focus_x", 0.5),
+    src = ImageOps.exif_transpose(Image.open(ROOT / spec["photo"])).convert("RGB")
+    if spec.get("headroom"):      # a render that fills its frame: add plain sky above it, so the title has room
+        pad = int(src.height * float(spec["headroom"]))
+        top = src.crop((0, 0, src.width, 6)).resize((1, 1), Image.BOX).getpixel((0, 0))
+        tall = Image.new("RGB", (src.width, src.height + pad), top)
+        tall.paste(src, (0, pad))
+        src = tall
+    if spec.get("sidepad"):       # and wider, by repeating its edge columns, so the model sits smaller in the pin
+        pad = int(src.width * float(spec["sidepad"]))
+        wide = Image.new("RGB", (src.width + 2 * pad, src.height))
+        wide.paste(src.crop((0, 0, 1, src.height)).resize((pad, src.height)), (0, 0))
+        wide.paste(src, (pad, 0))
+        wide.paste(src.crop((src.width - 1, 0, src.width, src.height)).resize((pad, src.height)), (pad + src.width, 0))
+        src = wide
+    im = cover(src, spec.get("focus_x", 0.5),
                spec.get("focus_y", 0.5),
                spec.get("zoom", 1.0))
     top = spec.get("title_at") == "top"      # for photos whose subject sits low in the frame
@@ -58,7 +72,9 @@ def pin(spec):
         d.text((60, y), t, font=f, fill=WHITE)
         y += size
     d.text((60, y + 14), spec["sub"], font=font("Poppins-SemiBold.ttf", 40), fill=GOLD)
-    d.text((W - 60, H - 46), "ONBRANDCRAFTZ", font=font("Oswald-Bold.ttf", 30), fill=WHITE, anchor="rm")
+    # the mark is white unless the photo is pale where it sits (snow, a white floor)
+    d.text((W - 60, H - 46), "ONBRANDCRAFTZ", font=font("Oswald-Bold.ttf", 30),
+           fill=INK if spec.get("mark") == "dark" else WHITE, anchor="rm")
     lab = font("Oswald-Bold.ttf", 34)
     tw = d.textlength(spec["label"], font=lab)
     d.rounded_rectangle([50, 50, 50 + tw + 36, 108], radius=12, fill=INK)
