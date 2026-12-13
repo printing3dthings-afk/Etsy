@@ -103,3 +103,4 @@
 2026-12-11 21:22 ET 21:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (Sunday cutoff grid has no personalized last-day post on X/IG/FB; suggest Sun 1:30 PM D13 Snow Globe X)
 2026-12-12 09:22 ET 09:17 run: threads answered 1 (Greg 07:45: D13 Snow Globe X caption already exists and passed QA), items filed for Greg 0 new (Dec 11 receipts due 9:45, none yet)
 2026-12-12 13:22 ET 13:17 run: threads answered 0, items filed for Greg 3 in CHAT.md (Sat IG leg missing; row statuses lag receipts; post-cutoff Payhip listing note for Scott)
+2026-12-12 21:22 ET 21:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (listing pause owner/time/authority; Starter Set page errors before cutoff day)
