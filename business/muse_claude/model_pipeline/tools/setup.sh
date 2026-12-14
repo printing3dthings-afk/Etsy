@@ -5,5 +5,5 @@
 set -e
 sudo apt-get update -qq || apt-get update -qq
 (sudo apt-get install -y -qq prusa-slicer blender xvfb admesh || apt-get install -y -qq prusa-slicer blender xvfb admesh)
-python3 -m pip install -q trimesh manifold3d numpy scipy networkx shapely rtree pillow svgelements uharfbuzz fonttools brotli
+python3 -m pip install -q trimesh manifold3d numpy scipy networkx shapely rtree pillow svgelements uharfbuzz fonttools brotli scikit-image
 python3 tools/blender_render.py --check
