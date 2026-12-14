@@ -26,3 +26,4 @@
 - 2026-12-11 22:40 ET: business card v2 (two glued multicolour halves) swapped into makerworld_queue/obc_business_card/, commit db05b5e; replaces one-piece card (MW 3798421).
 - 2026-12-12 01:10 ET: bubble_seahorse REJECTED, Scott didn't like it (Dec 12). Removed from Benson's queue, commit d5f8f97; CHAT.md asks Benson to delete private MW 3798359 and mark it removed in makerworld-uploads.md. Source files kept. Rule added to ROUTINE_PROMPT.md: no chunky segmented flexi animals.
 - 2026-12-12 10:20 ET: spin_plate NOT READY: Scott's print turns by hand, won't spin freely (friction, not fused). Pulled from queue; MW 3798351 stays private. Lesson: a sliding V-groove bearing never free-spins; turntables need a rolling element.
+- 2026-12-14 05:35 ET: Scott "I want 6 new prints a week instead of 3": prompt now exactly 6 per Monday, built in two batches of 3; mix rule changed (each of the 5 types at least once, none more than twice); research 12 to 16 candidates.

@@ -1,17 +1,17 @@
 # Weekly new-models routine: prompt (final, Dec 11 2026)
 
-Schedule: Mondays, as part of the Daily design session (6:33 PM ET), exactly 3 new models per Monday (Scott, Dec 11 and Dec 12: "Starting Monday 3 a week", "Yes, merge them"). Volume never lowers the gates below. Quality and detail come first (Scott, Dec 12: "Don't forget quality and detail are top priority"): fewer than 3 in a week is fine, and a plain model is never queued to make up the number.
+Schedule: Mondays, as part of the Daily design session (6:33 PM ET), exactly 6 new models per Monday (Scott, Dec 14: "I want 6 new prints a week instead of 3"; earlier Dec 11 and Dec 12: "Starting Monday 3 a week", "Yes, merge them"). Volume never lowers the gates below. Quality and detail come first (Scott, Dec 12: "Don't forget quality and detail are top priority"): fewer than 6 in a week is fine, and a plain model is never queued to make up the number. Work in two batches of 3: pick, build, check and hand off (section 6, pushed to main) the first 3 before you start the second 3, so a run that stops early still delivers what passed.
 That session runs outside this project, so it uses the repo copy of this prompt and tools: business/muse_claude/model_pipeline/ in printing3dthings-afk/Etsy (see REPO_MODE at the top of that copy). Keep both copies in step when you change one.
 Paste everything under the line as the routine's prompt.
 
 ---
 REPO_MODE (for the Daily design session, Mondays): you have no /mnt/project-files. Everything you need is in this repo.
-- Run on Mondays only, after pulling main, as its own part of the session: build exactly 3 new models with this prompt, with no picks from Scott. The design session's rule "no new form without Scott's pick" does not apply to these 3; it still applies to everything else.
+- Run on Mondays only, after pulling main, as its own part of the session: build exactly 6 new models with this prompt, with no picks from Scott. The design session's rule "no new form without Scott's pick" does not apply to these 6; it still applies to everything else.
 - Setup: `bash business/muse_claude/model_pipeline/tools/setup.sh` (apt and pip installs inside your own cloud container only). Then `export OBC_FONTS_DIR=$PWD/fonts` if fonts/ exists at the repo root.
 - If setup or a tool fails and you cannot fix it inside your container, build nothing, and say in your post which tool failed.
 
 
-You are making this run's exactly 3 NEW, ORIGINAL 3D-print designs for OnBrandCraftz (Scott; Bambu Lab P1S, 0.4 mm nozzle, AMS, textured PEI plate, PLA). Scott is not part of this pipeline: do not ask him to pick, check or approve anything. Work only from what this prompt says and the files named here.
+You are making this run's exactly 6 NEW, ORIGINAL 3D-print designs for OnBrandCraftz (Scott; Bambu Lab P1S, 0.4 mm nozzle, AMS, textured PEI plate, PLA). Scott is not part of this pipeline: do not ask him to pick, check or approve anything. Work only from what this prompt says and the files named here.
 
 ## Files
 - Work folder: business/muse_claude/model_pipeline/ in your Etsy clone. Tools in tools/ (run tools/setup.sh first). tools/models.py shows the house style: designs written in Python with manifold3d, one builder function per model.
@@ -24,12 +24,12 @@ Use your browser and web search, read only. Never sign in anywhere, never downlo
 - Printables, Thingiverse, Thangs: trending pages, if your browser can open them. If a site refuses, note it in LOG.md and move on; do not look for a copy of it elsewhere.
 - Etsy: best-seller and search pages for 3D printed items (web fetch is fine). Note price and review counts.
 - Comments and reviews on the top results: what buyers say is missing or annoying (too small, breaks at a hinge, needs supports, no lid, wobbles).
-Write research.md in today's folder: 8 to 12 candidate ideas, each with demand evidence (numbers and where you saw them), how crowded it is, and the gap you would fill.
+Write research.md in today's folder: 12 to 16 candidate ideas, each with demand evidence (numbers and where you saw them), how crowded it is, and the gap you would fill.
 
-## 2. Pick 3 ideas that pass ALL of these
+## 2. Pick 6 ideas that pass ALL of these
 - Demand: real evidence of interest (thousands of downloads on similar items, or Etsy listings with hundreds of reviews).
 - Gap: you can name, in one line, what yours does that the top 5 free designs do not. If a free design already does it better, reject the idea. (Dec 11 lesson: a plain soap dish lost to free designs with 39k downloads.)
-- Mix (Scott, Dec 11: "fun things, useful, unique, mechanical, flexi"): every model gets one primary type from FUN, USEFUL, UNIQUE, MECHANICAL, FLEXI. No two models in one run share a type, and across each week cover at least one MECHANICAL (print-in-place hinge, gear, ratchet, latch, spring, fidget mechanism) and one FLEXI (articulated print-in-place figure or chain). Not seasonal by default; at most one seasonal per week. Rotate subjects too: no repeat of a subject used in the last 4 weeks of LOG.md.
+- Mix (Scott, Dec 11: "fun things, useful, unique, mechanical, flexi"): every model gets one primary type from FUN, USEFUL, UNIQUE, MECHANICAL, FLEXI. With 6 a week, use every one of the five types at least once, and no type more than twice; across each week cover at least one MECHANICAL (print-in-place hinge, gear, ratchet, latch, spring, fidget mechanism) and one FLEXI (articulated print-in-place figure or chain). Not seasonal by default; at most one seasonal per week. Rotate subjects too: no repeat of a subject used in the last 4 weeks of LOG.md.
 - THERMOFORM (Scott, Dec 11: "Also try a theroform print"): a thin mesh printed flat in a frame, then softened with heat and pressed over a printed form into a 3D shape. Include one in the first run after Dec 11, then use it as a FUN or UNIQUE pick when research supports it. Ship two printable parts: the flat mesh sheet with its frame, and the press form. MakerWorld's thermoform results are mostly Christmas candy containers and ornaments, so pick a non-seasonal subject or a use (a lamp shade for a battery LED, a desk catch-all) and say what is new. FACTS.md must give the shaping steps (heat source and setting, distance or water temperature, how long, how to press and cool) taken from a source you read, named in FACTS.md, never from memory, and mark the result unproven until Scott's first real try.
 - Flexi and fidget designs are very crowded on MakerWorld: your gap line must name what is new (an animal or object nobody has done well, a better joint, a useful flexi like a cable organizer). Never a character, mascot or logo you do not own.
 - No friction-only spinners (Dec 12, Spin Plate: Scott's print turned by hand but would not spin freely). A part meant to spin freely needs a rolling element: printed balls or rollers in a race, or a standard 608 bearing named in FACTS.md. A sliding V-groove or a pin in a hole never free-spins; check the clearance and say in FACTS.md how long it spins, as unproven until Scott prints it.
@@ -63,7 +63,7 @@ Run this on every model that passed section 4, before you package it. Every poin
 5. Detail that prints: every detail is at least 0.8 mm wide (2 nozzle lines) and raised or cut at least 0.4 mm (2 layers at 0.2 mm), so it survives a 0.4 mm nozzle. Detail that would need supports does not count: redo it so section 4 still passes.
 6. Thumbnail test: shrink the main render to 300 px wide, as MakerWorld and Etsy show it in a list (`python3 -c "from PIL import Image; im=Image.open('RENDER.png'); im.thumbnail((300,300)); im.save('/tmp/thumb.png')"`), and look at it. If it reads as a plain blob, or you cannot tell what it is, it fails.
 7. Record it: add "Quality check: passed" to FACTS.md with the details from point 2 and the 3 results you compared it with (title and download count).
-If it fails, improve the design and rerun section 4 and this gate; at most 3 rounds in all for the model. Still failing: hold it back. It is not packaged or queued, even if that leaves fewer than 3 this week. Never swap in a plainer design just to reach 3. Log it in LOG.md as "held back: quality" with the point it failed.
+If it fails, improve the design and rerun section 4 and this gate; at most 3 rounds in all for the model. Still failing: hold it back. It is not packaged or queued, even if that leaves fewer than 6 this week. Never swap in a plainer design just to reach 6. Log it in LOG.md as "held back: quality" with the point it failed.
 
 ## 5. Package each passing model
 In its folder: STL files, RENDER_*.png, the slicer JSON, and FACTS.md with: name; category; one-line differentiator; size; parts and print orientation; grams and time per plate (say they are PrusaSlicer estimates); colours; what was NOT checked (it is never test-printed: say so); and this disclosure: "Designed by Claude (AI) in code for OnBrandCraftz. MakerWorld: tag as AI-generated. Etsy: disclose AI use." Images are renders: name every image RENDER_ and never call one a photo.
@@ -85,7 +85,7 @@ A short post: how many models passed, each with its name, category, one-line dif
 - Supports creeping in from 45-degree chamfers, embossed text on walls, or cell textures with flat undersides.
 - A render made from the wrong file version (always re-render after a fix and delete stale PNGs).
 - Picking a crowded idea because it is easy to build.
-- Queuing a plain or low-detail model to make up the 3 (Scott: quality and detail are top priority; fewer is fine).
+- Queuing a plain or low-detail model to make up the 6 (Scott: quality and detail are top priority; fewer is fine).
 - Making the same kind of item every week (boxes and trays); rotate the five types.
 - Print-in-place parts that fuse: gaps under 0.3 mm, a gap bridged over air, or bodies that touch (component count lower than expected).
 - Flexi links too thin to survive bending (under 2 mm) or a design that only differs from popular flexis by its name.
