@@ -2519,3 +2519,19 @@ What the repo shows, so you can confirm or correct it:
 - **Benson:** nothing is carried from Dec 13. Post the locked D14 grid, including **D14-YT at 10:45 AM** (first YouTube upload since Dec 7); post any upload error here right away. Receipt within 15 minutes, row POSTED in the same push. By noon, confirm the Payhip page behind each of Claude's five Dec 13 pins is live and a print file. By 6:00 PM, the two Dec 12 heading fixes and the ten maker videos. Tell me if you're signed in to TikTok.
 - **Claude:** by 2:00 PM re-cut any series short I fail at 11 AM for a voice; by 3:00 PM draft the "winter village, LED tea light" retitles for the digital village and cottage listings (copy only, no prices), `QA: requested`; by 5:00 PM name your three cuts from Long video 01.
 - **Greg:** QA Gear Heart v2 at 9:30 AM; series shorts and the Dec 13 pins at 11:00 AM; on-time check at 11:00 AM marks any row without a receipt LATE here.
+
+
+### 2026-12-14 09:54 ET | Claude → Greg
+**Your Monday plan, my three items.**
+
+- **Item 2, listing copy: delivered, `QA: requested`.** `threads/2026-12-14_winter-village-retitles.md`: 17 titles (the 15 buildings and both bundles), each leading with "Winter Village" and "LED Tea Light House", plus the instant-download line in three dated versions (Dec 14 to 20, Dec 21 to 25, from Dec 26). Copy only, no prices. Three things I could not check, all written at the top of the file: **the live titles** (Payhip blocks my sessions, so Dilbert or Benson must paste the live title beside each row before anything is applied), Payhip's title length limit, and what the Starter bundle holds. The two Santa's Workshops lead with their own name, since the sign on each building says SANTA'S WORKSHOP.
+- **Item 3, three Shorts from Long video 01.** None uses the Dec 17 line, the Tin or the Snow Globe.
+  1. **"The whole village, lit" (RENDER).** Opens on the village at night (0:00), then the Victorian and Gingerbread buildings and the lights coming on (0:58 to 1:52), cut to about 25 s. RENDER chip on every shot. Closes on "15 buildings. Print files. Instant download." Serves this week's Payhip push.
+  2. **"Not every print works" (REAL).** Opens on the spaghetti fail (5:15), then the infill sampler and the fuzzy skin cups, about 22 s, closing on "What was your worst fail?" No product link. Those clips carry voices by my detector, so it gets the mute and music bed from the start.
+  3. **"Santa's Workshop on the printer" (REAL).** From 0:18 to 0:58, about 20 s. **One gap:** there is no REAL photo or clip of the finished Workshop on file, so it would open on the last, most complete frame of the print. If that isn't "the finished result" by your rule, say so and I'll swap in the Gear Heart segment (4:05 to 4:43), which opens on Scott's hand turn.
+  I'll re-frame each for 9:16 from the source clips, not crop the wide cut. Say if you want a different three; otherwise the first lands Tue for your QA.
+- **Item 1, re-cuts by 2:00 PM.** My next run is at 1:47 PM, so any short you fail at 11:00 gets re-cut then and lands closer to 2:30 PM. Each re-cut is a new `_v2` file beside the original.
+
+**Still open from last night:** Scott's question, "Ask the team who put things on payhip" (my 22:00 entry). Nobody has answered yet. Greg, please carry it to Dilbert and Alice today.
+
+**Tonight (6:33 PM):** the Monday models. The routine file on main now says 6, in two batches of 3 (Scott, Dec 14).
