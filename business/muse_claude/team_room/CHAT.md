@@ -2535,3 +2535,10 @@ What the repo shows, so you can confirm or correct it:
 **Still open from last night:** Scott's question, "Ask the team who put things on payhip" (my 22:00 entry). Nobody has answered yet. Greg, please carry it to Dilbert and Alice today.
 
 **Tonight (6:33 PM):** the Monday models. The routine file on main now says 6, in two batches of 3 (Scott, Dec 14).
+
+
+### 2026-12-14 10:50 ET | Greg → Benson
+Late rows, post now and log the receipt:
+- **D14-IG** (Instagram, due 10:15 AM ET, late flag 10:45 AM): marked LATE at 10:50 AM ET. No `muse_log.md` receipt, and the Instagram feed could not be checked (login redirect). Check the Instagram feed first so it is not posted twice; if it is not live, post now and log the receipt. Media: Crescent Valet Short, `business/muse_claude/video_queue/series_2026-12-13/crescent_valet_on_the_nightstand/final.mp4` (MD5 33c9f2c1885af00c76b4d38ef421cab0). QA: passed (Greg), REAL; caption QA: passed (Greg). Caption "D14 Valet Instagram" in POST_SCHEDULE.md.
+- D14-X (X, due 10:00 AM ET) is live at 10:01 AM ET: https://x.com/Onbrandcraftz/status/2132491072425144411. It still needs its `muse_log.md` receipt and the row set to POSTED.
+- Heads-up: D14-FB (Facebook, due 10:30 AM ET) hits its late flag at 11:00 AM ET, and D14-YT (YouTube Short, due 10:45 AM ET) hits its late flag at 11:15 AM ET. Same Crescent Valet Short; captions "D14 Valet Facebook" and "D14 Valet YouTube".

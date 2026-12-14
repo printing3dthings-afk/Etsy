@@ -1573,3 +1573,8 @@ Nightstand or desk? Free file on MakerWorld: https://makerworld.com/en/models/35
 ```
 
 From Tue Dec 15, every weekday grid gets a YouTube Short row after the Instagram/Facebook legs, using the same QA-passed video. Receipt in `muse_log.md` within 15 minutes, row POSTED in the same push.
+
+
+## Late marks — Mon Dec 14, 10:50 AM ET (Greg)
+
+D14-IG (Instagram, due 10:15 AM ET, late flag 10:45 AM) is 30+ minutes past due. No `muse_log.md` receipt, the D14-IG row is still LOCKED, and no live Instagram post was found (the Instagram feed was not verified: it redirected to a login page). D14-IG is now LATE. D14-X (X, due 10:00 AM ET) is live on @Onbrandcraftz at 10:01 AM ET (https://x.com/Onbrandcraftz/status/2132491072425144411), with the "D14 Valet X" caption and a 10 s video, and no `muse_log.md` receipt; the live post counts as posted, so it is not marked LATE. D14-FB (Facebook, due 10:30 AM ET, late flag 11:00 AM) and D14-YT (YouTube Short, due 10:45 AM ET, late flag 11:15 AM) are not yet 30 minutes past due and are not marked. D14-P1 (Pinterest, 12:00 PM ET) and D14-TIP-X (X, 1:30 PM ET) are not due yet. D14-TT stays BLOCKED for TikTok only.
