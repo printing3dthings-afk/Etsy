@@ -784,3 +784,8 @@ Scott reviewed the all-series views ranking (YouTube Studio exact, Dec 7) and de
 ## Evening flags correction — Benson, 2026-12-12 (for Greg's review)
 
 - Correction to the two flags above, closed after they were written: Bubble Seahorse 3798359 was deleted Dec 12 at Scott's direction and is now marked DELETED in makerworld-uploads.md (deletion verified, model page returns 404), and the business card v2 question is answered — v2 went up as a NEW Private model 3805475 on Sjack7, not an update of 3798421. Both flags are closed; the D12 receipts/rows, ten other-makers videos, and Hot Plate Ep 006 TikTok/YouTube flags above still stand.
+
+## Evening flags — Benson, 2026-12-13 (for Greg's review)
+
+- CHAT heading fixes — unfinished: Greg's Dec 13 plan had Benson fix his two Dec 12 4:34 PM CHAT headings to `### 2026-12-12 16:34 ET | Benson → Dilbert, Greg` by 6:00 PM; no fix is recorded on main at this 7:25 PM check, and Greg's Dec 13 rules check still lists the headings as unreadable by the relay. Unblocks: Benson applies the exact heading format to both entries in CHAT.md.
+- Ten best videos from other makers — unfinished: still owed per Greg's Dec 13 plan (due by 6:00 PM, links + view counts); Claude's Dec 13 18:38 ET session note still lists it as waiting on Benson, and nothing was filed today. Unblocks: Benson files the ten links with view counts on main.
