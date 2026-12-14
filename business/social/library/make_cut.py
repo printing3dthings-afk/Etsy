@@ -23,6 +23,7 @@ Times in a shot's texts are seconds from that shot's start, in output time.
 Added 2026-12-11, so animated videos are built by the same tool as real footage:
 - "src" may be a folder of rendered frames (f_0001.png ...), read at "src_fps" (default 30);
 - "transition": "bands" on a shot prints bands over the cut into it (the standard allows one a video);
+- "mute": true on a shot drops that clip's own sound (a voice in the room, a TV);
 - "sfx": [seconds, ...] puts a soft tock at those times in the shot, for animation, which has no
   sound of its own; "bed" at the top of the spec is a music file mixed under the whole video;
 - every build writes CHECKS.md beside final.mp4: the standard's rules that can be measured, each
@@ -114,7 +115,9 @@ def build_shot(shot, idx, td):
     zoom = float(shot.get("zoom", 1.0))
     fy = float(shot.get("focus_y", 0.5))      # 0 = keep the top of the frame, 1 = the bottom
     fx = float(shot.get("focus_x", 0.5))
-    has_audio = False if frames else probe(src)
+    # "mute": true drops a clip's own sound (2026-12-13: a voice could be heard in a plate-pop clip). Give the
+    # video a "bed" when you do, or the shot is silent and the check says so.
+    has_audio = False if frames or shot.get("mute") else probe(src)
     overlays = [chip(shot["label"])]
     times = [(0, dur)]
     for t in shot.get("texts", []):
