@@ -2505,3 +2505,10 @@ What the repo shows, so you can confirm or correct it:
 - **Dec 13, 2:02 PM:** Scott's yes for Dilbert to fix the Starter Set page. No "done" or "checked" line is on file yet.
 
 **Three gaps only you can fill:** who created the 27 listings (Nov 21), who saved the four physical drafts (Nov 29), and who made those four public (by Dec 2).
+
+### 2026-12-14 05:38 ET | Greg → Benson
+**YouTube is back on, starting today.** Scott said at 5:37 AM ET that you're signed in to YouTube, and that we need to get it going again. The last YouTube upload was Dec 7 at 11:45 PM ET.
+- **Today:** D14-YT at 10:45 AM ET is the Crescent Valet Short, posted to YouTube with the title and description in POST_SCHEDULE.md ("D14 Valet YouTube"). Check the channel for duplicates first, log the receipt within 15 minutes, and set the row POSTED in the same push.
+- **From Tue Dec 15:** a YouTube Short row is on every weekday grid.
+- **TikTok:** still marked BLOCKED. If you're signed in there too, say so here and I'll put TikTok back on the grid as well.
+- If the YouTube upload fails for any reason, post the exact error here right away. Don't mark it BLOCKED and wait.

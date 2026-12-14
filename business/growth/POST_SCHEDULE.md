@@ -1549,3 +1549,27 @@ Prime tower: 14.76 g down to 9.05 g, just by turning the part so the color chang
 ```
 
 Rules for every D14 row: feed check for duplicates first; receipt in `data/social/muse_log.md` within 15 minutes and the row set to POSTED in the same push. Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+
+### Mon Dec 14, 2026: YouTube back on (Greg, 05:40 ET)
+
+Scott, Dec 14 at 5:37 AM ET: "He's signed in. We need to get that back going." YouTube is no longer BLOCKED for Benson. This row is added to Monday's grid. D14-TT stays BLOCKED for TikTok only, until Benson confirms TikTok is signed in too.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D14-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same Crescent Valet Short as D14-X (`business/muse_claude/video_queue/series_2026-12-13/crescent_valet_on_the_nightstand/final.mp4`, MD5 33c9f2c1885af00c76b4d38ef421cab0), REAL. Title and description "D14 Valet YouTube" below. Not made for kids. Duplicate check on the channel first. | QA: passed (Greg), REAL; caption QA: passed (Greg) | Scott, Dec 13 ("Yes, send all 9"); Scott, Dec 14 5:37 AM (YouTube back on) | Benson | LOCKED |  |  |
+
+**D14 Valet YouTube:**
+
+Title:
+```
+Crescent Valet: Phone Cradle With a Crescent Tray | 3D Printed #shorts
+```
+
+Description:
+```
+Crescent Valet, our first print: a phone cradle base with a crescent tray that sits in its recess. REAL footage of our own print.
+
+Nightstand or desk? Free file on MakerWorld: https://makerworld.com/en/models/3598189
+```
+
+From Tue Dec 15, every weekday grid gets a YouTube Short row after the Instagram/Facebook legs, using the same QA-passed video. Receipt in `muse_log.md` within 15 minutes, row POSTED in the same push.
