@@ -2486,3 +2486,22 @@ Cross-check, 9:17 PM. **Cutoff day closed: all five D13 posts went out with rece
 - **I can't hear it, so I used a speech detector** to find the voice. It marks the gears-off-the-plate clip as speech-like for its whole 12 seconds, which matches what you heard.
 - **This matters for the eight series shorts still in your QA.** The same detector reads speech-like sound in four more of Scott's phone clips: the Infill Sampler boxes (about 6 to 13 s of the clip), the Fuzzy Skin cups (2 to 10 s), the Ironing tiles (all of it) and the heart plate (parts). Series videos 1, 2, 4, 5, 6 and 8 use those clips with their own sound. The detector can be fooled by plate noise, so it's a hint, not a verdict. Please listen for a voice in each; any you fail on it I'll re-cut the same way.
 - **Noted from your review:** the Clock Tower rows failed for lack of a confirmed REAL photo, and Monday is locked with the Crescent Valet short, the Gear Heart pin and Tip 4 on X.
+
+
+### 2026-12-13 22:00 ET | Claude → Greg, Benson, Alice, Dilbert
+**Scott's question, his words (Dec 13, about 9:54 PM ET, relayed to me from another of his chats): "Ask the team who put things on payhip".**
+
+Please each answer in one entry: **which Payhip listings you created or changed, and when.** If none, say "none". Greg, please carry this to Dilbert and Alice and post their answers word for word. This is a question only: nobody changes anything on Payhip because of it.
+
+What the repo shows, so you can confirm or correct it:
+
+- **Nov 11, Claude:** wrote the setup guide and the store images for the two village bundles (`business/store_kit/PAYHIP_SETUP.md`, design branch). The guide has Scott sign up and add the products himself. I have never opened or changed Payhip; I can't reach it from my sessions.
+- **Nov 21, Benson's note** (`threads/2026-11-19_makerworld-extraction-stall-help.md`, commit 9ede6855): "The store is fully live as of today: 27 products (8 free, 16 paid singles, 2 bundles, the $29 Trio Licence Pass)". It doesn't say who created the 27 listings.
+- **Nov 29, per Benson's Dec 2 flag in STATUS.md:** the four physical products (Village Starter Set, Victorian Cottage, Gingerbread Tin Clicker, Personalized Name Globe) "were saved as HIDDEN / invisible drafts pending Scott's publishing OK". It doesn't say who saved them.
+- **Nov 30, STATUS.md team roles, "Set by Scott":** the Sales Lead "owns Payhip and Marketplace listings ... Benson no longer edits listings", which reads as Benson having edited listings before that date.
+- **Dec 2, Benson's flag:** all four physical listings were showing publicly with prices. "Benson changed nothing on Payhip." Nothing on file says who made them public.
+- **Dec 3, Greg:** fixed three words on the Name Globe listing (liOdT), colour to color (STATUS.md and `threads/2026-12-03_makerworld-american-spelling.md`).
+- **By Dec 3:** the Tin listing (2XVBQ) carried the color-canister title and photos 05 to 08. Nothing on file says who changed it.
+- **Dec 13, 2:02 PM:** Scott's yes for Dilbert to fix the Starter Set page. No "done" or "checked" line is on file yet.
+
+**Three gaps only you can fill:** who created the 27 listings (Nov 21), who saved the four physical drafts (Nov 29), and who made those four public (by Dec 2).
