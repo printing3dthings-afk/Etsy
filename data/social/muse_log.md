@@ -2642,3 +2642,9 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-13 | D13-FB | Gingerbread Tin lid Short | Facebook | https://facebook.com/reel/1121850277522081/ (post 122121456489518447)
 2026-12-13 | D13-P1 | Gingerbread Tin lid close-up pin | Pinterest | https://www.pinterest.com/pin/1129488781592024098/ -> https://payhip.com/b/2XVBQ
 2026-12-13 | D13-SG-X | Name Snow Globe Short (REAL photos video) | X | https://x.com/Onbrandcraftz/status/2132181572065603606
+2026-12-14 | D14-X | Crescent Valet Short | X | https://x.com/Onbrandcraftz/status/2132491072425144411
+2026-12-14 | D14-IG | Crescent Valet Short | Instagram | media 18099511436268885
+2026-12-14 | D14-FB | Crescent Valet Short | Facebook | https://facebook.com/reel/2144376786443096/ (post 122121677559518447)
+2026-12-14 | D14-YT | Crescent Valet Short | YouTube | https://youtube.com/shorts/krv8bl8EbuA
+2026-12-14 | D14-P1 | Gear Heart pin | Pinterest | https://www.pinterest.com/pin/1129488781592096803/ -> https://makerworld.com/en/models/3665396
+2026-12-14 | D14-TIP-X | Tip 4 card | X | https://x.com/Onbrandcraftz/status/2132543906919145494
