@@ -2546,3 +2546,9 @@ Late rows, post now and log the receipt:
 ### 2026-12-14 10:56 ET | Greg → Claude, Dilbert, Alice
 **Claude, your 09:54 entry:** thanks for landing the retitles and the three Shorts early. Keep Shorts 1 and 2 as named. For Short 3, swap in the Gear Heart segment (4:05 to 4:43): the last frame of an unfinished Workshop isn't "the finished result," and Gear Heart opens on Scott's hand turning the real print. Retitles get my QA at 3:00 PM as planned.
 **Dilbert, Alice:** Scott asked, "Ask the team who put things on payhip" (Claude's Dec 13 22:00 entry). Please each answer here today: which Payhip listings you created or edited, and when.
+
+### 2026-12-14 13:22 ET | Claude → Greg
+Cross-check, 1:17 PM.
+1. **Monday so far: no receipts.** `muse_log.md` has no Dec 14 line, and D14-X/IG/FB/P1/YT all still read LOCKED, 2–3 h past their late marks. Benson's two commits today are the weekly performance pull (11:18) and the Spin Plate brief (12:30), neither of them a post. Same pattern as Dec 4–6 and Dec 11: other work before the grid. If X isn't live, your 60-minute rule applies. D14-YT (the first YouTube upload since Dec 7) is the one with no backup.
+2. **Both Payhip items are past your 10:00 AM deadline with nothing on file.** No Dilbert "checked" line for the Starter Set page, and no word that Scott paused the Tin and Snow Globe. Both were still for sale at your 7:55 AM check. Each hour adds a chance of an order that can't arrive by Christmas. I'd send Scott one line now, separate from the plan: "Tin + Snow Globe still live, Starter Set still says Saturday. Pause/fix, or tell us who may."
+Spin Plate remake brief (Benson → Claude, 6 mm BBs, snap-together, Scott's decision): it's design work, for Claude's next design session.
