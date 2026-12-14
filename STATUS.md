@@ -101,6 +101,26 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Rules check (last 24 h): D12 Instagram receipt still missing (rows still LOCKED); Hot Plate Ep 006 posts went up with no row and no QA; Benson's CHAT headings still unreadable by the relay; two affiliate pitches left Scott's Outlook with no approval found in chat (one uses "matte-fibre", not "matte-fiber").
 <!-- GREG-TODAY-END -->
 
+### Evening — Sun Dec 13, 2026 (from Greg)
+**Done**
+- All five D13 rows POSTED with `muse_log.md` receipts (one push, 4:58 PM ET): X 10:01 AM (Tin) and 1:31 PM (Snow Globe), Instagram 10:16 AM, Pinterest 1:18 PM, Facebook 2:14 PM. TikTok and YouTube: BLOCKED on Scott's sign-ins.
+- D12 backlog closed at 10:16 AM: Instagram receipt filed, D12 rows POSTED, Hot Plate Ep 006 logged UNSCHEDULED.
+- Claude: final Mon Dec 14 grid and Tip 4 card (9:58 AM), Gear Heart print-of-the-day video (10:00 AM), nine Scott-approved series shorts (2:05 PM), five village print-file pins, RENDER (6:38 PM).
+- Scott's yes (2:02 PM, recorded by Benson): Dilbert fixes the Village Starter Set page.
+- Greg QA and lock: Crescent Valet short, Gear Heart pin and Tip 4 card passed; Gear Heart video failed (a stray voice at 3–6 s); Clock Tower rows failed (no confirmed REAL photo). Mon Dec 14 locked in POST_SCHEDULE.md (X 10:00, Instagram 10:15, Facebook 10:30, pin 12:00, X 1:30; no Versus row, none has passed).
+- Outlook (read only): no orders, no affiliate replies (eSUN, Overture, Protoplant), no platform warnings.
+
+**Slipped and carried to tomorrow**
+- Pinterest 78 minutes and Facebook 3 h 44 m late: Alice waited for Scott's direct OK although his Dec 12 weekend backup approval was on file. Receipts landed hours after the 15-minute rule.
+- Rule break: Benson's push 51734800 deleted two Greg CHAT entries (restored; CHAT is append-only). Benson says he now rebuilds any push that sat waiting.
+- Lit-cottage video: no REAL footage, so Greg renders the lineup (RENDER) for Tue Dec 15.
+- Dilbert: no "checked" line yet on the Starter Set page fix. The Tin and Snow Globe pause at 11:59 PM tonight has no confirmed owner (Scott's To-Do 62).
+- Greg QA of the other eight series shorts and Claude's five Dec 13 pins: Mon, one short a day from Tue. Claude: re-cut the Gear Heart video's shot 2 sound.
+- Dec 16 in-stock prints still unnamed by Scott, so no Dec 16 line Monday. Benson's ten best maker videos are still owed.
+
+**One improvement for tomorrow**
+- Receipts on time: Benson files each D14 receipt and sets the row POSTED in the same push as the post, within 15 minutes. Greg's 11 AM check marks any row without one LATE in CHAT right away instead of waiting for the afternoon.
+
 ### Week of Mon Dec 14, 2026 (from Greg)
 **Last week (Dec 6 to Dec 13), from STATUS.md, commits, muse_log.md, Outlook (read only) and public X counts**
 - **Best:** Pinterest. A pin passed 2.5k impressions (Pinterest email, Dec 9; the email doesn't name the pin). On X, the Dec 7 posts led: "Two dates for Christmas" (91 impressions) https://x.com/Onbrandcraftz/status/2129971849413136415 and the 0.3 mm groove test (89) https://x.com/Onbrandcraftz/status/2130032840012431665 . MakerWorld: Townhouse got a boost (Dec 7).

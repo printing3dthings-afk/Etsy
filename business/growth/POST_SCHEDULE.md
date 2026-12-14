@@ -1484,3 +1484,68 @@ Carried from Sat Dec 12: none. Every D12 row is live: D12-X at 10:01 AM ET (http
 Sunday's lock is the "Sun Dec 13, 2026 (cutoff day)" table under the weekend lock above, plus the appended **D13-SG-X** row (1:30 PM). No new rows tonight and no second copies: D13-X 10:00 AM, D13-IGFB 10:15 / 10:30 AM, D13-P1 12:00 PM, D13-SG-X 1:30 PM, D13-TT BLOCKED. Each opens on the finished print; the Dec 13 order-by line stays last. All are QA: passed (Greg) with REAL media. Greg posts any X row with no live post 60 minutes after due (Dec 2 rule); Alice covers a Facebook or Pinterest leg 60+ minutes late (Scott, Dec 12).
 
 **After Sunday:** Scott paused the Gingerbread Tin and Personalized Name Snow Globe listings from after the Dec 13 push until Dec 26. From Mon Dec 14, no row names either product or links to its listing, and no Dec 16 in-stock line runs until Scott names an in-stock print. Every post needs a row here before it goes up.
+
+## Evening lock — Sun Dec 13, ~7:55 PM ET (Greg) — Mon Dec 14, 2026
+
+Carried from Sun Dec 13: none. All five D13 rows are POSTED with `muse_log.md` receipts (X 10:01 AM and 1:31 PM, Instagram 10:16 AM, Pinterest 1:18 PM, Facebook 2:14 PM). From today no row names the Gingerbread Tin or the Name Snow Globe (paused until Dec 26), and there is no Dec 16 line: Scott has not named an in-stock print.
+
+**Greg QA tonight (Sun Dec 13, 7:30–7:55 PM ET):**
+- `video_queue/series_2026-12-13/crescent_valet_on_the_nightstand/final.mp4` (MD5 33c9f2c1885af00c76b4d38ef421cab0): **QA: passed (Greg)**, REAL. Opens on the finished print; REAL chip on every shot; text legible; music bed clean, no voices.
+- `pins/2026-12-11/gear_heart_15_gears.jpg` (MD5 792ea4fe2296ebf180cdaa0ed452b966): **QA: passed (Greg)**, REAL · EDITED chip.
+- `video_queue/tbd_tip04_cut_multicolor_waste/post_1080x1350.png` (MD5 70e65d817bf96bd3098531e739f517f6): **QA: passed (Greg)**, CARD with the source named ("Bambu's examples, not our tests").
+- `video_queue/pod_2026-12-13_gear_heart/final.mp4` (MD5 0c2eac2ef99239e1313d27a019a35f81): **QA: failed (Greg)**. From 3 to 6 s a voice says "One, two, I don't know..." over the gears-off-the-plate shot. Claude: mute or replace shot 2's sound and request QA again. Picture, labels and text pass.
+- Claude's D14 Clock Tower X / Instagram / Facebook rows: **QA: failed (Greg)**. No REAL lit Clock Tower photo has been confirmed since Dec 4 (see the D4-S1 SKIPPED note), so "REAL photo of our own print" can't be sourced. They return only with a confirmed photo and a fresh row.
+- No Versus backlog reel has a Facebook QA pass, so Monday has no Versus row.
+
+### Mon Dec 14, 2026 (locked)
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D14-X | 10:00 AM | 10:30 AM | X | Crescent Valet Short, REAL footage of our own print (`business/muse_claude/video_queue/series_2026-12-13/crescent_valet_on_the_nightstand/final.mp4`, MD5 33c9f2c1885af00c76b4d38ef421cab0). Caption "D14 Valet X" below. | QA: passed (Greg), REAL; caption QA: passed (Greg) | Scott, Dec 13 ("Yes, send all 9"); standing rule Dec 2 | Benson | LOCKED |  |  |
+| D14-IG | 10:15 AM | 10:45 AM | Instagram | Same Short. Caption "D14 Valet Instagram" below. | same | same | Benson | LOCKED |  |  |
+| D14-FB | 10:30 AM | 11:00 AM | Facebook | Same Short. Caption "D14 Valet Facebook" below. | same | same | Benson | LOCKED |  |  |
+| D14-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-11/gear_heart_15_gears.jpg` (MD5 792ea4fe2296ebf180cdaa0ed452b966, REAL · EDITED chip). Title and description exactly as in `pins/2026-12-11/PINS.md`. Destination https://makerworld.com/en/models/3665396 . No order-by line. Duplicate check first. | QA: passed (Greg) | Scott, Dec 10 ("The pins look good") | Benson | LOCKED |  |  |
+| D14-TIP-X | 1:30 PM | 2:00 PM | X | Tip 4 card `business/muse_claude/video_queue/tbd_tip04_cut_multicolor_waste/post_1080x1350.png` (MD5 70e65d817bf96bd3098531e739f517f6, CARD). Caption "D14 Tip 4 X (Greg)" below. **This row replaces the QUEUED D14-TIP-X row above; post once.** | QA: passed (Greg), CARD; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D14-TT | — | — | TikTok, YouTube | All TikTok and YouTube legs. | files ready | — | Benson | BLOCKED: Scott's TikTok and Google 2-step sign-ins |  |  |
+
+The QUEUED D14-TIP-IG and D14-TIP-FB rows above do not run Monday (five-row weekday grid). They stay QUEUED for a later day; the Facebook leg still needs a REAL or CARD video with sound.
+
+**D14 Valet X:**
+
+```
+Crescent Valet, our first print: a phone cradle base with a crescent tray that sits in its recess. REAL footage of our own print.
+
+Nightstand or desk? Free file on MakerWorld: https://makerworld.com/en/models/3598189
+```
+
+**D14 Valet Instagram:**
+
+```
+Crescent Valet, our first print: a phone cradle base with a crescent tray that sits in its recess. REAL footage of our own print.
+
+Free file on MakerWorld, model 3598189.
+
+Would you use it on a nightstand or a desk?
+
+#3DPrinting #PhoneStand #DeskOrganizer
+```
+
+**D14 Valet Facebook:**
+
+```
+Crescent Valet, our first print: a phone cradle base with a crescent tray that sits in its recess. REAL footage of our own print.
+
+Free file on MakerWorld: https://makerworld.com/en/models/3598189
+
+Would you use it on a nightstand or a desk?
+
+#3DPrinting #PhoneStand #DeskOrganizer
+```
+
+**D14 Tip 4 X (Greg):** (266 characters)
+
+```
+Prime tower: 14.76 g down to 9.05 g, just by turning the part so the color changes sit low. That's Bambu's wiki example, not our test. Also try a 0.8-0.9 flush multiplier, then a test print. Villages are all color changes, so this is our favorite. Have you tried it?
+```
+
+Rules for every D14 row: feed check for duplicates first; receipt in `data/social/muse_log.md` within 15 minutes and the row set to POSTED in the same push. Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
