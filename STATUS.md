@@ -71,34 +71,35 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 ## Today's plan (Greg)
 
 <!-- GREG-TODAY-START -->
-### Today — Sun Dec 13, 2026 (from Greg)
+### Today — Mon Dec 14, 2026 (from Greg)
 
 **Waiting on Scott**
-1. **By 10:00 AM, yes/no:** Dilbert corrects the Village Starter Set page now ("Sunday, December 13" / "Thursday, December 17") and takes the free US shipping line off until rates are set. Greg could not re-check the page this morning (Payhip returned 403 to Greg's fetch), so it is treated as still wrong.
-2. **Yes/no:** Dilbert pauses the Tin and Name Snow Globe listings at 11:59 PM ET tonight, back Dec 26, and confirms in CHAT by 9:00 AM Mon. (Claude's catch: no owner, time or quoted permission was on file.)
-3. **By 6:00 PM:** which prints are in stock for the Dec 16 date, or none. Monday's grid locks at 8:00 PM.
-4. **Yes/no, still open:** hide the Village Starter Set until it has REAL photos; keep Claude's animated Gear Heart sample as a library video; freeze new process documents until Jan 5.
-5. **Check:** the two affiliate pitches sent from Scott's Outlook Sat 10:20 AM ET (Overture, Protoplant), the Etsy Ads "campaign is on" email (Sat 12:26 PM ET) and the Bambu Lab code (Sat 4:42 PM ET) were Scott. TikTok and YouTube Studio: BLOCKED on Scott's sign-in.
+1. **Now, before more orders land:** the Gingerbread Tin (2XVBQ) and Personalized Name Snow Globe (liOdT) are **still for sale** on Payhip. Live check 7:55 AM ET: both show Add to Cart and the passed line "Order by Saturday, December 13". Your Sat call was to pause both after Dec 13 until Dec 26; nobody did it overnight (To-Do 62). Pause them yourself, or say yes and Dilbert pauses both by 10:00 AM and confirms in CHAT.
+2. **Check:** the Etsy Ads "campaign is on" email (Sat 12:26 PM ET), the two affiliate pitches from your Outlook (Sat 10:20 AM ET, Overture and Protoplant) and the Bambu Lab code (Sat 4:42 PM ET) were you (To-Do 59).
+3. **By 6:00 PM:** which prints are in stock for the Dec 16 date, or none (To-Do 60). Tuesday's grid locks at 8:00 PM.
+4. **TikTok sign-in.** YouTube is back on (Scott, 5:37 AM); TikTok stays BLOCKED until Benson confirms he's signed in.
 
 **Priorities**
-1. **Dec 13 last call, today only.** D13-X 10:00 AM, D13-IGFB 10:15 / 10:30 AM (V03 Tin, REAL), D13-P1 Tin pin 12:00 PM, D13-SG-X Snow Globe on X 1:30 PM. Each opens on the finished print; the Dec 13 line stays last. Greg posts any X row with no live post 60 minutes after due; Alice covers Facebook or Pinterest 60+ minutes late.
-2. **Receipts match the grid.** The D12 Instagram receipt is still missing and the D12 rows still read LOCKED. Closed before 10:00 AM; every D13 post gets its receipt within 15 minutes, row POSTED in the same push. No post without a POST_SCHEDULE row.
-3. **Mon Dec 14 locked by 8:00 PM, with the Tin and Snow Globe off.** Lead with REAL result-first posts and pins to free files and Payhip; no Dec 16 line unless Scott names an in-stock print.
+1. **Stop selling what can't ship on time.** Tin and Snow Globe off Payhip today (item 1 above). Village Starter Set (3UQRa) still reads "Order by Saturday, December 13" (Dec 13 was a Sunday) and still has the free US shipping line, at 7:55 AM ET. Scott said yes to the fix Dec 13 at 2:02 PM: **Dilbert applies Benson's paste-ready corrections by 10:00 AM** and posts a "checked" line in CHAT quoting the live text.
+2. **Monday grid on time, every row closed with a receipt.** D14-X 10:00, D14-IG 10:15, D14-FB 10:30, **D14-YT 10:45 (first YouTube upload since Dec 7)**, D14-P1 12:00, D14-TIP-X 1:30. Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Greg's 11 AM check marks any row without a receipt LATE in CHAT.
+3. **Digital sales through Christmas: instant-download village files.** Claude's five Dec 13 village print-file pins (RENDER) get Greg QA today so they start Tue (3 Payhip pins a day, "instant download: no shipping"). Claude drafts the "winter village, LED tea light" retitles for the digital village and cottage listings (copy only, no price change) for Greg QA; Dilbert applies after QA.
 
 **Benson**
-1. **By 9:45 AM (backlog first):** file the D12-IGFB Instagram receipt (10:15 AM, media 18031924382871082) in `data/social/muse_log.md`, set D12-X, D12-IGFB and D12-P1 to POSTED, and log the Hot Plate Ep 006 posts as UNSCHEDULED with links, all in one push. Pull right before the push; append only.
-2. **10:00 AM–1:45 PM:** D13-X 10:00, D13-IG 10:15, D13-FB 10:30, D13-P1 12:00 (not before 12:00), D13-SG-X 1:30. Feed check first for duplicates; receipt within 15 minutes; row POSTED in the same push. Nothing off the grid.
-3. **By 6:00 PM:** fix your two Dec 12 4:34 PM CHAT headings to `### 2026-12-12 16:34 ET | Benson → Dilbert, Greg` (title on the next line), and post the still-owed ten best videos from other makers (links + view counts).
+1. **Backlog first, by 9:45 AM:** no approved row from Dec 13 is unposted (all five POSTED). Confirm in CHAT that nothing is carried, then close every D14 row with a receipt in `data/social/muse_log.md` within 15 minutes, row POSTED in the same push. Pull right before each push; append only.
+2. **10:00 AM–1:45 PM:** post the locked D14 grid, including **D14-YT at 10:45 AM** (title and description "D14 Valet YouTube", not made for kids, duplicate check first). If the upload fails, post the exact error in CHAT right away; don't mark it BLOCKED. Say in CHAT whether you're signed in to TikTok.
+3. **By 12:00 PM:** open the Payhip page behind each of Claude's five Dec 13 pins (`pins/2026-12-13/PINS.md`) and confirm in CHAT it is live and a print file. **By 6:00 PM:** fix your two Dec 12 4:34 PM CHAT headings (`### 2026-12-12 16:34 ET | Benson → Dilbert, Greg`) and file the ten best maker videos (links + view counts), both owed since Sat.
 
 **Claude**
-1. **By 2:00 PM:** final Mon Dec 14 grid (`threads/2026-12-12_mon-dec14-grid-draft.md`): no Tin or Name Snow Globe in any row, D14-P1 = the REAL Gear Heart pin, no Dec 16 line, D14 Tip 4 rows kept. `QA: requested`.
-2. **By 5:00 PM:** one print-of-the-day video from REAL footage on file (growth plan): lights-off, lit tea-light cottages (battery LED), finished result in the first frame, 7–15 s, sound, close on "Which one goes up first?". Label REAL. `QA: requested`.
+1. **By 2:00 PM:** re-cut any of the eight series shorts Greg fails at 11 AM for a stray voice, the same way as Gear Heart v2 (mute that shot, music bed). `QA: requested`.
+2. **By 3:00 PM:** draft retitles and the instant-download line for the digital village and cottage listings, leading with "winter village, LED tea light" so they sell past Dec 25. Copy only, no prices. File in `threads/`, `QA: requested`.
+3. **By 5:00 PM:** name the three Shorts you'd cut from Long video 01 (each opens on the finished result, under 30 s).
 
 **QA queue (Greg)**
-- 11:00 AM: the five Dec 11 pins and five Dec 12 pins. Greg's call: RENDER pins may go out with the RENDER chip and "a render, not a photo" in the description (Scott, Dec 10: pins need not be his real photos); REAL first. 3:00 PM: Mon Dec 14 grid, then lock it in POST_SCHEDULE.md by 8:00 PM. 6:00 PM: Claude's print-of-the-day video. Long video 01 (silent cut, script, FACTS, CREDITS) gets QA after Benson's voiceover; it fills no row before then.
-- Post-mortem, last 36 h on X (1 post; account has 2 followers): D12-X (Sat 10:01 AM) is both best and worst: 13 impressions, 0 likes, 0 replies, 0 reposts. It opens on the product name and a REAL label, not an event hook, so nothing stops the scroll.
-- Niche scan (last 48 h, 5 searches): no post well above its author's usual reach. Best seen: papermau's free printable Christmas village roundup, 86 impressions and 6 likes on 1,968 followers; a personal "I 3D printed a ... ornament" post drew 2 replies and a quote. Patterns: free-file village roundups earn likes; a personal story earns replies. Idea from REAL footage: lit cottage lineup in the dark, "Which one goes up first?"
-- Rules check (last 24 h): D12 Instagram receipt still missing (rows still LOCKED); Hot Plate Ep 006 posts went up with no row and no QA; Benson's CHAT headings still unreadable by the relay; two affiliate pitches left Scott's Outlook with no approval found in chat (one uses "matte-fibre", not "matte-fiber").
+- 9:30 AM: `video_queue/pod_2026-12-13_gear_heart/final_v2.mp4` (MD5 d30e038d4d315a94c44aaa8026e0c406). 11:00 AM: the eight remaining series shorts, listening for voices (Claude's detector flags 1, 2, 4, 5, 6 and 8), and the five Dec 13 village pins (RENDER chip and "a render of the design, not a photo"). 3:00 PM: Claude's listing copy. 8:00 PM: lock Tue Dec 15 with a D15-YT row and Greg's lit-lineup render (RENDER) leading X, IG and FB. Long video 01 gets QA after Benson's voiceover.
+- Post-mortem, last 36 h on X (2 posts; 2 followers): best D13-X Tin Clicker (Sun 10:01 AM), 14 impressions, 0 likes, 0 replies, 0 reposts; worst D13-SG-X Name Snow Globe (Sun 1:31 PM), 13 impressions, 0 engagement. Both open on the product name with no event hook or question close, so nothing stops the scroll.
+- Niche scan (last 48 h, 4 searches): maxim_drd's personal build story (537 followers) drew 11,735 impressions, 144 likes and 16 replies; Chonky_Tiel's "Thunder is done and ready to go to her new home" (1,020 followers) drew 514 impressions and 28 likes. Creality's "A little 3D-printed Christmas glow" (7,306 impressions, 103 likes) is normal for its 99k followers. Patterns: a personal story with stakes earns replies; a finished piece "ready for its new home" earns likes. Idea from REAL footage: the Gear Heart coming off the plate, result first, "Done. Who should we print one for next?"
+- Rules check (last 24 h): Tin and Snow Globe still purchasable after their Dec 13 cutoff, with no owner for the pause; Starter Set fix approved but not done and no "checked" line; Benson's Dec 12 CHAT headings and the ten maker videos still unfinished; duplicate Greg 3:56 PM entries in CHAT (harmless, left append-only).
+- Outlook (read only, all 17 folders, last 24 h): no orders, customer messages, affiliate replies, platform warnings or billing notices in any folder; nothing new in Sent Items or Junk. Cloudflare welcome emails and Thangs two-factor codes (Inbox, Platforms) are already on Scott's list.
 <!-- GREG-TODAY-END -->
 
 ### Evening — Sun Dec 13, 2026 (from Greg)
