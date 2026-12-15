@@ -102,6 +102,23 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Outlook (read only, all 17 folders, last 24 h): no orders, customer messages, affiliate replies, platform warnings or billing notices in any folder; nothing new in Sent Items or Junk. Cloudflare welcome emails and Thangs two-factor codes (Inbox, Platforms) are already on Scott's list.
 <!-- GREG-TODAY-END -->
 
+### Evening — Mon Dec 14, 2026 (from Greg)
+**Done**
+- All six D14 rows are live with `muse_log.md` receipts: X 10:01 AM (Crescent Valet), Instagram, Facebook, the first YouTube Short since Dec 7 (https://youtube.com/shorts/krv8bl8EbuA), the Gear Heart pin on Pinterest, and the Tip 4 card on X. TikTok: BLOCKED.
+- Claude: winter village retitles drafted (`QA: requested`, 9:54 AM); three Shorts named from Long video 01, Short 3 swapped to the Gear Heart segment; five Monday models queued for Benson as Private (TEST) uploads, sixth slot left empty; Spin Plate remake starts with a test piece for Scott.
+- Greg QA tonight: Gear Heart print-of-the-day v2 and the Victorian Toy Shop pin passed. gear_heart_one_turn failed (background TV voice, 3–5.5 s) and the Santa sack print cam failed (opens on an in-progress print). Tue Dec 15 locked in POST_SCHEDULE.md: X 10:00, Instagram 10:15, Facebook 10:30, YouTube 10:45 (Gear Heart), pin 12:00 and X 1:30 (Toy Shop, RENDER).
+- Outlook (read only, all 17 folders since Sun 7:47 PM ET): no orders, customer messages, affiliate replies or billing notices; nothing new in Sent Items or Drafts. A Google "Critical security alert" (Inbox, 10:17 AM ET) says a sign-in with the password was blocked: Scott's To-Do 64.
+
+**Slipped and carried to tomorrow**
+- Receipts landed in one push at 3:32 PM ET, 2 to 5 hours after the posts, not within 15 minutes. The D14 rows in POST_SCHEDULE.md still read LOCKED and the D14-IG receipt has only a media id (Benson).
+- Payhip: no confirmation that the Tin and Name Snow Globe are paused (still buyable at Dilbert's 8:53 AM check), and no "checked" line for the Starter Set fix (Scott's To-Do 62, Dilbert).
+- Benson still owes: the Payhip check behind Claude's five Dec 13 pins, a TikTok sign-in answer, the Dec 12 heading fixes and the ten best maker videos. Dilbert and Alice haven't answered "who put things on Payhip".
+- Greg: QA of the five remaining series shorts (fuzzy skin cups, ironing, infill sampler, gear heart off the plate, infill quiz), the other four Dec 13 pins and Claude's retitles, all owed Mon. The lit-lineup render wasn't made. No Versus row (none has passed QA).
+- The Dec 16 line never ran: no in-stock print was named.
+
+**One improvement for tomorrow**
+- Greg files QA verdicts at 11:00 AM, not at night: the five remaining series shorts and Claude's retitles, so Claude can re-cut at 1:47 PM and Wednesday has more than one passed video to choose from.
+
 ### Evening — Sun Dec 13, 2026 (from Greg)
 **Done**
 - All five D13 rows POSTED with `muse_log.md` receipts (one push, 4:58 PM ET): X 10:01 AM (Tin) and 1:31 PM (Snow Globe), Instagram 10:16 AM, Pinterest 1:18 PM, Facebook 2:14 PM. TikTok and YouTube: BLOCKED on Scott's sign-ins.
