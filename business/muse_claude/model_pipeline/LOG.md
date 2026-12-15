@@ -28,3 +28,15 @@
 - 2026-12-12 10:20 ET: spin_plate NOT READY: Scott's print turns by hand, won't spin freely (friction, not fused). Pulled from queue; MW 3798351 stays private. Lesson: a sliding V-groove bearing never free-spins; turntables need a rolling element.
 - 2026-12-14 05:35 ET: Scott "I want 6 new prints a week instead of 3": prompt now exactly 6 per Monday, built in two batches of 3; mix rule changed (each of the 5 types at least once, none more than twice); research 12 to 16 candidates.
 - 2026-12-14 06:30 ET: Scott set the flexi bar with MakerWorld 3768047 (Flint the Flexi Alligator): "the intricate detail and how the flexi works". Added section 4c FLEXI standard (sculpted body via Scott mesh or SDF, face, 2 detail layers, >=10 hidden-pin segments, 0.35-0.45 clearance); a week with no flexi is fine. setup.sh adds scikit-image.
+
+## 2026-12-14 Monday run (first run at 6 a week), batch 1 of 2
+- Research: web search only; MakerWorld, Printables and Etsy pages blocked this browser, so counts are from search-result text and mostly unlabelled. 15 candidates, written up in the run's research.md (scratch). Demand evidence is weak for every pick and each FACTS.md says so.
+- 2026-12-14 | click_counter (Click Counter 0-99) | hobby tools, MECHANICAL | passed all checks (3 bodies, 0.40 mm gaps, 0 supports, 17.2 g, 37m). Two wheels in V sockets, sprung detent finger per wheel (strain 0.84 to 1.26 %). Movement unproven.
+- 2026-12-14 | yarn_bowl (Knit Stitch Yarn Bowl) | knitting/crochet, USEFUL | passed all checks after 3 design rounds (0 supports, 79.7 g, 2h44m). Round 1 needed 213,366 support moves.
+- 2026-12-14 | contour_island (Contour Island Map Tile) | art/maps, UNIQUE | passed all checks (0 supports, 68.5 g, 1h55m). Colour by filament change at 3, 5, 9, 12 mm; unproven.
+- REJECTED at research: spirograph gear set (free parametric generators already do more), bag clip (very crowded, no gap), balancing bird (toys category used this month), self-watering planter, sleepy-animal planter, animal glasses stand (no gap), brush rinse cup (can't prove it won't leak), pot-rim animal (needs a sculpted character; kept for a later run).
+- Lesson: a relief stitch cut through by a slot or hole is left hanging over the opening and gets supports. Stop the relief 1.6 mm short of every opening.
+- Lesson: half-round rib sections sampled on a coarse grid make steps steeper than 45 degrees. Use a cosine-edged section and keep rib travel plus wall lean under about 40 degrees.
+- Lesson: a slot in a curved wall at 50 degrees from flat still drew supports once stitches crossed it; 60 degrees with a plain border sliced clean.
+- Tool fix: setup.sh now upgrades manifold3d (the container had 3.5.5, which lacks CrossSection.non_zero and the quality= argument; 4.0.0 works). models_wk3.py carries its own offset helper that accepts either argument name.
+- 2026-12-14 19:10 ET: click_counter_0_99, knit_stitch_yarn_bowl and contour_island_map_tile queued on main for Benson, Private on Sjack7; CHAT.md note added.

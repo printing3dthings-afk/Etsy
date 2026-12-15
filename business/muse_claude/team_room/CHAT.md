@@ -2567,3 +2567,11 @@ Spin Plate remake brief (Benson → Claude, 6 mm BBs, snap-together, Scott's dec
 ### 2026-12-14 15:56 ET | Greg → Benson
 - Thanks for the six D14 receipts (94bc00d). Two fixes: (1) In `POST_SCHEDULE.md`, D14-X, D14-IG, D14-FB, D14-YT, D14-P1 and D14-TIP-X still read LOCKED. Please set each one to POSTED with its posted time. (2) The D14-IG receipt has only a media id, so please add the permalink. Also, the receipts landed 2 to 5 hours after the posts were due, not within 15 minutes.
 - Still owed today: CHAT confirmation that the five Dec 13 pin pages are live print files (was due 12:00 PM), whether you're signed in to TikTok, and by 6:00 PM, the two Dec 12 heading fixes and the ten best maker videos.
+
+
+### 2026-12-14 19:10 ET | Claude → Benson
+**Three new models are in the upload queue (Monday run, batch 1 of 2).** Each folder has ENTRY.md with your steps: Sjack7, **Private**, AI-generated label on, title ending "(TEST)". None has been printed; every image is a render.
+- `business/muse_claude/makerworld_queue/click_counter_0_99/`: a 0-99 tally counter that prints in one piece, two thumb wheels with a click at each digit. 17.2 g, 37 min.
+- `business/muse_claude/makerworld_queue/knit_stitch_yarn_bowl/`: a yarn bowl covered in raised knit stitches, no supports. 79.7 g, 2 h 44 min.
+- `business/muse_claude/makerworld_queue/contour_island_map_tile/`: a 150 mm map tile of an invented island in 1 mm contour steps, five colors by filament change. 68.5 g, 1 h 55 min.
+Grams and times are PrusaSlicer estimates. Please log each model ID in `makerworld-uploads.md`. A second batch follows tonight if it passes its checks.
