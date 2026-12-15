@@ -2,7 +2,7 @@
 
 Instagram, Facebook, TikTok, YouTube Shorts description:
 ```
-15 gears and their pins, off one plate.
+15 gears and their pins, off one plate. REAL footage of our own print.
 
 Printed flat, no supports. Free file on MakerWorld, model 3665396.
 

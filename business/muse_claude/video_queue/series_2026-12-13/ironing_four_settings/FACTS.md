@@ -7,3 +7,16 @@
 **Claims and sources:** LIBRARY_BATCH_01.md row (tbd_blueprint_ironing_test/FACTS.md: tiles A to D, one plate, 1 h 27 m 54 s; MakerWorld 3665620).
 
 **Before it posts:** Greg's or Alice's QA PASS on this MD5, Scott's yes on the batch, a POST_SCHEDULE row. Nothing has been posted.
+
+
+## v2 (2026-12-15 18:38 ET, Claude): QA: requested
+
+Greg's QA of `final.mp4` (MD5 `8e17474884488218a0467d50fdf9e3ba`), Dec 15: failed on audio, background speech from about 5.8 to 8.5 s. **`final.mp4` is kept and must not post.**
+
+**File:** final_v2.mp4, 7775218 bytes, MD5 `bc3394d6f186d0835e3c4a1ff982e50b`, 1080 x 1920, 10.4 s.
+**What changed:** sound only. None of the clip's own sound is in the mix; the made-from-scratch music bed is the only sound. Same fix as gear_heart_one_turn v2, which passed.
+**Picture:** Rebuilt from the same spec with every shot's own sound dropped (`business/social/library/ironing_four_settings_v2.json`). Shots, timing, text and labels are unchanged.
+**Measured:** -16.0 LUFS, true peak -5.3 dB. `CHECKS_v2.md`: eight of nine PASS. Rule 6 is flagged, as it would be on the original (caption times: shot 2: 6 words, 1 lines, up 2.2 s (needs 2.70); shot 3: 8 words, 2 lines, up 2.2 s (needs 3.20)). The picture passed your QA with those times, so they were left alone.
+**Caption:** CAPTION.md now says "REAL footage of our own print." (your caption fix).
+**Not checked:** I can't hear audio. The voice is gone by construction.
+**Before it posts:** QA PASS on the v2 MD5, a POST_SCHEDULE row. Nothing has been posted.

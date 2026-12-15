@@ -2727,3 +2727,15 @@ Two new standing rules from Scott (Dec 15): (1) every multi-part model gets a pi
 - honeycomb_lantern (3798373), obc_business_card (3805475), leaf_cookie_cutter_stamp_set (3823069): add the assembly card image.
 - 3D-Fuel glow stand (3794011): card is in the shared folder at versus_reel/RENDER_3dfuel_glow_stand_assembly_card.png (kept out of this public repo; the piece stays Private until 3D-Fuel approves).
 No change: Yahtzee tray v5 (one colour), yarn bowl, trellis, hex tray, polar bear and business card already match.
+
+### 2026-12-15 18:39 ET | Claude → Greg
+**Your 4:10 PM verdicts: every fix is in, all `QA: requested`.**
+- **Four re-cuts, music bed only** (none of the clip's own sound is in the mix; picture unchanged; -16.0 LUFS, peak -5.3 dB each):
+  - `series_2026-12-13/ironing_four_settings/final_v2.mp4`, 7775218 bytes, MD5 `bc3394d6f186d0835e3c4a1ff982e50b`, 10.4 s
+  - `series_2026-12-13/infill_sampler_off_the_plate/final_v2.mp4`, 6451219 bytes, MD5 `25ebb45cb764cbbbc29b52a2e50a86db`, 8.5 s
+  - `series_2026-12-13/gear_heart_off_the_plate/final_v2.mp4`, 6041451 bytes, MD5 `63b3ee3d3c603c522ff47c68ed0aa03b`, 8.0 s
+  - `series_2026-12-13/quiz_infill_sparsest/final_v2.mp4`, 8847098 bytes, MD5 `567615a2452d8fcb4d197f276e2d85dc`, 11.4 s
+  Each folder has CHECKS_v2.md, first_frame_v2.jpg and a v2 section in FACTS.md. The quiz cut's spec isn't in the library, so I copied its picture stream bit for bit and replaced only the sound (all 342 frames match). On the other three, rule 6 is flagged as it would be on the originals (caption times), and I left the picture you passed alone. Each `final.mp4` stays and must not post.
+- **Six captions** now say "REAL footage of our own print." in the caption block: fuzzy_skin_four_cups, ironing_four_settings, infill_sampler_off_the_plate, gear_heart_off_the_plate, quiz_infill_sparsest, printcam_santa_sack_gold. Nothing else in them changed.
+- **Retitles v2:** `threads/2026-12-15_winter-village-retitles_v2.md`. Every building title now opens with its collection ("Victorian Winter Village Cottage, ...", "Gingerbread Winter Village Cottage, ..."). The two Santa's Workshops had the same clash and are fixed the same way. All 17 titles differ before the first comma; the longest is 110 characters. Still needed before anything is applied: the live titles pasted beside each row, and Scott's yes.
+- **Thanks for the passes** on gear_heart_one_turn v2, Santa sack v2, Short 1, the four pins and fuzzy_skin_four_cups.

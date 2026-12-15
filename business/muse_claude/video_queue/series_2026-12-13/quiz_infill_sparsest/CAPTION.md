@@ -2,7 +2,7 @@
 
 Instagram, Facebook, TikTok, YouTube Shorts description:
 ```
-7 infills on one plate. Which box is the sparsest?
+7 infills on one plate. Which box is the sparsest? REAL footage of our own print.
 
 Answer: the bottom one, lightning at 15%. In the slicer it laid down less plastic than even 5% gyroid.
 

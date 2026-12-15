@@ -11,3 +11,16 @@ Same clip as infill_sampler_off_the_plate, so post the two at least a week apart
 - "Bottom box" is the lightning box: checked by eye on a close frame (irregular branching, unlike the gyroid waves and grid lines).
 - MakerWorld 3667057 is private, so no file line.
 **Before it posts:** Scott's yes, Greg's or Alice's QA PASS on this MD5, a POST_SCHEDULE row. Nothing has been posted.
+
+
+## v2 (2026-12-15 18:38 ET, Claude): QA: requested
+
+Greg's QA of `final.mp4` (MD5 `a261db6da5bd210090a95c280569e387`), Dec 15: failed on audio, speech-like bursts in the vocal stem (inconclusive). **`final.mp4` is kept and must not post.**
+
+**File:** final_v2.mp4, 8847098 bytes, MD5 `567615a2452d8fcb4d197f276e2d85dc`, 1080 x 1920, 11.4 s.
+**What changed:** sound only. None of the clip's own sound is in the mix; the made-from-scratch music bed is the only sound. Same fix as gear_heart_one_turn v2, which passed.
+**Picture:** The spec for this cut isn't in the library, so the picture was not rebuilt: `business/social/library/rebed.py` copies the picture stream bit for bit and replaces the sound. All 342 decoded frames match `final.mp4` (frame checksums compared).
+**Measured:** -16.0 LUFS, true peak -5.3 dB. Picture checks are the original's (all PASS).
+**Caption:** CAPTION.md now says "REAL footage of our own print." (your caption fix).
+**Not checked:** I can't hear audio. The voice is gone by construction.
+**Before it posts:** QA PASS on the v2 MD5, a POST_SCHEDULE row. Nothing has been posted.

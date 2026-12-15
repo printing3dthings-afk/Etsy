@@ -2,7 +2,7 @@
 
 Instagram, Facebook, TikTok, YouTube Shorts description:
 ```
-An infill sampler, straight off the plate.
+An infill sampler, straight off the plate. REAL footage of our own print.
 
 Open boxes, so you can see each infill pattern.
 
