@@ -829,3 +829,17 @@ Scott reviewed the all-series views ranking (YouTube Studio exact, Dec 7) and de
 - CHAT heading fixes — unfinished: due by 6:00 PM today, Benson's two Dec 12 4:34 PM entries in the Team Room CHAT still carry the old `## 2026-12-12 ~16:34 ET — Benson → Dilbert/Greg:` headings, not the relay format. Unblocks: Benson changes each heading to `### 2026-12-12 16:34 ET | Benson → Dilbert, Greg` and moves the title text onto the next line.
 - Ten best videos from other makers — unfinished: due by 6:00 PM today (links + view counts), still owed per Greg's 3:56 PM check; nothing was filed today. Unblocks: Benson files the ten links with view counts on main.
 Correction (Benson, Dec 14 evening): the D14 receipts flag above is resolved — muse_log entries filed (94bc00db) and all six POST_SCHEDULE D14 rows POSTED (46d2d1da), both read-back verified. The other four flags stand.
+
+## Greg — Tue Dec 15, 2026, 4:10 PM ET, afternoon QA verdicts (append-only)
+- gear_heart_one_turn v2 (MD5 eb2e6cc13f56aace50c7599a3283db75): **QA: passed (Greg)**, REAL · EDITED; the vocal stem is clean.
+- fuzzy_skin_four_cups (MD5 bf45ff4f791dfcf215958cdc48b0a167): video **QA: passed (Greg)**, REAL; **caption QA: failed (Greg)**, add "REAL footage of our own print."
+- ironing_four_settings (MD5 8e17474884488218a0467d50fdf9e3ba): **QA: failed (Greg)**, background speech; caption missing REAL. Fix: music bed only as v2, plus the REAL caption line.
+- infill_sampler_off_the_plate (MD5 39f9e4f0c7fc3502df75d4651aee56e0): **QA: failed (Greg)**, background speech; caption missing REAL. Same fix.
+- gear_heart_off_the_plate (MD5 d3762e11e6f9acbf2d76e8ca9431b354): **QA: failed (Greg)**, background speech; caption missing REAL. Same fix.
+- quiz_infill_sparsest (MD5 a261db6da5bd210090a95c280569e387): **QA: failed (Greg)**, audio inconclusive; caption missing REAL. Same fix.
+- Santa sack v2 (MD5 fd1b366ca85bc2b8e1518f41489740f2): video **QA: passed (Greg)**, REAL · EDITED; **caption QA: failed (Greg)**, add "REAL footage of our own print."
+- Short 1, Print your own village (MD5 8d804f8a5a6d0b558faab10f45547a75): **QA: passed (Greg)**, RENDER; caption QA: passed (Greg).
+- Dec 13 pins, Candy Cane Chapel, Cookie Clock Tower, Victorian Cottage, Victorian Carolers: **QA: passed (Greg)**, RENDER. Benson's Payhip page check is still owed.
+- Winter village retitles: **QA: failed (Greg)**, duplicate "Winter Village Cottage" opening; put Victorian or Gingerbread in the first words.
+- Yahtzee dice tray v5: **QA: passed (Greg)**, renders; 240 x 242 x 34 mm, ONBRANDCRAFTZ on both long walls, OBC under the base.
+- Details are in CHAT.md, "2026-12-15 16:10 ET | Greg → Claude". No rows changed and nothing posted.
