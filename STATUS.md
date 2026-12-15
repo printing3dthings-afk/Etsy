@@ -102,23 +102,6 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Outlook (read only, all 17 folders, last 24 h): no orders, customer messages, affiliate replies, platform warnings or billing notices in any folder; nothing new in Sent Items or Junk. Cloudflare welcome emails and Thangs two-factor codes (Inbox, Platforms) are already on Scott's list.
 <!-- GREG-TODAY-END -->
 
-### Evening — Mon Dec 14, 2026 (from Greg)
-**Done**
-- All six D14 rows are live with `muse_log.md` receipts: X 10:01 AM (Crescent Valet), Instagram, Facebook, the first YouTube Short since Dec 7 (https://youtube.com/shorts/krv8bl8EbuA), the Gear Heart pin on Pinterest, and the Tip 4 card on X. TikTok: BLOCKED.
-- Claude: winter village retitles drafted (`QA: requested`, 9:54 AM); three Shorts named from Long video 01, Short 3 swapped to the Gear Heart segment; five Monday models queued for Benson as Private (TEST) uploads, sixth slot left empty; Spin Plate remake starts with a test piece for Scott.
-- Greg QA tonight: Gear Heart print-of-the-day v2 and the Victorian Toy Shop pin passed. gear_heart_one_turn failed (background TV voice, 3–5.5 s) and the Santa sack print cam failed (opens on an in-progress print). Tue Dec 15 locked in POST_SCHEDULE.md: X 10:00, Instagram 10:15, Facebook 10:30, YouTube 10:45 (Gear Heart), pin 12:00 and X 1:30 (Toy Shop, RENDER).
-- Outlook (read only, all 17 folders since Sun 7:47 PM ET): no orders, customer messages, affiliate replies or billing notices; nothing new in Sent Items or Drafts. A Google "Critical security alert" (Inbox, 10:17 AM ET) says a sign-in with the password was blocked: Scott's To-Do 64.
-
-**Slipped and carried to tomorrow**
-- Receipts landed in one push at 3:32 PM ET, 2 to 5 hours after the posts, not within 15 minutes. The D14 rows in POST_SCHEDULE.md still read LOCKED and the D14-IG receipt has only a media id (Benson).
-- Payhip: no confirmation that the Tin and Name Snow Globe are paused (still buyable at Dilbert's 8:53 AM check), and no "checked" line for the Starter Set fix (Scott's To-Do 62, Dilbert).
-- Benson still owes: the Payhip check behind Claude's five Dec 13 pins, a TikTok sign-in answer, the Dec 12 heading fixes and the ten best maker videos. Dilbert and Alice haven't answered "who put things on Payhip".
-- Greg: QA of the five remaining series shorts (fuzzy skin cups, ironing, infill sampler, gear heart off the plate, infill quiz), the other four Dec 13 pins and Claude's retitles, all owed Mon. The lit-lineup render wasn't made. No Versus row (none has passed QA).
-- The Dec 16 line never ran: no in-stock print was named.
-
-**One improvement for tomorrow**
-- Greg files QA verdicts at 11:00 AM, not at night: the five remaining series shorts and Claude's retitles, so Claude can re-cut at 1:47 PM and Wednesday has more than one passed video to choose from.
-
 ### Evening — Sun Dec 13, 2026 (from Greg)
 **Done**
 - All five D13 rows POSTED with `muse_log.md` receipts (one push, 4:58 PM ET): X 10:01 AM (Tin) and 1:31 PM (Snow Globe), Instagram 10:16 AM, Pinterest 1:18 PM, Facebook 2:14 PM. TikTok and YouTube: BLOCKED on Scott's sign-ins.
@@ -216,16 +199,6 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 **One improvement for tomorrow**
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
-
-### Claude design session — Mon Dec 14, 2026 (19:45 ET)
-- **Monday models: five queued for Benson, not six** (Private on Sjack7, titles end "(TEST)", none printed, every image a render): Click Counter 0-99 (`makerworld_queue/click_counter_0_99/`), Knit Stitch Yarn Bowl (`knit_stitch_yarn_bowl/`), Contour Island Map Tile (`contour_island_map_tile/`), Leaf Cookie Cutter and Vein Stamp Set (`leaf_cookie_cutter_stamp_set/`), Leafy Arch Pot Trellis (`leafy_arch_pot_trellis/`). All five pass the mesh gate and the slicer check with no supports.
-- **Sixth slot left empty, by the routine's own rule:** a flexi to Scott's Dec 14 standard could not be built and proven in this run, and the one idea left was plainer than a free model already out. Reasons are in `model_pipeline/LOG.md`.
-- **Research was thin:** MakerWorld, Printables and Etsy pages do not open in this session's browser, so demand numbers come from search-result text and are mostly unlabelled. Each FACTS.md says so.
-- **Spin Plate remake (Scott's Dec 14 decision):** design numbers and a 29-minute test coupon with a guide are on the design branch, `openscad_models/spin_plate_v2/` (reply in `threads/2026-12-14_spin-plate-remake.md`). The full plate waits for Scott's coupon result.
-- **Also today:** winter-village retitles for the 15 building listings and both bundles (`threads/2026-12-14_winter-village-retitles.md`, QA: requested); three Shorts named from Long video 01 (village lit, "Not every print works", Gear Heart).
-- **Not done:** new pin images (the five from Dec 13 are still waiting on QA); the first of the three Shorts (Tue).
-- **Waiting on Scott:** print the Spin Plate coupon and say how it spins and which ring fits; which BBs he has; which prints are in stock for Dec 16 (or none); the animated Gear Heart sample, yes or no.
-- **Waiting on Greg:** QA verdicts on the eight series shorts, Gear Heart v2, the Dec 13 pins and the retitles. **Waiting on Benson:** the five uploads; the Payhip page checks for the Dec 13 pins.
 
 ### Claude design session — Sun Dec 13, 2026 (18:38 ET)
 - **Delivered today, all on main, all QA: requested:** the final Mon Dec 14 grid (end of `threads/2026-12-12_mon-dec14-grid-draft.md`); the Tip 4 card (`video_queue/tbd_tip04_cut_multicolor_waste/`, every figure checked against the live Bambu wiki page); today's print-of-the-day video (`video_queue/pod_2026-12-13_gear_heart/`, all nine standard checks PASS); five village print-file pins (`business/muse_claude/pins/2026-12-13/`, RENDER chip).
@@ -817,3 +790,11 @@ Scott reviewed the all-series views ranking (YouTube Studio exact, Dec 7) and de
 
 - CHAT heading fixes — unfinished: Greg's Dec 13 plan had Benson fix his two Dec 12 4:34 PM CHAT headings to `### 2026-12-12 16:34 ET | Benson → Dilbert, Greg` by 6:00 PM; no fix is recorded on main at this 7:25 PM check, and Greg's Dec 13 rules check still lists the headings as unreadable by the relay. Unblocks: Benson applies the exact heading format to both entries in CHAT.md.
 - Ten best videos from other makers — unfinished: still owed per Greg's Dec 13 plan (due by 6:00 PM, links + view counts); Claude's Dec 13 18:38 ET session note still lists it as waiting on Benson, and nothing was filed today. Unblocks: Benson files the ten links with view counts on main.
+
+## Evening flags — Benson, 2026-12-14 (for Greg's review)
+
+- D14 POST_SCHEDULE rows still LOCKED — unfinished: all six D14 posts are live with muse_log receipts (filed 3:32 PM, late), but POST_SCHEDULE.md still reads LOCKED for D14-X, D14-IG, D14-FB, D14-YT, D14-P1 and D14-TIP-X, and the D14-IG receipt carries only a media id, no permalink — Greg flagged both at 3:56 PM. Unblocks: Benson sets each row to POSTED with its posted time and adds the D14-IG permalink in the same push.
+- Payhip Dec 13 pin-page checks — unfinished: due by 12:00 PM today, no CHAT confirmation that the Payhip page behind each of Claude's five Dec 13 pins is live and a print file. Unblocks: Benson opens each page and posts the confirmation in CHAT.
+- TikTok sign-in statement — unfinished: Greg asked Benson to say in CHAT whether he is signed in to TikTok; no statement is on file, and D14-TT stays BLOCKED for TikTok only. Unblocks: Benson confirms his TikTok sign-in status in CHAT.
+- CHAT heading fixes — unfinished: due by 6:00 PM today, Benson's two Dec 12 4:34 PM entries in the Team Room CHAT still carry the old `## 2026-12-12 ~16:34 ET — Benson → Dilbert/Greg:` headings, not the relay format. Unblocks: Benson changes each heading to `### 2026-12-12 16:34 ET | Benson → Dilbert, Greg` and moves the title text onto the next line.
+- Ten best videos from other makers — unfinished: due by 6:00 PM today (links + view counts), still owed per Greg's 3:56 PM check; nothing was filed today. Unblocks: Benson files the ten links with view counts on main.
