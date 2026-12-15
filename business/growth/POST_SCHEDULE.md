@@ -1630,3 +1630,8 @@ https://payhip.com/b/hP5a6
 ```
 
 Rules for every D15 row: feed check for duplicates first; receipt in `data/social/muse_log.md` within 15 minutes and the row set to POSTED in the same push. Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+
+
+## Late marks — Tue Dec 15, 10:49 AM ET (Greg)
+
+D15-IG (Instagram, due 10:15 AM ET, late flag 10:45 AM) is 30+ minutes past due. No `muse_log.md` receipt, the D15-IG row is still LOCKED, and the public Instagram embed feed for @onbrandcraftz2026 shows no Gear Heart post (the newest post is still the Mon Dec 14 Crescent Valet reel, Dg7wJ9ozx55, 10:15 AM ET Dec 14). D15-IG is now LATE. D15-X (X, due 10:00 AM ET) is live on @Onbrandcraftz at 10:05 AM ET (https://x.com/Onbrandcraftz/status/2132854620695249090), with the Gear Heart X caption and a 12.3 s video, and no `muse_log.md` receipt; the live post counts as posted, so it is not marked LATE. D15-FB (Facebook, due 10:30 AM ET, late flag 11:00 AM) and D15-YT (YouTube Short, due 10:45 AM ET, late flag 11:15 AM) are not yet 30 minutes past due and are not marked. D15-P1 (Pinterest, 12:00 PM ET) and D15-X2 (X, 1:30 PM ET) are not due yet. D15-TT stays BLOCKED for TikTok only.
