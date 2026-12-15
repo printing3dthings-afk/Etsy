@@ -44,3 +44,17 @@ A small test piece for a BB-bearing turntable. It has the real ball race and sna
 | `coupon_ring_A_nominal.stl` | 92684 | 11643bb12c4214c2510518fc50225005 |
 | `coupon_ring_B_snug.stl` | 95084 | 81777d20c64f104c72a41d2a75146d27 |
 | `coupon_ring_C_loose.stl` | 97084 | 6d8ab9a3ff2f181c4785e67475a2ccb6 |
+
+## Dec 15 add-on: 3-colour file and assembly card
+
+Renders show a blue base, white plate and orange rings. Keep the model **Private**.
+
+1. On model 3826091 add a print profile from `coupon_3colour.3mf`. Name it `3 Colors - Blue / White / Orange`. Slots: 1 blue #5B8FB9 (base), 2 white #FFFFFF (plate), 3 orange #F08A4B (rings A, B, C).
+2. Check the preview colours match the renders.
+3. Add `RENDER_coupon_assembly_card.png` as an image right after the cover, and replace `RENDER_coupon_parts.png` in the gallery with `RENDER_coupon_parts_colour.png` (same parts, in the file's colours).
+
+| File | Bytes | MD5 |
+|---|---|---|
+| coupon_3colour.3mf | 168382 | b7f0676c9860a6b735b058e034e6faba |
+| RENDER_coupon_assembly_card.png | see git | b03fdef02a7558c9efbbd01fd0fa01b0 |
+| RENDER_coupon_parts_colour.png | see git | 6e99e778fecaf55a18520cde09a5946e |

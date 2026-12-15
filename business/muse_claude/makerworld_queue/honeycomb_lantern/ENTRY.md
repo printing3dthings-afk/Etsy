@@ -43,3 +43,13 @@ A year-round thermoformed lamp shade. Print a flat honeycomb sheet in its own ri
 | `RENDER_honeycomb_lantern_sheet_top.png` | 1943425 | 7094b2910fef5a2b6de07acda7754b96 |
 | `honeycomb_lantern_form.stl` | 1155784 | 987d7c71597ce4472ef572be3bb2fe20 |
 | `honeycomb_lantern_sheet.stl` | 2002284 | 00a59d218251109cc02ef542b4acd2b9 |
+
+## Dec 15 add-on: assembly card
+
+Scott's rule: every multi-part model carries a picture card showing how it goes together. Keep the model **Private**.
+
+1. On model 3798373 add `RENDER_honeycomb_lantern_assembly_card.png` as an image right after the cover. Caption: "How to put it together (render)".
+
+| File | MD5 |
+|---|---|
+| RENDER_honeycomb_lantern_assembly_card.png | 0292421ba89ab5c2a46db897dd7c634d |

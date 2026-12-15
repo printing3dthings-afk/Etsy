@@ -36,3 +36,6 @@ A 150 mm map tile of an island that doesn't exist. The land rises in crisp 1 mm 
 | `RENDER_contour_island_three_quarter.png` | 1888750 | 975cadc7468dc70ab4715712db331193 |
 | `RENDER_contour_island_top.png` | 2130805 | 90f1684a31aacd612d7109cdd544da89 |
 | `contour_island.stl` | 5393684 | a767906670850495e99c07ba85ab9711 |
+
+## Dec 15 add-on: 5-colour profile
+See `COLOUR_PROFILE.md` in this folder.

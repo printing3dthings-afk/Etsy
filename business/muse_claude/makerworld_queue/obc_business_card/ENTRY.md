@@ -50,3 +50,13 @@ A two-part multicolor business card. Each half prints face down, so both faces c
 | `front_gray.stl` | 71084 | fb5b26bef8b3ef9182587dbdf1822ec8 |
 | `front_navy.stl` | 279684 | 75befc2950e76c815037848b832ec78e |
 | `front_white.stl` | 202684 | f941dc49e5c33a18be3ab38251efd8bc |
+
+## Dec 15 add-on: assembly card
+
+Scott's rule: every multi-part model carries a picture card showing how it goes together. Keep the model **Private**.
+
+1. On model 3805475 add `RENDER_business_card_assembly_card.png` as an image right after the cover. Caption: "How to put it together (render)".
+
+| File | MD5 |
+|---|---|
+| RENDER_business_card_assembly_card.png | 9556af80d4ce9a2c2dcd7076410696d1 |

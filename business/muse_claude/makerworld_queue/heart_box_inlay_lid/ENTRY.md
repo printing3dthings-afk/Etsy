@@ -41,3 +41,18 @@ A heart-shaped trinket box with a push-on lid. The lid carries a flush heart out
 | `heart_box_lid.stl` | 293484 | fa610f9732718beb3731da7d911c7026 |
 | `heart_box_lid_body.stl` | 341884 | 5534bf51a3d63819ae5b897a03c58a2d |
 | `heart_box_lid_inlay.stl` | 48484 | 4a403e68ec672677f9865bce8f2a6df8 |
+
+## Dec 15 add-on: 2-colour file and assembly card
+
+The renders show a pink box with a white heart outline on the lid, but the profile is one colour. Keep the model **Private**.
+
+1. On model 3797945 add a print profile from `heart_box_2colour.3mf`. Name it `2 Colors - Pink / White`. Slots: 1 pink #F4B6C8 (box and lid), 2 white #FFFFFF (heart outline).
+2. Check the preview shows the white outline on the lid.
+3. Add `RENDER_heart_box_assembly_card.png` as an image right after the cover. Caption: "How to put it together (render)".
+
+| File | Bytes | MD5 |
+|---|---|---|
+| heart_box_2colour.3mf | 372872 | d4280d99f264e74b035226820dded4af |
+| RENDER_heart_box_assembly_card.png | see git | 57e82a2564045a442ba6c8a24f48496c |
+
+Checks: lid body + inlay don't overlap (0 mm³) and add up to the one-colour lid (17,567 mm³).

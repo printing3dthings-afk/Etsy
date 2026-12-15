@@ -38,3 +38,17 @@ A pocket tally counter from 00 to 99 that prints in one piece with nothing to as
 | `RENDER_click_counter_three_quarter.png` | 1882861 | 7b8902f1cfaba6a998e980b8f0d22db7 |
 | `RENDER_click_counter_top.png` | 1976124 | 045fe98ded002f136e4a22fefc58714b |
 | `click_counter.stl` | 2411284 | 728410844c511421565406bcad9a7d0b |
+
+## Dec 15 add-on: 3-colour file (Scott's rule: if the renders show colours, the file carries them)
+
+The renders show a blue base, cream wheels and orange digits, but `click_counter.stl` is one mesh. Add a colour profile from the new file. Keep the model **Private**.
+
+1. Open model 3823029 (Sjack7, Private) and add a print profile from `click_counter_3colour.3mf`.
+2. Name it `3 Colors - Blue / Cream / Orange`. Filament slots: 1 blue #5B8FB9 (base), 2 cream #F1EADB (wheels), 3 orange #F08A4B (digits).
+3. Check the profile preview shows the same three colours as the renders. If it doesn't, stop and post in CHAT.md.
+
+| File | Bytes | MD5 |
+|---|---|---|
+| click_counter_3colour.3mf | 459103 | a8c4aedec35273c003736ccf09fc3413 |
+
+Checks: one object, 3 parts; parts don't overlap (0 mm³); part volumes add up to the one-colour STL (25,813.6 mm³). Still print-in-place, so no assembly card.

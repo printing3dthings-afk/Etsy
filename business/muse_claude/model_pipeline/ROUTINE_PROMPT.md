@@ -76,13 +76,27 @@ A FLEXI model is queued only if every point holds:
 6. In section 4b's side-by-side, compare it with Flint's listing (title and counts) and two other top flexi creatures. If yours looks plainer, it fails.
 If a FLEXI fails, hold it back and log "held back: flexi standard" with the point it failed. Never swap in a plainer flexi; a week without a flexi is fine.
 
+## 4d. Colour files and assembly cards (hard checks; Scott, standing, Dec 15)
+**Multicolour (Scott: "Don't forget to make sure the file shows multicolor if your design shows it.")** If any render shows more than one colour, the print file must carry those colours. A plain STL carries none.
+1. AMS colours (a part, an inlay, digits, wheels): keep each colour as its own body in the builder and write `<slug>_multicolour.3mf` with `bambu_slice.build_bambu_3mf([[(PART.stl, "#RRGGBB"), ...], ...], OUT)` (one inner list per printed object, one entry per coloured part). Check the bodies do not overlap, and that their volumes add up to the one-colour STL.
+2. Colour by height (pauses or filament changes at set heights): a 3MF cannot carry these from here (Bambu Studio reads them only from its own files), so FACTS.md and ENTRY.md must list every change height in mm with the colour before and after, and ENTRY.md tells Benson to add them in Bambu Studio's layer slider so the profile's preview shows the colours.
+3. Render with exactly the colours the file assigns. A colour that is only a diagram highlight goes in a diagram, never in a product render.
+4. ENTRY.md: Benson makes a profile from the multicolour file (or the layer changes) named for its colours, with each filament slot set to the render's colour, and checks that the profile preview matches the renders. A one-colour profile may stay as a second option.
+5. Never show more colours than Scott's AMS has slots (4) in one file, unless the extra colours come from layer changes listed for him.
+
+**Assembly card (Scott: "any multi piece you include the visual card on how to put together").** Any model with 2 or more printed parts that go together or are used together, or that needs anything not printed (BBs, magnets, a bearing, glue, an LED tea light), gets an assembly card. A single print-in-place part with nothing to fit needs none.
+1. Render the parts laid out as they print and the model put together. Add a cutaway or step render if a step is hard to see.
+2. Make the card: `python3 tools/assembly_card.py SPEC.json RENDER_<slug>_assembly_card.png` (spec: title, up to 3 images with captions, "need" list of everything not printed with size and count, numbered steps, notes for safety or fit). Every fact on it comes from FACTS.md; unproven fits are said to be unproven.
+3. LOOK at the card: every image shows the right parts, steps are in order, nothing cut off.
+4. ENTRY.md lists the card as one of the model's images (right after the cover), labelled RENDER like the others.
+
 ## 5. Package each passing model
-In its folder: STL files, RENDER_*.png, the slicer JSON, and FACTS.md with: name; category; one-line differentiator; size; parts and print orientation; grams and time per plate (say they are PrusaSlicer estimates); colours; what was NOT checked (it is never test-printed: say so); and this disclosure: "Designed by Claude (AI) in code for OnBrandCraftz. MakerWorld: tag as AI-generated. Etsy: disclose AI use." Images are renders: name every image RENDER_ and never call one a photo.
+In its folder: STL files, the multicolour 3MF when the renders show more than one colour (section 4d), RENDER_*.png including the assembly card for a multi-piece model (section 4d), the slicer JSON, and FACTS.md with: name; category; one-line differentiator; size; parts and print orientation; grams and time per plate (say they are PrusaSlicer estimates); colours; what was NOT checked (it is never test-printed: say so); and this disclosure: "Designed by Claude (AI) in code for OnBrandCraftz. MakerWorld: tag as AI-generated. Etsy: disclose AI use." Images are renders: name every image RENDER_ and never call one a photo.
 
 ## 6. Hand-off to Scott's private MakerWorld
 Route (Scott's yes, Dec 11 15:58 ET): Benson uploads each passed model to Sjack7 as **Private**.
 1. Only models that passed every check in section 4 and the quality gate in section 4b go. A failed or dropped model stays in the work folder only.
-2. Clone printing3dthings-afk/Etsy, start from the newest main, and for each model make `business/muse_claude/makerworld_queue/<model_slug>/` with: the STL file(s), the RENDER_*.png images, FACTS.md, and ENTRY.md.
+2. Clone printing3dthings-afk/Etsy, start from the newest main, and for each model make `business/muse_claude/makerworld_queue/<model_slug>/` with: the STL file(s), the multicolour 3MF if any, the RENDER_*.png images including any assembly card, FACTS.md, and ENTRY.md (with the multicolour profile and the card as an image, section 4d).
 3. ENTRY.md follows `makerworld_queue/hex_dice_tray/ENTRY.md` exactly in shape: what Benson does (Sjack7, Private, AIGC label on, title ending "(TEST)", files and how to load them, P1S 0.4 mm PLA 0.20 mm profile sliced in Bambu Studio, images labelled RENDER, log the ID in `makerworld-uploads.md`), a description where every claim comes from FACTS.md, a "Not claimed" line, and a file table with bytes and MD5.
 4. Append one entry to the end of `business/muse_claude/team_room/CHAT.md` (append only, heading `### YYYY-MM-DD HH:MM ET | Claude → Benson`) naming the new folders.
 5. Commit only those files, then fetch, rebase onto origin/main and push to main. If the push is refused twice, stop and say so in your post. Never edit or delete anyone else's files or lines.
@@ -102,4 +116,5 @@ A short post: how many models passed, each with its name, category, one-line dif
 - Print-in-place parts that fuse: gaps under 0.3 mm, a gap bridged over air, or bodies that touch (component count lower than expected).
 - Flexi links too thin to survive bending (under 2 mm) or a design that only differs from popular flexis by its name.
 - Browser or site refusals: note and move on; never route around them.
+- Renders in colours the file does not carry, or a multi-piece model with no assembly card (section 4d).
 - Slicer time estimates are PrusaSlicer's; Bambu Studio and MakerWorld will show different times.

@@ -43,3 +43,13 @@ Three leaf cookie cutters with matching stamps: an oak leaf, a ginkgo fan and a 
 | `leaf_ginkgo_stamp.stl` | 310084 | 55560ef32a387c6a9b5b7342ac2a1fbf |
 | `leaf_birch_cutter.stl` | 536784 | 4aed4397cf675ec5a199cc27bd8e529c |
 | `leaf_birch_stamp.stl` | 386284 | 76f3cff0db0ead442f2b5071f8297b2f |
+
+## Dec 15 add-on: assembly card
+
+Scott's rule: every multi-part model carries a picture card showing how it goes together. Keep the model **Private**.
+
+1. On model 3823069 add `RENDER_leaf_cookie_set_assembly_card.png` as an image right after the cover. Caption: "How to put it together (render)".
+
+| File | MD5 |
+|---|---|
+| RENDER_leaf_cookie_set_assembly_card.png | 9975941f8fc5b11f48fe0a63c7464b36 |
