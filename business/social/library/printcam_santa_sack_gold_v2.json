@@ -1,0 +1,83 @@
+{
+ "name": "printcam_santa_sack_gold_v2",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "business/social/library/sources/santa_sack_gold_frame298_REAL.png",
+   "dur": 2.0,
+   "label": "REAL · EDITED",
+   "zoom": 1.15,
+   "focus_x": 0.527,
+   "focus_y": 1.0,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.0,
+     "text": "Watch this sack grow",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/santa_sack_gold_timelapse_REAL.mp4",
+   "start": 0.0,
+   "dur": 2.6,
+   "speed": 1.5769230769230766,
+   "label": "REAL · EDITED",
+   "zoom": 1.0,
+   "focus_x": 0.53,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.5,
+     "text": "Shiny gold silk PLA",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/santa_sack_gold_timelapse_REAL.mp4",
+   "start": 4.1,
+   "dur": 2.6,
+   "speed": 1.5769230769230766,
+   "label": "REAL · EDITED",
+   "zoom": 1.25,
+   "focus_x": 0.527,
+   "focus_y": 0.9,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.5,
+     "text": "Free design by SlowPrints",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/santa_sack_gold_timelapse_REAL.mp4",
+   "start": 8.2,
+   "dur": 2.6,
+   "speed": 1.5769230769230766,
+   "label": "REAL · EDITED",
+   "zoom": 1.0,
+   "focus_x": 0.53,
+   "texts": []
+  },
+  {
+   "src": "business/social/library/sources/santa_sack_gold_frame298_REAL.png",
+   "dur": 2.6,
+   "label": "REAL · EDITED",
+   "zoom": 1.15,
+   "focus_x": 0.527,
+   "focus_y": 1.0,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "Follow for the next print",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "name": "village_print_your_own",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "business/social/animations/village_night/village_night.mp4",
+   "start": 7.0,
+   "dur": 3.0,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 3.0,
+     "text": "Print your own\nChristmas village",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/village_short1/lineup_victorian_night.jpg",
+   "dur": 3.4,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.3,
+     "t1": 3.3,
+     "text": "8 Victorian buildings",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/village_short1/victorian_toy_shop_night.jpg",
+   "dur": 3.2,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.3,
+     "t1": 3.1,
+     "text": "Raised letters on the signs",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/village_short1/lineup_gingerbread_night.jpg",
+   "dur": 3.4,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.3,
+     "t1": 3.3,
+     "text": "7 Gingerbread buildings",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/village_short1/gingerbread_sweet_shop_night.jpg",
+   "dur": 3.4,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.3,
+     "t1": 3.3,
+     "text": "Sweet shop shaped like a layer cake",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/animations/village_night/village_night.mp4",
+   "start": 1.5,
+   "dur": 4.5,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.5,
+     "t1": 4.3,
+     "text": "Each takes\na battery LED tea light",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/animations/village_night/village_night.mp4",
+   "start": 7.0,
+   "dur": 3.0,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "15 buildings. Print files.\nInstant download.",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}
