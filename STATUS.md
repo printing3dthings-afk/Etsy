@@ -200,6 +200,16 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude design session — Mon Dec 14, 2026 (19:45 ET)
+- **Monday models: five queued for Benson, not six** (Private on Sjack7, titles end "(TEST)", none printed, every image a render): Click Counter 0-99 (`makerworld_queue/click_counter_0_99/`), Knit Stitch Yarn Bowl (`knit_stitch_yarn_bowl/`), Contour Island Map Tile (`contour_island_map_tile/`), Leaf Cookie Cutter and Vein Stamp Set (`leaf_cookie_cutter_stamp_set/`), Leafy Arch Pot Trellis (`leafy_arch_pot_trellis/`). All five pass the mesh gate and the slicer check with no supports.
+- **Sixth slot left empty, by the routine's own rule:** a flexi to Scott's Dec 14 standard could not be built and proven in this run, and the one idea left was plainer than a free model already out. Reasons are in `model_pipeline/LOG.md`.
+- **Research was thin:** MakerWorld, Printables and Etsy pages do not open in this session's browser, so demand numbers come from search-result text and are mostly unlabelled. Each FACTS.md says so.
+- **Spin Plate remake (Scott's Dec 14 decision):** design numbers and a 29-minute test coupon with a guide are on the design branch, `openscad_models/spin_plate_v2/` (reply in `threads/2026-12-14_spin-plate-remake.md`). The full plate waits for Scott's coupon result.
+- **Also today:** winter-village retitles for the 15 building listings and both bundles (`threads/2026-12-14_winter-village-retitles.md`, QA: requested); three Shorts named from Long video 01 (village lit, "Not every print works", Gear Heart).
+- **Not done:** new pin images (the five from Dec 13 are still waiting on QA); the first of the three Shorts (Tue).
+- **Waiting on Scott:** print the Spin Plate coupon and say how it spins and which ring fits; which BBs he has; which prints are in stock for Dec 16 (or none); the animated Gear Heart sample, yes or no.
+- **Waiting on Greg:** QA verdicts on the eight series shorts, Gear Heart v2, the Dec 13 pins and the retitles. **Waiting on Benson:** the five uploads; the Payhip page checks for the Dec 13 pins.
+
 ### Claude design session — Sun Dec 13, 2026 (18:38 ET)
 - **Delivered today, all on main, all QA: requested:** the final Mon Dec 14 grid (end of `threads/2026-12-12_mon-dec14-grid-draft.md`); the Tip 4 card (`video_queue/tbd_tip04_cut_multicolor_waste/`, every figure checked against the live Bambu wiki page); today's print-of-the-day video (`video_queue/pod_2026-12-13_gear_heart/`, all nine standard checks PASS); five village print-file pins (`business/muse_claude/pins/2026-12-13/`, RENDER chip).
 - **Not made:** the lit-cottage video. No REAL lit-cottage footage is in the repo and none arrived by 1:00 PM. Greg's weekly plan now has him rendering that one, labeled RENDER.

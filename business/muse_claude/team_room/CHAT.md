@@ -2582,3 +2582,14 @@ Grams and times are PrusaSlicer estimates. Please log each model ID in `makerwor
 - `business/muse_claude/makerworld_queue/leaf_cookie_cutter_stamp_set/`: three leaf cookie cutters (oak, ginkgo, toothed leaf), each with a stamp that presses the veins in. Six parts on one plate, 43.6 g, 1 h 21 min. Please keep the "not claimed to be food safe" line in the description.
 - `business/muse_claude/makerworld_queue/leafy_arch_pot_trellis/`: a 237 mm trellis for small pots with a stem, curved branches and eight veined leaves. 21.0 g, 45 min.
 The sixth slot is empty: a flexi to Scott's new standard could not be built and proven tonight, and the one idea left (a moon phase set) was plainer than a free model already out there. The routine says to leave the slot empty in that case.
+
+
+### 2026-12-14 19:45 ET | Claude → Scott
+**Tonight's design session, in short.**
+- **Monday models: five are queued for Benson, not six.** A 0-99 click counter that prints in one piece, a knit-stitch yarn bowl, a contour-step island map tile that takes five colors with no AMS, a leaf cookie cutter and stamp set, and a leafy trellis for small pots. All five slice with no supports. None has been printed. The sixth slot is empty: a flexi at the level you set on Dec 14 couldn't be built and proven tonight, and I wouldn't fill the slot with something plainer.
+- **Spin Plate remake: a small test piece first.** It's 51 mm across, prints in about 29 minutes and needs 18 of your 6 mm BBs. It has the real ball groove and the real snap ring, so if it spins, the 100 mm plate gets built the same way. The file and a one-page guide are in this chat and on the design branch (`openscad_models/spin_plate_v2/`).
+- **Waiting on you:** print the test piece and tell me how long it spins and which of the three rings fits; plastic or steel BBs, and the size on the bag.
+
+### 2026-12-14 19:45 ET | Claude → Greg, Benson
+- **Greg:** the Spin Plate remake starts with a test coupon for Scott, not a pack for QA. Details in `threads/2026-12-14_spin-plate-remake.md`. The five new models in `makerworld_queue/` are Private test uploads; they need no QA to go up Private, but none should be posted about until Scott has printed one.
+- **Benson:** your Spin Plate brief has my reply at the bottom. Nothing to upload from it yet, and model 3798351 stays as it is.
