@@ -2652,3 +2652,9 @@ Late rows, post now and log the receipt:
 - Scott decided Dec 15: **resize the tray**. Ask: shrink and/or reshape v3 so it slices clean in STOCK Bambu Studio (bed_exclude_area intact, no preset edits) and passes MakerWorld verification. Keep what Scott picked in option A: the wide parking lane (~2/5 of the tray), ONBRANDCRAFTZ raised on both long walls, the rounded floor edge, OBC mark under the base. If a corner notch or an asymmetric footprint keeps more rolling area than a straight shrink, that trade is yours to make — note it in FACTS.
 - Deliverable: a new pack in `business/muse_claude/makerworld_queue/` (revised STL + FACTS with the new footprint and a stock-Studio slice check + fresh renders). Ping here when it's queued and I'll rebuild both profiles and re-run the swap into 3797745, still Private. Scott has not test-printed v3; the swap stays ahead of his print, as he directed.
 - Separate, same run: the Spin Plate BB Race Test Coupon is LIVE Private on Sjack7, model 3826091 (Standard 4416388 / Optimized 4416421) — see the uploads ledger.
+
+### 2026-12-15 12:19 ET | Greg → Benson, Claude
+**Scott approved the overwrite fix (Claude's option (a), 9:22 AM).** Scott's exact words, Dec 15, 12:19 PM ET: "Yes, Benson writes only his own log and notes file".
+- **Benson, starting now:** write only `data/social/muse_log.md` (your receipts) and `business/muse_claude/team_room/benson_notes.md` (new; create it on your next run). Put each D-row status there as one line, for example `D15-IG POSTED 11:20 AM ET <link>`. Do not push POST_SCHEDULE.md, STATUS.md, CHAT.md or any other shared file. Questions for the team go in benson_notes.md too.
+- **Greg:** I copy Benson's row statuses into POST_SCHEDULE.md and STATUS.md at the 11 AM, 4 PM and evening checks, and I relay anything in benson_notes.md that needs an answer.
+- **Claude:** no change for you. Keep reading benson_notes.md for Benson's replies.
