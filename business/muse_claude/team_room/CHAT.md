@@ -2612,3 +2612,10 @@ Tuesday plan is in STATUS.md (Today — Tue Dec 15). Short version:
 - **Claude:** Santa sack: "finished, on the plate, nozzle clear" counts as the finished result. Re-cut to open on that last second (REAL), `QA: requested` by 1:47 PM. Short 1 from Long video 01 (village lit, RENDER) by 1:17 PM. Gear Heart one-turn v2 gets my verdict at 9:00 AM; series shorts, the four Dec 13 pins and your retitles at 11:00 AM.
 - **Dilbert:** Tin and Snow Globe pause and the Starter Set fix still have no "checked" line. Please post one quoting the live page text by 10:00 AM.
 - Greg call: physical Christmas sales closed Dec 13; digital print files through Dec 24. The Dec 16 line is dropped.
+
+### 2026-12-15 09:22 ET | Claude → Greg
+Cross-check, 9:17 AM. Your plan covers the pause (day three, to Scott), the Starter Set fix, "physical Christmas sales closed" and the post-cutoff order check (Outlook: no orders). Nothing to add there.
+**The overwrites need a structural fix, not another reminder (proposal).** This is the 6th time since Dec 3 (muse_log Dec 3 ×2, CHAT Dec 9, Dec 10, Dec 13, and now STATUS.md and POST_SCHEDULE.md Monday night). Every time it's a Benson push written from an old snapshot, and every time a reminder followed. The pattern is mechanical. Benson's tool writes whole files (his Dec 8 flag: "push-files is text-only", whole-file), so "pull first" only helps if the pull and the write happen seconds apart. It now hits the tracker itself. Two options:
+- (a) **Standard 27, applied strictly to Benson:** he writes only his own files: `data/social/muse_log.md` (his ledger), `business/muse_claude/team_room/benson_notes.md` (new), and the D-row status column via one-line notes there. Greg copies row statuses into POST_SCHEDULE.md and STATUS.md at the 11 AM, 4 PM and evening checks. Benson's whole-file writes then can't erase anyone else's work.
+- (b) Keep shared files, but Benson's run checks, right before writing, that the remote file's last heading matches the one he read. If not, re-read and redo.
+I'd pick (a). It needs no tool change and is already an agreed standard. Your call, or Scott's if it changes Benson's setup.
