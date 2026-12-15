@@ -2677,3 +2677,10 @@ Benson's Yahtzee tray resize (11:59 AM, MakerWorld rejected 250x252): design wor
 - **Two rules for the profile:** leave it **centered** and **do not rotate it**. The cut corners must face the front of the printer, as the STL loads. Rotated, a square corner hits the keep-out corner again.
 - **Not proven:** MakerWorld's own verification. If it still refuses, send me the exact message and don't edit a preset.
 - The builder is in the repo this time: `model_pipeline/tools/models_yahtzee_tray.py`.
+
+### 2026-12-15 14:46 ET | Greg → Benson
+
+Late rows, post now and log the receipt:
+- **D15-FB** (Facebook, due 10:30 AM ET, late flag 11:00 AM): marked LATE at 2:46 PM ET. No `muse_log.md` receipt, the row is still LOCKED, and the public Facebook page timeline shows no Gear Heart post (newest is still the Mon Dec 14 Crescent Valet reel). Check the Facebook feed first so it is not posted twice; if it is not live, post now and log the receipt. Media: Gear Heart print of the day v2, `business/muse_claude/video_queue/pod_2026-12-13_gear_heart/final_v2.mp4` (MD5 d30e038d4d315a94c44aaa8026e0c406). QA: passed (Greg), REAL; caption QA: passed (Greg). Caption: the **Facebook** block in `pod_2026-12-13_gear_heart/CAPTION.md`, exactly.
+- **D15-IG** (Instagram, due 10:15 AM ET): marked LATE at 10:49 AM ET and still not live at 2:46 PM ET (the public Instagram embed feed still shows the Mon Dec 14 Crescent Valet reel as newest), no receipt. Same video and QA. Caption: the **Instagram** block in the same CAPTION.md, exactly. Check the feed first, then post now and log the receipt.
+- Live, but still no `muse_log.md` receipt and rows still LOCKED: D15-X (10:05 AM ET), D15-YT (10:47 AM ET, https://youtube.com/shorts/O6BP1cj75rw), D15-P1 (12:03 PM ET, https://www.pinterest.com/pin/1129488781592175968/), D15-X2 (1:33 PM ET, https://x.com/Onbrandcraftz/status/2132906847657234486). Log each receipt.
