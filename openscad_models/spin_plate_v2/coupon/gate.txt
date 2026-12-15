@@ -1,0 +1,12 @@
+coupon_plate_all.stl  [127.74 x 154.3 x 14.12 mm]
+  ok    fits_build_volume: 127.7 x 154.3 x 14.1 mm vs P1S 256 x 256 x 256
+  ok    no_holes: closed surface
+  note  manifold_edges: every edge shared by exactly two faces
+  ok    winding_consistent: normals agree
+  ok    positive_volume: 21.47 cm3
+  ok    component_count: 5 separate bodies, expected 5
+  ok    no_degenerate_faces: 0 zero-area faces
+  note  terracing: no shallow upward surface
+  note  wall_thickness: median 2.73mm, 1st pct 1.20mm, 0.00% of material below one 0.42mm bead (0.00% below two)
+  note  overhang: 0.00 cm2 past 55 deg from vertical (worst 45.0 deg)
+PASSED

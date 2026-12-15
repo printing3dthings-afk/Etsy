@@ -1,0 +1,29 @@
+1. Balls round the race (full complement, no cage)
+PASS  coupon: pitch radius 18.0 mm, 18 balls, 4.6 mm of slack in total (wanted: between half a ball and two balls)
+PASS  full plate: pitch radius 38.0 mm, 38 balls, 10.5 mm of slack in total (wanted: between half a ball and two balls)
+
+2. Ball seat in a 90-degree V (flanks 45 degrees)
+PASS  ball touches each flank 0.53 mm below the surface (groove is 2.4 deep): on the flank, clear of both its edges
+      base top to plate underside: 3.19 mm; ball centre 1.59 mm above each surface
+PASS  plate can lift 0.7 mm before the snap ring stops it; a ball needs about 4.8 mm of extra room to leave both grooves: BBs stay captive
+
+3. Snap ring (flat split ring, printed flat, bends in its own plane)
+PASS  coupon: mean radius 22.8 mm squeezed 0.95 mm: strain 0.22 % (repeated-use limit for PLA 0.8 %); the split must be at least 6.0 mm wide (designed 8.0)
+PASS  full plate: mean radius 42.8 mm squeezed 0.95 mm: strain 0.06 % (repeated-use limit for PLA 0.8 %); the split must be at least 6.0 mm wide (designed 8.0)
+
+4. Engagements (rule: at least 3 x RSS and deeper than the worst case)
+PASS  ring in its groove: 0.85 mm overlap vs 3 x RSS 0.67 and worst case 0.30
+PASS  ring over the plate's flange: 0.80 mm overlap vs 3 x RSS 0.60 and worst case 0.34
+
+5. Running clearances (rule: 0.3 mm open gap plus the worst case of what could close it)
+PASS  flange to base wall: 0.70 mm vs 0.64 needed (0.30 + worst case 0.34)
+PASS  ring to the plate's upper edge: 0.70 mm vs 0.64 needed (0.30 + worst case 0.34)
+PASS  ring above the flange (lift play): 0.70 mm vs 0.60 needed (0.30 + worst case 0.30)
+
+6. Load
+      coupon: 2 kg on the plate is 1.09 N per ball (rolling contact on PLA flanks; wear is unproven)
+      full plate: 2 kg on the plate is 0.52 N per ball (rolling contact on PLA flanks; wear is unproven)
+
+Not calculated: how long it spins. That depends on the stair-steps of the printed flanks and on the BBs, and is what the coupon is for.
+
+ALL PASS
