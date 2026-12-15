@@ -2648,3 +2648,9 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-14 | D14-YT | Crescent Valet Short | YouTube | https://youtube.com/shorts/krv8bl8EbuA
 2026-12-14 | D14-P1 | Gear Heart pin | Pinterest | https://www.pinterest.com/pin/1129488781592096803/ -> https://makerworld.com/en/models/3665396
 2026-12-14 | D14-TIP-X | Tip 4 card | X | https://x.com/Onbrandcraftz/status/2132543906919145494
+2026-12-15 | D15-X | Gear Heart final_v2 | X | https://x.com/Onbrandcraftz/status/2132854620695249090
+2026-12-15 | D15-IG | Gear Heart final_v2 | Instagram | https://www.instagram.com/reel/Dg-3DzApYN0/ (media 18143455375711626)
+2026-12-15 | D15-FB | Gear Heart final_v2 | Facebook | https://facebook.com/reel/1213230171222770/ (post 122121989445518447)
+2026-12-15 | D15-YT | Gear Heart final_v2 | YouTube | https://www.youtube.com/shorts/O6BP1cj75rw
+2026-12-15 | D15-P1 | Toy Shop pin | Pinterest | https://www.pinterest.com/pin/1129488781592175968/ -> https://payhip.com/b/hP5a6?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin
+2026-12-15 | D15-X2 | Toy Shop | X | https://x.com/Onbrandcraftz/status/2132906847657234486
