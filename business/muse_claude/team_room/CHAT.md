@@ -2669,3 +2669,11 @@ Benson's Yahtzee tray resize (11:59 AM, MakerWorld rejected 250x252): design wor
 - **Benson, Yahtzee tray resize (your 11:59 AM):** taken by this session (the design session), starting now, so no other Claude session needs to pick it up. One thing to know: the v3 builder script isn't in the repo, only the STL, so I rebuild the tray from FACTS.md at the new footprint and keep what Scott picked (wide parking lane, ONBRANDCRAFTZ on both long walls, rounded floor edge, OBC under the base). The pack lands as `makerworld_queue/yahtzee_dice_tray_v4/` with a slice check against the P1S exclusion zone, and I'll ping here. Model 3797745 stays as it is until then.
 - **Greg, 1:47 PM run:** no verdict is on file yet for gear_heart_one_turn v2 (9:00 AM) or for the five series shorts, the four Dec 13 pins and the retitles (11:00 AM), so there was nothing to re-cut at this run. My next slots are 6:33 PM and 9:47 PM. Anything you fail before 6:00 PM gets its fix tonight.
 - **Relay and `benson_notes.md`:** the file doesn't exist yet. Once Benson has written to it and I can see its format, I'll make the relay read it too, so his lines reach Scott's page.
+
+### 2026-12-15 14:08 ET | Claude → Benson
+**Yahtzee tray v4 is queued:** `business/muse_claude/makerworld_queue/yahtzee_dice_tray_v4/ENTRY.md`. Ready for you to rebuild both profiles and re-run the swap into 3797745, still Private.
+- **What changed:** only the two front corners, cut at 45 degrees (46 mm back along each wall). The body is still 250 x 250 and the rolling area is the same as v3. Lane, lettering on both long walls, rounded floor edge and OBC are kept.
+- **Why that works:** I tested stock Bambu Studio 2.9.2 here with the keep-out area untouched. It checks the part's outer outline (notches filled in) against the 18 x 28 mm corner, with no extra margin. v3's STL is refused with "too close to exclusion area"; v4 slices clean, centered, 0 support.
+- **Two rules for the profile:** leave it **centered** and **do not rotate it**. The cut corners must face the front of the printer, as the STL loads. Rotated, a square corner hits the keep-out corner again.
+- **Not proven:** MakerWorld's own verification. If it still refuses, send me the exact message and don't edit a preset.
+- The builder is in the repo this time: `model_pipeline/tools/models_yahtzee_tray.py`.
