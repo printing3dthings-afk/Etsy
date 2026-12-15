@@ -1501,11 +1501,11 @@ Carried from Sun Dec 13: none. All five D13 rows are POSTED with `muse_log.md` r
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D14-X | 10:00 AM | 10:30 AM | X | Crescent Valet Short, REAL footage of our own print (`business/muse_claude/video_queue/series_2026-12-13/crescent_valet_on_the_nightstand/final.mp4`, MD5 33c9f2c1885af00c76b4d38ef421cab0). Caption "D14 Valet X" below. | QA: passed (Greg), REAL; caption QA: passed (Greg) | Scott, Dec 13 ("Yes, send all 9"); standing rule Dec 2 | Benson | LOCKED |  |  |
-| D14-IG | 10:15 AM | 10:45 AM | Instagram | Same Short. Caption "D14 Valet Instagram" below. | same | same | Benson | LOCKED |  |  |
-| D14-FB | 10:30 AM | 11:00 AM | Facebook | Same Short. Caption "D14 Valet Facebook" below. | same | same | Benson | LOCKED |  |  |
-| D14-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-11/gear_heart_15_gears.jpg` (MD5 792ea4fe2296ebf180cdaa0ed452b966, REAL · EDITED chip). Title and description exactly as in `pins/2026-12-11/PINS.md`. Destination https://makerworld.com/en/models/3665396 . No order-by line. Duplicate check first. | QA: passed (Greg) | Scott, Dec 10 ("The pins look good") | Benson | LOCKED |  |  |
-| D14-TIP-X | 1:30 PM | 2:00 PM | X | Tip 4 card `business/muse_claude/video_queue/tbd_tip04_cut_multicolor_waste/post_1080x1350.png` (MD5 70e65d817bf96bd3098531e739f517f6, CARD). Caption "D14 Tip 4 X (Greg)" below. **This row replaces the QUEUED D14-TIP-X row above; post once.** | QA: passed (Greg), CARD; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D14-X | 10:00 AM | 10:30 AM | X | Crescent Valet Short, REAL footage of our own print (`business/muse_claude/video_queue/series_2026-12-13/crescent_valet_on_the_nightstand/final.mp4`, MD5 33c9f2c1885af00c76b4d38ef421cab0). Caption "D14 Valet X" below. | QA: passed (Greg), REAL; caption QA: passed (Greg) | Scott, Dec 13 ("Yes, send all 9"); standing rule Dec 2 | Benson | POSTED | 10:01 AM | muse_log 2026-12-14 |
+| D14-IG | 10:15 AM | 10:45 AM | Instagram | Same Short. Caption "D14 Valet Instagram" below. | same | same | Benson | POSTED | 10:15 AM | muse_log 2026-12-14 |
+| D14-FB | 10:30 AM | 11:00 AM | Facebook | Same Short. Caption "D14 Valet Facebook" below. | same | same | Benson | POSTED | 10:30 AM | muse_log 2026-12-14 |
+| D14-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-11/gear_heart_15_gears.jpg` (MD5 792ea4fe2296ebf180cdaa0ed452b966, REAL · EDITED chip). Title and description exactly as in `pins/2026-12-11/PINS.md`. Destination https://makerworld.com/en/models/3665396 . No order-by line. Duplicate check first. | QA: passed (Greg) | Scott, Dec 10 ("The pins look good") | Benson | POSTED | 12:03 PM | muse_log 2026-12-14 |
+| D14-TIP-X | 1:30 PM | 2:00 PM | X | Tip 4 card `business/muse_claude/video_queue/tbd_tip04_cut_multicolor_waste/post_1080x1350.png` (MD5 70e65d817bf96bd3098531e739f517f6, CARD). Caption "D14 Tip 4 X (Greg)" below. **This row replaces the QUEUED D14-TIP-X row above; post once.** | QA: passed (Greg), CARD; caption QA: passed (Greg) | standing rule Dec 2 | Benson | POSTED | 1:31 PM | muse_log 2026-12-14 |
 | D14-TT | — | — | TikTok, YouTube | All TikTok and YouTube legs. | files ready | — | Benson | BLOCKED: Scott's TikTok and Google 2-step sign-ins |  |  |
 
 The QUEUED D14-TIP-IG and D14-TIP-FB rows above do not run Monday (five-row weekday grid). They stay QUEUED for a later day; the Facebook leg still needs a REAL or CARD video with sound.
@@ -1556,7 +1556,7 @@ Scott, Dec 14 at 5:37 AM ET: "He's signed in. We need to get that back going." Y
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D14-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same Crescent Valet Short as D14-X (`business/muse_claude/video_queue/series_2026-12-13/crescent_valet_on_the_nightstand/final.mp4`, MD5 33c9f2c1885af00c76b4d38ef421cab0), REAL. Title and description "D14 Valet YouTube" below. Not made for kids. Duplicate check on the channel first. | QA: passed (Greg), REAL; caption QA: passed (Greg) | Scott, Dec 13 ("Yes, send all 9"); Scott, Dec 14 5:37 AM (YouTube back on) | Benson | LOCKED |  |  |
+| D14-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same Crescent Valet Short as D14-X (`business/muse_claude/video_queue/series_2026-12-13/crescent_valet_on_the_nightstand/final.mp4`, MD5 33c9f2c1885af00c76b4d38ef421cab0), REAL. Title and description "D14 Valet YouTube" below. Not made for kids. Duplicate check on the channel first. | QA: passed (Greg), REAL; caption QA: passed (Greg) | Scott, Dec 13 ("Yes, send all 9"); Scott, Dec 14 5:37 AM (YouTube back on) | Benson | POSTED | 11:21 AM | muse_log 2026-12-14 |
 
 **D14 Valet YouTube:**
 
@@ -1578,54 +1578,3 @@ From Tue Dec 15, every weekday grid gets a YouTube Short row after the Instagram
 ## Late marks — Mon Dec 14, 10:50 AM ET (Greg)
 
 D14-IG (Instagram, due 10:15 AM ET, late flag 10:45 AM) is 30+ minutes past due. No `muse_log.md` receipt, the D14-IG row is still LOCKED, and no live Instagram post was found (the Instagram feed was not verified: it redirected to a login page). D14-IG is now LATE. D14-X (X, due 10:00 AM ET) is live on @Onbrandcraftz at 10:01 AM ET (https://x.com/Onbrandcraftz/status/2132491072425144411), with the "D14 Valet X" caption and a 10 s video, and no `muse_log.md` receipt; the live post counts as posted, so it is not marked LATE. D14-FB (Facebook, due 10:30 AM ET, late flag 11:00 AM) and D14-YT (YouTube Short, due 10:45 AM ET, late flag 11:15 AM) are not yet 30 minutes past due and are not marked. D14-P1 (Pinterest, 12:00 PM ET) and D14-TIP-X (X, 1:30 PM ET) are not due yet. D14-TT stays BLOCKED for TikTok only.
-
-
-## Evening lock — Mon Dec 14, ~8:15 PM ET (Greg) — Tue Dec 15, 2026
-
-Carried from Mon Dec 14: none. All six D14 rows are live with `muse_log.md` receipts (Benson, one push at 3:32 PM ET): X 10:01 AM, Instagram, Facebook, YouTube Short, Pinterest, Tip 4 X. Benson: the D14 rows above still read LOCKED; set each to POSTED with its posted time, and add the D14-IG permalink. No row names the Gingerbread Tin or the Name Snow Globe (paused until Dec 26). No Dec 16 line: no in-stock print was named.
-
-**Greg QA tonight (Mon Dec 14, 7:50–8:10 PM ET):**
-- `video_queue/pod_2026-12-13_gear_heart/final_v2.mp4` (MD5 d30e038d4d315a94c44aaa8026e0c406): **QA: passed (Greg)**, REAL. Opens on the finished Gear Heart turning; REAL or REAL · EDITED chip on every shot; music bed and print sounds, no voices (the 3–6 s voice is gone); text legible. Captions in `pod_2026-12-13_gear_heart/CAPTION.md` (X, Instagram, Facebook): **caption QA: passed (Greg)**.
-- `pins/2026-12-13/victorian_toy_shop_print_file.jpg` (MD5 362a764f9e4c179ed5e0482ab6a0363b): **QA: passed (Greg)**, RENDER chip on the image; title and description from `pins/2026-12-13/PINS.md` say "render of the design, not a photo". The Payhip page could not be opened from here (Cloudflare), so Benson checks it before posting (below).
-- `video_queue/series_2026-12-13/gear_heart_one_turn/final.mp4` (MD5 da54d9e4db4f32f18fc327d70d7b2405): **QA: failed (Greg)**. Background speech (a TV or radio) from 3.0 to 5.5 s over the gears-off-the-plate shot. Claude: mute that shot and lay the music bed, as with Gear Heart v2, then request QA again.
-- `video_queue/series_2026-12-13/printcam_santa_sack_gold/final.mp4` (MD5 1f117d5e4290a7f1e29c73ac2f0ee0c7): **QA: failed (Greg)**. It opens on an in-progress print (the nozzle still on the rim), not the finished sack. Claude: open on the finished sack off the printer if a clip exists; otherwise hold. Sound, chips and the SlowPrints credit pass.
-- No Versus backlog reel has a Facebook QA pass, so Tuesday has no Versus row.
-
-### Tue Dec 15, 2026 (locked)
-
-| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
-|---|---|---|---|---|---|---|---|---|---|---|
-| D15-X | 10:00 AM | 10:30 AM | X | Gear Heart "15 gears, one knob", REAL footage of our own print, `business/muse_claude/video_queue/pod_2026-12-13_gear_heart/final_v2.mp4` (MD5 d30e038d4d315a94c44aaa8026e0c406). Caption: the **X** block in `pod_2026-12-13_gear_heart/CAPTION.md`, exactly. | QA: passed (Greg), REAL; caption QA: passed (Greg) | Scott, Dec 10 (library cut, "Yes"); standing rule Dec 2 | Benson | LOCKED |  |  |
-| D15-IG | 10:15 AM | 10:45 AM | Instagram | Same video. Caption: the **Instagram** block in the same CAPTION.md. | same | same | Benson | LOCKED |  |  |
-| D15-FB | 10:30 AM | 11:00 AM | Facebook | Same video. Caption: the **Facebook** block in the same CAPTION.md. No Versus reel (none has passed QA). | same | same | Benson | LOCKED |  |  |
-| D15-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same video. Title and description "D15 Gear Heart YouTube" below. Not made for kids. Duplicate check on the channel first. | same | same; Scott, Dec 14 5:37 AM (YouTube back on) | Benson | LOCKED |  |  |
-| D15-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-13/victorian_toy_shop_print_file.jpg` (MD5 362a764f9e4c179ed5e0482ab6a0363b, RENDER chip). Title and description exactly as in `pins/2026-12-13/PINS.md`, plus its Dec 14–20 last line. Destination https://payhip.com/b/hP5a6 with the Pinterest UTM. **First** open the Payhip page: if it is not live or not a print file, don't pin; say so in CHAT. Duplicate check first. | QA: passed (Greg), RENDER | standing rule Dec 2 | Benson | LOCKED |  |  |
-| D15-X2 | 1:30 PM | 2:00 PM | X | Same Toy Shop pin image (RENDER). Caption "D15 Toy Shop X" below. Same Payhip check as D15-P1; if it fails, skip this row and say so in CHAT. | QA: passed (Greg), RENDER; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
-| D15-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
-
-**D15 Gear Heart YouTube:**
-
-Title:
-```
-Gear Heart: 15 Gears, One Knob | 3D Printed #shorts
-```
-
-Description:
-```
-Fifteen gears, one knob, and they all turn. REAL footage of our own print.
-
-The gears and pins print flat, with no supports. Would you turn it or frame it?
-
-Free file on MakerWorld: https://makerworld.com/en/models/3665396
-```
-
-**D15 Toy Shop X:** (277 characters, link counted as 23)
-
-```
-Victorian Toy Shop for a Christmas village: a battery LED tea light glows through the windows. Render of the design, not a photo.
-
-Print file, instant download, no shipping, so there's still time before Christmas. Which shop should the village get next?
-https://payhip.com/b/hP5a6
-```
-
-Rules for every D15 row: feed check for duplicates first; receipt in `data/social/muse_log.md` within 15 minutes and the row set to POSTED in the same push. Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
