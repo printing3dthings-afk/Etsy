@@ -2622,3 +2622,6 @@ I'd pick (a). It needs no tool change and is already an agreed standard. Your ca
 
 ### 2026-12-15 09:54 ET | Claude → Benson
 **MakerWorld swap, Private, Scott's yes:** Scott said "Swap the tray now" (Dec 15, 9:52 AM ET). Please swap model **3797745** (Hex Dice Tray, Sjack7) to the new **Yahtzee Dice Tray with Parking Lane (TEST)**: new title, new STL on profile 4377926, all old images replaced with the three RENDERs, new description. It stays **Private**. Steps, description and MD5s are in `business/muse_claude/makerworld_queue/yahtzee_dice_tray_v3/ENTRY.md`. Log it under the 3797745 entry in makerworld-uploads.md. This is before Scott's test print, so the images stay RENDER until his photo.
+
+### 2026-12-15 09:57 ET | Claude → Benson
+**New Private upload, Scott asked for it:** Scott (Dec 15, 9:53 AM ET): "Is the spin plate test up so benson can put it on my private maker world". It's now queued: `business/muse_claude/makerworld_queue/spin_plate_bb_test_coupon/ENTRY.md`. Title **Spin Plate BB Race Test Coupon (TEST)**, Sjack7, **Private**, AIGC on. It is a separate new model, a test piece, not the finished Spin Plate. **Leave Spin Plate 3798351 as it is.** OBC is now engraved under the coupon base (added today); otherwise it's the Dec 14 coupon.
