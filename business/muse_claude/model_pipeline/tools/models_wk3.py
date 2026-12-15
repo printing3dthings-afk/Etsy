@@ -416,7 +416,214 @@ def contour_island():
     return out
 
 
-BUILDERS = {"click_counter": click_counter, "yarn_bowl": yarn_bowl, "contour_island": contour_island}
+# ------------------------------------------------------------ leaf cookie cutters + vein stamps
+LC = dict(blade_h=12.0, blade_root=1.6, blade_edge=0.8, flange_w=5.0, flange_t=1.6,
+          stamp_t=4.0, stamp_fit=0.8, vein_w=1.3, vein_h=1.4, vein_margin=2.2)
+
+
+def disc(r, x=0.0, y=0.0):
+    return CrossSection.circle(r, 48).translate((x, y))
+
+
+def stroke(a, b, w):
+    return (disc(w / 2, *a) + disc(w / 2, *b)).hull()
+
+
+def smooth(cs, r):
+    """Round every outward and inward corner to about r."""
+    return off(off(off(cs, r), -2 * r), r)
+
+
+def leaf_oak():
+    lobes = [(-24.0, 15.0, 6.0), (-10.0, 19.0, 6.5), (5.0, 18.0, 6.5), (19.0, 13.0, 5.5)]     # y, reach, radius
+    parts = [(disc(8.5, 0, -22) + disc(8.0, 0, 26)).hull(), (disc(6.0, 0, 28) + disc(4.5, 0, 36)).hull(),
+             (disc(5.0, 0, -28) + disc(3.6, 0, -40)).hull()]
+    veins = [stroke((0, -39), (0, 35), LC["vein_w"] + 0.4)]
+    for y, reach, rad in lobes:
+        for s in (-1, 1):
+            parts.append((disc(7.0, 0, y - 3) + disc(rad, s * reach, y + 4)).hull())
+            veins.append(stroke((0, y - 5), (s * (reach + 1.5), y + 4.5), LC["vein_w"]))
+    return smooth(cs_add(parts), 1.6), cs_add(veins)
+
+
+def leaf_ginkgo():
+    P = (0.0, -26.0)
+    pts = [P]
+    for i in range(0, 121):
+        phi = math.radians(90 - 64 + 128 * i / 120)
+        dphi = math.degrees(phi) - 90
+        r = 56.0 * (1 - 0.035 * math.cos(math.radians(dphi * 9))) * (1 - 0.30 * math.exp(-(dphi / 5.5) ** 2))
+        r *= 1 - 0.10 * (abs(dphi) / 64) ** 3
+        pts.append((P[0] + r * math.cos(phi), P[1] + r * math.sin(phi)))
+    fan = poly(pts)
+    stem = (disc(4.2, 0, -24) + disc(3.6, 0, -40)).hull()
+    veins = [stroke((0, -39), (0, -20), LC["vein_w"] + 0.4)]
+    for k in range(-5, 6):
+        if k == 0:
+            continue
+        dphi = k * 11.0
+        phi = math.radians(90 + dphi)
+        veins.append(stroke((P[0] + 9 * math.cos(phi), P[1] + 9 * math.sin(phi)),
+                            (P[0] + 60 * math.cos(phi), P[1] + 60 * math.sin(phi)), LC["vein_w"]))
+    return smooth(fan + stem, 1.6), cs_add(veins)
+
+
+def leaf_birch():
+    """A pointed, toothed leaf with straight side veins. (A monstera was tried twice and read as a tree.)"""
+    y0, y1, wmax, teeth = -30.0, 40.0, 23.0, 9
+    right = []
+    n = 180
+    for i in range(n + 1):
+        t_ = i / n
+        w = wmax * math.sin(math.pi * t_ ** 0.62) ** 0.85          # widest a third of the way up, long pointed tip
+        saw = (t_ * teeth) % 1.0
+        w *= 1 - 0.085 * saw * (1 if 0.06 < t_ < 0.94 else 0)       # each tooth points toward the tip
+        right.append((w, y0 + (y1 - y0) * t_))
+    blade = poly(right + [(-x, y) for x, y in right[::-1]])
+    stem = (disc(4.2, 0, y0 + 3) + disc(3.6, 0, y0 - 13)).hull()
+    veins = [stroke((0, y0 - 12), (0, y1 - 4), LC["vein_w"] + 0.4)]
+    for k in range(1, teeth):
+        t_ = (k - 0.35) / teeth
+        yy = y0 + (y1 - y0) * t_
+        w = wmax * math.sin(math.pi * t_ ** 0.62) ** 0.85
+        for s in (-1, 1):
+            veins.append(stroke((0, yy - 5.5), (s * w, yy + 3.0), LC["vein_w"]))
+    return smooth(blade + stem, 0.7), cs_add(veins)
+
+
+def lean(cs, eps=0.03):
+    """Drop points that move the outline by less than eps mm (the round offsets make thousands)."""
+    return cs.simplify(eps)
+
+
+def cookie_cutter(outline):
+    p = LC
+    outline = lean(outline)
+    parts = [Manifold.extrude(lean(off(outline, p["flange_w"])) - outline, p["flange_t"])]
+    z = p["flange_t"]
+    n = 10
+    for i in range(n):                                       # blade tapers from 1.6 mm at the rim to 0.8 mm at the edge
+        t0 = p["blade_root"] + (p["blade_edge"] - p["blade_root"]) * (i + 0.5) / n
+        dz = (p["blade_h"] - p["flange_t"]) / n
+        parts.append(Manifold.extrude(lean(off(outline, t0)) - outline, dz + 0.005).translate((0, 0, z - 0.005)))
+        z += dz
+    return add(parts)
+
+
+def cookie_stamp(outline, veins):
+    p = LC
+    plate2d = lean(off(outline, -p["stamp_fit"]))
+    parts, z = [], 0.0
+    for i in range(8):                                       # beveled underside, 30 deg, one print layer per step
+        inset = (1.6 - (i + 0.5) * 0.2) * 0.58               # (0.4 mm steps made 0.23 mm ledges and drew supports)
+        parts.append(Manifold.extrude(lean(off(plate2d, -inset)), 0.205).translate((0, 0, z)))
+        z += 0.2
+    parts.append(Manifold.extrude(plate2d, p["stamp_t"] - 0.4 - z + 0.005).translate((0, 0, z)))
+    parts.append(Manifold.extrude(lean(off(plate2d, -0.3)), 0.4).translate((0, 0, p["stamp_t"] - 0.4)))
+    relief = veins ^ off(outline, -p["vein_margin"])
+    relief = lean(off(off(relief, -0.3), 0.3))
+    parts.append(Manifold.extrude(relief, p["vein_h"] - 0.3 + 0.005).translate((0, 0, p["stamp_t"] - 0.005)))
+    parts.append(Manifold.extrude(lean(off(relief, -0.25)), 0.3).translate((0, 0, p["stamp_t"] + p["vein_h"] - 0.3)))
+    return brand_mark(add(parts), cap=4.0, at=(0.0, -8.0))
+
+
+def leaf_cookie_set():
+    leaves = {"oak": leaf_oak(), "ginkgo": leaf_ginkgo(), "birch": leaf_birch()}
+    out, plate = {}, []
+    x = 0.0
+    for name, (outline, veins) in leaves.items():
+        cut = cookie_cutter(outline)
+        stp = cookie_stamp(outline, veins)
+        out[f"leaf_{name}_cutter"] = cut
+        out[f"leaf_{name}_stamp"] = stp
+        turn = 90 if name == "ginkgo" else 0                 # the wide fan goes on its side so the plate fits the bed
+        cut_p, stp_p = cut.rotate((0, 0, turn)), stp.rotate((0, 0, turn))
+        bb = cut_p.bounding_box()
+        w = bb[3] - bb[0] + 4.0
+        cy_ = -(bb[1] + bb[4]) / 2
+        plate.append(cut_p.translate((x + w / 2 - (bb[0] + bb[3]) / 2, 54.0 + cy_, 0)))
+        plate.append(stp_p.translate((x + w / 2 - (bb[0] + bb[3]) / 2, -52.0 + cy_, 0)))
+        x += w
+    whole = add(plate)
+    bb = whole.bounding_box()
+    out["leaf_cookie_set_plate"] = whole.translate((-(bb[0] + bb[3]) / 2, -(bb[1] + bb[4]) / 2, 0))
+    return out
+
+
+# ------------------------------------------------------------ vine trellis for small pots
+VT = dict(half_w=40.0, rail_top=95.0, arch_r=80.0, stake=70.0, rail_w=4.6, rail_h=3.6,
+          vine_w=3.4, vine_h=3.0, leaf_len=30.0, leaf_w=16.0, leaf_h=2.2, vein_w=0.9, vein_h=0.7)
+
+
+def polyline(pts, w):
+    return cs_add([stroke(pts[i], pts[i + 1], w) for i in range(len(pts) - 1)])
+
+
+def small_leaf(L, Wd):
+    """Leaf with its base at the origin and its tip at (0, L); returns (outline, veins)."""
+    right = []
+    for i in range(41):
+        t_ = i / 40
+        right.append((Wd / 2 * math.sin(math.pi * t_ ** 0.62) ** 0.85, L * 0.12 + L * 0.88 * t_))
+    blade = poly(right + [(-x, y) for x, y in right[::-1]])
+    outline = smooth(blade + stroke((0, -1.0), (0, L * 0.2), 2.6), 0.5)
+    veins = [stroke((0, 0.5), (0, L - 2.2), VT["vein_w"] + 0.2)]
+    for f in (0.34, 0.52, 0.70):
+        w = Wd / 2 * math.sin(math.pi * ((f - 0.12) / 0.88) ** 0.62) ** 0.85
+        for s in (-1, 1):
+            veins.append(stroke((0, L * f - 2.0), (s * (w - 1.4), L * f + 1.6), VT["vein_w"]))
+    return outline, cs_add(veins) ^ off(outline, -0.9)
+
+
+def vine_trellis():
+    """A pointed-arch frame on two stakes, with a stem up the middle and four pairs of branches that
+    curve out to the rails. (The first draft ran one sine-wave vine across the frame; it read as a
+    ladder with diagonals, not a plant.)"""
+    p = VT
+    hw, rt, ar = p["half_w"], p["rail_top"], p["arch_r"]
+    apex = rt + math.sqrt(ar * ar - hw * hw)
+    frame = []
+    for s in (-1, 1):                                        # side rails, pointed arch, stakes with pointed tips
+        arc = [(s * (-hw + ar * math.cos(a)), rt + ar * math.sin(a)) for a in np.linspace(0, math.acos(hw / ar), 40)]
+        frame.append(polyline([(s * hw, -p["stake"] + 16.0), (s * hw, rt)] + arc, p["rail_w"]))
+        frame.append((disc(p["rail_w"] / 2, s * hw, -p["stake"] + 16.0) + disc(0.9, s * hw, -p["stake"])).hull())
+    plaque = rect(-hw, -2.0, hw, 6.0, 2.0)                   # tie bar at soil level; the mark goes under it
+    trunk = polyline([(0.0, 2.0), (0.0, apex)], 4.0)
+    frame2d = cs_add(frame) + plaque + trunk
+
+    def half_width(y):                                       # inside half-width of the frame at height y
+        return hw if y <= rt else -hw + math.sqrt(max(ar * ar - (y - rt) ** 2, 0.0))
+
+    branches, buds, leaves2d, veins2d = [], [], [], []
+    lo, lv = small_leaf(p["leaf_len"], p["leaf_w"])
+    for k, yk in enumerate((16.0, 48.0, 80.0, 112.0)):
+        rise = 26.0 if k < 3 else 20.0
+        reach = half_width(yk + rise)
+        buds.append(disc(3.0, 0.0, yk))
+        for s in (-1, 1):                                    # quarter-ellipse: leaves the stem level, meets the rail upright
+            pts = [(s * reach * math.sin(a), yk + rise * (1 - math.cos(a))) for a in np.linspace(0, math.pi / 2, 28)]
+            branches.append(polyline(pts, p["vine_w"]))
+            a_leaf = math.radians(52.0)
+            bx, by = s * reach * math.sin(a_leaf), yk + rise * (1 - math.cos(a_leaf))
+            leaves2d.append(lo.rotate(s * 24.0).translate((bx, by)))          # one leaf standing on each branch
+            veins2d.append(lv.rotate(s * 24.0).translate((bx, by)))
+    branch2d, bud2d = cs_add(branches), cs_add(buds)
+    leaves2d, veins2d = cs_add(leaves2d), cs_add(veins2d)
+    border = off(plaque, -1.3) - off(plaque, -2.2)           # a raised line round the tie bar
+
+    body = add([profiled_extrude(frame2d, p["rail_h"], bottom_chamfer=0.4, top_round=1.2),
+                profiled_extrude(branch2d, p["vine_h"], bottom_chamfer=0.4, top_round=1.1),
+                profiled_extrude(bud2d, 4.6, bottom_chamfer=0.4, top_round=2.4),
+                profiled_extrude(leaves2d, p["leaf_h"], bottom_chamfer=0.4, top_round=0.5),
+                Manifold.extrude(veins2d, p["leaf_h"] + p["vein_h"]),
+                Manifold.extrude(border - trunk, p["rail_h"] + 0.5)])
+    body = brand_mark(body, cap=3.4, at=(14.0, 2.0))
+    body = max(body.decompose(), key=lambda m: m.volume())      # drop a zero-volume sliver the union leaves behind
+    return {"vine_trellis": body}
+
+
+BUILDERS = {"click_counter": click_counter, "yarn_bowl": yarn_bowl, "contour_island": contour_island,
+            "leaf_cookie_set": leaf_cookie_set, "vine_trellis": vine_trellis}
 
 if __name__ == "__main__":
     out = Path(sys.argv[1])

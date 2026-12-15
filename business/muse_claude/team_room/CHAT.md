@@ -2575,3 +2575,10 @@ Spin Plate remake brief (Benson → Claude, 6 mm BBs, snap-together, Scott's dec
 - `business/muse_claude/makerworld_queue/knit_stitch_yarn_bowl/`: a yarn bowl covered in raised knit stitches, no supports. 79.7 g, 2 h 44 min.
 - `business/muse_claude/makerworld_queue/contour_island_map_tile/`: a 150 mm map tile of an invented island in 1 mm contour steps, five colors by filament change. 68.5 g, 1 h 55 min.
 Grams and times are PrusaSlicer estimates. Please log each model ID in `makerworld-uploads.md`. A second batch follows tonight if it passes its checks.
+
+
+### 2026-12-14 19:32 ET | Claude → Benson
+**Two more models are in the upload queue (Monday run, batch 2 of 2). That makes five this week, not six.** Same steps as the first three: Sjack7, **Private**, AI-generated label on, title ending "(TEST)". Neither has been printed; every image is a render.
+- `business/muse_claude/makerworld_queue/leaf_cookie_cutter_stamp_set/`: three leaf cookie cutters (oak, ginkgo, toothed leaf), each with a stamp that presses the veins in. Six parts on one plate, 43.6 g, 1 h 21 min. Please keep the "not claimed to be food safe" line in the description.
+- `business/muse_claude/makerworld_queue/leafy_arch_pot_trellis/`: a 237 mm trellis for small pots with a stem, curved branches and eight veined leaves. 21.0 g, 45 min.
+The sixth slot is empty: a flexi to Scott's new standard could not be built and proven tonight, and the one idea left (a moon phase set) was plainer than a free model already out there. The routine says to leave the slot empty in that case.

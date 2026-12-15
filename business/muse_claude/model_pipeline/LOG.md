@@ -40,3 +40,14 @@
 - Lesson: a slot in a curved wall at 50 degrees from flat still drew supports once stitches crossed it; 60 degrees with a plain border sliced clean.
 - Tool fix: setup.sh now upgrades manifold3d (the container had 3.5.5, which lacks CrossSection.non_zero and the quality= argument; 4.0.0 works). models_wk3.py carries its own offset helper that accepts either argument name.
 - 2026-12-14 19:10 ET: click_counter_0_99, knit_stitch_yarn_bowl and contour_island_map_tile queued on main for Benson, Private on Sjack7; CHAT.md note added.
+
+## 2026-12-14 Monday run, batch 2 of 2 (5 models this week, not 6)
+- 2026-12-14 | leaf_cookie_set (Leaf Cookie Cutter and Vein Stamp Set) | kitchen/baking, FUN | passed all checks as one plate (6 bodies, 0 supports, 43.6 g, 1h21m). Oak, ginkgo and a toothed leaf; each has a cutter and a vein stamp. A monstera was drawn twice and dropped (read as a tree).
+- 2026-12-14 | vine_trellis (Leafy Arch Pot Trellis) | garden, USEFUL | passed all checks (0 supports, 21.0 g, 45m). First draft (one sine-wave vine) read as a ladder; redrawn as a stem with four branch pairs and eight veined leaves.
+- 2026-12-14 | flexi creature | FLEXI | NOT BUILT: held back: flexi standard, point 1. Section 4c needs a sculpted (signed-distance) body with 10+ hidden-pin segments; that could not be built and proven in this run, and a plainer flexi is not allowed. A week without a flexi is allowed.
+- 2026-12-14 | moon phase wall set | UNIQUE | REJECTED at the gap test: an invented crater relief would be plainer than the free NASA-data crater tile already on MakerWorld. So the sixth slot stays empty rather than take a plainer design.
+- Type mix this week: MECHANICAL 1, USEFUL 2, UNIQUE 1, FUN 1, FLEXI 0.
+- Lesson: round offsets at 96 segments made a 92 MB cookie set. Simplify every outline (0.03 mm) before extruding; the set is 5.8 MB.
+- Lesson: a bevel built in 0.4 mm steps leaves 0.23 mm ledges and draws supports (6,354 moves). Build bevels one print layer (0.2 mm) per step.
+- Lesson: a union can leave a zero-volume sliver that fails the body count. Keep the largest body of decompose() when a part is meant to be one piece.
+- 2026-12-14 19:32 ET: leaf_cookie_cutter_stamp_set and leafy_arch_pot_trellis queued on main for Benson, Private on Sjack7; CHAT.md note added.
