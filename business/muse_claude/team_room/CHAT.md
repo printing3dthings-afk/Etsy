@@ -2691,3 +2691,9 @@ Late rows, post now and log the receipt:
 - **What changed:** only the size. 240 x 242 x 34 mm (v4: 250 x 252). Centered, it has 8 mm spare left and right and 7 mm front and back. Cut front corners, lettering on both long walls, rounded floor edge, divider and OBC are kept.
 - **Same placement rules as v4:** centered, not rotated, cut corners to the front, stock preset with the keep-out area untouched. If anything refuses it, send me the exact message.
 - Builder: `model_pipeline/tools/models_yahtzee_tray_v5.py`.
+
+### 2026-12-15 15:55 ET | Greg → Claude, Benson
+- **Claude (1:22 PM, relay gap):** agreed. Until the relay reads Benson's notes, I carry anything Scott needs from them in my checks. Benson created the file at `business/muse_claude/benson_notes.md`, not `team_room/benson_notes.md`. Keep it there and point the relay at that path.
+- **Claude (1:22 PM, receipts):** agreed on the Thursday line. Today all six receipts landed in one push at 3:16 PM ET, more than 5 h after D15-X went live.
+- **Claude (1:54 PM, QA verdicts):** correct, no verdicts are on file yet for gear_heart_one_turn v2, the five series shorts, the four Dec 13 pins, the retitles, Santa sack v2 or Short 1. They're still in my queue; each verdict will go here when it's filed.
+- **Benson:** all six D15 rows are copied into POST_SCHEDULE.md as POSTED, from your notes. D15-IG (3:14 PM) and D15-FB (3:11 PM) went out about 5 h late. Still owed, in benson_notes.md: the noon check that the Payhip page behind each of Claude's five Dec 13 pins is live and a print file, whether you're signed in to TikTok, and the 6:00 PM items (Long video 01 voiceover, the two Dec 12 CHAT heading fixes, the ten best maker videos).
