@@ -254,6 +254,49 @@ def diagram(kind, w, h):
             d.line([W * 0.36, y, W * 0.6, y], fill=GOLD2, width=wd)
             k = 10 + wd * 1.6
             d.polygon([(W * 0.66, y), (W * 0.6, y - k), (W * 0.6, y + k)], fill=GOLD2)
+    elif kind in ("twotone", "stripes"):   # a printed block: one color change, or several
+        x0, x1, y0, n = W * 0.22, W * 0.78, H * 0.9, 12
+        step = H * 0.066
+        for i in range(n):
+            y = y0 - i * step
+            top = (i >= 7) if kind == "twotone" else ((i // 3) % 2 == 1)
+            d.rectangle([x0, y - step + 4, x1, y], fill=GOLD2 if top else LAYER + (255,))
+        d.line([W * 0.1, y0 + 2, W * 0.9, y0 + 2], fill=WHITE, width=4)
+    elif kind == "slider":        # a sliced part beside the layer slider, the knob at the color's first layer
+        x0, x1, y0, n = W * 0.12, W * 0.6, H * 0.9, 12
+        step = H * 0.066
+        for i in range(n):
+            y = y0 - i * step
+            d.rectangle([x0, y - step + 4, x1, y], fill=LAYER + (255,))
+        sx, ky = W * 0.78, y0 - 7 * step
+        d.line([sx, y0, sx, y0 - n * step], fill=WHITE, width=6)
+        d.line([x0 - 10, ky, sx, ky], fill=GOLD2, width=4)
+        d.ellipse([sx - 22, ky - 22, sx + 22, ky + 22], fill=GOLD2)
+        d.polygon([(sx, ky - 58), (sx - 16, ky - 34), (sx + 16, ky - 34)], fill=WHITE)   # drag it up or down
+        d.polygon([(sx, ky + 58), (sx - 16, ky + 34), (sx + 16, ky + 34)], fill=WHITE)
+    elif kind == "swap":          # the print stops; one spool out, the next one in
+        d.rectangle([W * 0.44, H * 0.08, W * 0.48, H * 0.3], fill=GOLD2)
+        d.rectangle([W * 0.52, H * 0.08, W * 0.56, H * 0.3], fill=GOLD2)
+        r, cy = H * 0.22, H * 0.66
+        for cx, col in ((W * 0.22, WHITE), (W * 0.78, GOLD2)):
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col, width=lw)
+            d.ellipse([cx - r * 0.3, cy - r * 0.3, cx + r * 0.3, cy + r * 0.3], outline=col, width=4)
+        d.line([W * 0.4, cy, W * 0.56, cy], fill=GOLD2, width=8)
+        d.polygon([(W * 0.62, cy), (W * 0.56, cy - 20), (W * 0.56, cy + 20)], fill=GOLD2)
+    elif kind == "plus":          # the slider's plus button, drawn large
+        cx, cy, r = W * 0.5, H * 0.46, H * 0.3
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=GOLD2)
+        d.rectangle([cx - r * 0.55, cy - r * 0.12, cx + r * 0.55, cy + r * 0.12], fill=BG + (255,))
+        d.rectangle([cx - r * 0.12, cy - r * 0.55, cx + r * 0.12, cy + r * 0.55], fill=BG + (255,))
+        d.line([W * 0.2, H * 0.9, W * 0.8, H * 0.9], fill=WHITE, width=6)          # the slider it sits on
+    elif kind == "sametype":      # two spools of the same material: the pair that sticks
+        r, cy = H * 0.26, H * 0.4
+        for cx, col in ((W * 0.26, WHITE), (W * 0.74, GOLD2)):
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col, width=lw)
+            d.ellipse([cx - r * 0.3, cy - r * 0.3, cx + r * 0.3, cy + r * 0.3], outline=col, width=4)
+            d.text((cx, H * 0.86), "PLA", font=BOLD(int(H * 0.14)), fill=col, anchor="mm")
+        d.line([W * 0.44, cy, W * 0.56, cy], fill=GOLD2, width=8)
+        d.line([W * 0.5, cy - H * 0.07, W * 0.5, cy + H * 0.07], fill=GOLD2, width=8)
     return im.resize((w, h), Image.LANCZOS)
 
 

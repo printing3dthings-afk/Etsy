@@ -1,0 +1,47 @@
+{
+  "headline": [
+    [
+      "Two colors",
+      "white"
+    ],
+    [
+      "one nozzle",
+      "gold"
+    ]
+  ],
+  "sub": "PrusaSlicer's color change. Prusa's steps, not our test.",
+  "tips": [
+    {
+      "title": "Change color by layer",
+      "text": "PrusaSlicer can schedule a filament change at a layer you pick.",
+      "picture": "twotone"
+    },
+    {
+      "title": "Slice, then find the layer",
+      "text": "Slice as normal. Drag the layer slider to where the new color starts.",
+      "picture": "slider"
+    },
+    {
+      "title": "Add the color change",
+      "text": "Click the orange plus on the slider. Right-click it to pick the preview color.",
+      "picture": "plus"
+    },
+    {
+      "title": "The printer pauses",
+      "text": "It stops at that layer and asks you to change the filament.",
+      "picture": "swap"
+    },
+    {
+      "title": "Same type only",
+      "text": "PLA with PLA, PETG with PETG. Prusa: mixed types will most likely fail.",
+      "picture": "sametype"
+    },
+    {
+      "title": "Add more stripes",
+      "text": "Add as many changes as you like. It doesn't work with sequential printing.",
+      "picture": "stripes"
+    }
+  ],
+  "cta": "SAVE THIS FOR YOUR NEXT TWO-COLOR PRINT",
+  "source": "CARD. Source: Prusa Knowledge Base, Color change."
+}

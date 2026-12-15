@@ -1,0 +1,86 @@
+{
+ "name": "not_every_print_works",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "business/social/library/sources/test_print_spaghetti_fail_REAL.mp4",
+   "start": 3.0,
+   "dur": 2.8,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.94,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.8,
+     "text": "Not every\nprint works",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/test_print_spaghetti_fail_REAL.mp4",
+   "start": 0.0,
+   "dur": 3.0,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.94,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "This test print\nturned into spaghetti",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/infill_sampler/real/03_black_boxes_off_plate_clip.mov",
+   "start": 6.0,
+   "dur": 3.0,
+   "label": "REAL",
+   "mute": true,
+   "focus_y": 0.3,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "So we print\nsmall tests first",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/fuzzy_skin_sampler/real/03_cups_off_plate_clip.mov",
+   "start": 4.0,
+   "dur": 3.2,
+   "label": "REAL",
+   "mute": true,
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.2,
+     "text": "A small test\ncan save a night",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/test_print_spaghetti_fail_REAL.mp4",
+   "start": 3.0,
+   "dur": 2.6,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.94,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "What was your\nworst fail?",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}
