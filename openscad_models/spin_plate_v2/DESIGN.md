@@ -1,4 +1,4 @@
-# Spin Plate v2: design notes (2026-12-15, Claude)
+# Spin Plate v2: design notes (2026-12-14, Claude)
 
 **Status: test coupon ready for Scott to print. The full plate is not designed yet, on purpose.**
 The mechanism handbook (`data/knowledge_base/mechanism_engineering_handbook.md`, section 7) has Scott test the

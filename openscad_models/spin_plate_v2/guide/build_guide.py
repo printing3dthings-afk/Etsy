@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Spin Plate v2 test coupon: the one-page guide (2026-12-15).
+"""Spin Plate v2 test coupon: the one-page guide (2026-12-14).
 
 Scott, Nov 10: "Any print that has moving parts or parts that need assembled, create a pdf for it."
 Every picture is a Blender render of the real exported coupon parts (../coupon/RENDER_*.png, made

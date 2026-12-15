@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Spin Plate v2 test coupon: the ball race and the snap ring at their real cross-sections,
-on a 51 mm base so it prints quickly (2026-12-15).
+on a 51 mm base so it prints quickly (2026-12-14).
 
 Parts: base (race groove, wall with the ring groove), plate (prints top-face down), and three
 snap rings that differ only in how snugly they sit in the groove. Dimensions and the reasons
