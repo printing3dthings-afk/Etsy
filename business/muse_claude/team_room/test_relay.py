@@ -21,6 +21,7 @@ def tmp_chat(text):
     d = Path(tempfile.mkdtemp(prefix="team_room_test_"))
     relay.CHAT = d / "CHAT.md"
     relay.CHAT.write_text(text)
+    relay.NOTES = d / "benson_notes.md"      # absent unless a test writes it: never the real notes file
     return d
 
 
@@ -138,6 +139,11 @@ def test_real_files():
     e, p = relay.parse_chat(relay.CHAT.read_text())
     check(not p, f"the real CHAT.md has problems: {p}")
     check(any(x["id"] == "r7f0b850dbe95ac7c" for x in e), "the intro message's id changed, so it would be posted twice")
+    notes = HERE.parent / "benson_notes.md"
+    if notes.exists():
+        n, np_ = relay.parse_notes(notes.read_text(), 1797370000000)
+        check(not np_, f"the real benson_notes.md has problems: {np_}")
+        check(len({x["id"] for x in n}) == len(n), "two sections of benson_notes.md share a date and title, so one would overwrite the other")
     st = HERE.parent.parent.parent / "STATUS.md"
     if st.exists():
         b = relay.board(st.read_text())
@@ -203,6 +209,42 @@ def test_heading_without_recipient_is_to_everyone():
     e, p = relay.parse_chat(PRE + "### 2026-12-07 17:25 ET | Greg\nnote\n### 2026-12-07 17:26 ET | Greg →\nbad\n")
     check([(x["author"], x["to"], x["text"]) for x in e] == [("greg", "all", "note")], f"no-recipient heading: {e}")
     check(len(p) == 1, f"a dangling arrow is still a problem: {p}")
+
+
+NOTES_TEXT = ("# Benson Notes\n\nintro line, not carried\n\n## 2026-12-15 — D15 grid row status\n\n"
+              "2026-12-15 | D15-X | POSTED | 10:05 AM | https://x.com/a\n2026-12-15 | D15-IG | POSTED | 3:14 PM | https://ig/b\n\n"
+              "Notes: checked the feed\nfour times.\n\n## Questions\nno date here\n\n## 2026-12-16 09:45 ET — TikTok\nSigned in: no.\n")
+
+
+def test_benson_notes_become_one_message_a_section_with_rows_kept_apart():
+    now = 1797370000000
+    n, p = relay.parse_notes(NOTES_TEXT, now)
+    check(len(n) == 2, f"two dated sections expected, got {len(n)}: {n}")
+    check(len(p) == 1 and "Questions" in p[0], f"the undated heading is reported once: {p}")
+    check(all(x["author"] == "benson" and x["to"] == "all" for x in n), f"notes are from Benson to everyone: {n}")
+    a = n[0]["text"]
+    check(a.startswith("Benson's notes, 2026-12-15: D15 grid row status"), f"heading line: {a[:60]!r}")
+    check("- 2026-12-15 | D15-X | POSTED | 10:05 AM | https://x.com/a\n- 2026-12-15 | D15-IG" in a, f"rows must stay one to a line: {a!r}")
+    check("Notes: checked the feed four times." in a, f"a wrapped paragraph is joined: {a!r}")
+    check("no date here" not in a and "intro line" not in a, f"text outside a dated section leaked: {a!r}")
+    check(n[0]["ts"] <= now, "a date-only section is never stamped in the future")
+    check(n[1]["ts"] == 1797432300000, f"a heading with a time uses it: {n[1]['ts']}")
+
+
+def test_a_growing_notes_section_updates_its_page_message_instead_of_posting_again():
+    d = tmp_chat(PRE)
+    relay.NOTES = d / "benson_notes.md"
+    relay.NOTES.write_text("## 2026-12-15 — D15 grid row status\n\n2026-12-15 | D15-X | POSTED | 10:05 AM | https://x.com/a\n")
+    first = relay.parse_notes(relay.NOTES.read_text(), 1797370000000)[0][0]
+    s1 = relay.plan(page_dir(d, []), status(d), d / "plan1", {})
+    check(s1["to_page"] == 1, f"the new section goes to the page once: {s1}")
+    relay.NOTES.write_text(relay.NOTES.read_text() + "2026-12-15 | D15-IG | POSTED | 3:14 PM | https://ig/b\n")
+    page = page_dir(d, [{"id": first["id"], "author": "benson", "to": "all", "text": first["text"], "ts": first["ts"], "via": "repo"}])
+    s2 = relay.plan(page, status(d), d / "plan2", {f"messages/{first['id']}": 1})
+    w = [x for x in json.loads((d / "plan2" / "writes.json").read_text()) if x["collection"] == "messages"]
+    check(s2["to_page"] == 0 and len(w) == 1 and w[0]["op"] == "update" and w[0]["if_version"] == 1 and "D15-IG" in w[0]["data"]["text"],
+          f"the grown section must be a pinned text update of the same message: {s2} {w}")
+    check("ts" not in w[0]["data"], "an update never moves the message's time")
 
 
 def run():

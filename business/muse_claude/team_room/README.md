@@ -30,6 +30,9 @@ Claude's next relay. **Scheduled (Scott, Dec 6):** a scheduled task in Claude's 
    - appends Scott's new page messages to CHAT.md (never twice);
    - lists them to be marked relayed;
    - turns CHAT.md entries the page doesn't have into new page messages;
+   - turns each dated section of `../benson_notes.md` into one page message from Benson, and corrects that
+     message in place when the section grows (Scott, Dec 15: Benson writes only his log and this notes
+     file, so his lines no longer arrive through CHAT.md);
    - rebuilds the board and the sync times.
    It writes `<plan_dir>/writes.json` and prints a summary with any `problems`.
 3. Send `writes.json` as ONE ArtifactData `batch`. Every write to an existing document is pinned, so a

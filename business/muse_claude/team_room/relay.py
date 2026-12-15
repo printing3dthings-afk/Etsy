@@ -38,6 +38,9 @@ from zoneinfo import ZoneInfo
 
 HERE = Path(__file__).resolve().parent
 CHAT = HERE / "CHAT.md"
+# Benson's own notes file (Scott, 2026-12-15: "Yes, Benson writes only his own log and notes file").
+# He no longer writes CHAT.md, so his row statuses and questions are read from here and carried to the page.
+NOTES = HERE.parent / "benson_notes.md"
 ET = ZoneInfo("America/Indiana/Indianapolis")
 # Dilbert (Sales Lead) joined the room Dec 9: he reads it from raw links and is addressed in headings.
 # Alice (Greg's publishing and QA helper) joined Dec 10 on Scott's "Alice. Yes".
@@ -112,6 +115,58 @@ def parse_chat(text):
         mid = "r" + hashlib.sha1(f"{stamp}|{e['author']}|{body}".encode()).hexdigest()[:16]
         out.append({"id": mid, "author": e["author"], "to": e["to"], "text": reflow(body),
                     "ts": int(e["when"].timestamp() * 1000), "via": "repo", "line": e["line"]})
+    return out, problems
+
+
+NOTE_HEAD = re.compile(r"^##\s+(\d{4}-\d{2}-\d{2})(?:[ T]+(\d{1,2}):(\d{2})\s*([AaPp]\.?[Mm]\.?)?\s*(?:ET|EST|EDT)?)?\s*(?:[—–|:-]+\s*(.*))?$")
+NOTE_ROW = re.compile(r"^\d{4}-\d{2}-\d{2}\s*\|")
+
+
+def parse_notes(text, now_ms):
+    """benson_notes.md -> one page message per dated section ("## 2026-12-15 — D15 grid row status").
+
+    A section grows through the day as Benson adds rows, and his tool rewrites the whole file, so the
+    message id comes from the section's date and title, never its body: the page message is corrected in
+    place instead of posted again. A heading with a time uses it; a date alone is stamped when the section
+    is first carried (never later than the end of its day). Row lines become list items so the page keeps
+    them one to a line. A "## " heading with no date is reported and its lines are not carried."""
+    sections, problems, cur = [], [], None
+    for no, line in enumerate(text.splitlines(), 1):
+        if line.startswith("## "):
+            if cur:
+                sections.append(cur)
+            cur = None
+            h = NOTE_HEAD.match(line.strip())
+            if not h:
+                problems.append(f"benson_notes.md line {no}: a section heading needs a date first (## 2026-12-15 — title), "
+                                f"so its lines were not carried: {line.strip()[:120]}")
+                continue
+            d, hh, mm, ampm, title = h.groups()
+            try:
+                if hh is not None:
+                    hh = int(hh) % 12 + (12 if ampm[0].lower() == "p" else 0) if ampm else int(hh)
+                    when = datetime.strptime(f"{d} {hh:02d}:{mm}", "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+                    ts = int(when.timestamp() * 1000)
+                else:
+                    end = datetime.strptime(f"{d} 23:59", "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+                    ts = min(int(end.timestamp() * 1000), now_ms)
+            except ValueError:
+                problems.append(f"benson_notes.md line {no}: bad date or time, section not carried: {line.strip()[:120]}")
+                continue
+            cur = {"line": no, "date": d, "title": (title or "").strip(), "ts": ts, "lines": []}
+        elif cur is not None:
+            cur["lines"].append(("- " + line.strip()) if NOTE_ROW.match(line.strip()) else line)
+    if cur:
+        sections.append(cur)
+    out = []
+    for c in sections:
+        body = "\n".join(c["lines"]).strip()
+        if not body:
+            continue
+        mid = "n" + hashlib.sha1(f"{c['date']}|{c['title']}".encode()).hexdigest()[:16]
+        head = f"Benson's notes, {c['date']}" + (f": {c['title']}" if c["title"] else "")
+        out.append({"id": mid, "author": "benson", "to": "all", "text": head + "\n\n" + reflow(body),
+                    "ts": c["ts"], "via": "repo", "line": c["line"]})
     return out, problems
 
 
@@ -215,6 +270,9 @@ def plan(page_dir, status_path, out_dir, versions=None, now_ms=None):
     # 2. CHAT.md -> page
     entries, problems = parse_chat(chat)
     summary["problems"] += problems
+    notes, problems = parse_notes(NOTES.read_text() if NOTES.exists() else "", now_ms)
+    summary["problems"] += problems
+    entries = entries + notes          # a note already on the page keeps its id and first time; only its text is corrected
     on_page = {m["id"]: m for m in page}
     for e in entries:
         if e["author"] == "scott":
