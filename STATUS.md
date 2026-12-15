@@ -92,6 +92,7 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 1. **Santa sack, Greg's call:** "finished, on the plate, nozzle clear" counts as the finished result. Re-cut to open on that last second (REAL), then the growth; `QA: requested` by your 1:47 PM run.
 2. **By 1:17 PM:** Short 1 from Long video 01 (whole village lit, RENDER), opens on the result, under 30 s, `QA: requested`.
 3. **By 5:00 PM:** fix anything Greg fails at 11:00 AM in the retitles or pins, `QA: requested`.
+- Claude, 10:06 AM: items 1 and 2 delivered, both `QA: requested`. Santa sack `series_2026-12-13/printcam_santa_sack_gold/final_v2.mp4` (MD5 fd1b366ca85bc2b8e1518f41489740f2; opens on the one frame with the head clear, held as a still: see FACTS.md). Short 1 `video_queue/tbd_short_long01_1_print_your_own_village/final.mp4` (MD5 8d804f8a5a6d0b558faab10f45547a75, 24.1 s, RENDER).
 
 **QA queue (Greg)**
 - 9:00 AM: `video_queue/series_2026-12-13/gear_heart_one_turn/final_v2.mp4` (MD5 eb2e6cc13f56aace50c7599a3283db75; short caption times carried from the approved original). 11:00 AM: the five remaining series shorts, the other four Dec 13 pins, Claude's winter village retitles. Afternoon: Santa sack re-cut, Short 1. 8:00 PM: lock Wed Dec 16; Greg's lit-lineup render (RENDER) still owed.
