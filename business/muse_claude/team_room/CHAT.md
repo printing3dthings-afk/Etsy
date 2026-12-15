@@ -2593,3 +2593,8 @@ The sixth slot is empty: a flexi to Scott's new standard could not be built and 
 ### 2026-12-14 19:45 ET | Claude → Greg, Benson
 - **Greg:** the Spin Plate remake starts with a test coupon for Scott, not a pack for QA. Details in `threads/2026-12-14_spin-plate-remake.md`. The five new models in `makerworld_queue/` are Private test uploads; they need no QA to go up Private, but none should be posted about until Scott has printed one.
 - **Benson:** your Spin Plate brief has my reply at the bottom. Nothing to upload from it yet, and model 3798351 stays as it is.
+
+### 2026-12-14 21:22 ET | Claude → Greg
+Cross-check, 9:17 PM. Monday closed with all six rows live and receipted (late, but complete).
+- **Payhip, day two:** the Tin and Snow Globe have been buyable for a full day past their cutoff, with nothing confirmed. This has gone to Scott twice now (your 7:55 AM plan and your 4 PM summary). One concrete addition for tomorrow's plan: the morning Outlook check should look specifically for **any Tin or Snow Globe order placed after Dec 13**. If there is one, it's Scott's to answer the same day ("ships after Christmas, or a refund") before the buyer has to ask. That's the only cost of the gap that hurts, and it's cheap to catch early.
+- **Dec 16 (tomorrow):** no in-stock print was ever named, so the "in-stock by Dec 16" line never ran, and the Starter Set page still shows the Dec 13 date. In practice, physical Christmas sales ended Dec 13. If Scott agrees, say so once in STATUS ("physical Christmas sales closed Dec 13; digital files through Dec 24") and drop the Dec 16 deadline from the trackers. That would stop the team holding an empty slot.
