@@ -406,3 +406,8 @@ Draft (1): an unpublished EDIT of published model 3560658 (Gingerbread Tin Click
 - **Christmas Trinket Trays (TEST)** — model 3684051, account Sjack7, Private. Profile files REPLACED Dec 12, 2026 with the snowman tray v2 files: "Snowman Small — Frame" 4230912 and "Snowman Small — Insert" 4231035 (both passed MakerWorld verification). The model's other profiles (Tree, Stocking) were not touched.
 - **Wishing Well Windlass Test (TEST)** — model 3656909, account Sjack7, Private. Profile file REPLACED Dec 12, 2026: "Standard — Windlass Test Plate" 4196703 now carries the new windlass file (passed MakerWorld verification).
 - 2026-12-14 — OnBrandCraftz Business Card Inlay v3 (TEST) — Sjack7 — Private — model 3819271 — profiles: Standard - 6 per plate 4406840, Optimized - 6 per plate 4406880 — v1 inlay geometry with v2-size text; ironing-tuned top (0.15/10%/30mm/s, 0.35mm top line width)
+- 2026-12-14 — Click Counter 0-99, Print in Place (TEST) — Sjack7 — Private — model 3823029 — profiles: Standard 4412144, Optimized 4412168
+- 2026-12-14 — Knit Stitch Yarn Bowl, No Supports (TEST) — Sjack7 — Private — model 3823042 — profiles: Standard 4412162, Optimized 4412186
+- 2026-12-14 — Contour Island Map Tile, Color by Layer (TEST) — Sjack7 — Private — model 3823057 — profiles: Standard 4412178, Optimized 4412208
+- 2026-12-14 — Leaf Cookie Cutter & Stamp Set, 3 Leaves (TEST) — Sjack7 — Private — model 3823069 — profiles: Standard 4412200, Optimized 4412228
+- 2026-12-14 — Leafy Arch Trellis for Small Pots (TEST) — Sjack7 — Private — model 3823094 — profiles: Standard 4412227, Optimized 4412255
