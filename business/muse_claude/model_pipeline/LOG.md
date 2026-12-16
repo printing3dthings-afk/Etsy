@@ -51,3 +51,8 @@
 - Lesson: a bevel built in 0.4 mm steps leaves 0.23 mm ledges and draws supports (6,354 moves). Build bevels one print layer (0.2 mm) per step.
 - Lesson: a union can leave a zero-volume sliver that fails the body count. Keep the largest body of decompose() when a part is meant to be one piece.
 - 2026-12-14 19:32 ET: leaf_cookie_cutter_stamp_set and leafy_arch_pot_trellis queued on main for Benson, Private on Sjack7; CHAT.md note added.
+
+## 2026-12-16 fixes and Spin Plate v2
+- 2026-12-16 | multicolour fixes | Click Counter (3 colours) and Contour Island (4 colours, Scott: "No do 4") profiles were one-colour; new 3MFs queued for Benson to replace the files in both profiles.
+- 2026-12-16 | spin_plate_v2 (Spin Plate v2, BB Bearing Turntable) | MECHANICAL | Scott printed the coupon: "Ring 2 was best" (0.05 mm ring side gap). Full size: 100 mm top, 48 x 6 mm BBs, 2-nick snug ring plus a 1-nick spare. Fit check all pass, 0 overlap assembled, mesh check passed, 0 supports, 67 g, 1h33m (PrusaSlicer). Queued Private with assembly card and 3 one-colour plates.
+- Lesson: four large parts don't fit one P1S plate with a prime tower. When each part is a single colour, give each colour its own plate: no swaps, no tower, and the profile still shows every colour.

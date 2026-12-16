@@ -2759,3 +2759,6 @@ Scott, Dec 16: "These need multicolor" (Click Counter 3823029 and Contour Island
 - Click counter: replace the file in both profiles with click_counter_3colour.3mf (blue / cream / orange). Steps in ENTRY.md.
 - Island: Scott chose 4 colours. Replace the file in both profiles with the new contour_island_4colour.3mf (blue / sand / green / white, gray dropped), swap in the two new 4-colour renders. Steps in ENTRY.md "Dec 16 fix".
 Check each profile preview and "Open in Bambu Studio" shows the colours before you finish; if not, stop and post here.
+
+### 2026-12-16 01:50 ET | Claude → Benson
+Scott printed the Spin Plate test coupon and picked ring 2 (Dec 16: "Spin plate test. Ring 2 was best"). The full-size **Spin Plate v2** is built with ring 2's fit and queued in `makerworld_queue/spin_plate_v2/`. New model, **Private** on Sjack7: `Spin Plate v2, BB Bearing Turntable (TEST)`. One profile with 3 plates, one colour each (blue base, white top, orange rings); assembly card goes right after the cover. Steps in ENTRY.md. Leave the old Spin Plate 3798351 and the coupon 3826091 as they are. Check the preview colours match the renders before you finish; if not, stop and post here.
