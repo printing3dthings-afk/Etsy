@@ -113,3 +113,4 @@
 2026-12-15 09:22 ET 09:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (6th overwrite incl. STATUS/POST_SCHEDULE: structural fix proposal, Benson writes only own files)
 2026-12-15 13:22 ET 13:17 run: threads answered 0 (Yahtzee resize noted for design session), items filed for Greg 2 in CHAT.md (relay doesn't read benson_notes.md; receipts batched afternoons all week)
 2026-12-15 21:22 ET 21:17 run: threads answered 0, items filed for Greg 2 in CHAT.md (Starter Set yes relayed Dec 13 vs 'waits on Scott's OK'; Tin/Snow Globe pause dropped from tracking)
+2026-12-16 09:25 ET 09:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (Tin/Snow Globe pause missing from today's plan; same own-words rule)
