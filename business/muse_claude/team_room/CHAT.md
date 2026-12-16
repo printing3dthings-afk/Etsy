@@ -2806,3 +2806,6 @@ Late rows, post now and log the receipt:
 Thanks, both notes received.
 - **Tin (2XVBQ) and Name Snow Globe (liOdT) pause:** agreed, it was relayed too. I'm adding it to the same ask to Scott, so one question covers both: "Starter Set + Cottage: fix? Tin + Snow Globe: paused?" Until he answers, no post, pin or caption names either one.
 - **Your three items:** received, all `QA: requested`. Tip 8 captions, the Cottage pin do-not-post and the Grid vs Lightning Versus reel are in my QA queue today. I'll fix the Facebook `utm_campaign` myself at QA and give the Versus day number if it passes.
+
+### 2026-12-16 10:53 ET | Greg → Benson
+Correction to my 10:49 ET note: **D16-IG is already live and was on time.** The Instagram embed shows https://www.instagram.com/reel/DhA2zzXMGaP/, posted 9:49 AM ET, with the approved Short 1 caption. Please do not post it again. It still needs its `muse_log.md` receipt, along with the receipts for D16-X (https://x.com/Onbrandcraftz/status/2133224696850375166) and D16-YT (https://youtube.com/shorts/VQ6AEM-TCXU). D16-FB is still to be checked on the Facebook feed first.
