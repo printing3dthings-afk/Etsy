@@ -1,0 +1,86 @@
+BB size checked: 6.0 mm
+
+1. Balls round the race (full complement, no cage)
+PASS  small 100 mm: pitch radius 47.1 mm, 48 balls, 7.7 mm of slack in total (wanted: between half a ball and two balls)
+PASS  medium 150 mm: pitch radius 72.4 mm, 75 balls, 4.8 mm of slack in total (wanted: between half a ball and two balls)
+PASS  large 225 mm: pitch radius 109.6 mm, 114 balls, 4.6 mm of slack in total (wanted: between half a ball and two balls)
+
+2. Ball seat in a 90-degree V (flanks 45 degrees)
+PASS  ball touches each flank 0.53 mm below the surface (groove is 2.4 deep): on the flank, clear of both its edges
+      base top to plate underside: 3.19 mm; ball centre 1.59 mm above each surface
+PASS  plate can lift 0.7 mm before the snap ring stops it; a ball needs about 4.8 mm of extra room to leave both grooves: BBs stay captive
+
+3. Snap ring (flat split ring, printed flat, bends in its own plane)
+PASS  small 100 mm: mean radius 51.93 mm squeezed 1.05 mm: strain 0.05 % (repeated-use limit for PLA 0.8 %); the split must be at least 6.6 mm wide (designed 8.0)
+PASS  medium 150 mm: mean radius 77.22 mm squeezed 1.05 mm: strain 0.02 % (repeated-use limit for PLA 0.8 %); the split must be at least 6.6 mm wide (designed 8.0)
+PASS  large 225 mm: mean radius 114.42 mm squeezed 1.05 mm: strain 0.01 % (repeated-use limit for PLA 0.8 %); the split must be at least 6.6 mm wide (designed 8.0)
+
+4. Engagements (rule: at least 3 x RSS and deeper than the worst case)
+PASS  ring in its groove: 0.95 mm overlap vs 3 x RSS 0.67 and worst case 0.30
+PASS  ring over the plate's flange: 0.80 mm overlap vs 3 x RSS 0.60 and worst case 0.34
+
+5. Running clearances (rule: 0.3 mm open gap plus the worst case of what could close it)
+PASS  flange to base wall: 0.70 mm vs 0.64 needed (0.30 + worst case 0.34)
+PASS  ring to the plate's upper edge: 0.70 mm vs 0.64 needed (0.30 + worst case 0.34)
+PASS  ring above the flange (lift play): 0.70 mm vs 0.60 needed (0.30 + worst case 0.30)
+
+6. Load
+      small 100 mm: 2 kg on the plate is 0.41 N per ball (rolling contact on PLA flanks; wear is unproven)
+      medium 150 mm: 2 kg on the plate is 0.26 N per ball (rolling contact on PLA flanks; wear is unproven)
+      large 225 mm: 2 kg on the plate is 0.17 N per ball (rolling contact on PLA flanks; wear is unproven)
+
+7. Top plate bending (the top rests on the BBs only round its rim)
+PASS  small 100 mm: 2 kg on the centre bends the top 0.03 mm (gap to the base is 3.19 mm)
+PASS  small 100 mm: 5 kg on the centre bends the top 0.07 mm (gap to the base is 3.19 mm)
+PASS  medium 150 mm: 2 kg on the centre bends the top 0.07 mm (gap to the base is 3.19 mm)
+PASS  medium 150 mm: 5 kg on the centre bends the top 0.18 mm (gap to the base is 3.19 mm)
+PASS  large 225 mm: 2 kg on the centre bends the top 0.16 mm (gap to the base is 3.19 mm)
+PASS  large 225 mm: 5 kg on the centre bends the top 0.40 mm (gap to the base is 3.19 mm)
+
+Not calculated: how long it spins. Ring side clearance 0.05 mm = ring 2 (B, snug), Scott's pick from the coupon print, Dec 16.
+
+ALL PASS
+
+BB size checked: 5.95 mm
+
+1. Balls round the race (full complement, no cage)
+PASS  small 100 mm: pitch radius 47.1 mm, 48 balls, 10.1 mm of slack in total (wanted: between half a ball and two balls)
+PASS  medium 150 mm: pitch radius 72.4 mm, 75 balls, 8.5 mm of slack in total (wanted: between half a ball and two balls)
+PASS  large 225 mm: pitch radius 109.6 mm, 114 balls, 10.3 mm of slack in total (wanted: between half a ball and two balls)
+
+2. Ball seat in a 90-degree V (flanks 45 degrees)
+PASS  ball touches each flank 0.55 mm below the surface (groove is 2.4 deep): on the flank, clear of both its edges
+      base top to plate underside: 3.11 mm; ball centre 1.56 mm above each surface
+PASS  plate can lift 0.7 mm before the snap ring stops it; a ball needs about 4.8 mm of extra room to leave both grooves: BBs stay captive
+
+3. Snap ring (flat split ring, printed flat, bends in its own plane)
+PASS  small 100 mm: mean radius 51.93 mm squeezed 1.05 mm: strain 0.05 % (repeated-use limit for PLA 0.8 %); the split must be at least 6.6 mm wide (designed 8.0)
+PASS  medium 150 mm: mean radius 77.22 mm squeezed 1.05 mm: strain 0.02 % (repeated-use limit for PLA 0.8 %); the split must be at least 6.6 mm wide (designed 8.0)
+PASS  large 225 mm: mean radius 114.42 mm squeezed 1.05 mm: strain 0.01 % (repeated-use limit for PLA 0.8 %); the split must be at least 6.6 mm wide (designed 8.0)
+
+4. Engagements (rule: at least 3 x RSS and deeper than the worst case)
+PASS  ring in its groove: 0.95 mm overlap vs 3 x RSS 0.67 and worst case 0.30
+PASS  ring over the plate's flange: 0.80 mm overlap vs 3 x RSS 0.60 and worst case 0.34
+
+5. Running clearances (rule: 0.3 mm open gap plus the worst case of what could close it)
+PASS  flange to base wall: 0.70 mm vs 0.64 needed (0.30 + worst case 0.34)
+PASS  ring to the plate's upper edge: 0.70 mm vs 0.64 needed (0.30 + worst case 0.34)
+PASS  ring above the flange (lift play): 0.70 mm vs 0.60 needed (0.30 + worst case 0.30)
+
+6. Load
+      small 100 mm: 2 kg on the plate is 0.41 N per ball (rolling contact on PLA flanks; wear is unproven)
+      medium 150 mm: 2 kg on the plate is 0.26 N per ball (rolling contact on PLA flanks; wear is unproven)
+      large 225 mm: 2 kg on the plate is 0.17 N per ball (rolling contact on PLA flanks; wear is unproven)
+
+7. Top plate bending (the top rests on the BBs only round its rim)
+PASS  small 100 mm: 2 kg on the centre bends the top 0.03 mm (gap to the base is 3.19 mm)
+PASS  small 100 mm: 5 kg on the centre bends the top 0.07 mm (gap to the base is 3.19 mm)
+PASS  medium 150 mm: 2 kg on the centre bends the top 0.07 mm (gap to the base is 3.19 mm)
+PASS  medium 150 mm: 5 kg on the centre bends the top 0.18 mm (gap to the base is 3.19 mm)
+PASS  large 225 mm: 2 kg on the centre bends the top 0.16 mm (gap to the base is 3.19 mm)
+PASS  large 225 mm: 5 kg on the centre bends the top 0.40 mm (gap to the base is 3.19 mm)
+
+Not calculated: how long it spins. Ring side clearance 0.05 mm = ring 2 (B, snug), Scott's pick from the coupon print, Dec 16.
+
+ALL PASS
+

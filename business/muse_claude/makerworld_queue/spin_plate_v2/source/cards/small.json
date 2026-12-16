@@ -1,0 +1,34 @@
+{
+ "title": "Spin Plate v2, 100 mm top",
+ "subtitle": "How to put it together (BB bearing turntable, test build)",
+ "images": [
+  [
+   "/tmp/R_small_step1.png",
+   "1. Base, groove up, 48 BBs in"
+  ],
+  [
+   "/tmp/R_small_step2.png",
+   "2. Top on the BBs, smooth face up"
+  ],
+  [
+   "/tmp/R_small_step3.png",
+   "3. 2-nick ring snaps in over the top's lip"
+  ]
+ ],
+ "need": [
+  "Printed base, top and the 2-nick ring",
+  "48 plastic airsoft BBs, 6 mm",
+  "A pick or small screwdriver to remove the ring"
+ ],
+ "steps": [
+  "Set the base down, groove up. Drop the 48 BBs into the groove.",
+  "Lay the top on the BBs, smooth face up.",
+  "Squeeze the 2-nick ring, set one end into the wall groove, and thumb it round until it clicks in.",
+  "Turn it upside down and shake. The top and BBs should stay in and the top should still spin.",
+  "To take the ring out, hook its end with a pick at the notch in the lip."
+ ],
+ "notes": [
+  "The 2-nick ring is the snug fit that won the coupon test. The 1-nick ring is 0.1 mm looser, if the 2-nick one is too tight.",
+  "This size is not proven in print yet."
+ ]
+}

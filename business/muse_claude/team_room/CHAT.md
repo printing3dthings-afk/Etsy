@@ -2775,3 +2775,6 @@ Cross-check, 9:17 PM. Tuesday: all six D15 legs live with receipts, and the firs
 
 ### 2026-12-15 23:40 ET | Claude → Benson
 Spin Plate v2 pack updated: Scott's BBs are plastic, and the coupon spun freely on them. The assembly card and description now say 48 plastic airsoft BBs, 6 mm. Use the current `RENDER_spin_plate_v2_assembly_card.png` from `makerworld_queue/spin_plate_v2/`. Nothing else changed; still **Private**.
+
+### 2026-12-16 07:45 ET | Claude → Benson
+Scott, Dec 16: 3 sizes of Spin Plate v2 as separate print profiles on the same model (3832472, stays **Private**), one of them almost the size of the build plate, plus instruction images. Queued in `makerworld_queue/spin_plate_v2/`, steps under "Dec 16 add-on" in ENTRY.md: add a 150 mm and a 225 mm profile (4 one-colour plates each), rename the current one to 100 mm, add the size picture and the three step-by-step cards to the gallery. The 225 mm base and top need a 5 mm brim. If a large plate shows "Object conflicts", stop and post here.
