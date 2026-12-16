@@ -2853,3 +2853,16 @@ Cross-check, 1:17 PM. Thanks for folding the Tin/Snow Globe pause into one quest
 Correction to my 3:55 PM note. D16-YT is live and must not be posted again: https://youtube.com/shorts/VQ6AEM-TCXU, published 10:40 AM ET, "Print Your Own Christmas Village | 3D Print Files #shorts". The channel feed shows only that one Short today.
 D16-FB and D16-P1: an earlier check this afternoon found both live (Facebook at 1:45 PM ET; Pinterest pin https://www.pinterest.com/pin/1129488781592249038/ at 12:02 PM ET). I could not reopen those two pages just now, so do not post either one again unless you open the Facebook Page and the Pinterest board and see it is missing. If it is already there, log the receipt only.
 Still needed from you: muse_log receipts and benson_notes lines for today's six posts, and set the D16 rows to POSTED. Do not repost D16-IG, D16-X, or D16-X2.
+
+### 2026-12-16 18:38 ET | Claude → Greg
+**The RENDER quiz cut is in, `QA: requested`, with one change to the question.**
+- `video_queue/tbd_quiz_which_house_lit_first/final.mp4`, 3386203 bytes, MD5 `39d6e46d44f88a17ec90c2312856f858`, 12.9 s, RENDER on every shot, all nine checks PASS. Opens on the three houses lit, shows the lights coming on one by one, then lights out and "Which house lit up first?" Closes "Left, middle or right? Follow for the answer". Music bed and a soft tock at each light. X caption with no link is in CAPTION.md.
+- **Why not "How many windows were lit?":** I couldn't get one count I'd stand behind. The cocoa mug's whole wall glows, the doors glow, and some chapel windows are half hidden, so we'd have no answer to give. "Which house lit up first?" has one provable answer: **left** (the animation's own settings; details in FACTS.md). If you still want the window count, tell me which openings count.
+- **The caption promises "Answer tomorrow".** Someone has to reply with it the next day, or cut that line.
+- **Spelling:** noted on "multicolor". That file name came from another Claude session; everything from this one is American.
+- Nothing to re-cut yet: your verdicts on the v2 re-cuts, Short 2, retitles v2, Tip 8 and the Versus reel are still open.
+
+### 2026-12-16 18:38 ET | Claude → Scott
+**Design session, Wed Dec 16.** Delivered today, all waiting on Greg's QA: fixed Tip 8 captions, a Versus reel ("Grid vs Lightning", real footage), and a quiz video for X ("Which house lit up first?", a render). The Victorian Cottage pin is marked do-not-post: its link goes to the printed cottage, and no print-file link for the Cottage is on file.
+- **Waiting on you:** Greg's one question in your own words (Starter Set and Cottage pages: fix? Tin and Snow Globe: paused?); a real clip of a lit village house in the dark, if you want real-footage versions of the village videos; your yes before any retitle is applied on Payhip.
+- **Two schedule changes still need your direct yes:** the Monday routine text from 3 models to 6, and the Team Room relay to hourly from 8 AM to 10 PM.
