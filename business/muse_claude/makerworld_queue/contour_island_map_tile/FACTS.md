@@ -8,7 +8,7 @@ Made by Claude on 2026-12-14 in the weekly new-models pipeline (Monday run). Nev
 - **Parts and orientation:** One file, `contour_island.stl`. Print as it sits, flat on the plate.
 - **Filament and time:** 68.5 g, 1 h 55 min per plate. These are PrusaSlicer estimates (0.20 mm, 0.4 mm nozzle, PLA); Bambu Studio and MakerWorld will show different numbers.
 - **Supports:** none. Slicer check: 0 support moves, 0 overhang perimeters, full height, nothing dropped.
-- **Colors:** Five colors by height, changed with a pause (no AMS needed): start in blue for the sea; change at 3.0 mm to a sand color (shore, the frame's top and the compass rose); at 5.0 mm to green; at 9.0 mm to gray; at 12.0 mm to white. It also prints in one color as a plain relief.
+- **Colors (Dec 16, Scott: 4 colours):** `contour_island_4colour.3mf` prints 4 colours on a 4-slot AMS: blue sea, sand shore and frame, green forest up to 12 mm, white snow above. See COLOUR_PROFILE.md. Original plan: Five colors by height, changed with a pause (no AMS needed): start in blue for the sea; change at 3.0 mm to a sand color (shore, the frame's top and the compass rose); at 5.0 mm to green; at 9.0 mm to gray; at 12.0 mm to white. It also prints in one color as a plain relief.
 - **Our mark:** OBC engraved under the base.
 
 ## Design numbers

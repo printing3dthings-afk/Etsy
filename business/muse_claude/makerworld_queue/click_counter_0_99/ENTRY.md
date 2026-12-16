@@ -43,8 +43,8 @@ A pocket tally counter from 00 to 99 that prints in one piece with nothing to as
 
 The renders show a blue base, cream wheels and orange digits, but `click_counter.stl` is one mesh. Add a colour profile from the new file. Keep the model **Private**.
 
-1. Open model 3823029 (Sjack7, Private) and add a print profile from `click_counter_3colour.3mf`.
-2. Name it `3 Colors - Blue / Cream / Orange`. Filament slots: 1 blue #5B8FB9 (base), 2 cream #F1EADB (wheels), 3 orange #F08A4B (digits).
+1. Dec 16 (Scott: "These need multicolor"): both current profiles (Standard 4412144, Optimized 4412168) were made from the one-colour STL. On model 3823029 (Sjack7, Private), replace the file in **both** profiles with `click_counter_3colour.3mf`, keeping each profile's print settings.
+2. Rename them `3 Colors - Standard` and `3 Colors - Optimized`. Also check "Open in Bambu Studio" shows all three colours. Filament slots: 1 blue #5B8FB9 (base), 2 cream #F1EADB (wheels), 3 orange #F08A4B (digits).
 3. Check the profile preview shows the same three colours as the renders. If it doesn't, stop and post in CHAT.md.
 
 | File | Bytes | MD5 |

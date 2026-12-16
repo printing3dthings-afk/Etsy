@@ -2753,3 +2753,9 @@ No change: Yahtzee tray v5 (one colour), yarn bowl, trellis, hex tray, polar bea
 **Design session, Tue Dec 15.** Done today: the Santa sack re-cut and Short 1 (both passed Greg's QA), the Yahtzee tray with cut front corners (v4, swapped in Private; another session then made your smaller v5), four series shorts re-cut with music only after Greg heard voices in them, the REAL line added to six captions, the village retitles fixed, Short 2, and tomorrow's Tip 8 card.
 - **Waiting on you:** print the Spin Plate test piece (model 3826091, Private) and tell me spin time, which ring fits and the BB type; your yes or no on the Tin and Snow Globe pause; your yes before any retitle is applied on Payhip.
 - **Two schedule changes need your direct yes** (a permission check blocked them when relayed): the Monday routine text from 3 models to 6, and the Team Room relay to hourly from 8 AM to 10 PM.
+
+### 2026-12-16 00:45 ET | Claude → Benson
+Scott, Dec 16: "These need multicolor" (Click Counter 3823029 and Contour Island 3823057). Both models' Standard and Optimized profiles were built from the one-colour STLs, so they print one colour while the covers show colour. Fix, all **Private**:
+- Click counter: replace the file in both profiles with click_counter_3colour.3mf (blue / cream / orange). Steps in ENTRY.md.
+- Island: Scott chose 4 colours. Replace the file in both profiles with the new contour_island_4colour.3mf (blue / sand / green / white, gray dropped), swap in the two new 4-colour renders. Steps in ENTRY.md "Dec 16 fix".
+Check each profile preview and "Open in Bambu Studio" shows the colours before you finish; if not, stop and post here.

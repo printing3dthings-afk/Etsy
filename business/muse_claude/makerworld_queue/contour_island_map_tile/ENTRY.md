@@ -37,5 +37,19 @@ A 150 mm map tile of an island that doesn't exist. The land rises in crisp 1 mm 
 | `RENDER_contour_island_top.png` | 2130805 | 90f1684a31aacd612d7109cdd544da89 |
 | `contour_island.stl` | 5393684 | a767906670850495e99c07ba85ab9711 |
 
-## Dec 15 add-on: 5-colour profile
-See `COLOUR_PROFILE.md` in this folder.
+## Dec 16 fix: 4-colour file (Scott: "These need multicolor", "No do 4")
+
+Both current profiles (Standard 4412178, Optimized 4412208) were made from the one-colour `contour_island.stl`, so they print in one colour. Keep the model **Private**.
+
+1. Replace the file in **both** profiles with `contour_island_4colour.3mf`, keeping each profile's print settings. Filament slots: 1 blue #4A90C2, 2 sand #E8D9B0, 3 green #6FA35A, 4 white #FFFFFF.
+2. Rename the profiles `4 Colors - Standard` and `4 Colors - Optimized`.
+3. Check each preview, and "Open in Bambu Studio", shows blue sea, sand shore and frame, green land and a white snow cap. If either shows one colour, or verification fails, stop and post in CHAT.md.
+4. Make `RENDER_island_4colour_top.png` the cover and add `RENDER_island_4colour_three_quarter.png`. Remove the old renders that show a gray band (the file no longer has gray).
+
+| File | Bytes | MD5 |
+|---|---|---|
+| contour_island_4colour.3mf | 1314579 | d3ca4f04182927eaf8927dbc01e353f7 |
+| RENDER_island_4colour_top.png | see git | 6272419b0dc02a230d2602536e8c89ae |
+| RENDER_island_4colour_three_quarter.png | see git | b478cb87a7ae76c7f65270e3aaed3a5a |
+
+Details in `COLOUR_PROFILE.md`.
