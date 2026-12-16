@@ -2,13 +2,22 @@
  "title": "Spin Plate v2 (BB bearing turntable)",
  "subtitle": "How to put it together (test build)",
  "images": [
-  ["/mnt/project-files/model_pipeline/2026-12-16/spin_plate_v2/out/RENDER_spin_plate_v2_parts.png", "The parts as they print: base, top, 2 rings"],
-  ["/mnt/project-files/model_pipeline/2026-12-16/spin_plate_v2/out/RENDER_spin_plate_v2_cutaway.png", "Cut through: BBs in the groove, ring over the top's lip"],
-  ["/mnt/project-files/model_pipeline/2026-12-16/spin_plate_v2/out/RENDER_spin_plate_v2_assembled.png", "Put together"]
+  [
+   "/home/claude/etsy/business/muse_claude/makerworld_queue/spin_plate_v2/RENDER_spin_plate_v2_parts.png",
+   "The parts as they print: base, top, 2 rings"
+  ],
+  [
+   "/home/claude/etsy/business/muse_claude/makerworld_queue/spin_plate_v2/RENDER_spin_plate_v2_cutaway.png",
+   "Cut through: BBs in the groove, ring over the top's lip"
+  ],
+  [
+   "/home/claude/etsy/business/muse_claude/makerworld_queue/spin_plate_v2/RENDER_spin_plate_v2_assembled.png",
+   "Put together"
+  ]
  ],
  "need": [
   "Printed base, top and the 2-nick ring",
-  "48 steel BBs, 6 mm",
+  "48 plastic airsoft BBs, 6 mm (what the test print used)",
   "A pick or small screwdriver to remove the ring"
  ],
  "steps": [

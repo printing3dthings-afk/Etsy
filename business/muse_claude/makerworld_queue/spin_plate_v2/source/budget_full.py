@@ -13,7 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
 from mechanism_budget import PROCESS, engagement, stack  # noqa: E402
 
-BALL = 6.0                      # nominal; airsoft BBs are commonly sold as 5.95 mm (to confirm with Scott's bag)
+BALL = 6.0                      # nominal; Scott uses plastic airsoft BBs (Dec 16), usually sold as 5.95 mm: set BALL = 5.95 to check that size
 V_HALF_ANGLE = 45.0             # race flanks, degrees from vertical
 D = dict(groove_depth=2.4, ring_t=1.2, ring_w=2.35, groove_h=1.6, groove_d=1.0, ring_side_clear=0.05,
          flange_over=0.8, wall_clear=0.7, lift_play=0.7)

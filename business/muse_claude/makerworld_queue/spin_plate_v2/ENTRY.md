@@ -23,7 +23,7 @@ This is a **new, separate** upload. Do **not** touch the old Spin Plate **379835
 A 100 mm turntable that rolls on 6 mm BBs. The BBs run between a groove in the base and one under the top, and a snap ring keeps the top and BBs in, so it stays one piece.
 
 - Three plates, one colour each: base, top (prints top face down for a smooth top) and two snap rings. The 2-nick ring is the snug fit; the 1-nick ring is a looser spare.
-- Needs forty-eight 6 mm BBs (not included).
+- Needs forty-eight 6 mm plastic airsoft BBs (not included). The test piece spun freely on them.
 - No supports. About 67 g of PLA, about 1.5 h in a PrusaSlicer check.
 - Our mark: OBC engraved under the base.
 - Designed with AI (Claude) for OnBrandCraftz. TEST: not yet printed at full size; images are renders.
@@ -34,9 +34,9 @@ A 100 mm turntable that rolls on 6 mm BBs. The BBs run between a groove in the b
 
 | File | Bytes | MD5 |
 |---|---|---|
-| `FACTS.md` | 2180 | c69f9aa9484bc14051ea9f5e8c9c31aa |
+| `FACTS.md` | 2477 | 68acce8b8fed0843ab35da9b39e8352f |
 | `RENDER_spin_plate_v2_assembled.png` | 1490267 | 0cd6d435c3da5e60e6bda86a79807558 |
-| `RENDER_spin_plate_v2_assembly_card.png` | 822795 | 73f87a1244353bb5dda28b516257ffab |
+| `RENDER_spin_plate_v2_assembly_card.png` | 825760 | 503ff775a3ac6f2f970dad3b34a5377d |
 | `RENDER_spin_plate_v2_base_bottom_OBC.png` | 1153201 | 4a184ce8786b71a3b77bfc6e6e64bd5f |
 | `RENDER_spin_plate_v2_cutaway.png` | 1196958 | 52f58eed4a58e2caa67a54d94720976c |
 | `RENDER_spin_plate_v2_parts.png` | 1500421 | d932990f44fb46f75f57de19ef255ed8 |

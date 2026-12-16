@@ -11,7 +11,7 @@ The full-size remake of the Spin Plate. The old Spin Plate (MakerWorld 3798351) 
 - OBC engraved under the base, reads the right way when you turn the base over.
 - Colours in the renders and the 3MF files: base blue #5B8FB9, top white #FFFFFF, both rings orange #F08A4B. One plate per colour, so no filament swaps and no prime tower.
 - Print checks Dec 16: mesh check PASSED (4 bodies); PrusaSlicer P1S 0.20 mm PLA: 0 support moves, 0 overhang perimeters, full height. All parts about 67 g, about 1 h 33 min (PrusaSlicer estimate).
-- Needs 48 BBs, 6 mm (not printed).
+- Needs 48 BBs, 6 mm (not printed). Plastic airsoft BBs: Scott's coupon used plastic BBs and its top spun freely (Scott, Dec 16: "Yes spins freely. Plastic"). The fit check also passes with BBs at 5.95 mm, the size airsoft BBs are usually sold as (`source/budget_full_output.txt`, second run).
 - Images are RENDERS. Not printed yet at full size.
 
-Not known until it is printed: whether the 0.05 mm ring fit holds at about twice the coupon's diameter, and how freely it spins under a load. Not claimed: steel vs plastic BBs (Scott hasn't said which he has); any printer but the P1S.
+Not known until it is printed: whether the 0.05 mm ring fit holds at about twice the coupon's diameter, and how freely it spins under a load. Not claimed: how much weight it carries (2 kg is only 0.41 N per BB, but wear on plastic BBs is unproven); any printer but the P1S.
