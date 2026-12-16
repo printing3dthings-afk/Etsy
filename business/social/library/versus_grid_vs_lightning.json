@@ -1,0 +1,77 @@
+{
+ "name": "versus_grid_vs_lightning",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "openscad_models/test_prints/infill_sampler/real/03_black_boxes_off_plate_clip.mov",
+   "start": 3.4,
+   "dur": 2.8,
+   "label": "REAL",
+   "mute": true,
+   "focus_y": 0.3,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.8,
+     "text": "Grid vs\nLightning",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/versus_grid_vs_lightning/grid_box.jpg",
+   "dur": 2.7,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.7,
+     "text": "Grid infill, set to 15%",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/versus_grid_vs_lightning/lightning_box.jpg",
+   "dur": 2.5,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.5,
+     "text": "Lightning infill, also 15%",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/versus_grid_vs_lightning/both_boxes.jpg",
+   "dur": 3.3,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.3,
+     "text": "Our slice: lightning used\n41% less plastic",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/infill_sampler/real/03_black_boxes_off_plate_clip.mov",
+   "start": 3.4,
+   "dur": 2.6,
+   "label": "REAL",
+   "mute": true,
+   "focus_y": 0.3,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "Which infill\ndo you run?",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}
