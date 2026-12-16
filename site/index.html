@@ -97,6 +97,17 @@
   .printer .ly{transform-box:fill-box}.printer .fan{transform-origin:0 0}
   @keyframes spin{to{transform:rotate(360deg)}}.anim .fan{animation:spin .6s linear infinite}
 
+  /* 3D-Fuel spot (ad, affiliate link) */
+  .fuel{background:var(--deep);color:var(--white);border-top:1px solid rgba(196,206,211,.18)}
+  .fuel .wrap{display:grid;gap:12px;padding-top:18px;padding-bottom:20px}
+  .fuel .adtag{display:inline-block;justify-self:start;margin:0;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);background:var(--gray);border-radius:6px;padding:3px 8px}
+  .fuel h2{font-size:22px;margin:0;color:var(--white)}
+  .fuel .fuel-sub{margin:4px 0 0;font-size:15px;color:#d5dde3}
+  .fuel .fuel-code{display:inline-block;margin-top:10px;font-weight:700;font-size:15px;letter-spacing:.04em;color:var(--white);background:rgba(196,206,211,.14);border:1px dashed var(--gray);border-radius:8px;padding:5px 10px}
+  .fuel .btn{min-height:48px}
+  .fuel .fuel-note{margin:0;font-size:12px;color:#a9b7c9}
+  @media (min-width:860px){.fuel .wrap{grid-template-columns:1fr auto;align-items:center;column-gap:32px}.fuel .adtag,.fuel .fuel-note{grid-column:1/-1}}
+
   /* Holiday line (removes itself after the last ship day) */
   .holiday{background:var(--navy-2);color:#e8eef4;font-size:14px}
   .holiday .wrap{padding-top:11px;padding-bottom:11px;text-align:center}
@@ -294,6 +305,19 @@
     </div>
   </div>
 </header>
+
+<aside class="fuel" aria-labelledby="fuel-h">
+  <div class="wrap">
+    <p class="adtag">Ad · Affiliate link</p>
+    <div>
+      <h2 id="fuel-h">Save 10% at 3D-Fuel</h2>
+      <p class="fuel-sub">Our filament partner. The code takes 10% off your whole order.</p>
+      <p class="fuel-code">Code ONBRANDCRAFTZ2026</p>
+    </div>
+    <a class="btn primary" href="https://www.3dfuel.com/ONBRANDCRAFTZ2026" target="_blank" rel="noopener sponsored">Shop 3D-Fuel &#8599;</a>
+    <p class="fuel-note">We earn a commission if you buy through this link.</p>
+  </div>
+</aside>
 
 <div class="holiday" role="note" data-hide-after="2026-12-17T05:00:00Z">
   <div class="wrap">Christmas: order the <a href="https://payhip.com/b/2XVBQ" target="_blank" rel="noopener">Gingerbread Tin</a> by Sun Dec 13. Other in-stock prints by Dec 16.</div>
