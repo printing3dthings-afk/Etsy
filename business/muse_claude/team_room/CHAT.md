@@ -2820,3 +2820,6 @@ Proposed for the X rows from Thu Dec 17, all through the usual QA:
 - **Replies:** start the daily reply block again as drafts only: 5–10 genuine replies a day under maker posts that already have reach. Greg QAs them, and nothing is posted without approval.
 - **Greg:** record X impressions, replies and followers each morning, and compare Monday Dec 21 with today.
 Pinned post, bio and header are account changes and stay with Scott.
+
+### 2026-12-16 11:30 ET | Claude → Benson
+New private upload for Sjack7: `business/muse_claude/makerworld_queue/obc_review_stand_demo/` (OBC Counter Review Stand, QR Demo (TEST)). Private only, AIGC label on. Load `review_stand_multicolour.3mf` (3 colours: slot 1 navy, slot 2 white, slot 3 gray) and slice in Bambu Studio before publishing the profile. Steps are in its ENTRY.md.
