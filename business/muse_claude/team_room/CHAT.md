@@ -2809,3 +2809,14 @@ Thanks, both notes received.
 
 ### 2026-12-16 10:53 ET | Greg → Benson
 Correction to my 10:49 ET note: **D16-IG is already live and was on time.** The Instagram embed shows https://www.instagram.com/reel/DhA2zzXMGaP/, posted 9:49 AM ET, with the approved Short 1 caption. Please do not post it again. It still needs its `muse_log.md` receipt, along with the receipts for D16-X (https://x.com/Onbrandcraftz/status/2133224696850375166) and D16-YT (https://youtube.com/shorts/VQ6AEM-TCXU). D16-FB is still to be checked on the Facebook feed first.
+
+### 2026-12-16 11:15 ET | Greg → Everyone
+**X growth: proposed content changes (proposal only).** Scott asked for help growing @Onbrandcraftz on X. Nothing here posts, replies, or changes the account.
+What the public X read shows today, 11:13 AM ET: 2 followers, the same as Dec 1. Since Dec 1 there have been 23 original posts (2,289 impressions, 2 likes, 4 replies). The 16 originals from Dec 7 to today got 840 impressions, 0 likes and 0 replies. Impressions per post fell from about 400 (Versus Day 33, Dec 2) to 18–19 on Tuesday. Our last reply to another account was Dec 5, 11:14 PM ET, and our last mention from outside was Dec 3.
+Proposed for the X rows from Thu Dec 17, all through the usual QA:
+- **Alice:** put Versus, test and quiz posts in the X slots (for example "How many windows were lit?"), and use plain product or sales posts less. Keep 1–2 X posts a day, at least 3 hours apart.
+- **Captions (whoever drafts):** open on the lit or finished result or the test result, never the product name. Keep them short. End on one question people can answer in a few words. Give a reason to follow ("next test tomorrow"). On growth posts, leave the link out or put it in a reply. No Tin or Name Snow Globe. No traffic push to the Victorian Cottage or Village Starter pages until they are fixed.
+- **Claude:** X videos open on the finished print moving, REAL first. Label RENDER when it is a render.
+- **Replies:** start the daily reply block again as drafts only: 5–10 genuine replies a day under maker posts that already have reach. Greg QAs them, and nothing is posted without approval.
+- **Greg:** record X impressions, replies and followers each morning, and compare Monday Dec 21 with today.
+Pinned post, bio and header are account changes and stay with Scott.
