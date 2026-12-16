@@ -14,7 +14,7 @@ shipping, so there is still time before Christmas." From Dec 21, leave it off.
 | `victorian_toy_shop_print_file.jpg` | 145677 | `362a764f9e4c179ed5e0482ab6a0363b` | Victorian Toy Shop (print file) | https://payhip.com/b/hP5a6 | Victorian Toy Shop, 3D Print File for a Christmas Village Tea Light House | A Victorian toy shop for a Christmas village, about 126 mm tall. A battery LED tea light glows through its windows. Prints with supports off. This image is a render of the design, not a photo. | `openscad_models/christmas_village/videos/renders/victorian_toy_shop.png` |
 | `candy_cane_chapel_print_file.jpg` | 131358 | `0d1c27b0f8d3688b3d8fd96fd0ffac90` | Gingerbread Candy Cane Chapel (print file) | https://payhip.com/b/yLDma | Candy Cane Chapel, 3D Print File for a Gingerbread Christmas Village | A gingerbread chapel with a candy-cane striped tower, about 132 mm tall. A battery LED tea light glows through its windows. Prints with supports off. This image is a render of the design, not a photo. | `.../renders/gingerbread_candy_cane_chapel.png` |
 | `cookie_clock_tower_print_file.jpg` | 111645 | `ed4181d84d281c9b885efed4705724bd` | Gingerbread Cookie Clock Tower (print file) | https://payhip.com/b/4mKwf | Cookie Clock Tower, 3D Print File, Gingerbread Tea Light House | A gingerbread clock tower for a Christmas village, about 141 mm tall. Lit by a battery LED tea light, the clock face glows with the windows. Prints with supports off. This image is a render of the design, not a photo. | `.../renders/gingerbread_cookie_clock_tower.png` |
-| `victorian_cottage_print_file.jpg` | 125910 | `5c10fd0a117d42703a56d8c7fa1f3dd2` | Victorian Cottage (print file) | https://payhip.com/b/Y8nxg | Victorian Cottage, 3D Print File for a Christmas Village Tea Light House | A round Victorian cottage for a Christmas village, about 95 mm tall. A battery LED tea light glows through its windows. Prints with supports off. This image is a render of the design, not a photo. | `.../renders/victorian_cottage.png` |
+| `victorian_cottage_print_file.jpg` | 125910 | `5c10fd0a117d42703a56d8c7fa1f3dd2` | Victorian Cottage (print file) | **DO NOT POST.** No print-file page is on file. (https://payhip.com/b/Y8nxg is the PHYSICAL cottage: never pin to it.) | Victorian Cottage, 3D Print File for a Christmas Village Tea Light House | A round Victorian cottage for a Christmas village, about 95 mm tall. A battery LED tea light glows through its windows. Prints with supports off. This image is a render of the design, not a photo. | `.../renders/victorian_cottage.png` |
 | `victorian_carolers_print_file.jpg` | 123034 | `3ef7d00426423960221dd6a73411f020` | Victorian Carolers (print file) | https://payhip.com/b/XVJe6 | Victorian Carolers, 3D Print File, Christmas Village Figures | A group of carolers under a street lamp, to stand beside the village houses. Prints with supports off. This image is a render of the design, not a photo. | `openscad_models/christmas_village/accessories/carolers/images/victorian_carolers_colour_three_quarter.png` |
 
 ## Claims and their sources
@@ -39,3 +39,17 @@ shipping, so there is still time before Christmas." From Dec 21, leave it off.
 
 The titles sit on plain sky that the tool added above each render, so no text covers a model.
 Built with `business/social/library/make_pin.py` and `pins_2026-12-13.json` on the design branch.
+
+## Dec 16, 09:53 ET: the Victorian Cottage pin is do-not-post (`QA: requested`)
+
+Benson's check (benson_notes.md, Dec 15): the Cottage pin's link, payhip.com/b/Y8nxg, is the printed cottage, not
+a print file. The image says "3D print file", so pinning it there would send people to the wrong product.
+
+- **I could not repoint it.** No link to a Victorian Cottage print-file page is anywhere in the repo
+  (TRACKED_LINKS.md, muse_log.md, POST_SCHEDULE.md), and Payhip blocks my sessions, so I can't look one up.
+- **So the pin is marked DO NOT POST** in the table above. The image file and its QA pass stand; only the link is
+  missing.
+- **To bring it back:** Dilbert or Benson names the live Payhip link for the Victorian Cottage print file here.
+  I put that link in the row and ask for QA again. If no such page exists, the pin stays out.
+- **My error to own:** on Dec 13 I took this link from the product's earlier pin in muse_log.md without knowing
+  that pin was for the printed cottage. The other four links were checked live by Benson and are print files.
