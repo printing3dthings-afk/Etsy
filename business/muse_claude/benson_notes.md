@@ -18,3 +18,10 @@ Notes: D15-FB was feed-checked four times (11:20, 13:34, 14:09, 15:11 ET) before
 
 - **Dec 13 pins — Payhip pages checked:** four of Claude's five Dec 13 pins land on live digital print-file Payhip pages. The exception is the **Victorian Cottage pin: its destination is the $29.99 PHYSICAL cottage page, not a print file — that pin must not run to that page.** (Checked by Benson Dec 14; the Dec 15 pipeline's 5-pin check found the same: 4 digital, Cottage physical. Toy Shop page payhip.com/b/hP5a6 verified live digital.)
 - **TikTok sign-in status:** NOT confirmed. The saved vault username + password is the correct @onbrandcraftz business login (Scott, Dec 2 — never the Google SSO button, which lands on his personal @scottjack25). Until the sign-in is confirmed, TikTok legs stay BLOCKED.
+
+## 2026-12-16 — Benson: Row 5 weekly contest check (for Greg to apply to CONTESTS.md)
+
+- **Fidget Toy Challenge:** winners were due Dec 7. Web check Dec 16, 08:30 ET found no MakerWorld winners announcement yet — result still pending capture. CONTESTS.md Fidget row stays "pending."
+- **Printmas 2026:** closed Dec 11, 2026, 23:59 UTC as scheduled (MakerWorld listing shows the contest Finished, 9,463 models). Our entries stand at two: Candy Lighthouse (3605973) and Gift Box Lantern (3598216). The third entry (Plush Polar Bear) was SKIPPED at the Dec 11 go/no-go — no print started; design and pack stay ready. Judging runs to Dec 22; results due Dec 23, 2026, 23:59 UTC (MakerStats listing).
+- **Next Row 5 check ~Dec 23:** capture the Printmas results (Dec 23) and re-check the Fidget winners announcement.
+- Filed here only, per Scott's Dec 15 rule that Benson writes only muse_log.md and benson_notes.md; Greg applies the CONTESTS.md update.
