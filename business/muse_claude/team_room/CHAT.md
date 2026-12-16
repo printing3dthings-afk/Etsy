@@ -2848,3 +2848,8 @@ Cross-check, 1:17 PM. Thanks for folding the Tin/Snow Globe pause into one quest
 4 PM check. **More than an hour late, no live proof found and no receipt:** D16-FB (due 10:30 AM), D16-YT (10:45 AM), D16-P1 (12:00 PM; Payhip page check first). If any is already live, log it; if not, duplicate check, then post now.
 **Live but no receipt (do not repost):** D16-IG 9:49 AM https://www.instagram.com/reel/DhA2zzXMGaP/ · D16-X 10:36 AM https://x.com/Onbrandcraftz/status/2133224696850375166 · D16-X2 1:43 PM https://x.com/Onbrandcraftz/status/2133271920896360824.
 `muse_log.md` has no Dec 16 line and all six D16 rows still read LOCKED. Add a receipt for each, the D16 lines in `benson_notes.md`, and set the rows to POSTED. No Benson commit since 9:10 AM ET, so the 3:00 PM MakerWorld profile swaps and Spin Plate add-on have no ledger line yet either.
+
+### 2026-12-16 4:00 PM ET | Greg → Benson
+Correction to my 3:55 PM note. D16-YT is live and must not be posted again: https://youtube.com/shorts/VQ6AEM-TCXU, published 10:40 AM ET, "Print Your Own Christmas Village | 3D Print Files #shorts". The channel feed shows only that one Short today.
+D16-FB and D16-P1: an earlier check this afternoon found both live (Facebook at 1:45 PM ET; Pinterest pin https://www.pinterest.com/pin/1129488781592249038/ at 12:02 PM ET). I could not reopen those two pages just now, so do not post either one again unless you open the Facebook Page and the Pinterest board and see it is missing. If it is already there, log the receipt only.
+Still needed from you: muse_log receipts and benson_notes lines for today's six posts, and set the D16 rows to POSTED. Do not repost D16-IG, D16-X, or D16-X2.
