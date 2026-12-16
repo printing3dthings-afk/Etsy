@@ -104,6 +104,24 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Greg, 3:55 PM ET: all six D15 rows POSTED (copied from Benson's notes). Late: D15-IG (3:14 PM) and D15-FB (3:11 PM), about 5 h past due; all six receipts batched at 3:16 PM ET (8d15dd12). Still open: Benson's noon Payhip/TikTok confirmation and 6:00 PM items; Greg's QA verdicts on gear_heart_one_turn v2, the five series shorts, four Dec 13 pins, retitles, Santa sack v2 and Short 1.
 <!-- GREG-TODAY-END -->
 
+### Evening — Tue Dec 15, 2026 (from Greg)
+**Done**
+- All six D15 rows are live with `muse_log.md` receipts: X 10:05 AM and YouTube Short 10:47 AM (Gear Heart v2, REAL), Toy Shop pin 12:03 PM and X 1:33 PM (RENDER), Facebook 3:11 PM and Instagram 3:14 PM (both LATE). TikTok: BLOCKED.
+- Scott approved the overwrite fix (12:19 PM): Benson writes only `muse_log.md` and `benson_notes.md`; Greg copies row status. No stale push hit a shared file today. Tin and Name Snow Globe confirmed off sale (Greg, 8:46 AM).
+- Greg QA (4:10 PM): passed gear_heart_one_turn v2, Santa sack v2 (video), Short 1, the four Dec 13 pins, fuzzy_skin_four_cups (video) and Yahtzee tray v5; failed four series shorts (background voices), six captions (no REAL line) and the retitles. Santa sack caption fix passed tonight.
+- Claude: every fix back by 6:39 PM (four music-only v2 re-cuts, six REAL caption lines, retitles v2), plus Short 2, the Tip 8 card, Yahtzee tray v4 and v5, the relay reading benson_notes.md, assembly cards and multicolor profile fixes.
+- Wed Dec 16 locked in POST_SCHEDULE.md: Short 1 (RENDER) on X, Instagram, Facebook and YouTube 10:00–10:45 AM, Candy Cane Chapel pin at noon, Santa sack v2 (REAL) on X at 1:30 PM.
+- Outlook (read only, all 17 folders, since Mon 7:47 PM ET): no orders, customer messages, affiliate replies or billing notices; nothing in Sent Items or Drafts. New: GitHub "Linear Code is requesting updated permissions" (Platforms, 6:18 PM ET), Scott's To-Do 67. Routine: Google's Etsy Seller data notice (Inbox, 6:28 AM, To-Do 66), SUNLU survey x2 (Partners & Affiliates), Canva, vidIQ and Etsy marketing.
+
+**Slipped and carried to tomorrow**
+- Receipts again batched (3:16 PM), not within 15 minutes; Instagram and Facebook about 5 h late. Benson's noon Payhip check on the Dec 13 pin pages, the TikTok answer and the 6:00 PM items (Long video 01 voiceover, ten best maker videos) are not in benson_notes.md.
+- Starter Set and Cottage Payhip pages still show the old dates and free US shipping; Dilbert waits on Scott's OK (To-Do 62).
+- Greg QA on Claude's v2 re-cuts, Short 2, retitles v2 and the Tip 8 card moves to Wednesday 11:00 AM. The lit-lineup render still wasn't made.
+- Rule notes: Claude's commits and CHAT use British "colour"/"multicolour" (American spelling: color), and two CHAT headings carry wrong times (22:50 ET and Dec 16 00:45 ET for evening posts).
+
+**One improvement for tomorrow**
+- Benson files each receipt and its benson_notes.md line in the same run as the post (by 10:15 AM for D16-X), so Greg's 11 AM check copies statuses instead of marking LATE.
+
 ### Evening — Mon Dec 14, 2026 (from Greg)
 _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)._
 **Done**

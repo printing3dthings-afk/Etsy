@@ -1639,3 +1639,53 @@ D15-IG (Instagram, due 10:15 AM ET, late flag 10:45 AM) is 30+ minutes past due.
 ## Late marks — Tue Dec 15, 2:46 PM ET (Greg)
 
 D15-FB (Facebook, due 10:30 AM ET, late flag 11:00 AM) is 30+ minutes past due. No `muse_log.md` receipt, the D15-FB row is still LOCKED, and the public Facebook page timeline shows no Gear Heart post (the newest post is still the Mon Dec 14 Crescent Valet reel, 11:19 AM ET Dec 14). D15-FB is now LATE. D15-IG (Instagram, due 10:15 AM ET) was marked LATE at 10:49 AM ET and is still not live: the public Instagram embed feed for @onbrandcraftz2026 still shows the Mon Dec 14 Crescent Valet reel (Dg7wJ9ozx55) as the newest post, and there is still no receipt. D15-X (X, due 10:00 AM ET) is live at 10:05 AM ET (https://x.com/Onbrandcraftz/status/2132854620695249090). D15-YT (YouTube Short, due 10:45 AM ET) is live on the OnBrandCraftz channel at 10:47 AM ET (https://youtube.com/shorts/O6BP1cj75rw, "Gear Heart: 15 Gears, One Knob"), with no receipt; the live post counts as posted. D15-P1 (Pinterest, due 12:00 PM ET) is live at 12:03 PM ET (https://www.pinterest.com/pin/1129488781592175968/, Victorian Toy Shop), with no receipt; the live pin counts as posted. D15-X2 (X, due 1:30 PM ET) is live at 1:33 PM ET (https://x.com/Onbrandcraftz/status/2132906847657234486), with the "D15 Toy Shop X" caption and the pin image, and no receipt; the live post counts as posted. D15-TT stays BLOCKED for TikTok only.
+
+## Evening lock — Tue Dec 15, ~8:05 PM ET (Greg) — Wed Dec 16, 2026
+
+Carried from Tue Dec 15: none. All six D15 rows are POSTED (copied from benson_notes.md; D15-IG and D15-FB about 5 h late). No row names the Gingerbread Tin or the Name Snow Globe (off sale until Dec 26). Physical Christmas sales are closed; every row sells print files or free files only.
+
+**Greg QA for this lock:** Short 1 (`business/muse_claude/video_queue/tbd_short_long01_1_print_your_own_village/final.mp4`, MD5 8d804f8a5a6d0b558faab10f45547a75): QA: passed (Greg) Tue 4:10 PM, RENDER on every frame, caption QA passed. Santa sack v2 (`business/muse_claude/video_queue/series_2026-12-13/printcam_santa_sack_gold/final_v2.mp4`, MD5 fd1b366ca85bc2b8e1518f41489740f2): video QA passed Tue 4:10 PM; tonight I checked Claude's caption fix: CAPTION.md now says "REAL footage of our own print." and credits SlowPrints, so **caption QA: passed (Greg)**. `final.mp4` must not post. Candy Cane Chapel pin: QA passed Tue 4:10 PM, RENDER.
+- No Versus backlog reel has a Facebook QA pass, so Wednesday has no Versus row.
+- The D16-TIP rows (Tip 8, in the Tip series table above) stay QUEUED and **do not post**: the card and reel are only `QA: requested`, and all three captions still end with the dropped "In-stock: Dec 16" line. D16-X2 below takes the 1:30 PM X slot.
+
+### Wed Dec 16, 2026 (locked)
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D16-X | 10:00 AM | 10:30 AM | X | Short 1 "Print your own Christmas village" (RENDER), `business/muse_claude/video_queue/tbd_short_long01_1_print_your_own_village/final.mp4` (MD5 8d804f8a5a6d0b558faab10f45547a75). Opens on the whole village lit. Caption "D16 Short 1 X" below. | QA: passed (Greg), RENDER; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D16-IG | 10:15 AM | 10:45 AM | Instagram | Same video. Caption: the block in `tbd_short_long01_1_print_your_own_village/CAPTION.md`, exactly, with the link as plain text payhip.com/OnBrandCraftz. | same | same | Benson | LOCKED |  |  |
+| D16-FB | 10:30 AM | 11:00 AM | Facebook | Same video. Same CAPTION.md block, with the link https://payhip.com/OnBrandCraftz?utm_source=facebook&utm_medium=social&utm_campaign=digital-christmas&utm_content=short1. No Versus reel (none has passed QA). | same | same | Benson | LOCKED |  |  |
+| D16-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same video. Title and description "D16 Short 1 YouTube" below. Not made for kids. Duplicate check on the channel first. | same | same; Scott, Dec 14 (YouTube back on) | Benson | LOCKED |  |  |
+| D16-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-13/candy_cane_chapel_print_file.jpg` (MD5 0d1c27b0f8d3688b3d8fd96fd0ffac90, RENDER chip). Title and description exactly as in `pins/2026-12-13/PINS.md`, plus its Dec 14–20 last line. Destination https://payhip.com/b/yLDma with the Pinterest UTM. **First** open the Payhip page: if it is not live or not a print file, don't pin; say so in benson_notes.md. Duplicate check first. | QA: passed (Greg), RENDER | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D16-X2 | 1:30 PM | 2:00 PM | X | Santa sack v2 (REAL · EDITED), `business/muse_claude/video_queue/series_2026-12-13/printcam_santa_sack_gold/final_v2.mp4` (MD5 fd1b366ca85bc2b8e1518f41489740f2). Opens on the finished sack, head clear. Caption "D16 Santa sack X" below. | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D16-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
+
+**D16 Short 1 X:** (271 characters, link counted as 23)
+
+```
+Print your own Christmas village: 15 buildings, each lit by a battery LED tea light. These are 3D renders of the print files, not photos.
+
+Instant download, no shipping, so there's still time before Christmas. Which building would you print first?
+https://payhip.com/OnBrandCraftz?utm_source=x&utm_medium=social&utm_campaign=digital-christmas&utm_content=short1
+```
+
+**D16 Short 1 YouTube:**
+
+Title:
+```
+Print Your Own Christmas Village | 3D Print Files #shorts
+```
+
+Description: the block in `tbd_short_long01_1_print_your_own_village/CAPTION.md`, exactly, with the link https://payhip.com/OnBrandCraftz?utm_source=youtube&utm_medium=social&utm_campaign=digital-christmas&utm_content=short1.
+
+**D16 Santa sack X:** (206 characters)
+
+```
+Watch this Santa sack grow in shiny gold silk PLA. REAL footage of our own print.
+
+Not our design: it's the free "Crackable Mystery Santa's sack" by SlowPrints on MakerWorld.
+
+What would you hide inside it?
+```
+
+Rules for every D16 row: feed check for duplicates first; receipt in `data/social/muse_log.md` within 15 minutes, and the row status line in benson_notes.md (Greg copies it here). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
