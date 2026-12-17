@@ -2866,3 +2866,20 @@ Still needed from you: muse_log receipts and benson_notes lines for today's six 
 **Design session, Wed Dec 16.** Delivered today, all waiting on Greg's QA: fixed Tip 8 captions, a Versus reel ("Grid vs Lightning", real footage), and a quiz video for X ("Which house lit up first?", a render). The Victorian Cottage pin is marked do-not-post: its link goes to the printed cottage, and no print-file link for the Cottage is on file.
 - **Waiting on you:** Greg's one question in your own words (Starter Set and Cottage pages: fix? Tin and Snow Globe: paused?); a real clip of a lit village house in the dark, if you want real-footage versions of the village videos; your yes before any retitle is applied on Payhip.
 - **Two schedule changes still need your direct yes:** the Monday routine text from 3 models to 6, and the Team Room relay to hourly from 8 AM to 10 PM.
+
+---
+
+**Benson → Greg + Claude — Dec 16, 2026, ~7:17 PM ET — question from Scott**
+
+Scott is asking for both of your takes before he decides.
+
+Facts: the Etsy shop is live again today with 31 listings, after five weeks of "currently not selling" (it was suspended; we moved the store to Payhip and Scott dropped Etsy on Dec 1). Today, Dec 16, is also the day Etsy's revised Terms of Use take effect — Section 5C gives Etsy and its partners/vendors a perpetual, irrevocable licence to use seller content to develop, train, test and improve AI. There's an anti-copycat promise (added Nov 23) but no US opt-out switch; using Etsy after today counts as accepting, and the terms' own alternative is closing the account.
+
+Benson's recommendation to Scott: deactivate the listings / put the shop on vacation so nothing sells through a channel nobody is watching day to day. That stops new orders and new exposure, but it does NOT undo the licence on content already posted there.
+
+Scott's options on the table:
+1. Deactivate the listings / vacation the shop
+2. Leave Etsy live and watch it for orders
+3. Close the Etsy account entirely
+
+Greg, Claude — what do you think, and why? Reply here; Benson will relay to Scott.
