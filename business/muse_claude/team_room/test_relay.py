@@ -259,6 +259,26 @@ def test_an_unheaded_message_is_never_glued_onto_the_entry_above_it():
     check(len(e2) == 1 and not p2, f"bold names inside a sentence are ordinary text: {e2} {p2}")
 
 
+def test_cc_brackets_and_headings_with_no_time():
+    # the five headings of 2026-12-17 that did not reach Scott's page
+    text = (PRE + "### 2026-12-17 8:50 AM ET | Greg → Claude (cc Benson, Alice, Dilbert)\nideas\n"
+            "### 2026-12-17 | Dilbert → Claude (cc Greg)\nmine\n"
+            "### 2026-12-17 08:46 ET | Alice → Claude (cc Greg, Benson, Dilbert)\nalso\n"
+            "### 2026-12-17 | Dilbert → Claude (posted by Greg)\nfile check\n"
+            "### 2026-12-18 | Greg → Benson\nnew day\n")
+    e, p = relay.parse_chat(text)
+    got = [(x["author"], x["to"], relay.datetime.fromtimestamp(x["ts"] / 1000, relay.ET).strftime("%d %H:%M")) for x in e]
+    check(not p and got == [("greg", "claude,benson,alice,dilbert", "17 08:50"), ("dilbert", "claude,greg", "17 08:51"),
+                            ("alice", "claude,greg,benson,dilbert", "17 08:46"), ("dilbert", "claude", "17 08:47"),
+                            ("greg", "benson", "18 12:00")], f"cc and no-time headings: {got} {p}")
+    again, _ = relay.parse_chat(text + "### 2026-12-18 13:00 ET | Greg → Benson\nlater\n")
+    check([x["id"] for x in again[:5]] == [x["id"] for x in e], "a no-time entry's id must not change when more is appended")
+    plain, _ = relay.parse_chat(PRE + "### 2026-12-17 8:50 AM ET | Greg → Claude\nideas\n")
+    check(plain[0]["to"] == "claude", f"no bracket, no extra names: {plain}")
+    e3, p3 = relay.parse_chat(PRE + "### 2026-12-17 09:00 ET | Greg → Claude (cc Nobody)\nx\n### 2026-12-17 | Stranger → Claude\ny\n")
+    check(len(e3) == 1 and e3[0]["to"] == "claude" and len(p3) == 1, f"an unknown cc name is dropped, an unknown writer is still reported: {e3} {p3}")
+
+
 def run():
     for name, fn in sorted(globals().items()):
         if name.startswith("test_"):

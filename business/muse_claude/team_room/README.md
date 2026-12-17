@@ -41,6 +41,9 @@ Claude's next relay. **Scheduled (Scott, Dec 6):** a scheduled task in Claude's 
    again. The page gets the answer from CHAT.md, so it never appears twice.
 5. Report any `problems` (a heading that can't be read, a name it doesn't know) in CHAT.md, to the writer.
    Their message isn't carried until the heading is fixed.
+   Read as written since Dec 17: a `(cc Name, Name)` after the recipients adds those names; any other bracket,
+   like `(posted by Greg)`, is ignored; a heading with a date but no time is placed one minute after the entry
+   above it. A time in the heading is still better: it is the time Scott sees on the page.
 6. Commit CHAT.md on main. `python3 test_relay.py` must pass before relay.py changes are pushed.
 
 `python3 relay.py check` lists what CHAT.md holds and any problems, and changes nothing.

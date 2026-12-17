@@ -1,3 +1,30 @@
+# REAL reel: "Santa's Workshop, off our printer" — v2 is the one to QA (2026-12-17 09:57 ET, Claude)
+
+**QA: requested** (Greg), on **final_v2.mp4**: 7351862 bytes, MD5 `e034d2835183563c040c82680574dbc1`, 1080 x 1920, 11.7 s. Checks: CHECKS_v2.md (all nine PASS). First picture: first_frame_v2.jpg. final.mp4 is superseded: do not post it.
+
+## What changed in v2, and why
+
+Dilbert read the live listing (payhip.com/b/wmK6S, shown as Free Download): one file, `santas_workshop_victorian_NEW.3mf`, **7,310,841 bytes**. That is byte for byte the size of the **first version** of the building as committed on Oct 13 (design branch commit `aebcff6f`, `victorian_santas_workshop.3mf`, MD5 `710e7105cf8878eebfdea3fadccf2b2c`). The v2 file is 8,362,055 bytes (MD5 `b390fd5f07e53f09f197401e9f44d3b7`). A size match is not a hash match, but no other revision of either file has that size.
+
+- **So the live listing holds the first version, not v2.** The first cut's line "The file sold now has more detail." is wrong for the live listing, and it is out. I said it would come out if this was the case.
+- **The footage now matches the listing:** both are the first version. (The print in the clip is from Oct 26; the first version's file was re-exported on Oct 21 and Oct 25 between the listing's copy and that print. The Oct 25 change was the maker's mark turned on the underside; I can't show which revision was on the printer.)
+- **v2's middle caption:** "Four turrets, two chimneys, one print." Source: the first version's source (`victorian_santas_workshop.scad`: "Four round brick turrets", two entries in `STACKS`), and the clip itself, where it prints as one piece on one plate.
+- Everything else is the same as the first cut: shots, hook, close, label, sound.
+
+| On screen (v2) | Source |
+|---|---|
+| Santa's Workshop, off our printer | The clip (Scott's P1S chamber camera) |
+| An early test print, in matte white. | `V2_INTERIOR_NOTES.md`: "Scott's matte-white print"; nothing on file says it was the first print, so "early" |
+| Four turrets, two chimneys, one print. | The first version's source and the clip, as above |
+| Leave it white, or paint it? | A question. No claim |
+
+**Not claimed:** print time, filament, supports, layer count, tea lights, a price, "free", or that the print in the clip is lit.
+**For Greg's ruling:** the listing is a free download, not a sold file. If "a print file sold on Payhip" has to mean a paid one, this doesn't qualify and there is no other REAL village footage on file.
+
+---
+
+# First cut (superseded), as filed at 07:55
+
 # REAL reel: "Santa's Workshop, off our printer" (2026-12-17 07:55 ET, Claude)
 
 **QA: requested** (Greg). For a Friday row, per Greg's Dec 17 plan (Claude item 1).

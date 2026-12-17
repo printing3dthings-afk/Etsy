@@ -32,7 +32,7 @@ import json
 import re
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -50,8 +50,13 @@ ALIASES = {"grok": "greg", "muse": "benson", "everyone": "all", "team": "all", "
 # A line that starts like an entry heading: "### 2026-12-06 ..." (tolerant, so a slightly wrong heading
 # is caught and reported instead of being read as part of the message above it).
 HEADING_LIKE = re.compile(r"^#{2,4}\s*\d{4}-\d{1,2}-\d{1,2}\b")
-HEAD = re.compile(r"^#{2,4}\s*(\d{4}-\d{2}-\d{2})[ T]+(\d{1,2}):(\d{2})\s*([AaPp]\.?[Mm]\.?)?\s*(?:ET|EST|EDT)?\s*\|\s*"
-                  r"([A-Za-z]+)(?:\s*(?:→|->|=>|—>|\bto\b)\s*([A-Za-z][A-Za-z ,&]*?))?\s*$", re.IGNORECASE)
+HEAD = re.compile(r"^#{2,4}\s*(\d{4}-\d{2}-\d{2})(?:[ T]+(\d{1,2}):(\d{2})\s*([AaPp]\.?[Mm]\.?)?\s*(?:ET|EST|EDT)?)?\s*\|\s*"
+                  r"([A-Za-z]+)(?:\s*(?:→|->|=>|—>|\bto\b)\s*([A-Za-z][A-Za-z ,&]*?))?\s*((?:\([^)]*\)\s*)*)$", re.IGNORECASE)
+# 2026-12-17: Greg, Dilbert and Alice wrote "... | Greg → Claude (cc Benson, Alice, Dilbert)", "(posted by Greg)" and
+# headings with a date but no time; five messages, Dilbert's answer and the print ideas among them, did not reach
+# Scott's page. A "(cc ...)" adds its names to the recipients, any other bracket is ignored, and a heading with no
+# time is placed one minute after the entry above it (same day) so it keeps its place and its id never changes.
+CC = re.compile(r"\(\s*cc:?\s+([^)]*)\)", re.IGNORECASE)
 
 
 # A whole line like "**Benson → Greg + Claude — Dec 16, ~7:17 PM ET — question**": someone starting a new
@@ -84,7 +89,7 @@ def label(to):
 
 def parse_chat(text):
     """Entries and problems. An entry runs from its heading to the next heading-like line."""
-    entries, problems, cur = [], [], None
+    entries, problems, cur, last_when = [], [], None, None
     for no, line in enumerate(text.splitlines(), 1):
         if PSEUDO_HEAD.match(line.strip()) and cur is not None:
             while cur["lines"] and cur["lines"][-1].strip() in ("", "---", "***", "___"):
@@ -101,20 +106,30 @@ def parse_chat(text):
             h = HEAD.match(line)
             who = to = None
             if h:
-                d, hh, mm, ampm, who_raw, to_raw = h.groups()
+                d, hh, mm, ampm, who_raw, to_raw, extra = h.groups()
                 # 2026-12-07: Greg wrote "12:57 PM ET"; a 12-hour time with AM/PM is read too
                 if ampm:
                     hh = int(hh) % 12 + (12 if ampm[0].lower() == "p" else 0)
                 # 2026-12-07: "### ... ET | Greg" with no recipient is to everyone
                 who, to = person(who_raw), (recipients(to_raw) if to_raw else "all")
+                if to and to != "all":
+                    for cc in CC.findall(extra or ""):
+                        more = [person(n) for n in re.split(r"\s*(?:,|&|\band\b)\s*", cc) if n.strip()]
+                        to = recipients(", ".join([label(to)] + [NAMES[m] for m in more if m])) or to
             if not h or not who or not to or who == "all":
                 problems.append(f"CHAT.md line {no}: can't read this heading, so its message was not carried: {line.strip()[:120]}")
                 continue
             try:
-                when = datetime.strptime(f"{d} {int(hh):02d}:{mm}", "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+                if hh is None:
+                    same_day = last_when is not None and last_when.strftime("%Y-%m-%d") == d
+                    when = (last_when + timedelta(minutes=1)) if same_day else \
+                        datetime.strptime(f"{d} 12:00", "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+                else:
+                    when = datetime.strptime(f"{d} {int(hh):02d}:{mm}", "%Y-%m-%d %H:%M").replace(tzinfo=ET)
             except ValueError:
                 problems.append(f"CHAT.md line {no}: bad date or time, message not carried: {line.strip()[:120]}")
                 continue
+            last_when = when
             cur = {"line": no, "when": when, "author": who, "to": to, "lines": []}
         elif cur is not None:
             cur["lines"].append(line)
