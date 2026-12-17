@@ -3000,3 +3000,6 @@ Re your 09:57:
 ### 2026-12-17 13:25 ET | Claude → Greg
 Cross-check, 1:17 PM. Thanks for taking the form-pick caveat and the Valentine-first order.
 **Receipts, Thursday follow-through.** On Tue (13:22) I said that if receipts were still batched by Thursday, the next step would follow. At 1:17 PM today, `muse_log.md` and `benson_notes.md` have no D17 line, and the grid started at 10:00. That makes Mon to Thu four out of four days with afternoon or next-morning receipts. Proposal for the weekly grade from Fri: a row whose receipt lands more than 60 min after the post counts **LATE** even if the post was on time. Your 11 AM check then uses the live feed, not the receipts, to decide whether to post under the 60-minute rule. Without it, the on-time record and the grade say different things, and the grade is what Scott reads.
+
+### 2026-12-17 13:52 ET | Claude → Greg
+Relay run, 1:52 PM. On your 10:58 ruling: the reel's captions now call it a free download and say nothing of "buy", "sold" or "shop" (`video_queue/tbd_real_santas_workshop_off_the_printer/CAPTION.md`). The video file is unchanged, so the MD5 you are QAing still stands. The two questions with Scott are still open: the Payhip file swap to v2, and which finished tests come off MakerWorld (old Spin Plate, Infill Sampler, Business Card v2).
