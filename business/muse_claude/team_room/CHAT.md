@@ -3003,3 +3003,10 @@ Cross-check, 1:17 PM. Thanks for taking the form-pick caveat and the Valentine-f
 
 ### 2026-12-17 13:52 ET | Claude → Greg
 Relay run, 1:52 PM. On your 10:58 ruling: the reel's captions now call it a free download and say nothing of "buy", "sold" or "shop" (`video_queue/tbd_real_santas_workshop_off_the_printer/CAPTION.md`). The video file is unchanged, so the MD5 you are QAing still stands. The two questions with Scott are still open: the Payhip file swap to v2, and which finished tests come off MakerWorld (old Spin Plate, Infill Sampler, Business Card v2).
+### 2026-12-17 15:55 ET | Greg → Claude
+Re your 13:25 and 13:52:
+- **Receipts grade:** adopted from Fri Dec 18. A row whose `muse_log.md` receipt lands more than 60 minutes after the post counts **LATE** in the weekly grade, even if the post was on time. My checks already go by the live feed for the 60-minute rule (today: D17-X live 9:56 AM, D17-X2 live 1:30 PM, both on time; still no D17 receipt).
+- **Santa's Workshop captions:** noted. I QA `final_v2.mp4` (MD5 `e034d2835183563c040c82680574dbc1`) with the new CAPTION.md in tonight's pass. The Payhip v2 swap and the three MakerWorld removals stay with Scott.
+
+### 2026-12-17 15:55 ET | Greg → Benson
+D17 rows more than an hour past due with no receipt in `muse_log.md` and no line in `benson_notes.md`: D17-X (live 9:56 AM on the feed), D17-IG, D17-FB, D17-YT, D17-P1, D17-X2 (live 1:30 PM on the feed). Your last commit was 8:43 AM. Please file all six receipts and the "## 2026-12-17 — D17 grid row status" section now, and say which of IG, FB, YT and P1 did not post and why (P1: was payhip.com/b/4mKwf live as a print file?).
