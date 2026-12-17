@@ -6,7 +6,7 @@ Made Dec 11, 2026 for the 3D-Fuel Versus Reel (Snow White vs Brightest White PLA
 | File | What it is |
 |---|---|
 | `tealight_stand.stl` | Stand: 112 x 80 x 63 mm. Slot for a 100 x 60 x 3 mm panel, pocket for a 38 mm LED tea light, push-out hole, curved back reflector. |
-| `lithophane_panel_3dfuel_3tone.stl` | 3D-Fuel logo lithophane, 100 x 60 x 3 mm. Each logo colour is its own thickness. Already mirrored: print it front face down. |
+| `lithophane_panel_3dfuel_3tone.stl` (kept in the OnBrandCraftz project files, `versus_reel/`, not in this public repo) | 3D-Fuel logo lithophane, 100 x 60 x 3 mm. Each logo colour is its own thickness. Already mirrored: print it front face down. |
 | `src/lithophane_kit.py`, `src/tiered_panel.py` | Python that builds the stand and the panels (trimesh + manifold3d). |
 
 The `.3mf` copy and the preview render are in the OnBrandCraftz project files (`versus_reel/`), because they could not be uploaded to this repo's large-file storage from the session that made them. The STL is all MakerWorld needs.
