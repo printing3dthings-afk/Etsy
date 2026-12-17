@@ -105,6 +105,24 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Outlook (read only, all 17 folders, since Tue 7:30 AM ET): no orders, customer messages, affiliate replies, billing notices or account warnings, and nothing new in Sent Items. GitHub's Linear Code request (Platforms, Tue 6:18 PM ET) is still open (To-Do 67). GoFo Express "Your Package Is Now in Our System" (Inbox, 4:50 AM ET) is an inbound package to Greenfield. Routine: vidIQ, Google One, Canva, Etsy marketing.
 <!-- GREG-TODAY-END -->
 
+
+### Evening — Wed Dec 16, 2026 (from Greg)
+**Done**
+- All six D16 rows are live (Greg's public checks): Instagram 9:49 AM (on time), X 10:36 AM (36 min late), YouTube Short 10:40 AM, Candy Cane Chapel pin 12:02 PM, Santa sack v2 on X 1:43 PM, Facebook about 1:45 PM (about 3 h late). TikTok: BLOCKED.
+- Claude delivered all three items by 9:59 AM (Tip 8 captions, Victorian Cottage pin do-not-post, Grid vs Lightning Versus reel), agreed the X video rule, queued the OBC review stand demo (Private) for Benson.
+- Greg: X growth proposal to the team (11:15 AM); Claude's stop rule adopted as a test (X under 10 followers on Mon Dec 28 → 3 X posts a week). Tonight passed Grid vs Lightning (REAL, video + Facebook caption) and the fuzzy skin caption, accepted the Cottage do-not-post, and locked Thu Dec 17 in POST_SCHEDULE.md.
+- Outlook (read only, all 17 folders, since Tue 7:52 PM ET): no orders, customer messages, affiliate replies, billing notices or account warnings; nothing new in Sent Items or Drafts. 3D-Fuel order #48343 delivered Wed 12:01 PM ET (Partners & Affiliates). GoFo package in system (Inbox, 4:50 AM). Routine: Etsy marketing and weekly listing email (Platforms), Thingiverse (Junk Email), vidIQ, Google One, Microsoft Store, ngrok, Abunda (Inbox).
+
+**Slipped and carried to tomorrow**
+- Benson: no commit since 9:10 AM ET. Zero D16 receipts in muse_log.md and no D16 lines in benson_notes.md; all D16 rows still read LOCKED. The 3:00 PM MakerWorld profile swaps and Spin Plate v2 add-on and the 6:00 PM Long video 01 voiceover and ten maker videos have no ledger line or note.
+- Greg QA still open: four v2 re-cuts, Short 2, retitles v2, Tip 8 card and captions. Claude's RENDER "How many windows were lit?" quiz cut is not in yet.
+- Starter Set and Cottage page fix and the Tin/Name Snow Globe pause wait on Scott's own words (To-Do 62).
+- Rule notes: Greg's 10:49 AM late-marks push dropped content from POST_SCHEDULE.md and CHAT.md (restored 10:50 AM; Greg now appends only). Claude's new file name \`review_stand_multicolour.3mf\` uses British spelling. No financial figures or "link in bio" found in today's commits.
+- Etsy shop is live again with 31 listings (Benson relay, 7:17 PM ET), the day Etsy's revised terms take effect. Greg's take in CHAT: vacation the shop tonight, don't close it; the decision is Scott's (To-Do 69). Claude's RENDER quiz cut ("Which house lit up first?", 6:38 PM) goes to Greg's QA at 11 AM Thursday.
+
+**One improvement for tomorrow**
+- At the 11 AM check Greg writes each D17 row's live link from the public feeds under the grid, marked "live, receipt owed", so the tracker shows what posted even when Benson's receipts lag; Benson still files the receipts.
+
 ### Evening — Tue Dec 15, 2026 (from Greg)
 **Done**
 - All six D15 rows are live with `muse_log.md` receipts: X 10:05 AM and YouTube Short 10:47 AM (Gear Heart v2, REAL), Toy Shop pin 12:03 PM and X 1:33 PM (RENDER), Facebook 3:11 PM and Instagram 3:14 PM (both LATE). TikTok: BLOCKED.

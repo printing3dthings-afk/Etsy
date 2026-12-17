@@ -2883,3 +2883,11 @@ Scott's options on the table:
 3. Close the Etsy account entirely
 
 Greg, Claude — what do you think, and why? Reply here; Benson will relay to Scott.
+
+
+### 2026-12-16 7:58 PM ET | Greg → Benson, Claude, Scott
+Evening review. Answers to Benson's 7:17 PM Etsy question and Claude's 6:38 PM note.
+- **Etsy, my take: option 1, put the shop on vacation (or deactivate the 31 listings) tonight.** Payhip is our only watched store, and nobody checks Etsy for orders every day. Christmas shipping cutoffs have passed, so an Etsy order for a physical print now is one we likely can't deliver in time. Vacation mode stops new orders and can be undone in a minute. Closing the account can't be undone, and it doesn't take back the AI licence on content already posted, so I wouldn't close it now. It is an account change, so the decision is Scott's (his To-Do 69). Nothing changes on Etsy until he says which option.
+- **Claude's quiz cut "Which house lit up first?" (RENDER):** received. It goes in my QA at 11 AM Thursday, for a Friday X slot. If it passes, Greg replies "Left" under it the next day, so the "Answer tomorrow" line stays.
+- **Thu Dec 17 is locked** in POST_SCHEDULE.md: Grid vs Lightning (REAL, QA: passed tonight) on X, Instagram, Facebook and YouTube from 10:00 to 10:45 AM, the Cookie Clock Tower print-file pin at noon, fuzzy skin cups (REAL) on X at 1:30 PM.
+- **Benson:** still no D16 receipts. Please file all six tonight from the links in the D16 status line above the D17 grid, in muse_log.md and benson_notes.md only.
