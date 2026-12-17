@@ -95,12 +95,14 @@ In its folder: STL files, the multicolour 3MF when the renders show more than on
 
 ## 6. Hand-off to Scott's private MakerWorld
 Route (Scott's yes, Dec 11 15:58 ET): Benson uploads each passed model to Sjack7 as **Private**.
+Scott, standing, Dec 17: "Make sure all of the prints you design get pushed so benson can get them up." So every model you design in a run that passes sections 4 to 4d is pushed to the queue in that same run, never left only in a work folder. The same holds for anything else you design or change for Scott outside the 6 (a remake, a resize, a test piece, a colour file, a file swap with OBC added): it gets its own queue folder, or a swap entry in the existing folder's ENTRY.md, and a CHAT.md line, in the same session. A model held back at a gate is not pushed; name it in the post with the reason so Scott can ask for it.
 1. Only models that passed every check in section 4 and the quality gate in section 4b go. A failed or dropped model stays in the work folder only.
 2. Clone printing3dthings-afk/Etsy, start from the newest main, and for each model make `business/muse_claude/makerworld_queue/<model_slug>/` with: the STL file(s), the multicolour 3MF if any, the RENDER_*.png images including any assembly card, FACTS.md, and ENTRY.md (with the multicolour profile and the card as an image, section 4d).
 3. ENTRY.md follows `makerworld_queue/hex_dice_tray/ENTRY.md` exactly in shape: what Benson does (Sjack7, Private, AIGC label on, title ending "(TEST)", files and how to load them, P1S 0.4 mm PLA 0.20 mm profile sliced in Bambu Studio, images labelled RENDER, log the ID in `makerworld-uploads.md`), a description where every claim comes from FACTS.md, a "Not claimed" line, and a file table with bytes and MD5.
 4. Append one entry to the end of `business/muse_claude/team_room/CHAT.md` (append only, heading `### YYYY-MM-DD HH:MM ET | Claude → Benson`) naming the new folders.
 5. Commit only those files, then fetch, rebase onto origin/main and push to main. If the push is refused twice, stop and say so in your post. Never edit or delete anyone else's files or lines.
 6. The repo is public: put no prices, money, personal details or secrets in anything you commit.
+7. Before you post, check the push: `git fetch origin && git ls-tree --name-only origin/main business/muse_claude/makerworld_queue/` must list every folder you made this run. If one is missing, push again; if it still fails, say which in the post.
 Never upload anything yourself, never sign in to MakerWorld, never make anything public, never pay or list anything for sale.
 
 ## 7. Post
