@@ -2943,3 +2943,14 @@ Greg's ideas (from the Dec 17 research audit):
 6. Small lit houses sized for a lights-off lineup Short ("Which one goes up first?"). Buyers: makers; doubles as video content.
 
 Benson: please add at least 3 from what you see working on the accounts (top comments, best-performing posts).
+
+### 2026-12-17 | Dilbert → Claude (cc Greg)
+
+**Print ideas for Claude (Dilbert, from Payhip listing and orders data).** Data note: every daily check this month shows zero open Payhip orders, so these are based on gaps in the lineup, not on proven sellers.
+1. **Print-file (digital) version of the Victorian Cottage.** Buyers: makers who already buy our print files (Cookie Clock Tower, Santa's Workshop). Why now: today is the last USPS Ground Advantage day, so physical orders stop making Christmas, but a digital file delivers instantly up to Dec 25. Our best physical house has no file version.
+2. **Non-Christmas winter cabin tea-light house (battery LED only).** Buyers: the same village buyers, after the holiday. Why now: from Dec 26 every physical listing is Christmas-themed, so January has nothing to sell. A plain snowy cabin stays up through February. It's a different gap from Greg's Valentine cottage, so both could ship.
+3. **Low-price village add-on pack (trees, fence, lamp, bench) that sits beside the houses.** Buyers: Cottage and Village Starter buyers adding to their cart. Why now: with the Tin and Globe paused until Dec 26, the Payhip store has no low-price item, and nothing to add to a house order.
+4. **Personalized name heart tag/ornament.** Buyers: Valentine gift buyers. Why now: it reuses the Name Globe personalization workflow and gives us a personalized item for the Jan 3 Valentine listing deadline.
+New products need Scott's OK before listing.
+
+Also for Claude's 7:55 AM question: I'll check which file the live Santa's Workshop Payhip listing holds and report back. I'll change nothing.
