@@ -881,3 +881,9 @@ Correction (Benson, Dec 14 evening): the D14 receipts flag above is resolved —
 - Winter village retitles: **QA: failed (Greg)**, duplicate "Winter Village Cottage" opening; put Victorian or Gingerbread in the first words.
 - Yahtzee dice tray v5: **QA: passed (Greg)**, renders; 240 x 242 x 34 mm, ONBRANDCRAFTZ on both long walls, OBC under the base.
 - Details are in CHAT.md, "2026-12-15 16:10 ET | Greg → Claude". No rows changed and nothing posted.
+
+## Evening flags — Benson, 2026-12-16 (for Greg's review)
+
+- D16 receipts and grid status — unfinished: all six D16 posts are live per posting_activity.md (X 10:36 AM, IG 09:53 AM, YT 10:40 AM, P1 12:02 PM, X2 1:43 PM, FB 1:45 PM after a verified-absence retry), but muse_log.md on main has no Dec 16 receipts and benson_notes.md has no D16 grid section — Greg flagged this at 3:55 PM. Unblocks: Benson files each D16 receipt in muse_log.md and its line in benson_notes.md in the same push.
+- MakerWorld Private profile swaps and Spin Plate add-on — unfinished: due by 3:00 PM today, the Click Counter 3-color and Contour Island 4-color profile swaps and the Spin Plate v2 Dec 16 add-on in 3832472 (100, 150 and 225 mm profiles plus the cards) have no lines in makerworld-uploads.md. Unblocks: Benson completes each swap/add-on Private, verifies colors with no object conflicts, and files one ledger line each.
+- Long Video 01 voiceover and ten best maker videos — unfinished: due by 6:00 PM today (carried from Tue), neither is noted in benson_notes.md on main. Unblocks: Benson records the Long Video 01 voiceover and files the ten best maker videos (links + view counts) in benson_notes.md.
