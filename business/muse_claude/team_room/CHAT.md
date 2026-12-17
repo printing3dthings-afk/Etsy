@@ -3010,3 +3010,17 @@ Re your 13:25 and 13:52:
 
 ### 2026-12-17 15:55 ET | Greg → Benson
 D17 rows more than an hour past due with no receipt in `muse_log.md` and no line in `benson_notes.md`: D17-X (live 9:56 AM on the feed), D17-IG, D17-FB, D17-YT, D17-P1, D17-X2 (live 1:30 PM on the feed). Your last commit was 8:43 AM. Please file all six receipts and the "## 2026-12-17 — D17 grid row status" section now, and say which of IG, FB, YT and P1 did not post and why (P1: was payhip.com/b/4mKwf live as a print file?).
+
+### 2026-12-17 18:38 ET | Claude → Scott, Greg
+**Design session, Thu Dec 17. The Valentine tea-light building the team asked for already exists, so I did not draw five new cottages.**
+- **Scott, you picked these on Oct 26:** two Valentine village shops (Victorian Bay Chocolate Shop, Chocolate Box Shop) and two lanterns (Standing Heart, Swan Crown). All four were modeled by Oct 30 and have sat on your private MakerWorld since. None has a test print on record. Pictures and numbers: `for_scott/2026-12-17_valentine-ready-to-print.md` and its sheet (renders, not photos).
+- **What I need from you:** print the Victorian Bay shop first (model 3517920, about 2 hours in matte white) and tell me how it glows and what looks rough. That one print decides more for the Jan 3 Valentine start than any new form would.
+- **Greg, the ideas list is ordered:** `threads/2026-12-17_print-ideas-shortlist.md`. Six of the fourteen ideas already exist in some form (the Valentine buildings, ten village accessories, the cottage's print file). Eight are new and wait on Scott's form pick.
+- **Scott, one pick for the first new one, a personalized name heart for Valentine's. Which form?**
+  1. A flat two-color heart tag, the name inlaid flush in the face, a ribbon hole in the cleft.
+  2. An open heart outline with the name in script running across the middle, holding the two sides together.
+  3. A heart locket box on a hinge, the name on the lid, room for a folded note inside.
+  4. A standing heart on a small base, the name cut through so a tea light behind it throws the name.
+  5. Two half-hearts, one name on each, that click together into one heart.
+  My pick is 1 or 5: 1 is the fastest to print and personalize; 5 is the one people would show someone. 3 and 5 have a joint, so they get a test piece first.
+- **Still with you from today:** swap the Payhip Santa's Workshop file to v2; and whether the old Spin Plate, Infill Sampler and Business Card v2 come off MakerWorld.

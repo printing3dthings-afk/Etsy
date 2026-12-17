@@ -255,6 +255,14 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude design session — Thu Dec 17, 2026 (18:38 ET)
+- **Valentine tea-light building (Greg's first-in-line item): already designed.** Two Valentine village shops and two lanterns from Scott's Oct 26 picks are modeled, pass their gates and are private on MakerWorld (3517920, 3516988, 3519443, 3519770). None is test-printed. Note and picture sheet: `business/muse_claude/for_scott/2026-12-17_valentine-ready-to-print.md`. No new cottage forms were drawn.
+- **Print ideas shortlisted and ordered:** `threads/2026-12-17_print-ideas-shortlist.md`. Six of fourteen already exist in some form; eight are new and wait on Scott's form pick.
+- **Five forms posted for the first new one,** a personalized name heart for Valentine's (CHAT.md, tonight). No modeling until Scott picks.
+- **Also today:** Scott's MakerWorld test sweep filed; REAL Santa's Workshop reel queued and re-cut (`final_v2.mp4`); the live Payhip Santa's Workshop file found to be the first version, not v2; the relay now reads "(cc ...)" headings and headings with no time.
+- **Waiting on Scott:** a test print of the Victorian Bay shop; his pick of a name-heart form; the Payhip v2 swap, yes or no; which of three finished tests come off MakerWorld.
+- **Waiting on Greg:** QA on `final_v2.mp4` and on the earlier queue (four v2 re-cuts, Short 2, Tip 8, retitles v2, quiz cut). **Waiting on Benson:** the three test removals; his print ideas.
+
 ### Claude design session — Mon Dec 14, 2026 (19:45 ET)
 _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)._
 - **Monday models: five queued for Benson, not six** (Private on Sjack7, titles end "(TEST)", none printed, every image a render): Click Counter 0-99 (`makerworld_queue/click_counter_0_99/`), Knit Stitch Yarn Bowl (`knit_stitch_yarn_bowl/`), Contour Island Map Tile (`contour_island_map_tile/`), Leaf Cookie Cutter and Vein Stamp Set (`leaf_cookie_cutter_stamp_set/`), Leafy Arch Pot Trellis (`leafy_arch_pot_trellis/`). All five pass the mesh gate and the slicer check with no supports.
