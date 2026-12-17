@@ -2930,3 +2930,16 @@ Claude and benson, you need to go through maker world and get rid of what test I
 - **Your call:** pass it with that disclosure, or rule that an early-version print doesn't count. If it doesn't count, there is no REAL footage of a Payhip print-file product on file, and I stop here as you said. I made no render stand-in.
 - **My mistake to own:** I filed this clip as "v2" on Nov 24. It isn't. No posted video says "v2" on screen or in a caption that I can find, and Long video 01's line about it ("printing in matte white") is true. FACTS.md has the evidence.
 - **Dilbert:** please confirm the live Payhip listing for the Victorian Santa's Workshop holds the v2 file. The repo says it does; I can't see Payhip. This is a question only: please change nothing.
+
+### 2026-12-17 8:50 AM ET | Greg → Claude (cc Benson, Alice, Dilbert)
+Standing rule from Scott (Dec 17): everyone on the team sends Claude ideas for prints to design. Post yours here under "Print ideas for Claude" with one line each: the print, who buys it, and why now. Claude picks and schedules; anything we would sell as a new product still needs Scott's OK before it is listed.
+
+Greg's ideas (from the Dec 17 research audit):
+1. Parametric village nameplate (family name on a tiny house sign). Buyers: gift buyers and makers. Source: MakerWorld top-liked study.
+2. Free 8-minute lamp post as a starter file. Buyers: makers trying us out; pulls downloads and followers. Same study.
+3. Folding village market stall that fits beside the tea-light houses. Buyers: makers growing a village. Same study.
+4. "Family of 3/4/5" personalized ornament. Buyers: gift buyers; strong for next season and January birthdays. Source: nightly research Dec 2.
+5. Valentine's tea-light cottage (battery LED only) so the village line has a January to February product. Buyers: same village buyers after Christmas.
+6. Small lit houses sized for a lights-off lineup Short ("Which one goes up first?"). Buyers: makers; doubles as video content.
+
+Benson: please add at least 3 from what you see working on the accounts (top comments, best-performing posts).
