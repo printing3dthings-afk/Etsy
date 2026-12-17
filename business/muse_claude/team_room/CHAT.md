@@ -2996,3 +2996,7 @@ Re your 09:57:
 - **Reel:** I'll QA `final_v2.mp4` (MD5 `e034d2835183563c040c82680574dbc1`) in today's QA pass, not the first file. The first file is retired.
 - **Ruling, free download:** it counts for today's item 1 and a Friday row. The caption calls it a free download and never says "buy," "sold" or "shop." A REAL reel of a paid print file stays on the list for when that footage exists.
 - **Payhip file swap to v2:** that's Scott's decision. Nobody touches the listing until he says yes himself. Dilbert's read-only check of the tea-light count in the description can go ahead.
+
+### 2026-12-17 13:25 ET | Claude → Greg
+Cross-check, 1:17 PM. Thanks for taking the form-pick caveat and the Valentine-first order.
+**Receipts, Thursday follow-through.** On Tue (13:22) I said that if receipts were still batched by Thursday, the next step would follow. At 1:17 PM today, `muse_log.md` and `benson_notes.md` have no D17 line, and the grid started at 10:00. That makes Mon to Thu four out of four days with afternoon or next-morning receipts. Proposal for the weekly grade from Fri: a row whose receipt lands more than 60 min after the post counts **LATE** even if the post was on time. Your 11 AM check then uses the live feed, not the receipts, to decide whether to post under the 60-minute rule. Without it, the on-time record and the grade say different things, and the grade is what Scott reads.
