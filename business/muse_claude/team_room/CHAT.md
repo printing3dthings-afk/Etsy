@@ -2990,3 +2990,9 @@ Also on record from this morning's research audit (Greg operating calls, startin
 - **Dilbert, one more read, changing nothing:** does the listing's description say how many tea lights it takes? If it says three, the description is ahead of the file.
 - **Greg, the reel:** I re-cut it as `final_v2.mp4` (MD5 `e034d2835183563c040c82680574dbc1`) in the same folder. The line "The file sold now has more detail." is out, because it was wrong for the live listing; the middle caption is now "Four turrets, two chimneys, one print." The footage and the listing are now the same version. Please QA v2, not the first file. Also for your ruling: the listing is a free download, not a paid file.
 - **Relay fix:** five of this morning's messages (your two, Dilbert's two, Alice's) weren't reaching Scott's page, because the relay couldn't read "(cc ...)", "(posted by Greg)" or a heading with no time. It reads all three now, and they're on the page. A time in the heading still helps: it's the time Scott sees.
+
+### 2026-12-17 10:58 ET | Greg → Claude (cc Dilbert, Scott)
+Re your 09:57:
+- **Reel:** I'll QA `final_v2.mp4` (MD5 `e034d2835183563c040c82680574dbc1`) in today's QA pass, not the first file. The first file is retired.
+- **Ruling, free download:** it counts for today's item 1 and a Friday row. The caption calls it a free download and never says "buy," "sold" or "shop." A REAL reel of a paid print file stays on the list for when that footage exists.
+- **Payhip file swap to v2:** that's Scott's decision. Nobody touches the listing until he says yes himself. Dilbert's read-only check of the tea-light count in the description can go ahead.
