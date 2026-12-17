@@ -247,6 +247,18 @@ def test_a_growing_notes_section_updates_its_page_message_instead_of_posting_aga
     check("ts" not in w[0]["data"], "an update never moves the message's time")
 
 
+def test_an_unheaded_message_is_never_glued_onto_the_entry_above_it():
+    mine = "### 2026-12-16 18:38 ET | Claude → Scott\nDone today.\n- one\n"
+    clean, _ = relay.parse_chat(PRE + mine)
+    text = PRE + mine + "\n---\n\n**Benson → Greg + Claude — Dec 16, 2026, ~7:17 PM ET — question from Scott**\n\nShould we close Etsy?\n"
+    e, p = relay.parse_chat(text)
+    check(len(e) == 1 and e[0]["id"] == clean[0]["id"], f"the entry above must keep its id and text: {e}")
+    check("Etsy" not in e[0]["text"] and "---" not in e[0]["text"], f"the unheaded text leaked into the entry above: {e[0]['text']!r}")
+    check(len(p) == 1 and "without a" in p[0] and "Benson" in p[0], f"the unheaded message is reported once: {p}")
+    e2, p2 = relay.parse_chat(PRE + "### 2026-12-16 18:38 ET | Claude → Scott\n**Greg → Benson** is how his note opened, he said.\nmore\n")
+    check(len(e2) == 1 and not p2, f"bold names inside a sentence are ordinary text: {e2} {p2}")
+
+
 def run():
     for name, fn in sorted(globals().items()):
         if name.startswith("test_"):

@@ -54,6 +54,13 @@ HEAD = re.compile(r"^#{2,4}\s*(\d{4}-\d{2}-\d{2})[ T]+(\d{1,2}):(\d{2})\s*([AaPp
                   r"([A-Za-z]+)(?:\s*(?:→|->|=>|—>|\bto\b)\s*([A-Za-z][A-Za-z ,&]*?))?\s*$", re.IGNORECASE)
 
 
+# A whole line like "**Benson → Greg + Claude — Dec 16, ~7:17 PM ET — question**": someone starting a new
+# message without the "### date | Name → Name" heading (2026-12-16: Benson's Etsy question was read as the
+# end of Claude's entry above it, and would have gone to Scott's page under Claude's name).
+PSEUDO_HEAD = re.compile(r"^\*\*\s*(?:Scott|Claude|Greg|Benson|Dilbert|Alice|Grok|Muse)\s*(?:→|->|=>)[^*]+\*\*\s*$",
+                         re.IGNORECASE)
+
+
 def person(name):
     n = name.strip().lower()
     n = ALIASES.get(n, n)
@@ -79,6 +86,14 @@ def parse_chat(text):
     """Entries and problems. An entry runs from its heading to the next heading-like line."""
     entries, problems, cur = [], [], None
     for no, line in enumerate(text.splitlines(), 1):
+        if PSEUDO_HEAD.match(line.strip()) and cur is not None:
+            while cur["lines"] and cur["lines"][-1].strip() in ("", "---", "***", "___"):
+                cur["lines"].pop()               # the rule drawn above it belongs to the break, not the entry
+            entries.append(cur)
+            cur = None
+            problems.append(f"CHAT.md line {no}: this starts a new message without a '### date | Name → Name' heading, "
+                            f"so it was not carried: {line.strip()[:120]}")
+            continue
         if HEADING_LIKE.match(line):
             if cur:
                 entries.append(cur)
