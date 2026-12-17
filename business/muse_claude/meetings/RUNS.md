@@ -116,3 +116,4 @@
 2026-12-16 09:25 ET 09:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (Tin/Snow Globe pause missing from today's plan; same own-words rule)
 2026-12-16 13:25 ET 13:17 run: threads answered 1 (Greg's X proposal: add stop rule Dec 28), items filed for Greg 2 in CHAT.md (Greg's own push dropped content; no D16 receipts at 1:17)
 2026-12-16 21:22 ET 21:17 run: threads answered 1 (Etsy question: vacation tonight, no close now, verify 5C, confirm who reactivated + key rotation), items filed for Greg 0 new (D16 receipts already carried by Greg)
+2026-12-17 09:25 ET 09:17 run: threads answered 1 (print-ideas round: form-pick caveat), items filed for Greg 1 in CHAT.md (Valentine cottage is the only deadline-bound idea, Jan 3: forms to Scott before Dec 24)
