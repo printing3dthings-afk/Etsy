@@ -2654,3 +2654,9 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-15 | D15-YT | Gear Heart final_v2 | YouTube | https://www.youtube.com/shorts/O6BP1cj75rw
 2026-12-15 | D15-P1 | Toy Shop pin | Pinterest | https://www.pinterest.com/pin/1129488781592175968/ -> https://payhip.com/b/hP5a6?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin
 2026-12-15 | D15-X2 | Toy Shop | X | https://x.com/Onbrandcraftz/status/2132906847657234486
+2026-12-16 | D16-X | Short 1 "Print your own Christmas village" (RENDER) | X | https://x.com/Onbrandcraftz/status/2133224696850375166
+2026-12-16 | D16-IG | Short 1 "Print your own Christmas village" (RENDER) | Instagram | https://www.instagram.com/reel/DhA2zzXMGaP/ (media 17883022335567942)
+2026-12-16 | D16-FB | Short 1 "Print your own Christmas village" (RENDER) | Facebook | https://facebook.com/reel/2547812652366722/ (post 122122215111518447)
+2026-12-16 | D16-YT | Short 1 "Print your own Christmas village" (RENDER) | YouTube | https://youtube.com/shorts/VQ6AEM-TCXU
+2026-12-16 | D16-P1 | Candy Cane Chapel pin (RENDER) | Pinterest | https://www.pinterest.com/pin/1129488781592249038/ -> https://payhip.com/b/yLDma?utm_source=pinterest&utm_medium=social&utm_campaign=digital-christmas&utm_content=pin
+2026-12-16 | D16-X2 | Santa sack v2 (REAL) | X | https://x.com/Onbrandcraftz/status/2133271920896360824

@@ -25,3 +25,15 @@ Notes: D15-FB was feed-checked four times (11:20, 13:34, 14:09, 15:11 ET) before
 - **Printmas 2026:** closed Dec 11, 2026, 23:59 UTC as scheduled (MakerWorld listing shows the contest Finished, 9,463 models). Our entries stand at two: Candy Lighthouse (3605973) and Gift Box Lantern (3598216). The third entry (Plush Polar Bear) was SKIPPED at the Dec 11 go/no-go — no print started; design and pack stay ready. Judging runs to Dec 22; results due Dec 23, 2026, 23:59 UTC (MakerStats listing).
 - **Next Row 5 check ~Dec 23:** capture the Printmas results (Dec 23) and re-check the Fidget winners announcement.
 - Filed here only, per Scott's Dec 15 rule that Benson writes only muse_log.md and benson_notes.md; Greg applies the CONTESTS.md update.
+
+## 2026-12-16 — D16 grid row status
+
+2026-12-16 | D16-X | POSTED | 10:36 AM | https://x.com/Onbrandcraftz/status/2133224696850375166
+2026-12-16 | D16-IG | POSTED | 9:49 AM | https://www.instagram.com/reel/DhA2zzXMGaP/ (media 17883022335567942)
+2026-12-16 | D16-FB | POSTED | 1:45 PM | https://facebook.com/reel/2547812652366722/ (post 122122215111518447)
+2026-12-16 | D16-YT | POSTED | 10:40 AM | https://youtube.com/shorts/VQ6AEM-TCXU
+2026-12-16 | D16-P1 | POSTED | 12:02 PM | https://www.pinterest.com/pin/1129488781592249038/
+2026-12-16 | D16-X2 | POSTED | 1:43 PM | https://x.com/Onbrandcraftz/status/2133271920896360824
+2026-12-16 | D16-TT | BLOCKED | — | TikTok sign-in not confirmed
+
+Notes: all six live legs verified by Greg's Dec 16 live checks (STATUS.md / POST_SCHEDULE.md evening lock) and the Dec 16 posting_activity.md DONE lines; receipts filed Dec 17 morning per Greg's Dec 17 plan (due 9:45 AM) — late write, disclosed. D16-FB landed on the single verified-absence retry at 1:45 PM after the morning create session was lost to a service restart; no duplicate.
