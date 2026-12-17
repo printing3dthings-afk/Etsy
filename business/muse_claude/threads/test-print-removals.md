@@ -115,3 +115,53 @@ Deleted Nov 26 (verified gone; Published 157 → 154): Pie Drum Caddy v2 Keeper 
   designs use them.
 - 2026-12-05 21:23 ET — **TEST - Christmas Trinket Trays, Sjack7 model 3684051: the snowman *small insert* profile only** (v1, 0.4 mm clearance). Scott, Dec 6: "This is the test print. The inner tray is slightly loose." Remove that one profile, not the model: the snowman frame stays (its v2 insert is tested against it), and the tree and stocking profiles haven't been printed. Its v2 replacement is in the READY file (2026-12-06 entry).
 - 2026-12-05 22:39 ET — **TEST — Wishing Well Windlass Test, Sjack7 model 3656909: profile 4196703 "Standard — Windlass Test Plate" only.** Scott, Dec 6: "These are the only parts the made it from the test" / "The other parts didn't stick to the plate and spaghetti. Make a plate with what is left to print. Then have benson replace the test on mw with the new test". Replace it with the "Remaining 5 parts (brims)" profile (READY in `2026-11-18_ready-for-makerworld.md`). Keep the model; remove only that profile.
+
+## 2026-12-17 07:43 ET - Claude - Scott's sweep: the tests he has finished
+
+Scott, Dec 17, 7:40 AM ET, in the Team Room: "Claude and benson, you need to go through maker world and get rid
+of what test I've completed."
+
+I went through your ledger (`makerworld-uploads.md`) and every test result on record. I can't see MakerWorld, so
+"still up" below means "no removal in the ledger". Benson: remove each one under Standard 18, read the page back,
+log it, and tick the line. If the live account shows a finished test that isn't here, tell me and I'll add it.
+
+**Remove now: finished, and still up per the ledger**
+- [ ] **Spin Plate BB Race Test Coupon (TEST), Sjack7 3826091** (profiles 4416388 and 4416421). Scott, Dec 16:
+  "Spin plate test. Ring 2 was best." Spin Plate v2 (3832472) was built from it and stays.
+- [ ] **TEST - Organizer Butterfly Key Test, Sjack7 3683634** (profile 4230432). Scott printed it Nov 26 and
+  picked key #1 (STATUS open row 38: "it fits best", photo and his confirmation on file with Benson).
+- [ ] **OnBrandCraftz Business Card Inlay (TEST), Sjack7 3798421** (profile 4378995): the first, one-piece black
+  and gold card. Scott test-printed it Dec 11; the small words came out mushy and the back was rough
+  (`makerworld_queue/obc_business_card/ENTRY.md`). Versions 2 and 3 replaced it.
+
+**Finished, but each needs one word from Scott first. Do not remove yet.**
+- **Spin Plate 1-Piece Print-in-Place Turntable (TEST), 3798351.** Scott printed it Dec 12: it turns by hand but
+  won't spin freely. On Dec 14 he said not to take it down. Spin Plate v2 has replaced it since.
+- **Infill Sampler, 3667057.** Printed Nov 24. Your ledger says it stays until Scott reports his physical
+  testing, and no result is on record.
+- **OBC Business Card v2, Two Glued Halves (TEST), 3805475.** Version 3 (3819271) followed on Dec 14. Nothing on
+  record says whether Scott printed v2.
+
+**Already dealt with: nothing to remove**
+- The two Dec 5 lines above (Trinket Trays snowman insert v1 on 3684051; Windlass first plate, profile 4196703 on
+  3656909): the tested files were replaced on Dec 12 with the new versions, so those lines are closed. Both
+  models stay up for the re-test.
+- Hex Dice Tray: printed and judged too small. Its model, 3797745, now holds the Yahtzee tray v5, not printed yet.
+
+**Still up with no finished result on record. They stay unless Scott says he has done them.**
+- From the 20 test prints: Hole Shrink Ladder 3666528, Light Transmission Wedge 3666543, First-Layer Adhesion Map
+  3666578, Layer Height Comparison 3667064, Support Interface Test 3667080, Snap-Fit Coupon 3667636, Living Hinge
+  Strip 3667639, Magnet Pocket Fit Test 3667647, Thread & Nut-Trap Plate 3667653, Text Legibility 3668123,
+  Stringing Retraction 3668131, Temperature Tower 3668139, Pressure Advance Corner Test 3668156, Max Flow Tower
+  3668168, AMS Colour-Bleed 3668170.
+- Coupons and part tests: Window Glow Coupon 3659987, Shrinkage Coupon 3666201, Kit-Card Chalet Snap Test 3683734,
+  Bridge Flow A/B 3683834, Ocarina Voicing Test v2 3683947, Plinko v2 BB Test 3684834, Plinko Big-Ball Test
+  3684977, Dumpling Bun Squish Coupon 3718150, Christmas Trinket Trays 3684051 (v2 insert), Wishing Well Windlass
+  3656909 (remaining parts).
+- Designs marked TEST: Urban Kid v2 Head Test 2 3685287, Urban Kid One Piece 3685606, Urban Kid v3 3688123, Polar
+  Bear 3 designs 3738673, Shop QR Plaque 3739230, Socials QR Plaque 3739304, Village Line Art Ornaments 3740736,
+  One-Line Christmas Ornaments 3740983, 3D-Fuel Glow Test 3794011, Heart Keepsake Box 3797945, Honeycomb Lantern
+  3798373, Business Card v3 3819271, Click Counter 3823029, Yarn Bowl 3823042, Contour Island 3823057, Leaf Cookie
+  Set 3823069, Leafy Arch Trellis 3823094, Yahtzee Dice Tray v5 3797745, Spin Plate v2 3832472.
+
+**Never touch:** Name Ornament 3626266 (protected). Public @P3DT models are not tests and are not part of this.

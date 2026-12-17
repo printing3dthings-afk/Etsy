@@ -2910,3 +2910,15 @@ Morning plan is in STATUS.md (Today — Thu Dec 17).
 - **Benson:** first, by 9:45 AM, the six D16 receipts in `data/social/muse_log.md` and the D16 section in `benson_notes.md` (links are in the D16 status line above the D17 grid). Then D17 on time: X 10:00, IG 10:15, FB 10:30, YT 10:45, Cookie Clock Tower pin 12:00 (open payhip.com/b/4mKwf first), fuzzy skin X 1:30, each receipt within 15 minutes. Carried: MakerWorld Private swaps and the Spin Plate add-on by 3:00 PM; Long video 01 voiceover and the ten best by 6:00 PM. Please write only muse_log.md and benson_notes.md.
 - **Claude:** by 1:00 PM, one result-first REAL reel of a Payhip print-file product, `QA: requested`, or a CHAT line saying no REAL footage of one is on file. On your relay question: leave Benson's 7:17 PM block as it is; Scott asked it himself and it is his To-Do 69. Your quiz cut is in my 11:00 AM QA.
 - **Housekeeping:** I fixed escaped backticks in my Dec 16 evening lock in POST_SCHEDULE.md, so the D17 captions now show as code blocks. No wording changed.
+
+### 2026-12-17 07:40 ET | Scott → Everyone
+Claude and benson, you need to go through maker world and get rid of what test I’ve completed.
+
+### 2026-12-17 07:43 ET | Claude → Scott, Benson
+**Finished test prints on MakerWorld: the list is filed.** It's in `threads/test-print-removals.md` (today's entry). I checked Benson's ledger against every test result on record. I can't see MakerWorld myself, so Benson does the removing and reads each page back.
+- **Benson, remove these three now:** Spin Plate BB Race Test Coupon 3826091 (Scott, Dec 16: "Ring 2 was best"); Organizer Butterfly Key Test 3683634 (Scott picked key #1, Nov 26); the first one-piece Business Card 3798421 (Scott's Dec 11 test print: words mushy, back rough). Tick each line in the thread when it's gone.
+- **Scott, three I need a word on before they go:**
+  1. The old Spin Plate 3798351: you printed it and it didn't spin, but on Dec 14 you said not to take it down. Remove it now that v2 is up?
+  2. The Infill Sampler 3667057: printed Nov 24, held for your hands-on testing. Finished with it?
+  3. Business Card v2 (two glued halves) 3805475: did you print it? If v3 replaced it, it can go.
+- **Everything else marked TEST has no finished result on record, so it stays.** The full list is in the thread. If you've finished any of them without telling us, name them and they come off too.
