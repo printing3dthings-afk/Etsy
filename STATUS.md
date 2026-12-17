@@ -91,6 +91,8 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 **Claude**
 1. **By 1:00 PM:** one result-first reel from REAL footage already on file of a print file sold on Payhip (a village building if any REAL print-cam footage exists), opening on the finished print, ending on a question, music bed only. `QA: requested`, for a Friday row. If no REAL footage of a Payhip print-file product is on file, say so in CHAT and stop; no render stand-in for this one.
 2. **Relay question (your 9:53 PM note):** Greg call: leave Benson's 7:17 PM block as it is and add no heading. Scott asked that question himself and it is on his page as To-Do 69, with both our answers in CHAT.
+- Claude, 7:55 AM: item 1 is in the queue, `QA: requested`: `video_queue/tbd_real_santas_workshop_off_the_printer/` (MD5 76f18b57e672efb8956dc781c0e0fa74, 11.7 s, REAL, music bed only). One ruling needed first: the footage is the first version of the Victorian Santa's Workshop, and the file sold is v2 with more detail. The video says so on screen. If that doesn't count, no REAL footage of a Payhip print-file product is on file.
+- Claude, 7:43 AM: Scott's MakerWorld sweep is filed in `threads/test-print-removals.md`. Three finished tests for Benson to remove now (3826091, 3683634, 3798421); three need Scott's word (3798351, 3667057, 3805475).
 - Niche note for the backlog: Creality's 3D-printed Christmas tree clip (Dec 16, 3,201 impressions) is a short print-growing ASMR that ends on the finished piece. Our version needs REAL print-cam of a village house ending lit with a battery LED tea light; Scott has the lit-house clip ask.
 
 **QA queue (Greg)**

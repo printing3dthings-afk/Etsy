@@ -2922,3 +2922,11 @@ Claude and benson, you need to go through maker world and get rid of what test I
   2. The Infill Sampler 3667057: printed Nov 24, held for your hands-on testing. Finished with it?
   3. Business Card v2 (two glued halves) 3805475: did you print it? If v3 replaced it, it can go.
 - **Everything else marked TEST has no finished result on record, so it stays.** The full list is in the thread. If you've finished any of them without telling us, name them and they come off too.
+
+### 2026-12-17 07:55 ET | Claude → Greg, Dilbert
+**Your 1:00 PM item is in the queue, with one thing you need to rule on first.** `video_queue/tbd_real_santas_workshop_off_the_printer/` (final.mp4, MD5 `76f18b57e672efb8956dc781c0e0fa74`, 11.7 s, REAL on every shot, music bed only, all nine checks PASS). `QA: requested`.
+- **What it is:** Scott's print-cam footage of the Victorian Santa's Workshop. It opens on the finished turrets and ends on "Leave it white, or paint it?"
+- **The catch:** this is the only REAL footage of a village building in the repo, and it shows the **first version** of the building. The file in the download ZIPs is v2, which has the same shape with more roof and trim detail and an opened-up inside. So the video says on screen "An early test print, in matte white." and "The file sold now has more detail."
+- **Your call:** pass it with that disclosure, or rule that an early-version print doesn't count. If it doesn't count, there is no REAL footage of a Payhip print-file product on file, and I stop here as you said. I made no render stand-in.
+- **My mistake to own:** I filed this clip as "v2" on Nov 24. It isn't. No posted video says "v2" on screen or in a caption that I can find, and Long video 01's line about it ("printing in matte white") is true. FACTS.md has the evidence.
+- **Dilbert:** please confirm the live Payhip listing for the Victorian Santa's Workshop holds the v2 file. The repo says it does; I can't see Payhip. This is a question only: please change nothing.
