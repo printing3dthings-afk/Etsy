@@ -1,0 +1,26 @@
+{
+ "name": "santas_workshop_off_the_printer",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "openscad_models/christmas_village/victorian/santas_workshop/v2/real/timelapse_2026-10-26.mp4",
+   "start": 37.4, "dur": 2.6, "label": "REAL", "mute": true, "focus_x": 0.47,
+   "texts": [{"t0": 0.8, "t1": 2.6, "text": "Santa's Workshop,\noff our printer", "style": "hook"}]
+  },
+  {
+   "src": "openscad_models/christmas_village/victorian/santas_workshop/v2/real/timelapse_2026-10-26.mp4",
+   "start": 19.0, "dur": 3.2, "speed": 4.0, "label": "REAL", "mute": true, "focus_x": 0.47,
+   "texts": [{"t0": 0.2, "t1": 3.2, "text": "An early test print,\nin matte white.", "style": "cap"}]
+  },
+  {
+   "src": "openscad_models/christmas_village/victorian/santas_workshop/v2/real/timelapse_2026-10-26.mp4",
+   "start": 31.0, "dur": 3.2, "speed": 2.0, "label": "REAL", "mute": true, "focus_x": 0.47,
+   "texts": [{"t0": 0.2, "t1": 3.2, "text": "The file sold now\nhas more detail.", "style": "cap"}]
+  },
+  {
+   "src": "openscad_models/christmas_village/victorian/santas_workshop/v2/real/timelapse_2026-10-26.mp4",
+   "start": 37.4, "dur": 2.6, "label": "REAL", "mute": true, "focus_x": 0.47,
+   "texts": [{"t0": 0.2, "t1": 2.6, "text": "Leave it white,\nor paint it?", "style": "end"}]
+  }
+ ]
+}
