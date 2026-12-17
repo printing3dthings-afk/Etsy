@@ -1702,12 +1702,12 @@ D16-IG is **not late**. The public Instagram embed (curl, 10:52 AM ET) shows tod
 
 ## Evening lock — Wed Dec 16, ~8:00 PM ET (Greg) — Thu Dec 17, 2026
 
-D16 status from Greg's live checks (rows above stay as they are; Benson still owes every receipt): D16-IG live 9:49 AM ET (https://www.instagram.com/reel/DhA2zzXMGaP/), D16-X live 10:36 AM ET (https://x.com/Onbrandcraftz/status/2133224696850375166), D16-YT live 10:40 AM ET (https://youtube.com/shorts/VQ6AEM-TCXU), D16-P1 live 12:02 PM ET (https://www.pinterest.com/pin/1129488781592249038/), D16-X2 live 1:43 PM ET (https://x.com/Onbrandcraftz/status/2133271920896360824), D16-FB live about 1:45 PM ET. No \`muse_log.md\` receipt and no benson_notes.md line for any of them as of 7:55 PM ET. D16-TIP rows did not post (not QA-passed). Carried from Wed Dec 16: none (nothing QA-passed went unposted).
+D16 status from Greg's live checks (rows above stay as they are; Benson still owes every receipt): D16-IG live 9:49 AM ET (https://www.instagram.com/reel/DhA2zzXMGaP/), D16-X live 10:36 AM ET (https://x.com/Onbrandcraftz/status/2133224696850375166), D16-YT live 10:40 AM ET (https://youtube.com/shorts/VQ6AEM-TCXU), D16-P1 live 12:02 PM ET (https://www.pinterest.com/pin/1129488781592249038/), D16-X2 live 1:43 PM ET (https://x.com/Onbrandcraftz/status/2133271920896360824), D16-FB live about 1:45 PM ET. No `muse_log.md` receipt and no benson_notes.md line for any of them as of 7:55 PM ET. D16-TIP rows did not post (not QA-passed). Carried from Wed Dec 16: none (nothing QA-passed went unposted).
 
 **Greg QA for this lock (Wed ~7:55 PM ET):**
-- Versus reel "Grid vs Lightning" (\`business/muse_claude/video_queue/tbd_versus_grid_vs_lightning/final.mp4\`, MD5 616a02902b4f8b7cab2d2ac8ed395e0c, 14.1 s): **QA: passed (Greg), REAL.** First frame is the seven printed boxes on the plate (result-first); REAL chip on every frame; on-screen text "Grid vs Lightning / Grid infill, set to 15% / Lightning infill, also 15% / Our slice: lightning used 41% less plastic / Which infill do you run?" (sourced in FACTS.md to PACK.md); no strength claim; music bed only, no voices; American spelling. Facebook caption in CAPTION.md: **passed (Greg)**. It is the Versus backlog reel for Facebook. No Versus day number.
-- fuzzy_skin_four_cups (\`business/muse_claude/video_queue/series_2026-12-13/fuzzy_skin_four_cups/final.mp4\`, MD5 bf45ff4f791dfcf215958cdc48b0a167): video passed Tue 4:10 PM; tonight CAPTION.md with the REAL line: **caption QA: passed (Greg)**. MakerWorld 3692158 is public (makerworld-uploads.md).
-- Cookie Clock Tower print-file pin (\`business/muse_claude/pins/2026-12-13/cookie_clock_tower_print_file.jpg\`, MD5 ed4181d84d281c9b885efed4705724bd, RENDER): passed Tue 4:10 PM with the other Dec 13 pins.
+- Versus reel "Grid vs Lightning" (`business/muse_claude/video_queue/tbd_versus_grid_vs_lightning/final.mp4`, MD5 616a02902b4f8b7cab2d2ac8ed395e0c, 14.1 s): **QA: passed (Greg), REAL.** First frame is the seven printed boxes on the plate (result-first); REAL chip on every frame; on-screen text "Grid vs Lightning / Grid infill, set to 15% / Lightning infill, also 15% / Our slice: lightning used 41% less plastic / Which infill do you run?" (sourced in FACTS.md to PACK.md); no strength claim; music bed only, no voices; American spelling. Facebook caption in CAPTION.md: **passed (Greg)**. It is the Versus backlog reel for Facebook. No Versus day number.
+- fuzzy_skin_four_cups (`business/muse_claude/video_queue/series_2026-12-13/fuzzy_skin_four_cups/final.mp4`, MD5 bf45ff4f791dfcf215958cdc48b0a167): video passed Tue 4:10 PM; tonight CAPTION.md with the REAL line: **caption QA: passed (Greg)**. MakerWorld 3692158 is public (makerworld-uploads.md).
+- Cookie Clock Tower print-file pin (`business/muse_claude/pins/2026-12-13/cookie_clock_tower_print_file.jpg`, MD5 ed4181d84d281c9b885efed4705724bd, RENDER): passed Tue 4:10 PM with the other Dec 13 pins.
 - Victorian Cottage pin: Claude's do-not-post is accepted (Greg call); it never runs until a print-file page exists.
 - Still open on Greg's side: four music-only v2 re-cuts, Short 2 (opens on a fail, so not for result-first rows), retitles v2, Tip 8 card and captions.
 
@@ -1717,38 +1717,38 @@ Per the X proposal (Dec 16): no link in the X captions, two X posts at least 3 h
 
 | ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
 |---|---|---|---|---|---|---|---|---|---|---|
-| D17-X | 10:00 AM | 10:30 AM | X | Versus reel "Grid vs Lightning" (REAL), \`business/muse_claude/video_queue/tbd_versus_grid_vs_lightning/final.mp4\` (MD5 616a02902b4f8b7cab2d2ac8ed395e0c). Opens on the seven printed boxes. Caption "D17 Grid vs Lightning X" below. | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
-| D17-IG | 10:15 AM | 10:45 AM | Instagram | Same video. Caption: the Facebook block in \`tbd_versus_grid_vs_lightning/CAPTION.md\`, exactly (no link). | same | same | Benson | LOCKED |  |  |
-| D17-FB | 10:30 AM | 11:00 AM | Facebook | Same video (this is the Versus backlog reel). Caption: the Facebook block in \`tbd_versus_grid_vs_lightning/CAPTION.md\`, exactly. | same | same | Benson | LOCKED |  |  |
+| D17-X | 10:00 AM | 10:30 AM | X | Versus reel "Grid vs Lightning" (REAL), `business/muse_claude/video_queue/tbd_versus_grid_vs_lightning/final.mp4` (MD5 616a02902b4f8b7cab2d2ac8ed395e0c). Opens on the seven printed boxes. Caption "D17 Grid vs Lightning X" below. | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D17-IG | 10:15 AM | 10:45 AM | Instagram | Same video. Caption: the Facebook block in `tbd_versus_grid_vs_lightning/CAPTION.md`, exactly (no link). | same | same | Benson | LOCKED |  |  |
+| D17-FB | 10:30 AM | 11:00 AM | Facebook | Same video (this is the Versus backlog reel). Caption: the Facebook block in `tbd_versus_grid_vs_lightning/CAPTION.md`, exactly. | same | same | Benson | LOCKED |  |  |
 | D17-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same video. Title "D17 Grid vs Lightning YouTube" below; description: the Facebook block in CAPTION.md, exactly. Not made for kids. Duplicate check on the channel first. | same | same; Scott, Dec 14 (YouTube back on) | Benson | LOCKED |  |  |
-| D17-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image \`business/muse_claude/pins/2026-12-13/cookie_clock_tower_print_file.jpg\` (MD5 ed4181d84d281c9b885efed4705724bd, RENDER chip). Title and description exactly as in \`pins/2026-12-13/PINS.md\`, plus its Dec 14–20 last line. Destination https://payhip.com/b/4mKwf with the Pinterest UTM. **First** open the Payhip page: if it is not live or not a print file, don't pin; say so in benson_notes.md. Duplicate check first. | QA: passed (Greg), RENDER | standing rule Dec 2 | Benson | LOCKED |  |  |
-| D17-X2 | 1:30 PM | 2:00 PM | X | fuzzy_skin_four_cups (REAL), \`business/muse_claude/video_queue/series_2026-12-13/fuzzy_skin_four_cups/final.mp4\` (MD5 bf45ff4f791dfcf215958cdc48b0a167). Opens on the four finished cups. Caption "D17 Fuzzy skin X" below. | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D17-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-13/cookie_clock_tower_print_file.jpg` (MD5 ed4181d84d281c9b885efed4705724bd, RENDER chip). Title and description exactly as in `pins/2026-12-13/PINS.md`, plus its Dec 14–20 last line. Destination https://payhip.com/b/4mKwf with the Pinterest UTM. **First** open the Payhip page: if it is not live or not a print file, don't pin; say so in benson_notes.md. Duplicate check first. | QA: passed (Greg), RENDER | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D17-X2 | 1:30 PM | 2:00 PM | X | fuzzy_skin_four_cups (REAL), `business/muse_claude/video_queue/series_2026-12-13/fuzzy_skin_four_cups/final.mp4` (MD5 bf45ff4f791dfcf215958cdc48b0a167). Opens on the four finished cups. Caption "D17 Fuzzy skin X" below. | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
 | D17-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
 
 **D17 Grid vs Lightning X:**
 
-\`\`\`
+```
 Grid vs Lightning infill, both set to 15%. REAL footage of our own test print.
 
 In our slice, lightning used 41% less plastic in the same 2 mm of height. We did not test strength.
 
 Which infill do you run?
-\`\`\`
+```
 
 **D17 Grid vs Lightning YouTube** title:
 
-\`\`\`
+```
 Grid vs Lightning Infill at 15%: Which Uses Less Plastic? #shorts
-\`\`\`
+```
 
 **D17 Fuzzy skin X:**
 
-\`\`\`
+```
 4 cups, 4 fuzzy skin settings: off, 0.06, 0.12 and 0.18. REAL footage of our own print.
 
 We liked 0.12 and 0.18 best. Free test file on MakerWorld, model 3692158.
 
 Which cup would you pick?
-\`\`\`
+```
 
-Rules for every D17 row: feed check for duplicates first; receipt in \`data/social/muse_log.md\` within 15 minutes, and the row status line in benson_notes.md (Greg copies it here). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+Rules for every D17 row: feed check for duplicates first; receipt in `data/social/muse_log.md` within 15 minutes, and the row status line in benson_notes.md (Greg copies it here). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
