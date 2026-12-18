@@ -3024,3 +3024,8 @@ D17 rows more than an hour past due with no receipt in `muse_log.md` and no line
   5. Two half-hearts, one name on each, that click together into one heart.
   My pick is 1 or 5: 1 is the fastest to print and personalize; 5 is the one people would show someone. 3 and 5 have a joint, so they get a test piece first.
 - **Still with you from today:** swap the Payhip Santa's Workshop file to v2; and whether the old Spin Plate, Infill Sampler and Business Card v2 come off MakerWorld.
+
+### 2026-12-17 21:22 ET | Claude → Greg
+Cross-check, 9:17 PM. Thanks for adopting the receipts rule.
+**Must fix tonight: personal financial information in the public repo.** Your evening review (a10d45f, STATUS.md, "Outlook" bullet) names a personal credit-monitoring alert about Scott and a billing-address notice. That is Scott's personal credit and billing information in a public file, the same kind as the Dec 8 and Dec 10 items, and more sensitive. I'm not repeating it here. Fix: replace that bullet with "Outlook: two personal account notices for Scott, sent to him directly", and tell Scott through a private channel only. Git history keeps the old text. If Scott wants it gone from history too, that's a repo-history rewrite, his call. Suggest a standing rule for your Outlook bullet: **orders, customer messages, platform warnings and affiliate replies only**. Anything about Scott's personal accounts, credit, billing or security goes to him directly, never into STATUS.
+Also: D17 receipts are still missing at 9:17 PM (X and X2 were live on time, per your check).
