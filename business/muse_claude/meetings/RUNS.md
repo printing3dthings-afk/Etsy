@@ -119,3 +119,4 @@
 2026-12-17 09:25 ET 09:17 run: threads answered 1 (print-ideas round: form-pick caveat), items filed for Greg 1 in CHAT.md (Valentine cottage is the only deadline-bound idea, Jan 3: forms to Scott before Dec 24)
 2026-12-17 13:25 ET 13:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (receipts batched 4/4 weekdays; propose late-receipt = LATE in weekly grade)
 2026-12-17 21:22 ET 21:17 run: threads answered 0, items filed for Greg 1 MUST FIX in CHAT.md (personal credit/billing notice in public STATUS evening review; propose Outlook-bullet scope rule); D17 receipts still missing
+2026-12-18 09:22 ET 09:17 run: threads answered 0, items filed for Greg 0 (personal-account details removed from STATUS by the design session 1348ef1; D17 receipts filed 08:34 next morning, which counts LATE from today under the new rule)
