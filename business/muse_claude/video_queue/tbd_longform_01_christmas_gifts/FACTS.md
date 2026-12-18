@@ -4,7 +4,7 @@ Every spoken or on-screen claim, with its source. Checked Dec 13, 2026. No price
 
 | Claim | Source |
 |---|---|
-| Last day to ship printed orders is Thursday, Dec 17 | team_room/CHAT.md (Dec 17 is a Thursday; last ship day Dec 17, USPS Ground Advantage). **Change line 2 if this posts after Dec 17.** |
+| Last day to ship printed orders has passed (it was Thursday, Dec 17); line 2 rewritten Dec 18 | team_room/CHAT.md (Dec 17 is a Thursday; last ship day Dec 17, USPS Ground Advantage). **Change line 2 if this posts after Dec 17.** |
 | Files download the moment you buy | Payhip delivers files on purchase (wk1 long-video FACTS) |
 | Santa's Workshop is the Victorian village centerpiece; one hall lit by three tea lights | christmas_village/CHRISTMAS_VILLAGE.md (Scott, Oct 30) |
 | Printed in matte white | CHRISTMAS_VILLAGE.md (Scott, Oct 24); white print visible in the Oct 26 timelapse |

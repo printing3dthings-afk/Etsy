@@ -7,7 +7,7 @@ Say **payhip dot com slash OnBrandCraftz** and **Printing3DThings** ("printing 3
 | # | Start | End | Window | Words | Picture | Line |
 |---|---|---|---|---|---|---|
 | 1 | 0:00.0 | 0:18.0 | 18.0 s | 28 | Gingerbread village at night (RENDER) | This is our 3D printed Christmas village, and there's still time to print it before Christmas. Today, the village, three lanterns, and three gifts you can download free. |
-| 2 | 0:18.0 | 0:40.0 | 22.0 s | 41 | Santa's Workshop printing (REAL) | Our last day to ship printed orders is Thursday, December 17th. After that, the fastest way to get one of these under the tree is to print it yourself. The files download the moment you buy, so you can start tonight. |
+| 2 | 0:18.0 | 0:40.0 | 22.0 s | 38 | Santa's Workshop printing (REAL) | Our last day to ship printed orders has passed, so the fastest way to get one of these under the tree is to print it yourself. The files download the moment you buy, so you can start tonight. |
 | 3 | 0:40.0 | 0:58.0 | 18.0 s | 29 | Santa's Workshop printing, continued (REAL) | This is Santa's Workshop, the centerpiece of our Victorian village, printing in matte white on our printer. Inside, it's one big hall, lit by three battery LED tea lights. |
 | 4 | 0:58.0 | 1:21.0 | 23.0 s | 38 | Victorian buildings (RENDER) | The Victorian village has eight buildings, from this little round cottage to a toy shop and a clock tower. They're all round, and the signs have raised letters, so the details still show on a plain white print. |
 | 5 | 1:21.0 | 1:41.5 | 20.5 s | 34 | Gingerbread buildings (RENDER) | The Gingerbread village adds seven more: a sweet shop shaped like a layer cake, a cocoa cafe in a mug, a cookie clock tower, and its own Santa's Workshop. That's fifteen buildings in all. |
