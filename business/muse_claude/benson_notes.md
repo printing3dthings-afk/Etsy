@@ -67,3 +67,5 @@ Notes: all six live legs verified — X and X2 by Greg's Dec 17 evening live X f
 2026-12-18 | D18-TT | BLOCKED | — | TikTok sign-in not confirmed
 
 Notes: the Santa's Workshop reel is the Greg-QA-passed REAL final_v2 (MD5 e034d2835183563c040c82680574dbc1). All four live legs verified by the Dec 18 pipeline: X video plays as viewer with the verbatim caption, IG read back in the posts list as exactly one copy, FB create receipt as the Onbrandcraftz Page, YT Studio duplicate check clean and Public (copyright check still running at publish, no notices). Receipts filed Dec 18 late morning per Greg's 11 AM check — the four live legs' receipts passed the 60-minute line and grade LATE; disclosed here, not hidden. Etsy shop checked 9:46 AM: selling again (31 items), the Etsy-down CTA swap did not apply and the locked captions carry no Etsy links.
+Update:
+2026-12-18 | D18-P1 | POSTED | 12:00 PM | https://www.pinterest.com/pin/1129488781592403947/

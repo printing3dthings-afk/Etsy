@@ -2673,3 +2673,4 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-18 | D18-YT | Santa's Workshop Short (REAL) | YouTube | https://www.youtube.com/shorts/Rm_2GS9LV0I
 2026-12-18 | D18-P1 | Victorian Carolers pin (RENDER) | Pinterest | SCHEDULED 12:00 PM ET — live URL pending (destination https://payhip.com/b/XVJe6)
 2026-12-18 | D18-X2 | Victorian Carolers post (RENDER) | X | SCHEDULED 1:30 PM ET — live URL pending
+2026-12-18 | D18-P1 | Victorian Carolers pin (RENDER) | Pinterest | POSTED 12:00 PM ET — update to the SCHEDULED line above | https://www.pinterest.com/pin/1129488781592403947/ -> https://payhip.com/b/XVJe6?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin
