@@ -1,0 +1,80 @@
+{
+ "name": "ironing_four_settings_v3",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov",
+   "start": 6.0,
+   "dur": 2.1,
+   "label": "REAL",
+   "mute": true,
+   "zoom": 1.3,
+   "focus_y": 0.0,
+   "focus_x": 0.6,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.1,
+     "text": "4 ironing\nsettings",
+     "style": "hook"
+    }
+   ],
+   "speed": 0.75
+  },
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov",
+   "start": 0.3,
+   "dur": 2.9,
+   "label": "REAL",
+   "mute": true,
+   "zoom": 1.2,
+   "focus_y": 0.0,
+   "focus_x": 0.33,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.9,
+     "text": "One plate. 1 h 28 m.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov",
+   "start": 2.2,
+   "dur": 2.8,
+   "label": "REAL",
+   "mute": true,
+   "zoom": 1.3,
+   "focus_y": 0.0,
+   "focus_x": 0.0,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.8,
+     "text": "Same print, four\nironing settings.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov",
+   "start": 6.0,
+   "dur": 2.1,
+   "label": "REAL",
+   "mute": true,
+   "zoom": 1.3,
+   "focus_y": 0.0,
+   "focus_x": 0.6,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.1,
+     "text": "Free file on MakerWorld\nFollow for the next print",
+     "style": "end"
+    }
+   ],
+   "speed": 0.75
+  }
+ ]
+}
