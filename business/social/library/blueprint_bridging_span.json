@@ -1,0 +1,121 @@
+{
+ "name": "blueprint_bridging_span",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "openscad_models/real_timelapses/bridge_test_2026-11-22.mp4",
+   "start": 2.9,
+   "dur": 2.6,
+   "speed": 0.22,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.63,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.6,
+     "text": "How far can\nit bridge?",
+     "style": "hook"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.6,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/real_timelapses/bridge_test_2026-11-22.mp4",
+   "start": 0.0,
+   "dur": 3.0,
+   "speed": 0.5,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.63,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "Six gaps, 10 to 60 mm.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.0,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/real_timelapses/bridge_test_2026-11-22.mp4",
+   "start": 1.5,
+   "dur": 3.0,
+   "speed": 0.47,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.63,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "No supports under\nany of them.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.0,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/real_timelapses/bridge_test_2026-11-22.mp4",
+   "start": 2.9,
+   "dur": 3.0,
+   "speed": 0.2,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.63,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "Ours: clean at 10 mm only.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.0,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/real_timelapses/bridge_test_2026-11-22.mp4",
+   "start": 2.9,
+   "dur": 2.6,
+   "speed": 0.22,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.63,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "How far does\nyours bridge?",
+     "style": "end"
+    },
+    {
+     "t0": 0,
+     "t1": 2.6,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  }
+ ]
+}

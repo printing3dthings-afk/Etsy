@@ -17,7 +17,7 @@ ones. What the standard asks for is built in, so a spec cannot skip it:
     python3 make_cut.py spec.json /some/scratch/dir   # a trial build that leaves out/<name>/ alone
 
 Spec: {"name", "bed"?, "shots": [{"src", "start", "dur", "speed"?, "label", "focus_y"?,
-       "zoom"?, "transition"?, "sfx"?, "texts": [{"t0", "t1", "text", "style": "hook"|"cap"|"end"}]}]}
+       "zoom"?, "transition"?, "sfx"?, "texts": [{"t0", "t1", "text", "style": "hook"|"cap"|"end"|"series"}]}]}
 Times in a shot's texts are seconds from that shot's start, in output time.
 
 Added 2026-12-11, so animated videos are built by the same tool as real footage:
@@ -43,6 +43,7 @@ FONTS = ROOT / "assets" / "fonts"
 W, H, FPS = 1080, 1920, 30
 SAFE = (90, 260, 990, 1660)          # x0, y0, x1, y1: the box every platform's buttons leave clear
 GOLD, WHITE, INK = (255, 205, 92), (246, 244, 238), (12, 13, 16)
+BLUEPRINT = (26, 74, 140)             # the Maker's Blueprint blue, from series_motion/kit.py
 
 
 def font(name, size):
@@ -76,6 +77,15 @@ def text_card(text, style):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     width = SAFE[2] - SAFE[0]
+    if style == "series":          # the series tag, top-right of the safe box on the label chip's row
+        # 2026-12-18 (Greg, on Scott's "Ring it back"): a Maker's Blueprint video opens on real footage and shows
+        # the series name after the opening, so the name is a tag over the picture, not a title card before it.
+        f = font("Oswald-Bold.ttf", 38)
+        tw = d.textlength(text.upper(), font=f)
+        x1, y = SAFE[2] - 2, SAFE[1]         # 2 px in: the rounded edge antialiases one pixel past its box
+        d.rounded_rectangle([x1 - tw - 36, y, x1, y + 62], radius=12, fill=BLUEPRINT + (235,))
+        d.text((x1 - tw - 18, y + 31), text.upper(), font=f, fill=WHITE, anchor="lm")
+        return im
     if style == "hook":            # big caps, upper third, arrives after the picture
         f = fit(d, text.upper(), "BebasNeue-Regular.ttf", 150, width)
         lines, y, lead, fill = text.upper().split("\n"), SAFE[1] + 130, 1.0, WHITE

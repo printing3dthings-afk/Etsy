@@ -1,0 +1,128 @@
+{
+ "name": "blueprint_layer_height",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "openscad_models/real_timelapses/phone_stand_2026-11-21.mp4",
+   "start": 1.6,
+   "dur": 2.6,
+   "speed": 0.5,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.62,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.6,
+     "text": "Thinner layers,\nlonger print",
+     "style": "hook"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.6,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/blueprint_layer_height/token_three_quarter_RENDER.jpg",
+   "dur": 3.2,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.2,
+     "text": "One part, sliced at\nfive layer heights.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.2,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/blueprint_layer_height/token_front_RENDER.jpg",
+   "dur": 3.2,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.2,
+     "text": "Our slice at 0.20 mm:\n19 minutes.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.2,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/blueprint_layer_height/token_high_RENDER.jpg",
+   "dur": 3.0,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "At 0.08 mm: 38 minutes.\nDouble.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.0,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/blueprint_layer_height/token_top_RENDER.jpg",
+   "dur": 3.0,
+   "label": "RENDER",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "0.28 mm saved only\n2 minutes.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.0,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/real_timelapses/phone_stand_2026-11-21.mp4",
+   "start": 1.6,
+   "dur": 2.6,
+   "speed": 0.5,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.62,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "What layer height\ndo you print?",
+     "style": "end"
+    },
+    {
+     "t0": 0,
+     "t1": 2.6,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  }
+ ]
+}

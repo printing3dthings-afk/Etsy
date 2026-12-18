@@ -1,0 +1,116 @@
+{
+ "name": "blueprint_fuzzy_skin",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "openscad_models/test_prints/fuzzy_skin_sampler/real/03_cups_off_plate_clip.mov",
+   "start": 2.4,
+   "dur": 2.6,
+   "label": "REAL",
+   "mute": true,
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.6,
+     "text": "Fuzzy skin,\nthree strengths",
+     "style": "hook"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.6,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/fuzzy_skin_sampler/real/02_chamber_timelapse_2026-11-26.mp4",
+   "start": 1.0,
+   "dur": 3.2,
+   "speed": 1.0,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.56,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.2,
+     "text": "Four cups: off, 0.06,\n0.12 and 0.18.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.2,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/fuzzy_skin_sampler/real/01_four_cups_on_plate_2026-11-26.jpg",
+   "dur": 3.0,
+   "label": "REAL",
+   "focus_y": 0.62,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "The number is\nthickness, in mm.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.0,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/fuzzy_skin_sampler/real/02_chamber_timelapse_2026-11-26.mp4",
+   "start": 5.0,
+   "dur": 3.2,
+   "speed": 1.0,
+   "label": "REAL",
+   "mute": true,
+   "focus_x": 0.56,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.2,
+     "text": "It roughens the outer\nwall only.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.2,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/fuzzy_skin_sampler/real/03_cups_off_plate_clip.mov",
+   "start": 2.4,
+   "dur": 2.6,
+   "label": "REAL",
+   "mute": true,
+   "focus_y": 0.25,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "Which cup\nwould you pick?",
+     "style": "end"
+    },
+    {
+     "t0": 0,
+     "t1": 2.6,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  }
+ ]
+}

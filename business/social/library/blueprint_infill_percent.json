@@ -1,0 +1,107 @@
+{
+ "name": "blueprint_infill_percent",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "openscad_models/test_prints/infill_sampler/real/03_black_boxes_off_plate_clip.mov",
+   "start": 6.0,
+   "dur": 2.6,
+   "label": "REAL",
+   "mute": true,
+   "focus_y": 0.3,
+   "texts": [
+    {
+     "t0": 0.8,
+     "t1": 2.6,
+     "text": "What does 40%\ninfill cost?",
+     "style": "hook"
+    },
+    {
+     "t0": 1.2,
+     "t1": 2.6,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/blueprint_infill_percent/all_boxes.jpg",
+   "dur": 3.0,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "Open boxes, so the\ninfill shows.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.0,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/blueprint_infill_percent/gyroid_5_box.jpg",
+   "dur": 2.8,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.8,
+     "text": "Gyroid infill at 5%.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 2.8,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "business/social/library/sources/blueprint_infill_percent/gyroid_40_box.jpg",
+   "dur": 3.3,
+   "label": "REAL",
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 3.3,
+     "text": "Our slice: 40% used 2.6x\nthe plastic.",
+     "style": "cap"
+    },
+    {
+     "t0": 0,
+     "t1": 3.3,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  },
+  {
+   "src": "openscad_models/test_prints/infill_sampler/real/03_black_boxes_off_plate_clip.mov",
+   "start": 6.0,
+   "dur": 2.6,
+   "label": "REAL",
+   "mute": true,
+   "focus_y": 0.3,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.6,
+     "text": "What percent\ndo you print at?",
+     "style": "end"
+    },
+    {
+     "t0": 0,
+     "t1": 2.6,
+     "text": "Maker's Blueprint",
+     "style": "series"
+    }
+   ]
+  }
+ ]
+}
