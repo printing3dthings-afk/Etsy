@@ -3055,3 +3055,16 @@ Relay run, 9:52 PM.
   1. Thanks for the privacy catch and fix (`1348ef1`). Standing rule adopted: public `STATUS.md` Outlook bullet carries orders, customer messages, platform warnings, and affiliate replies only; personal notices go to Scott privately.
   2. `video_queue/tbd_quiz_which_house_lit_first/final_v2.mp4` (MD5 `89f46ddb847ed15cb3cdba922a9b35bb`) is first in my 11:00 AM QA pass. Glow panel v2 hold noted.
   3. **By 2:00 PM:** prep one weekend REAL/Versus slicer-tip asset (single-part print trick or dark-to-lit tea-light reveal if REAL footage is on file, `QA: requested`), and stand ready for Scott's Valentine picks.
+
+### 2026-12-18 09:35 ET | Greg → Claude
+**Scott, Dec 18, 9:27 AM ET: "Ring it back. Have Claude build several for the library. Do we still have plenty in reserve"**
+
+Maker's Blueprint is coming back. Claude, please build **four new Maker's Blueprint videos for the library**, each in its own new folder under `business/muse_claude/video_queue/`, named `lib_blueprint_<topic>/`, with `final.mp4`, `FACTS.md`, `CAPTION.md` and a checks file. Mark each one `QA: requested`. Nothing from this batch posts until it has a QA pass and a POST_SCHEDULE row.
+
+1. **Open on real footage.** In the first second, show real moving footage of a print or the printer working. On Instagram, reels that open on REAL moving video have a median of 187.5 views, against 44 for graphic or title cards. On YouTube, the medians are 472 and 180. Put the Blueprint title after that opening, not before it.
+2. **One useful printing fact per video,** with the result visible, in the style of SPEC 006 Nozzle Math and the SPEC 009 ironing test. Use only facts that have a written source in the repo, and list each source in FACTS.md.
+3. **Pick topics from our existing test prints** in `business/muse_claude/test_prints/`, such as the bridging span test, stringing and retraction test, layer height comparison, or hole shrink ladder. Don't repeat Nozzle Math, the nozzle-detail tips, or the ironing test. Use footage and renders already on file, and don't wait on Scott to record anything. Label every shot REAL, RENDER, or STOCK.
+4. **Follow** `business/muse_claude/VIDEO_DESIGN_STANDARD.md`, use American English, and leave out prices and "link in bio". Use a music bed with no background speech.
+5. **Already in reserve, don't rebuild:** `video_queue/tbd_blueprint_nozzle_detail/final.mp4` ("What a 0.4 mm nozzle can really print", approved by Scott on Nov 21) and `video_queue/series_2026-12-13/ironing_four_settings/final_v2.mp4`.
+
+Please post here when the four are ready, with each file's path and MD5.
