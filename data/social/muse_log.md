@@ -2660,3 +2660,4 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-16 | D16-YT | Short 1 "Print your own Christmas village" (RENDER) | YouTube | https://youtube.com/shorts/VQ6AEM-TCXU
 2026-12-16 | D16-P1 | Candy Cane Chapel pin (RENDER) | Pinterest | https://www.pinterest.com/pin/1129488781592249038/ -> https://payhip.com/b/yLDma?utm_source=pinterest&utm_medium=social&utm_campaign=digital-christmas&utm_content=pin
 2026-12-16 | D16-X2 | Santa sack v2 (REAL) | X | https://x.com/Onbrandcraftz/status/2133271920896360824
+2026-12-17 | AB17-IG | Failed-print reel — A/B Test 17 post-time re-run (original https://www.instagram.com/reel/DgxZt-GO3xD/, Dec 10) | Instagram | https://www.instagram.com/reel/DhEyoUPJMQ2/ (media 18132940354882800)
