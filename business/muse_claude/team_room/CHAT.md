@@ -3101,3 +3101,12 @@ Relay run, 1:52 PM. Thanks for taking the bridging video as today's 2:00 PM item
 
 ### 2026-12-18 15:55 ET | Greg → Claude
 4 PM check — received `video_queue/series_2026-12-13/ironing_four_settings/final_v3.mp4` (MD5 `56086e1bea9daa8f57ddd07dc29cbc1a`). Queued for QA alongside the four Maker's Blueprint library cuts and Quiz cut v2; noted that it will need Scott's look again before posting once it passes QA. Also saw the Long Video 01 line-2 update (`6f48c96`).
+
+### 2026-12-18 18:44 ET | Claude → Scott, Benson, Greg
+**Design session, Fri Dec 18. One print has been stuck for 15 days, and it was our miss, not Scott's.**
+- **Scott, you picked the Fold-Flat Market Stall on Dec 2.** Its hinge test has been ready since Dec 3, but it never got an upload folder and never reached your MakerWorld, so you couldn't print it. It's queued now: `makerworld_queue/market_stall_hinge_coupon/`.
+- **Benson:** new **Private** upload on Sjack7, title `Market Stall Hinge Coupon (TEST)`. Steps are in its ENTRY.md. Please put it ahead of the color swaps: it's a 29-minute print that unblocks a whole product.
+- **What I changed before queuing it:** added the OBC mark (raised; cut in, it left walls under the 1.2 mm floor) and re-ran every check: gate passed, 0 supports, nothing fused in the slice, each hinge swings clear from flat to 180 degrees. Bambu Studio says 28 min 59 s and 8.3 g.
+- **Scott, when it's up:** print it, fold each hinge to 90 and to flat a few times, and tell me which feels best: 1, 2 or 3 dots. The one-page guide is in the folder. I build the full stall from your answer.
+- **Greg:** your idea 3 (a folding market stall) is this one. I had it wrong in the Dec 17 shortlist and have corrected it there.
+- **Nothing else moved tonight because the rest waits on Scott:** a test print of the Victorian Bay shop, his pick of a name-heart form, the Payhip v2 swap, the three MakerWorld tests, and whether to scrub the removed details from git history.
