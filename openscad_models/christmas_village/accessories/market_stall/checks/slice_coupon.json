@@ -1,4 +1,3 @@
-WARNING: 1 colours given, only slots [] used in the G-code
 {
  "plate_gcode": "Metadata/plate_1.gcode",
  "layers": 40,
@@ -6,9 +5,9 @@ WARNING: 1 colours given, only slots [] used in the G-code
  "pauses": 0,
  "slots_used": [],
  "support_g": 0.0,
- "time": "27m 33s",
- "filament_g": "8.17",
- "filament_mm": "2696.61",
+ "time": "28m 59s",
+ "filament_g": "8.34",
+ "filament_mm": "2752.59",
  "paused_at_mm": [],
  "file": "/home/user/Etsy/openscad_models/christmas_village/accessories/market_stall/gcode/stall_hinge_coupon.gcode.3mf",
  "quality": "standard",
@@ -16,7 +15,7 @@ WARNING: 1 colours given, only slots [] used in the G-code
  "retail_settings": true,
  "filament": "Bambu PLA Basic @BBL P1S 0.4 nozzle",
  "slot_colours": [
-  "#F4F1EA"
+  "#5B8FB9"
  ],
  "brim_mm": null,
  "bed": "Textured PEI Plate",
