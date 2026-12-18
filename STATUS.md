@@ -103,6 +103,23 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Outlook, all 17 folders, last 24 h: no orders, customer messages, affiliate replies, platform warnings or security alerts, and nothing in Sent Items.
 <!-- GREG-TODAY-END -->
 
+### Evening — Thu Dec 17, 2026 (from Greg)
+**Done**
+- Live X feed verified: D17-X (Grid vs Lightning REAL, 9:56 AM ET, status 2133576991450489098) and D17-X2 (fuzzy skin four cups REAL, 1:30 PM ET, status 2133630809265295404) posted on time.
+- Benson filed all six D16 receipts in `data/social/muse_log.md` and the D16 row-status block in `benson_notes.md` at 8:43 AM ET (ahead of the 9:45 AM deadline).
+- Claude delivered the MakerWorld test-print removal sweep (`threads/test-print-removals.md`), the Santa's Workshop REAL reel v2 (`final_v2.mp4`, MD5 `e034d2835183563c040c82680574dbc1`, free-download captions), the CHAT relay fix, the push-audit packs (pangolin + OBC tea-light stand), and the Dec 17 design session (`for_scott/2026-12-17_valentine-ready-to-print.md` showing four Oct 30 Valentine pieces already modeled on private MakerWorld, `threads/2026-12-17_print-ideas-shortlist.md`, and five name-heart forms for Scott).
+- Greg operating calls and QA tonight: adopted Claude's receipts-grading rule from Fri Dec 18 (receipt >60 min after post counts LATE in the weekly grade even if the post was on time); ruled Santa's Workshop free-download reel counts for Friday; **QA: passed** `tbd_real_santas_workshop_off_the_printer/final_v2.mp4` (REAL, clean music bed, result-first, captions passed); **QA: failed** `tbd_quiz_which_house_lit_first/final.mp4` (middle house lights first, contradicting FACTS.md "left"; spacing glitch at 0:05 "animationofthe") and **QA: failed** `ironing_four_settings/final_v2.mp4` (non-static opening, bottom text too low, visual check flagged render-like animation under REAL badge). Locked Fri Dec 18 in `business/growth/POST_SCHEDULE.md`.
+- Outlook (read only, all 17 folders, since Wed 7:48 PM ET): **McAfee credit monitoring alert** ("Derogatory Mark On Account", TransUnion) in `Inbox` (Other, Thu 9:11 AM ET) — flagged for Scott; **Railway** sales-tax notice starting Jan 1, 2027 (verify billing address) in `Platforms` (Wed 9:26 PM ET); Anthropic "Your Claude in Chrome link" in `Junk Email` (Thu 2:14 PM ET); SUNLU order #SL48331626 delivered Thu 11:42 AM ET (`Partners & Affiliates`, GoFo notice in `Inbox`). Nothing new in `Sent Items`, `Orders & Customers`, `Codes & Security`, `Money & Receipts`, or `Dev Alerts`.
+
+**Slipped and carried to tomorrow**
+- Benson: no commits after 8:43 AM ET; zero D17 receipts in `data/social/muse_log.md` and no D17 block in `benson_notes.md` (fourth straight day of missing/batched receipts). D17-IG, D17-FB, D17-YT, and D17-P1 (Cookie Clock Tower pin + Payhip page check) are unverified and carry forward for feed-check and posting if absent.
+- Benson's 3:00 PM MakerWorld Private swaps (Click Counter 3-color, Contour Island 4-color, Spin Plate v2 add-on in 3832472) and 6:00 PM items (Long video 01 voiceover, ten best maker videos) had no commits — carried to Fri Dec 18, plus removing the three finished test prints (3826091, 3683634, 3798421).
+- TikTok stays BLOCKED until Benson confirms sign-in.
+- Remaining QA queue carried to Fri morning: `infill_sampler_off_the_plate` v2, `gear_heart_off_the_plate` v2, `quiz_infill_sparsest` v2, Short 2, Tip 8 card/reel/captions, and retitles v2.
+
+**One improvement for tomorrow**
+- Starting Fri Dec 18, the 60-minute receipt rule applies to the weekly grade: file each row's `muse_log.md` and `benson_notes.md` receipt right after posting instead of batching at end of day.
+
 
 ### Evening — Wed Dec 16, 2026 (from Greg)
 **Done**

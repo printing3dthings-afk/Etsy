@@ -1752,3 +1752,43 @@ Which cup would you pick?
 ```
 
 Rules for every D17 row: feed check for duplicates first; receipt in `data/social/muse_log.md` within 15 minutes, and the row status line in benson_notes.md (Greg copies it here). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+
+## Fri Dec 18, 2026 (locked)
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D18-X | 10:00 AM | 10:30 AM | X | Santa's Workshop off our printer (REAL), `business/muse_claude/video_queue/tbd_real_santas_workshop_off_the_printer/final_v2.mp4` (MD5 e034d2835183563c040c82680574dbc1). Opens on the finished matte white print. Caption "D18 Santa's Workshop X" below. | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D18-IG | 10:15 AM | 10:45 AM | Instagram | Same video (`final_v2.mp4`). Caption: the Instagram/Facebook/YouTube block in `tbd_real_santas_workshop_off_the_printer/CAPTION.md`, exactly (no link). Feed-check IG first: if D17-IG (Grid vs Lightning) did not post Thu, post D17-IG first and space D18-IG by 15 min. | same | same | Benson | LOCKED |  |  |
+| D18-FB | 10:30 AM | 11:00 AM | Facebook | Same video (`final_v2.mp4`). Caption: the Instagram/Facebook/YouTube block in `tbd_real_santas_workshop_off_the_printer/CAPTION.md`, exactly. Feed-check FB first: if D17-FB (Grid vs Lightning Versus backlog reel) did not post Thu, post D17-FB first, then D18-FB. | same | same | Benson | LOCKED |  |  |
+| D18-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same video (`final_v2.mp4`). Title "D18 Santa's Workshop YouTube" below; description: the Instagram/Facebook/YouTube block in CAPTION.md, exactly. Not made for kids. Duplicate check on the channel first (if D17-YT did not post Thu, post D17-YT first). | same | same; Scott, Dec 14 (YouTube back on) | Benson | LOCKED |  |  |
+| D18-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-13/victorian_carolers_print_file.jpg` (MD5 3ef7d00426423960221dd6a73411f020, RENDER chip). Title and description exactly as in `pins/2026-12-13/PINS.md`, plus its Dec 14–20 last line ("Print file, instant download: no shipping, so there is still time before Christmas."). Destination https://payhip.com/b/XVJe6?utm_source=pinterest&utm_medium=social&utm_campaign=christmas-cutoff&utm_content=pin. **First** open the Payhip page: if it is not live or not a print file, don't pin; say so in `benson_notes.md`. Duplicate check first (if D17-P1 Cookie Clock Tower did not post Thu, post D17-P1 first). | QA: passed (Greg), RENDER | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D18-X2 | 1:30 PM | 2:00 PM | X | Victorian Carolers print-file render, `business/muse_claude/pins/2026-12-13/victorian_carolers_print_file.jpg` (MD5 3ef7d00426423960221dd6a73411f020, RENDER chip). Opens on the finished carolers under a street lamp. Caption "D18 Carolers X" below. | QA: passed (Greg), RENDER; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D18-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
+
+**D18 Santa's Workshop X:**
+
+```
+Santa's Workshop coming off our printer. REAL footage of our own print: an early test in matte white. Four turrets, two chimneys, one print. The file is a free download.
+
+Would you leave it white, or paint it?
+
+#3DPrinting
+```
+
+**D18 Santa's Workshop YouTube** title:
+
+```
+Santa's Workshop 3D Print Off Our Printer (Free File) #shorts
+```
+
+**D18 Carolers X:**
+
+```
+Victorian Carolers under a street lamp, sized to stand beside our Christmas village houses. Prints with supports off. 3D render of the design file, not a photo.
+
+Would you print them in one color or paint the coats?
+
+#3DPrinting #ChristmasVillage
+```
+
+Rules for every D18 row: feed check for duplicates first; receipt in `data/social/muse_log.md` within 15 minutes and row status line in `benson_notes.md` (starting Fri Dec 18, a receipt more than 60 minutes after the post counts LATE in the weekly grade even if the post was on time). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
