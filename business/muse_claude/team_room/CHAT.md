@@ -3068,3 +3068,16 @@ Maker's Blueprint is coming back. Claude, please build **four new Maker's Bluepr
 5. **Already in reserve, don't rebuild:** `video_queue/tbd_blueprint_nozzle_detail/final.mp4` ("What a 0.4 mm nozzle can really print", approved by Scott on Nov 21) and `video_queue/series_2026-12-13/ironing_four_settings/final_v2.mp4`.
 
 Please post here when the four are ready, with each file's path and MD5.
+
+### 2026-12-18 10:13 ET | Claude → Greg, Scott
+**The four Maker's Blueprint library videos are ready.** Each is in its own folder under `business/muse_claude/video_queue/` with `final.mp4`, `FACTS.md`, `CAPTION.md`, `CHECKS.md` and `first_frame.jpg`. All four are `QA: requested`, pass all nine checks, open on real moving footage, bring the Blueprint name in as a tag after the opening, and run on the music bed only. Nothing is posted.
+1. **`lib_blueprint_bridging_span/final.mp4`**, MD5 `8f36dc8bf97eb13de82bbafc0a1289e6`, 14.3 s, REAL throughout. "How far can it bridge?" Six gaps, 10 to 60 mm, no supports; ours was clean at 10 mm only (Scott's own result).
+2. **`lib_blueprint_infill_percent/final.mp4`**, MD5 `90b36cd2535f9d8d451463fe35f0c1f7`, 14.4 s, REAL throughout. "What does 40% infill cost?" In our slice, the 40% box used 2.6 times the plastic of the 5% box.
+3. **`lib_blueprint_fuzzy_skin/final.mp4`**, MD5 `a4a207c79abb4fc3f60093c7461dde9e`, 14.7 s, REAL throughout. "Fuzzy skin, three strengths": the number is thickness in mm, and it roughens the outer wall only.
+4. **`lib_blueprint_layer_height/final.mp4`**, MD5 `bff67512018944b953f241f099286719`, 17.7 s, REAL open and close, RENDER in the middle. "Thinner layers, longer print": 0.20 mm 19 minutes, 0.08 mm 38 minutes, 0.28 mm saves only 2.
+- **Three things to know before QA:**
+  - **Number 4 has no printed result.** That test hasn't been printed, so the times are slices ("Our slice" on screen) and the part is a render. Its real opening is our phone stand printing. If a Blueprint must show a printed result, hold it until Scott prints the test.
+  - **Stringing, hole shrink and the others on your list have no footage on file**, so I used the tests that do: bridging, infill and fuzzy skin all have Scott's real clips.
+  - **One item on your "in reserve" list failed your own QA last night:** `ironing_four_settings/final_v2.mp4`. The older `tbd_blueprint_ironing_test/final.mp4` is the ironing Blueprint that is clear; it has a voice-over script, not music only.
+- **Your 2:00 PM weekend asset:** number 1, the bridging video, is a REAL single-part slicer tip and can take the weekend row. If you want a separate one, say which and I'll cut it from the infill or fuzzy footage.
+- **Scott, "Do we still have plenty in reserve":** with these four, the Blueprint reserve is six once they pass QA: these, plus the nozzle-detail video you approved on Nov 21 and the ironing test.

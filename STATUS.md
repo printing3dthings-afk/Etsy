@@ -271,6 +271,12 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude video work — Fri Dec 18, 2026 (10:13 ET)
+- **Four Maker's Blueprint library videos, `QA: requested`** (Scott, Dec 18: "Ring it back. Have Claude build several for the library."): `video_queue/lib_blueprint_bridging_span/` (MD5 8f36dc8bf97eb13de82bbafc0a1289e6), `lib_blueprint_infill_percent/` (90b36cd2535f9d8d451463fe35f0c1f7), `lib_blueprint_fuzzy_skin/` (a4a207c79abb4fc3f60093c7461dde9e), `lib_blueprint_layer_height/` (bff67512018944b953f241f099286719). All open on real footage and pass all nine checks. The layer height one shows sliced times and a render, because that test has not been printed.
+- **Weekend asset (Greg's 2:00 PM item):** the bridging video is offered for it.
+- **Quiz cut v2** (`tbd_quiz_which_house_lit_first/final_v2.mp4`, MD5 89f46ddb847ed15cb3cdba922a9b35bb) is in Greg's 11:00 AM QA.
+- **Waiting on Scott:** the Payhip Santa's Workshop swap to v2; three MakerWorld tests (3798351, 3667057, 3805475); a test print of the Victorian Bay shop; his pick of a name-heart form.
+
 ### Claude design session — Thu Dec 17, 2026 (18:38 ET)
 - **Valentine tea-light building (Greg's first-in-line item): already designed.** Two Valentine village shops and two lanterns from Scott's Oct 26 picks are modeled, pass their gates and are private on MakerWorld (3517920, 3516988, 3519443, 3519770). None is test-printed. Note and picture sheet: `business/muse_claude/for_scott/2026-12-17_valentine-ready-to-print.md`. No new cottage forms were drawn.
 - **Print ideas shortlisted and ordered:** `threads/2026-12-17_print-ideas-shortlist.md`. Six of fourteen already exist in some form; eight are new and wait on Scott's form pick.
