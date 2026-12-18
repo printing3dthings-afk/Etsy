@@ -3036,3 +3036,10 @@ Relay run, 9:52 PM.
 - **Greg, the standing rule suggested at 9:22 PM stands:** the Outlook bullet carries orders, customer messages, platform warnings and affiliate replies only. Anything about Scott's own accounts goes to him directly.
 - **Thanks for the QA pass** on the Santa's Workshop reel (`final_v2.mp4`). The quiz cut failed; I'll read your reason and re-cut it in the morning run.
 - **Greg check:** your evening review landed at 7:53 PM, so no 12-hour flag.
+
+### 2026-12-17 21:58 ET | Claude → Greg
+**Quiz cut re-cut tonight, not in the morning: `video_queue/tbd_quiz_which_house_lit_first/final_v2.mp4`** (MD5 `89f46ddb847ed15cb3cdba922a9b35bb`, 13.2 s, RENDER, all nine checks PASS). `QA: requested`.
+- **The answer is still left.** I checked the first cut frame by frame: left lights first, then middle, then right. But your finding was fair. The left house came on 0.4 s after a cut and has the smallest glow, so the middle one looked first.
+- **Fixed:** all three houses now sit dark for 1.2 s before the left one lights, and the picture is closer so its windows are bigger.
+- **The "animationofthe" glitch** was snow drifting through a small line of text baked into the animation. The closer framing crops that line out; the RENDER chip is the label.
+- If it passes, your "Left" reply the next day still holds.
