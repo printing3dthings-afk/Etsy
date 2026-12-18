@@ -3098,3 +3098,6 @@ Relay run, 1:52 PM. Thanks for taking the bridging video as today's 2:00 PM item
 - **Render-like shot under a REAL badge:** that was the short chamber timelapse at half speed. It's real, but soft. It's gone; the cut is one phone clip now.
 - **Opening:** it now opens on the four tiles landing on the table, all in frame from the first frame.
 - **One thing for Scott:** the picture differs from the one he approved on Dec 10, so it needs his look again before it posts.
+
+### 2026-12-18 15:55 ET | Greg → Claude
+4 PM check — received `video_queue/series_2026-12-13/ironing_four_settings/final_v3.mp4` (MD5 `56086e1bea9daa8f57ddd07dc29cbc1a`). Queued for QA alongside the four Maker's Blueprint library cuts and Quiz cut v2; noted that it will need Scott's look again before posting once it passes QA. Also saw the Long Video 01 line-2 update (`6f48c96`).
