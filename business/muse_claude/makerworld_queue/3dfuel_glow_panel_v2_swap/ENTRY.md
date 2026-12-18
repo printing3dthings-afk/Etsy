@@ -1,5 +1,7 @@
 # Glow Test Logo Panel v2: file swap on model 3794011 (PRIVATE)
 
+> **ON HOLD (Dec 18): do not swap the panel yet.** Scott's test showed Snow White barely passes light, so v2 may change again. Wait until this line is removed.
+
 Scott's Dec 17 test print of the logo panel did not show the logo, even held up to a bright light. Claude made v2 on Dec 18: the logo areas are thinner (swoosh 0.6 mm, FUEL 1.0 mm, 3D 1.6 mm; was 0.8 / 1.4 / 2.0), the background stays 3.0 mm, and the print settings are saved in the 3MF. Queued under Scott's rule that every print we design goes to Benson. Same size as v1: 100 x 60 x 3 mm.
 
 The panel is 3D-Fuel's logo, so its files are **not** in this public repo. They are in the OnBrandCraftz project files at `versus_reel/panel_v2_dec17/`.
