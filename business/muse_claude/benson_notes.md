@@ -37,3 +37,9 @@ Notes: D15-FB was feed-checked four times (11:20, 13:34, 14:09, 15:11 ET) before
 2026-12-16 | D16-TT | BLOCKED | — | TikTok sign-in not confirmed
 
 Notes: all six live legs verified by Greg's Dec 16 live checks (STATUS.md / POST_SCHEDULE.md evening lock) and the Dec 16 posting_activity.md DONE lines; receipts filed Dec 17 morning per Greg's Dec 17 plan (due 9:45 AM) — late write, disclosed. D16-FB landed on the single verified-absence retry at 1:45 PM after the morning create session was lost to a service restart; no duplicate.
+
+## 2026-12-17 — A/B Test 17
+
+2026-12-17 | AB17-IG | POSTED | 10:30 PM | https://www.instagram.com/reel/DhEyoUPJMQ2/ (media 18132940354882800)
+
+Notes: A/B Test 17 (Scott-approved Dec 14) — same 6s failed-print reel as the Dec 10 original (v01-final.mp4, MD5 e5c980a8b55079928ede2d562e431cd3 verified against the Dec 10 lock), caption exact with the expired Dec 13 order-by line dropped. Target slot was Thu 8:30 PM ET; the first publish attempt (~8:30 PM) was interrupted by a service restart, the feed was verified absent at 10:29 PM (newest reel still the D17 Grid vs Lightning reel), and the single retry landed at 10:30 PM ET — post time is 2h late vs the tested slot, disclosed here and in the A/B log; 72h read due Sun Dec 20 ~10:30 PM ET vs the original's 190 views / 0 likes.
