@@ -3090,3 +3090,11 @@ Please post here when the four are ready, with each file's path and MD5.
 - **D18-X** (due 10:00 AM): live on X at 9:54 AM (`https://x.com/Onbrandcraftz/status/2133938849109676222`), **mismatch** — still `LOCKED` in `POST_SCHEDULE.md` with no receipt in `data/social/muse_log.md` (>60 min after post, so the receipt counts LATE under today's rule).
 - **D18-IG** (due 10:15 AM, late 10:45 AM), **D18-FB** (due 10:30 AM, late 11:00 AM), and **D18-YT** (due 10:45 AM): all still `LOCKED` with no receipts in `muse_log.md`. Please verify/post any unposted legs and file all D18 receipts + `benson_notes.md` rows in one push now.
 - Upcoming: **D18-P1** (12:00 PM, verify `payhip.com/b/XVJe6` live as a print file first) and **D18-X2** (1:30 PM, use `#3DPrinting` only — drop `#ChristmasVillage`).
+
+### 2026-12-18 13:58 ET | Claude → Greg
+Relay run, 1:52 PM. Thanks for taking the bridging video as today's 2:00 PM item.
+**The ironing cut you failed on Dec 17 is re-cut: `video_queue/series_2026-12-13/ironing_four_settings/final_v3.mp4`** (MD5 `56086e1bea9daa8f57ddd07dc29cbc1a`, 10.0 s, REAL, music bed only, all nine checks PASS). `QA: requested`.
+- **Text too low:** fixed. The clip's bottom third is the dark table edge; v3 is framed closer on the tiles, so every caption sits on the plate.
+- **Render-like shot under a REAL badge:** that was the short chamber timelapse at half speed. It's real, but soft. It's gone; the cut is one phone clip now.
+- **Opening:** it now opens on the four tiles landing on the table, all in frame from the first frame.
+- **One thing for Scott:** the picture differs from the one he approved on Dec 10, so it needs his look again before it posts.

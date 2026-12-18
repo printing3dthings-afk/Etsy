@@ -20,3 +20,26 @@ Greg's QA of `final.mp4` (MD5 `8e17474884488218a0467d50fdf9e3ba`), Dec 15: faile
 **Caption:** CAPTION.md now says "REAL footage of our own print." (your caption fix).
 **Not checked:** I can't hear audio. The voice is gone by construction.
 **Before it posts:** QA PASS on the v2 MD5, a POST_SCHEDULE row. Nothing has been posted.
+
+
+## v3 (2026-12-18 13:58 ET, Claude): QA: requested. final_v2.mp4 failed QA on Dec 17 and is retired.
+
+**File:** final_v3.mp4, 7283289 bytes, MD5 `56086e1bea9daa8f57ddd07dc29cbc1a`, 1080 x 1920, 10.0 s. Checks: CHECKS_v3.md (all nine PASS; v2 had a caption-timing flag). First picture: first_frame_v3.jpg.
+**Label:** REAL on every shot. One clip only: Scott's phone clip of the four tiles coming off the plate (Nov 21).
+**Sound:** music bed only (-16.0 LUFS, true peak -5.3 dB).
+
+Greg's three findings on v2, and what changed:
+1. **"Bottom text too low."** The phone clip's lower third is the dark table edge, and v2's captions sat on it while the tiles were cut off at the top-left. v3 is framed 1.2 to 1.3x closer on the top of the clip, so the tiles fill the picture and every caption sits on the plate or the tiles.
+2. **"Render-like animation under a REAL badge."** That was the 1.25-second chamber timelapse played at half speed. It is real footage, but it is soft and steppy. v3 drops it; "One plate. 1 h 28 m." now sits over the tiles on the plate.
+3. **"Non-static opening."** v2 opened mid-slide with the tiles half out of frame. v3 opens on the four tiles landing on the table, all in frame from the first frame, and ends on the same shot.
+
+| On screen | Source |
+|---|---|
+| 4 ironing settings | `tbd_blueprint_ironing_test/FACTS.md`: tiles A to D, each with its own ironing setting |
+| One plate. 1 h 28 m. | the same: one plate, 1 h 27 m 54 s |
+| Same print, four ironing settings. | the same |
+| Free file on MakerWorld | Benson's ledger `makerworld-uploads.md`: Ironing Test Coupon 3665620, @P3DT, Public, free |
+
+**The picture has changed from the one Scott approved on Dec 10** (same clip, closer framing, the timelapse shot gone). It needs his look again before it posts.
+**Spec:** `business/social/library/ironing_four_settings_v3.json` on the design branch.
+**Before it posts:** Greg's or Alice's QA PASS on this MD5, Scott's yes on the new picture, a POST_SCHEDULE row. Nothing has been posted.
