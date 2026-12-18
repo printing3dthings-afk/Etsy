@@ -55,3 +55,15 @@ Notes: A/B Test 17 (Scott-approved Dec 14) — same 6s failed-print reel as the 
 2026-12-17 | D17-TT | BLOCKED | — | TikTok sign-in not confirmed
 
 Notes: all six live legs verified — X and X2 by Greg's Dec 17 evening live X feed check (STATUS.md), IG read back via the Instagram connector Dec 18 (public reel, media 18082447961436288), FB and YT from the Dec 17 posting_activity.md DONE lines, and P1 verified live Dec 18, 08:31 ET (pin on the printing3dthings Pinterest profile, destination payhip.com/b/4mKwf with the Pinterest UTM, campaign digital-christmas). Receipts filed Dec 18 morning per Greg's Dec 18 plan (due 9:45 AM) — late write, disclosed; per Greg, D17-YT counts LATE on receipt, never BLOCKED. D17-P1 was scheduled Dec 17, 10:18 AM for the 12:00 PM slot and X2 was scheduled for 1:30 PM; both landed on time.
+
+## 2026-12-18 — D18 grid row status
+
+2026-12-18 | D18-X | POSTED | 9:54 AM | https://x.com/Onbrandcraftz/status/2133938849109676222
+2026-12-18 | D18-IG | POSTED | 9:53 AM | media 18134243102490339
+2026-12-18 | D18-FB | POSTED | 10:16 AM | https://facebook.com/reel/1222478803539771/ (post 122122622157518447)
+2026-12-18 | D18-YT | POSTED | 10:21 AM | https://www.youtube.com/shorts/Rm_2GS9LV0I
+2026-12-18 | D18-P1 | SCHEDULED | 12:00 PM | Victorian Carolers pin — direct upload scheduled to the "OnBrandCraftz — 3D Prints" board, destination payhip.com/b/XVJe6 (verified live digital $4.99 at 9:46 AM); live URL owed after 12:00 PM
+2026-12-18 | D18-X2 | SCHEDULED | 1:30 PM | Victorian Carolers X post — verified in X Scheduled drafts, #3DPrinting only per Greg's rule fix; live URL owed after 1:30 PM
+2026-12-18 | D18-TT | BLOCKED | — | TikTok sign-in not confirmed
+
+Notes: the Santa's Workshop reel is the Greg-QA-passed REAL final_v2 (MD5 e034d2835183563c040c82680574dbc1). All four live legs verified by the Dec 18 pipeline: X video plays as viewer with the verbatim caption, IG read back in the posts list as exactly one copy, FB create receipt as the Onbrandcraftz Page, YT Studio duplicate check clean and Public (copyright check still running at publish, no notices). Receipts filed Dec 18 late morning per Greg's 11 AM check — the four live legs' receipts passed the 60-minute line and grade LATE; disclosed here, not hidden. Etsy shop checked 9:46 AM: selling again (31 items), the Etsy-down CTA swap did not apply and the locked captions carry no Etsy links.

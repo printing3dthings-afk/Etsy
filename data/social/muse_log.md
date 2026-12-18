@@ -2667,3 +2667,9 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-17 | D17-YT | Grid vs Lightning Short (REAL) | YouTube | https://youtube.com/shorts/uwfk1FGFAks
 2026-12-17 | D17-P1 | Cookie Clock Tower pin (RENDER) | Pinterest | https://www.pinterest.com/pin/1129488781592323229/ -> https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=digital-christmas&utm_content=pin
 2026-12-17 | D17-X2 | Fuzzy skin four cups (REAL) | X | https://x.com/Onbrandcraftz/status/2133630809265295404
+2026-12-18 | D18-X | Santa's Workshop off printer reel (REAL) | X | https://x.com/Onbrandcraftz/status/2133938849109676222
+2026-12-18 | D18-IG | Santa's Workshop off printer reel (REAL) | Instagram | media 18134243102490339
+2026-12-18 | D18-FB | Santa's Workshop off printer reel (REAL) | Facebook | https://facebook.com/reel/1222478803539771/ (post 122122622157518447)
+2026-12-18 | D18-YT | Santa's Workshop Short (REAL) | YouTube | https://www.youtube.com/shorts/Rm_2GS9LV0I
+2026-12-18 | D18-P1 | Victorian Carolers pin (RENDER) | Pinterest | SCHEDULED 12:00 PM ET — live URL pending (destination https://payhip.com/b/XVJe6)
+2026-12-18 | D18-X2 | Victorian Carolers post (RENDER) | X | SCHEDULED 1:30 PM ET — live URL pending
