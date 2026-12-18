@@ -55,10 +55,11 @@ stall is modelled only after Scott has tested the coupon (step 5).
 ## 5. The coupon (this folder)
 - **What it is:** `stall_hinge_coupon.scad`. Three hinges at the stall's real size, on one plate.
   - Cone gaps 0.35 / 0.45 / 0.55, marked by 1 / 2 / 3 dots.
-  - **27 m 33 s, 8.2 g** (Bambu Studio, P1S 0.4, PLA, 0.20 Standard).
+  - **28 m 59 s, 8.3 g** (Bambu Studio, P1S 0.4, PLA, 0.20 Standard; re-sliced 2026-12-18 with the mark. It was 27 m 33 s, 8.2 g without it).
+  - **OBC, raised 0.6 mm on each B panel's top** (2026-12-18). Cut in, the islands inside the letters were 1.10 to 1.15 mm, under the gate's 1.2 mm wall floor; raised, the gate reads 1.70 mm. B's top stands 2 mm off A's when folded flat, so the mark clears.
 - **Checks:**
   - Gate PASS: 6 bodies as designed, 0 supports.
-  - Print fidelity: 0 dropped, 0 filled, so no gap closes.
+  - Print fidelity: 0 dropped, 0 filled, so no gap closes. Re-run 2026-12-18 with the mark: the same, and the gate and the swing check pass again.
   - `check_coupon.py`: B swings 0–180° clear of A at every 10°, never closer than 0.35.
 - **Scott tests it** (`guide/Hinge_Coupon_Guide.pdf`), and the full stall uses the gap he picks.
 

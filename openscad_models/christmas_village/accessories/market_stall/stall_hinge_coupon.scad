@@ -28,6 +28,8 @@ HL = 24;                // hinge length
 EAR = 6;                // each ear's length
 TILE = 16;              // each panel's depth from the axis
 DOT_D = 0.6;            // the variant dots, cut into panel A's top
+MARK_W = 20;            // the OBC mark's width, on panel B's top
+MARK_UP = 0.6;          // how far it stands up: three layers
 GAPS = [0.35, 0.45, 0.55];
 PITCH = HL + 8;
 $fn = 72;
@@ -69,11 +71,18 @@ module panel_b(gap) difference() {
     // the sockets: the cones grown so their faces stand `gap` off
     for (s = [-1, 1]) translate([s * (HL / 2 - EAR), 0, AXZ]) cone(-s, gap);
 }
+// maker's mark, raised 0.6 on panel B's top (2026-12-18: the coupon had none, and every print carries
+// OBC). The shop's approved print vector (openscad_models/OBC.svg) at its own 20 mm width. It is
+// raised, not cut in: cut in, the islands inside the letters measured 1.10 to 1.15 mm against the
+// gate's 1.2 mm wall floor, as plain text and as this vector. Raised, the thinnest thing is a
+// letter's own stroke. B's top stands 2 mm off A's when folded flat, so 0.6 clears.
+module mark() translate([0, (CUT + TILE) / 2, T - 0.01]) linear_extrude(MARK_UP + 0.01)
+    resize([MARK_W, 0], auto = true) import("../../../OBC.svg", center = true);
 
 echo(SWEEP = SWEEP, CUT = CUT, TAB = TAB, CONE_H = CONE_R / tan(CONE_A));
 
 part = "all";   // a | b | all
 for (k = [0 : 2]) translate([(k - 1) * PITCH, 0, 0]) {
     if (part != "b") panel_a(GAPS[k], k + 1);
-    if (part != "a") panel_b(GAPS[k]);
+    if (part != "a") { panel_b(GAPS[k]); mark(); }
 }

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""The hinge coupon's test guide, one page (2026-12-02). Pictures are design-review renders."""
+"""The hinge coupon's test guide, one page (2026-12-02; numbers and pictures redone 2026-12-18 with the
+OBC mark). Pictures are design-review renders."""
 from pathlib import Path
 
 from PIL import Image
@@ -38,7 +39,7 @@ c.setTitle("Market Stall hinge coupon: how to test it")
 c.setFillColor(ACC); c.rect(0, H - 8, W, 8, fill=1, stroke=0)
 c.setFillColor(INK); c.setFont("Head", 24); c.drawString(M, H - 56, "Market Stall: hinge test")
 c.setFont("Body", 10.5); c.setFillColor(MUTED)
-c.drawString(M, H - 74, "Print this before the stall. Every hinge in the stall is this one. 27 min, 8.2 g, PLA, no supports.")
+c.drawString(M, H - 74, "Print this before the stall. Every hinge in the stall is this one. 29 min, 8.3 g, PLA, no supports.")
 iw = (W - 2 * M - 20) / 3
 for i, (deg, cap) in enumerate([(0, "As it prints"), (90, "Folded to 90°"), (180, "Folded flat, 180°")]):
     im = Image.open(IMG / f"hinge_coupon_{deg}deg_RENDER.png").convert("RGB")
@@ -52,7 +53,8 @@ y = H - 160 - iw * 0.62
 c.setFont("Head", 15); c.setFillColor(INK); c.drawString(M, y, "What's on the plate"); y -= 8
 y = para(c, "Three hinges, side by side, each a pair of panels already joined. The <b>dots</b> on the "
          "panel with the two ears say which gap it is: <b>1 dot 0.35 mm</b> (tightest), <b>2 dots 0.45</b> "
-         "(the gap from the Fold Stand's hinge you tested), <b>3 dots 0.55</b> (loosest).", M, y, W - 2 * M) - 14
+         "(the gap from the Fold Stand's hinge you tested), <b>3 dots 0.55</b> (loosest). The other panel of each pair "
+         "carries our mark, OBC, raised on its top.", M, y, W - 2 * M) - 14
 c.setFont("Head", 15); c.drawString(M, y, "How to test"); y -= 8
 steps = ["Let the plate cool, then take the coupon off. Each pair comes off as one piece.",
          "Hold the dotted panel flat. Lift the other panel up to stand at 90°, then on over until it lies flat on top (180°). "
@@ -68,5 +70,5 @@ for st in ["Which one (1, 2 or 3 dots) feels best: turns freely, with the least 
            "A photo of the three, one of them standing at 90°."]:
     y = para(c, "• " + st, M, y, W - 2 * M) - 4
 para(c, "The full stall uses the gap you pick. Nothing else is built until then.", M, y - 10, W - 2 * M, SMALL)
-c.setFont("Body", 8); c.setFillColor(MUTED); c.drawString(M, 30, "OnBrandCraftz · Fold-Flat Market Stall · hinge coupon v1")
+c.setFont("Body", 8); c.setFillColor(MUTED); c.drawString(M, 30, "OnBrandCraftz · Fold-Flat Market Stall · hinge coupon v2 (OBC mark added, Dec 18)")
 c.showPage(); c.save()
