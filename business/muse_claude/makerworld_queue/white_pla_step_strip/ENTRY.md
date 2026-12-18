@@ -24,12 +24,27 @@ A small test strip for lithophanes and backlit prints. Eight steps from 0.4 mm t
 
 **Not claimed:** results for any filament we have not printed; any printer but the P1S.
 
+
+## Dec 18 add-on: two-colour profile (Scott: "Multicolor it so benson will upload as two colors")
+
+1. On the same model, add a second print profile from `white_strips_SW_BW.3mf`. Name it `2 Colors - Snow White / Brightest White`.
+2. Filaments: slot 1 = 3D-Fuel Snow White PLA+ (#FFFFFF), strip labelled SW. Slot 2 = 3D-Fuel Brightest White PLA+ (#F4F4F0), strip labelled BW. The profile must list both filaments so MakerWorld shows two colours.
+3. Plate settings: Print sequence **By object** (set in the file; check it is still on). Settings: 0.12 mm, 100% infill, 3 walls, no ironing, no supports. Slice in Bambu Studio and check the preview shows each strip in its own filament and solid infill.
+4. Add `RENDER_strips_top.png` (shows the SW and BW labels) and `RENDER_strips_bottom_OBC.png` as images, each labelled RENDER. The two whites look almost the same on screen; the SW and BW labels are how to tell them apart.
+5. Note in the description: "Two-colour profile: the same strip in two whites, printed one after the other, to compare how much light each lets through."
+6. Re-check the model and both profiles still read **Private**.
+
 ## Files
 
 | File | Bytes | MD5 |
 |---|---|---|
-| `FACTS.md` | 623 | 81fb6e779def90c8952f9e618ac1a278 |
 | `RENDER_step_strip_bottom_OBC.png` | 12326 | 8b2645f4ae1d1fb700194aa8021fa2ad |
 | `RENDER_step_strip_side.png` | 32817 | ac7444fbca3c5d651780b1dd46f5c125 |
 | `white_pla_step_strip.3mf` | 9439 | 26fdfc37f38db2db9426a5126081a5d9 |
 | `white_pla_step_strip.stl` | 42084 | 0eaf7e9a37a742c314963924472fcf54 |
+| `white_strips_SW_BW.3mf` | 24325 | 31b5ff33ca5c258e17617eee1d914fc2 |
+| `strip_SW.stl` | 61684 | 3631ef23bb8b23867487237f7cfd421b |
+| `strip_BW.stl` | 58384 | 5f1bce5c42f627a4b2bac0e1c8bfc9bf |
+| `RENDER_strips_top.png` | 9237 | 1e5e1559225233acc178f305a157b541 |
+| `RENDER_strips_bottom_OBC.png` | 12833 | f36dbbf0024af5ab6be246e78f4c2bf6 |
+| `FACTS.md` | 1319 | cde1cd775837b453996b6126a0b5b0dc |
