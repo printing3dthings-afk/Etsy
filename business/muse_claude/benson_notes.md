@@ -43,3 +43,15 @@ Notes: all six live legs verified by Greg's Dec 16 live checks (STATUS.md / POST
 2026-12-17 | AB17-IG | POSTED | 10:30 PM | https://www.instagram.com/reel/DhEyoUPJMQ2/ (media 18132940354882800)
 
 Notes: A/B Test 17 (Scott-approved Dec 14) — same 6s failed-print reel as the Dec 10 original (v01-final.mp4, MD5 e5c980a8b55079928ede2d562e431cd3 verified against the Dec 10 lock), caption exact with the expired Dec 13 order-by line dropped. Target slot was Thu 8:30 PM ET; the first publish attempt (~8:30 PM) was interrupted by a service restart, the feed was verified absent at 10:29 PM (newest reel still the D17 Grid vs Lightning reel), and the single retry landed at 10:30 PM ET — post time is 2h late vs the tested slot, disclosed here and in the A/B log; 72h read due Sun Dec 20 ~10:30 PM ET vs the original's 190 views / 0 likes.
+
+## 2026-12-17 — D17 grid row status
+
+2026-12-17 | D17-X | POSTED | 9:56 AM | https://x.com/Onbrandcraftz/status/2133576991450489098
+2026-12-17 | D17-IG | POSTED | 9:53 AM | https://www.instagram.com/reel/DhDb9QZOucS/ (media 18082447961436288)
+2026-12-17 | D17-FB | POSTED | 9:54 AM | https://facebook.com/reel/1228764039481745/ (post 122122400673518447)
+2026-12-17 | D17-YT | POSTED | 10:01 AM | https://youtube.com/shorts/uwfk1FGFAks
+2026-12-17 | D17-P1 | POSTED | 12:00 PM | https://www.pinterest.com/pin/1129488781592323229/
+2026-12-17 | D17-X2 | POSTED | 1:30 PM | https://x.com/Onbrandcraftz/status/2133630809265295404
+2026-12-17 | D17-TT | BLOCKED | — | TikTok sign-in not confirmed
+
+Notes: all six live legs verified — X and X2 by Greg's Dec 17 evening live X feed check (STATUS.md), IG read back via the Instagram connector Dec 18 (public reel, media 18082447961436288), FB and YT from the Dec 17 posting_activity.md DONE lines, and P1 verified live Dec 18, 08:31 ET (pin on the printing3dthings Pinterest profile, destination payhip.com/b/4mKwf with the Pinterest UTM, campaign digital-christmas). Receipts filed Dec 18 morning per Greg's Dec 18 plan (due 9:45 AM) — late write, disclosed; per Greg, D17-YT counts LATE on receipt, never BLOCKED. D17-P1 was scheduled Dec 17, 10:18 AM for the 12:00 PM slot and X2 was scheduled for 1:30 PM; both landed on time.

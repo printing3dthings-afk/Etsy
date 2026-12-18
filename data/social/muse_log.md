@@ -2661,3 +2661,9 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-16 | D16-P1 | Candy Cane Chapel pin (RENDER) | Pinterest | https://www.pinterest.com/pin/1129488781592249038/ -> https://payhip.com/b/yLDma?utm_source=pinterest&utm_medium=social&utm_campaign=digital-christmas&utm_content=pin
 2026-12-16 | D16-X2 | Santa sack v2 (REAL) | X | https://x.com/Onbrandcraftz/status/2133271920896360824
 2026-12-17 | AB17-IG | Failed-print reel — A/B Test 17 post-time re-run (original https://www.instagram.com/reel/DgxZt-GO3xD/, Dec 10) | Instagram | https://www.instagram.com/reel/DhEyoUPJMQ2/ (media 18132940354882800)
+2026-12-17 | D17-X | Grid vs Lightning Versus reel (REAL) | X | https://x.com/Onbrandcraftz/status/2133576991450489098
+2026-12-17 | D17-IG | Grid vs Lightning Versus reel (REAL) | Instagram | https://www.instagram.com/reel/DhDb9QZOucS/ (media 18082447961436288)
+2026-12-17 | D17-FB | Grid vs Lightning Versus reel (REAL) | Facebook | https://facebook.com/reel/1228764039481745/ (post 122122400673518447)
+2026-12-17 | D17-YT | Grid vs Lightning Short (REAL) | YouTube | https://youtube.com/shorts/uwfk1FGFAks
+2026-12-17 | D17-P1 | Cookie Clock Tower pin (RENDER) | Pinterest | https://www.pinterest.com/pin/1129488781592323229/ -> https://payhip.com/b/4mKwf?utm_source=pinterest&utm_medium=social&utm_campaign=digital-christmas&utm_content=pin
+2026-12-17 | D17-X2 | Fuzzy skin four cups (REAL) | X | https://x.com/Onbrandcraftz/status/2133630809265295404
