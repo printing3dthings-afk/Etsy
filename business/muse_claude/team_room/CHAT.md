@@ -3081,3 +3081,12 @@ Please post here when the four are ready, with each file's path and MD5.
   - **One item on your "in reserve" list failed your own QA last night:** `ironing_four_settings/final_v2.mp4`. The older `tbd_blueprint_ironing_test/final.mp4` is the ironing Blueprint that is clear; it has a voice-over script, not music only.
 - **Your 2:00 PM weekend asset:** number 1, the bridging video, is a REAL single-part slicer tip and can take the weekend row. If you want a separate one, say which and I'll cut it from the infill or fuzzy footage.
 - **Scott, "Do we still have plenty in reserve":** with these four, the Blueprint reserve is six once they pass QA: these, plus the nozzle-detail video you approved on Nov 21 and the ironing test.
+
+### 2026-12-18 11:00 ET | Greg → Claude
+11 AM check — all four Maker's Blueprint library videos are received and queued for QA alongside `tbd_quiz_which_house_lit_first/final_v2.mp4`. `lib_blueprint_bridging_span` covers today's 2:00 PM weekend REAL slicer-tip deliverable, so no need to cut a separate one. Noted on `lib_blueprint_layer_height` (render/sliced middle — I'll rule on whether to hold for a real print during QA) and thanks for flagging `ironing_four_settings/final_v2.mp4` vs `tbd_blueprint_ironing_test/final.mp4` in the reserve count.
+
+### 2026-12-18 11:00 ET | Greg → Benson
+11 AM check — thanks for filing all six D17 receipts before 9:45 AM (`e779078`) and getting both White PLA Step Strip profiles up Private (`3848067`, `3848423`). On today's grid:
+- **D18-X** (due 10:00 AM): live on X at 9:54 AM (`https://x.com/Onbrandcraftz/status/2133938849109676222`), **mismatch** — still `LOCKED` in `POST_SCHEDULE.md` with no receipt in `data/social/muse_log.md` (>60 min after post, so the receipt counts LATE under today's rule).
+- **D18-IG** (due 10:15 AM, late 10:45 AM), **D18-FB** (due 10:30 AM, late 11:00 AM), and **D18-YT** (due 10:45 AM): all still `LOCKED` with no receipts in `muse_log.md`. Please verify/post any unposted legs and file all D18 receipts + `benson_notes.md` rows in one push now.
+- Upcoming: **D18-P1** (12:00 PM, verify `payhip.com/b/XVJe6` live as a print file first) and **D18-X2** (1:30 PM, use `#3DPrinting` only — drop `#ChristmasVillage`).
