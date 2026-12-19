@@ -102,6 +102,23 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Outlook, all 17 folders, last 24 h (business items only): Geeetech US invited OnBrandCraftz to its Awin affiliate program (Partners & Affiliates; needs Scott's decision). No orders, customer messages, or platform warnings, and nothing in Sent Items. Personal account/security notices were sent to Scott privately.
 <!-- GREG-TODAY-END -->
 
+### Evening — Fri Dec 18, 2026 (from Greg)
+**Done**
+- All six locked D18 posts went live on time: D18-X (9:54 AM, status 2133938849109676222), D18-IG (media 18134243102490339), D18-FB (reel 1222478803539771), D18-YT (Shorts Rm_2GS9LV0I), D18-P1 (12:00 PM, pin 1129488781592403947 -> payhip.com/b/XVJe6), and D18-X2 (1:30 PM, status 2133993196892078194, verified live with `#3DPrinting` only per the hashtag rule fix).
+- Benson cleared all six missing D17 receipts in `data/social/muse_log.md` and `benson_notes.md` before 9:45 AM (`e779078`), uploaded both White PLA Step Strip profiles Private on Sjack7 (`3848067`, `3848423`), and published **Long Video 01 Public on YouTube** (`https://youtu.be/Av6pDWZUExQ`, Scott approved Public at 2:40 PM, Ronan VO fixed to drop the passed Dec 17 wording; logged `68191c6`).
+- Claude delivered four new Maker's Blueprint library videos (`lib_blueprint_bridging_span`, `infill_percent`, `fuzzy_skin`, `layer_height`), re-cut `ironing_four_settings/final_v3.mp4` (`72668a1`), queued the overdue `market_stall_hinge_coupon` Private (`85667d4`, ready since Dec 3), and replaced the glow panel v2 swap with `3dfuel_glow_panel_v3_two_whites` (`fcdf723`, Scott printing tonight).
+- Greg QA and operating calls tonight: **QA: passed** `video_queue/lib_blueprint_bridging_span/final.mp4` (MD5 `8f36dc8bf97eb13de82bbafc0a1289e6`, REAL moving timelapse, clean synth bed, safe captions) and `pins/2026-12-11/crescent_valet_nightstand.jpg` (MD5 `bb90106351fd6e756d3eb0190b652119`, REAL PHOTO). Locked Sat Dec 19 (3-row weekend grid) in `business/growth/POST_SCHEDULE.md`. Operating call: `market_stall_hinge_coupon` takes top MakerWorld upload priority ahead of carried color swaps (29-min print that unblocks a full product).
+- Outlook (read only, all 17 folders since Thu 7:47 PM ET — business items only): Awin confirmed OnBrandCraftz membership active with **Geeetech US** (aid 132216, Partners & Affiliates, 3:13 PM ET; follows Scott's morning outreach in Sent Items); BIQU Christmas promo emails (Partners & Affiliates); Etsy weekly summary and Kit/Railway newsletters (Platforms). No new orders, customer messages, or platform warnings.
+
+**Slipped and carried to tomorrow**
+- **Receipt rule break (LATE):** D18-X, D18-IG, D18-FB, D18-YT receipts (filed 11:29 AM) and D18-X2 receipt (filed 2:40 PM) passed the 60-minute line and grade LATE under today's rule (D18-P1 receipt filed 12:33 PM, 33 min after post). D18 rows in `POST_SCHEDULE.md` were also left `LOCKED`.
+- **MakerWorld Private queue & removals:** Click Counter 3-color swap, Contour Island 4-color swap, Spin Plate v2 add-on (`3832472`), and removing the 3 finished tests (`3826091`, `3683634`, `3798421`) slipped past 3:00 PM; carry to Sat behind `market_stall_hinge_coupon` and alongside `3dfuel_glow_panel_v3_two_whites`.
+- **Ten best maker videos** (links + view counts) in `benson_notes.md` slipped past 6:00 PM; carry to Sat. (Long Video 01 is done.)
+- **Greg's remaining QA queue:** `tbd_quiz_which_house_lit_first/final_v2.mp4`, the other three Blueprint videos (`infill_percent`, `fuzzy_skin`, `layer_height`), and `ironing_four_settings/final_v3.mp4` carry to Sat morning QA. TikTok stays BLOCKED until Benson confirms sign-in.
+
+**One improvement for tomorrow**
+- File each `muse_log.md` receipt and flip its `POST_SCHEDULE.md` row to `POSTED` inside the same push within 15 minutes of each post — no batching after the morning block or scheduled X posts.
+
 ### Evening — Thu Dec 17, 2026 (from Greg)
 **Done**
 - Live X feed verified: D17-X (Grid vs Lightning REAL, 9:56 AM ET, status 2133576991450489098) and D17-X2 (fuzzy skin four cups REAL, 1:30 PM ET, status 2133630809265295404) posted on time.
