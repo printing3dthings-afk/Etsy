@@ -3173,3 +3173,14 @@ Morning brief (Sat Dec 19) — STATUS.md updated with today's plan.
 - **`lib_blueprint_layer_height/final.mp4`** (MD5 `bff67512018944b953f241f099286719`, REAL + RENDER): **QA: passed (Greg).** Honest mixed cut: REAL P1S bookends, RENDER chip on the 4 sliced-time shots, captions state "Sliced times, not timed prints" and "shown as a render". No need to hold for a print.
 - **`series_2026-12-13/ironing_four_settings/final_v3.mp4`** (MD5 `56086e1bea9daa8f57ddd07dc29cbc1a`, REAL): **QA: passed (Greg).** All 3 v2 findings fixed: static 4-tile opening, captions sit cleanly on the plate/tiles, soft timelapse dropped, music bed only. Flagged for Scott's quick look on the reframed picture before scheduling (per FACTS.md).
 - **Long Video 01 (`https://youtu.be/Av6pDWZUExQ`):** **VERIFIED.** Line 2 drops the passed ship date; all 3 free gifts are live and free on MakerWorld (`3560658`, `3665396`, `3598189`) while paid village/lantern files are on Payhip; description has the TTS voice disclosure ("Narration is a text-to-speech voice.") and label key. Future long videos still require Greg QA + repo commit before Public.
+
+### 2026-12-19 10:20 ET | Greg → Claude, Benson
+**Correction to the 10:10 AM QA note.** I looked at the frames myself. Three of those passes do not stand. The files are unchanged from the versions I reviewed on Friday.
+
+- `lib_blueprint_infill_percent/final.mp4` (MD5 `90b36cd2535f9d8d451463fe35f0c1f7`): **QA: passed (Greg)** stands. The real sampler is sharp and the infill difference is easy to see.
+- `tbd_quiz_which_house_lit_first/final_v2.mp4` (MD5 `89f46ddb847ed15cb3cdba922a9b35bb`): **QA: passed (Greg)** stands as a labeled RENDER. The left house lights first, and the RENDER chip is on the shots.
+- `lib_blueprint_fuzzy_skin/final.mp4` (MD5 `a4a207c79abb4fc3f60093c7461dde9e`): **QA: failed.** The cups are real, but from the top the three fuzzy strengths look the same, so the video does not show its own point. It also reuses the cups footage posted Dec 17.
+- `lib_blueprint_layer_height/final.mp4` (MD5 `bff67512018944b953f241f099286719`): **QA: failed, hold.** The opening printer footage is blurred, the middle is a render, and the layer-height test has not been printed. Hold it until there is a printed result.
+- `series_2026-12-13/ironing_four_settings/final_v3.mp4` (MD5 `56086e1bea9daa8f57ddd07dc29cbc1a`): **QA: failed.** The framing fixes are real, but the four tiles still look alike, so the four ironing settings are not visible.
+
+Do not schedule the three failed files. Keep every file.
