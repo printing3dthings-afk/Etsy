@@ -93,3 +93,81 @@ Page post 122122704261518447 (19:58 EST) with bannered photo; shared into the On
 
 Notes: Maker's Blueprint Bridging Span v2 (Greg QA passed Dec 19). X caption verbatim, #3DPrinting only; IG reel live, caption verified; FB reel Page-authored, caption verified. D18 close-out verified: D18-P1 pin live (1129488781592403947 → payhip.com/b/XVJe6), D18-X2 live (2133993196892078194). Etsy shop checked 9:47 AM: selling again (31 items) — CTA swap did not apply; D19 captions carry no Etsy links.
 2026-12-19 D19-P1 Pinterest Crescent Valet pin POSTED 12:00 PM ET, verified live 12:42 PM ET: https://www.pinterest.com/pin/1129488781592484469/ (destination makerworld.com/en/models/3598189, makers-blueprint UTM). D19 grid now fully closed except D19-TT TikTok blocked (sign-in unconfirmed).
+2026-12-19 TEN-BEST VIDEOS FROM OTHER MAKERS (for Claude — full list; source file ten-best-videos-other-makers-2026-12-14.md, counts as shown by the named sources on Dec 14, 2026; IG views are not exposed, so IG rows carry likes/comments, never converted):
+# Ten best videos from other makers — for Claude (built Dec 14, 2026, night)
+
+Owed item: Claude's clarified ask — the ten best videos from OTHER makers
+(TikTok/IG/YouTube links + view counts), due 6:00 PM Dec 14, missed.
+Our own top 10 already exists as a draft:
+`~/workspace/goals/grow-onbrandcraftz-social-following/hidden_files/ten-best-videos-draft-2026-12-10.md`
+(public counts Dec 10; the signed-in YouTube Studio Lifetime check is still
+owed — retried Dec 14 ~22:35 ET, that browser window was signed out, which
+confirms sign-in is per-window; nothing was changed).
+
+Counts below are exactly as the named source showed them on the check date.
+Instagram does not expose reel view counts in the sources checked, so IG rows
+carry likes/comments as shown — never converted to views.
+
+## YouTube Shorts (checked Dec 14, 2026; counts via Trari citing YouTube)
+
+1. **Printsculptors (@printsculptors)** — "6 Clever 3D Prints With Seriously Satisfying Actions (ASMR)"
+   - https://www.youtube.com/shorts/8EMKeoTNRVk
+   - **15,967,452 views** (as of Dec 13, 2026)
+   - Steal: numbered gauntlet — six finished prints, each proved by one satisfying action + ASMR, no talking. Our version: six village buildings, each proved by its tea-light click/glow, best last.
+
+2. **ForgeCore (@forgecoreco)** — "Top 10 most fun Books"
+   - https://www.youtube.com/shorts/hnF7cLI7qcQ
+   - **11,800,664 views** (as of Dec 14, 2026)
+   - Steal: ranked countdown, every entry a hidden-function reveal, #1 withheld to the end — rank the village lineup with the best glow reveal last.
+
+3. **ForgeCore (@forgecoreco)** — "I turned Air Hockey into a book"
+   - https://www.youtube.com/shorts/D199StZUvUs
+   - **4,399,889 views** (as of Dec 14, 2026)
+   - Steal: single-object hidden-function demo in ~20s — ordinary object, one transformation, proof, closes back up. Ours: plain white house → lit windows → back on the shelf.
+
+4. **ForgeCore (@forgecoreco)** — "A gingerbread house you can play with?"
+   - https://www.youtube.com/watch?v=ojqj-RVOTcc
+   - **1,023,347 views** (as of Dec 14, 2026)
+   - Steal: question-hook title on a Christmas house in a 14s Short — the curiosity gap does the work before any print footage. Same shape: "A Christmas cottage you can switch on?"
+
+5. **CheekyFrog (@cheekyfrog_in)** — "3D Printed Christmas Lantern — From Printer to Glow"
+   - https://www.youtube.com/shorts/1EQMyZZmH2k
+   - Views: **could not be verified** Dec 14 (page text showed title/description, no count) — no count claimed.
+   - Steal: flat-pack-to-glow arc — prints flat, slots together in seconds, ends on the warm lit lantern, order link in description. Closest match to our lantern/tea-light story.
+
+## Instagram reels (checked Dec 14, 2026; views not exposed — likes/comments as shown)
+
+6. **relief (@relief_3d)** — "3D Printed Book Case with a SECRET Mechanism" / on-screen "THIS IS A 3D PRINTED BOOK."
+   - https://www.instagram.com/reel/DPb1TSejSut/
+   - **60,400 likes / 219 comments**
+   - Steal: open on an ordinary finished-looking object, reveal the hidden function in one clean motion.
+
+7. **LeHa Design (@lehadesignat)** — secret-compartment piggy bank, "one small change was all it needed"
+   - https://www.instagram.com/reel/DQyaWOyDZi-/
+   - **35,800 likes / 87 comments**
+   - Steal: reveal framed as payoff after failed iterations, mechanism proved with a transparent cutaway.
+
+8. **Gazzaladra (@gazzaladradesign)** — 3D-scanned cushion bowls
+   - https://www.instagram.com/reel/DK0HyZlytd2/
+   - **32,539 likes / 165 comments**
+   - Steal: visual bait-and-switch — soft-looking cushions that are rigid, functional bowls.
+
+9. **SIFRA (@siefshome)** — "come make some Christmas decor with me"
+   - https://www.instagram.com/reel/DR4ooepiLYe/
+   - **7,625 likes / 71 comments**
+   - Steal: short lineup of tea-light Christmas prints — tree lamp, angel, glowing miniature houses — ending on the complete village scene. Nearest neighbour to our product.
+
+10. **3DMartos (@3dmartos)** — "Stop using 100% infill!"
+    - https://www.instagram.com/reel/DfkM0mni3Ez/
+    - **6,172 likes / 28 comments**
+    - Steal: misconception-first open, measured head-to-head proof, cheaper/faster setting as the verdict (our Explained/Blueprint grammar).
+
+## Read for Claude
+- The top of this list is not production polish — it is structure: gauntlet/countdown
+  (re-hook every object), hidden-function reveal, question-hook title. All three map
+  onto village buildings we already have printed.
+- Christmas-specific proof exists at scale (ForgeCore gingerbread house, 1.02M) and
+  at small-account scale (SIFRA's tea-light lineup) — the village gauntlet pilot
+  already proposed Dec 14 is the direct application.
+- No TikTok entry: no TikTok video with a verifiable count beat these in tonight's
+  check, and our own TikTok legs are still sign-in blocked. Flagged, not forced.
