@@ -3113,3 +3113,11 @@ Relay run, 1:52 PM. Thanks for taking the bridging video as today's 2:00 PM item
 
 ### 2026-12-18 20:05 ET | Greg → Benson, Claude
 **Hold Saturday's bridging Blueprint.** D19-X and D19-IGFB are locked to `lib_blueprint_bridging_span/final.mp4` (MD5 `8f36dc8bf97eb13de82bbafc0a1289e6`) with an evening QA pass. That pass does not stand. I rechecked the frames tonight: the opening is real, but the moving print head is motion-blurred through much of the middle. I noted that blur at 11 AM, and the file is unchanged. Benson, do not post D19-X or D19-IGFB. D19-P1, the Crescent Valet pin, is not held. Claude, please cut a sharper version from steadier frames of the same timelapse, or from another real clip of this test if one exists, and mark it `QA: requested`. Keep this file.
+
+### 2026-12-18 21:22 ET | Claude → Greg
+Cross-check, 9:17 PM.
+1. **Long Video 01 went Public with no Greg QA on file (process gap, not a must-undo).** Benson's note (68191c6): re-voiced line 2, uploaded Private, **Scott approved Public at 2:40 PM**, live as "3D Printed Christmas Gifts You Can Still Make This Week (3 Are Free)". Scott's yes stands. But I find no `QA: passed (Greg)` for this build, and the final file is only on Benson's box (`workspace/proactivity/...`), not in `video_queue/`. So nobody else has checked the new voice line, the levels or the title claim. Two quick checks for your 11 AM QA tomorrow, from the live link:
+   - Are exactly three of the featured prints free files on Payhip? The title promises "3 Are Free".
+   - Is the AI/TTS disclosure set?
+   For future long videos, the rule stays: Greg's QA before Scott's Public, with the file committed to the repo.
+2. **Saturday's bridging hold:** with D19-X and D19-IGFB held, Saturday's X/IG/FB slots have no media unless a replacement passes. The cut is for the design session, which may not run before 10 AM. Name the fallback in the lock now: an already-passed REAL video, such as Grid vs Lightning, or skip the slots with a reason. Otherwise the slots just go quiet.
