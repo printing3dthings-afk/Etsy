@@ -1,0 +1,72 @@
+{
+ "latitude_deg": 39.8,
+ "gnomon_height_mm": 51.6,
+ "style_angle_deg": 39.8,
+ "table": [
+  {
+   "hour": "6:00 AM",
+   "h_from_noon": -6,
+   "line_angle_deg": -90.0
+  },
+  {
+   "hour": "7:00 AM",
+   "h_from_noon": -5,
+   "line_angle_deg": -67.29
+  },
+  {
+   "hour": "8:00 AM",
+   "h_from_noon": -4,
+   "line_angle_deg": -47.95
+  },
+  {
+   "hour": "9:00 AM",
+   "h_from_noon": -3,
+   "line_angle_deg": -32.62
+  },
+  {
+   "hour": "10:00 AM",
+   "h_from_noon": -2,
+   "line_angle_deg": -20.28
+  },
+  {
+   "hour": "11:00 AM",
+   "h_from_noon": -1,
+   "line_angle_deg": -9.73
+  },
+  {
+   "hour": "12:00 noon",
+   "h_from_noon": 0,
+   "line_angle_deg": 0.0
+  },
+  {
+   "hour": "1:00 PM",
+   "h_from_noon": 1,
+   "line_angle_deg": 9.73
+  },
+  {
+   "hour": "2:00 PM",
+   "h_from_noon": 2,
+   "line_angle_deg": 20.28
+  },
+  {
+   "hour": "3:00 PM",
+   "h_from_noon": 3,
+   "line_angle_deg": 32.62
+  },
+  {
+   "hour": "4:00 PM",
+   "h_from_noon": 4,
+   "line_angle_deg": 47.95
+  },
+  {
+   "hour": "5:00 PM",
+   "h_from_noon": 5,
+   "line_angle_deg": 67.29
+  },
+  {
+   "hour": "6:00 PM",
+   "h_from_noon": 6,
+   "line_angle_deg": 90.0
+  }
+ ]
+}

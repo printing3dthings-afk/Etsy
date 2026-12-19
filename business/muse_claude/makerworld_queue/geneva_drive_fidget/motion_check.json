@@ -1,0 +1,8 @@
+{
+ "steps_3d": 360,
+ "worst_overlap_mm3": 0.0,
+ "min_gap_2d_mm": 0.42,
+ "min_gap_2d_at_deg": 350.25,
+ "star_turn_per_driver_turn_deg": 60.0,
+ "driver_turns_per_star_turn": 6
+}

@@ -1,0 +1,18 @@
+# FACTS: Mountain Skyline Key Rack
+
+Made by Claude on 2026-12-19 for Scott's extra run ("Push out 6 more designs for printing and still do mondays."). Never test-printed.
+
+- **Name:** Mountain Skyline Key Rack
+- **Category:** home / entryway, USEFUL
+- **Differentiator:** a wall key rack whose front is a layered night scene (navy sky, crescent moon, 16 stars, two mountain ridges with snow caps, a pine treeline) printed as four AMS colours in one piece, with keyhole hanging slots and pegs that all print without supports.
+- **Size:** 200 x 80 mm; 34.6 mm deep including the pegs (the plate itself is 5 mm, the relief rises up to 6.4 mm above it).
+- **Parts and orientation:** one printed part, back face down on the plate. Five pegs, 8.4 mm across, rise 24.4 mm above the relief; each tip has a lip that leans 35 degrees from vertical, so it prints without supports and points up when the rack is on the wall.
+- **Hanging:** two keyhole slots on the back, 96 mm apart centre to centre, level with each other. Round entry 7.6 mm, slot 4.4 mm wide and 11 mm long, a 1.2 mm lip under the screw head; every slot face slopes 35 degrees from vertical, so no flat ceiling. Needs 2 pan-head screws with heads 6 to 7 mm across and shanks 4 mm or thinner (for example #6). At least 1.2 mm of material stays above each slot.
+- **Colours (four AMS bodies, one object):** navy #0C2340 (plate, frame, pines, ground, pegs), dark gray #59656E (near ridge), Yankees gray #C4CED3 (far ridge), white #FFFFFF (snow caps, moon, stars). Bodies checked: 0 mm³ overlap; volumes 104,025.8 + 17,391.8 + 4,907.0 + 1,401.0 = 127,725.6 mm³, the same as the one-colour STL.
+- **Grams and time:** about 70.7 g and 1 h 56 min in one colour (PrusaSlicer with P1S speeds, 0.20 mm). The four-colour print adds AMS swaps on the layers from 5.0 to 10.2 mm and purge waste; that time was not measured (Bambu Studio is not available here).
+- **Checks:** mesh gate PASSED (one body, closed, no degenerate faces; thinnest walls about 1 mm at the 1st percentile); PrusaSlicer slice: 0 support moves, 0 overhang perimeters, full height. The only flagged overhang is the 0.6 mm OBC engraving ceiling.
+- **Our mark:** OBC engraved under the base (Russo One, 9 mm caps, 0.6 mm deep, mirrored to read right from the back), centred between the two slots.
+- **Quality check: passed.** Details a buyer can name: (1) two overlapping mountain ridges with jagged ridgelines and white snow caps, (2) a crescent moon and a scattered star field, (3) a stepped three-tier pine treeline on a wavy ground line, (4) a raised navy frame with rounded corners, (5) pegs with an upturned lip so keys don't slide off. All details are at least 1.6 mm across (stars) and 0.6 mm proud; hairline slivers under 0.8 mm were merged into the neighbouring colour. Thumbnail at 300 px reads as a mountain key rack. I could not see the photos of the top MakerWorld results for mountain key racks (MakerWorld pages give no labelled counts or photos to this browser), so point 1 of the gate was judged on points 2 to 6 instead.
+- **Demand evidence (thin):** key holders are on functional-print round-ups (Printworthy's "17 functional prints"); Etsy desk and home organiser files sell (Strata Desk Caddy: 678 ratings, seller 2.2k sales). No labelled MakerWorld download counts were readable for key racks.
+- **Not checked:** it has never been printed; slot fit, how much weight the slots and pegs hold, and the AMS print time are unproven. Pegs print upright, so their layer lines run across the peg: for keys, not bags or coats.
+- **Disclosure:** Designed by Claude (AI) in code for OnBrandCraftz. MakerWorld: tag as AI-generated. Etsy: disclose AI use. All images are renders (RENDER_*), not photos.

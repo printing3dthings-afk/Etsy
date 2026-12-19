@@ -1,0 +1,20 @@
+[
+ {
+  "notch_u_mm": 28.0,
+  "strut_deg": 27.3,
+  "phone_angle_deg": 71.58,
+  "peg_in_pocket_frac": 0.99
+ },
+ {
+  "notch_u_mm": 40.0,
+  "strut_deg": 38.6,
+  "phone_angle_deg": 67.38,
+  "peg_in_pocket_frac": 0.997
+ },
+ {
+  "notch_u_mm": 54.0,
+  "strut_deg": 52.1,
+  "phone_angle_deg": 61.76,
+  "peg_in_pocket_frac": 1.0
+ }
+]

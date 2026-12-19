@@ -59,3 +59,13 @@
 - 2026-12-16 | spin_plate_v2 sizes | Scott: 3 sizes as profiles on one model, one near plate size. 100 / 150.6 / 225 mm tops, 48 / 75 / 114 plastic BBs, same groove and ring 2 fit (not scaled). All checks pass for 6.00 and 5.95 mm BBs; 225 mm top bends 0.4 mm under 5 kg. PrusaSlicer: 137 g 3 h, 285 g 6 h. Queued for Benson with step-by-step cards.
 - Lesson: a full-plate round part fails bambu_slice's bounding-box checks at corners it never reaches; check it as a circle (make_3mf.py in the pack).
 - 2026-12-17 | push audit | Scott (standing): "Make sure all of the prints you design get pushed so benson can get them up." Queued now: pangolin flexi joint test + full model (new folder pangolin_flexi_joint_test; test piece recut so the whole OBC fits) and the OBC tea-light stand file swap for 3794011 (3dfuel_glow_stand_obc_swap). Rule added to ROUTINE_PROMPT section 6 with a push check. Held back: soap dish (dropped Dec 11 after research), font tag test (tool test), Bubble Seahorse (Scott rejected, deleted), superseded tray and spin plate versions.
+
+## 2026-12-19 extra run (Scott: "Push out 6 more designs for printing and still do mondays.")
+- Research by web search and fetch only; counts mostly unlabelled, demand evidence thin (research.md in the shared folder, 2026-12-19).
+- 2026-12-19 | geneva_drive_fidget (Geneva Drive Fidget) | MECHANICAL | passed: 3 bodies, gaps >= 0.39 mm, 0 overlap at every 1 degree of a turn, 0 supports, 19.9 g, 49m. Star rides on a cone for a bridge-free print (37 mm tall). Movement unproven.
+- 2026-12-19 | wallet_flat_phone_stand (Wallet-Flat Phone Stand) | MECHANICAL | passed: folds to 92 x 64 x 7.4 mm, pegs lock at about 62/67/72 degrees, 0 supports, 18.6 g, 40m. Opening sequence on a card; unproven.
+- 2026-12-19 | mountain_skyline_key_rack (Mountain Skyline Key Rack) | USEFUL | passed: 4 AMS colours, 0 supports after keyhole roofs went to 35 degrees, 70.7 g, 1h56m.
+- 2026-12-19 | art_deco_coaster_set (Art Deco Coaster Set with Holder) | USEFUL | passed: 4 patterns as face-down 2-colour inlays, fluted holder, 0 supports; coasters 107.7 g 2h26m, holder 41.7 g 1h14m.
+- 2026-12-19 | hedgehog_pen_holder (Hedgehog Pen Holder) | FUN | passed: SDF-sculpted, 12 pen holes, 4-colour 3MF, 0 supports, 73.0 g, 2h27m one colour. 4-colour version changes filament on most layers.
+- 2026-12-19 | latitude_sundial (True-Latitude Sundial, 39.8 N) | UNIQUE | passed: hour lines from tan H = sin(lat) tan(15h), thick-gnomon split, stroke numerals, 0 supports, 66.6 g, 1h38m; colour change at 6.0 mm or AMS 3MF.
+- No FLEXI this run (section 4c not reachable here, as on Dec 14). Mix: MECHANICAL 2, USEFUL 2, FUN 1, UNIQUE 1.

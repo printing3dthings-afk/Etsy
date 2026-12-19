@@ -1,0 +1,152 @@
+{
+ "coaster_fan": {
+  "layers": 25,
+  "printed_height_mm": 5.0,
+  "filament_mm": 9034.7,
+  "filament_g": 26.9,
+  "moves_by_type": {
+   "Solid infill": 7870,
+   "Internal infill": 2059,
+   "Top solid infill": 1610,
+   "External perimeter": 1599,
+   "Perimeter": 1579,
+   "Bridge infill": 1098,
+   "Skirt/Brim": 26,
+   "Custom": 1
+  },
+  "support_moves": 0,
+  "overhang_perimeters": 0,
+  "bridges": 1098,
+  "height_shortfall_mm": 0.0,
+  "geometry_dropped": false,
+  "model_height_mm": 5.0,
+  "verdicts": [
+   "clean -- no supports, no overhang perimeters, full height"
+  ]
+ },
+ "coaster_sunburst": {
+  "layers": 25,
+  "printed_height_mm": 5.0,
+  "filament_mm": 9034.7,
+  "filament_g": 26.9,
+  "moves_by_type": {
+   "Solid infill": 7869,
+   "Internal infill": 2058,
+   "External perimeter": 1612,
+   "Top solid infill": 1610,
+   "Perimeter": 1579,
+   "Bridge infill": 1098,
+   "Skirt/Brim": 26,
+   "Custom": 1
+  },
+  "support_moves": 0,
+  "overhang_perimeters": 0,
+  "bridges": 1098,
+  "height_shortfall_mm": 0.0,
+  "geometry_dropped": false,
+  "model_height_mm": 5.0,
+  "verdicts": [
+   "clean -- no supports, no overhang perimeters, full height"
+  ]
+ },
+ "coaster_diamond": {
+  "layers": 25,
+  "printed_height_mm": 5.0,
+  "filament_mm": 9034.7,
+  "filament_g": 26.9,
+  "moves_by_type": {
+   "Solid infill": 7870,
+   "Internal infill": 2059,
+   "Top solid infill": 1610,
+   "External perimeter": 1600,
+   "Perimeter": 1579,
+   "Bridge infill": 1098,
+   "Skirt/Brim": 26,
+   "Custom": 1
+  },
+  "support_moves": 0,
+  "overhang_perimeters": 0,
+  "bridges": 1098,
+  "height_shortfall_mm": 0.0,
+  "geometry_dropped": false,
+  "model_height_mm": 5.0,
+  "verdicts": [
+   "clean -- no supports, no overhang perimeters, full height"
+  ]
+ },
+ "coaster_arches": {
+  "layers": 25,
+  "printed_height_mm": 5.0,
+  "filament_mm": 9034.7,
+  "filament_g": 26.9,
+  "moves_by_type": {
+   "Solid infill": 7869,
+   "Internal infill": 2058,
+   "External perimeter": 1612,
+   "Top solid infill": 1610,
+   "Perimeter": 1579,
+   "Bridge infill": 1098,
+   "Skirt/Brim": 26,
+   "Custom": 1
+  },
+  "support_moves": 0,
+  "overhang_perimeters": 0,
+  "bridges": 1098,
+  "height_shortfall_mm": 0.0,
+  "geometry_dropped": false,
+  "model_height_mm": 5.0,
+  "verdicts": [
+   "clean -- no supports, no overhang perimeters, full height"
+  ]
+ },
+ "coaster_holder": {
+  "layers": 200,
+  "printed_height_mm": 40.0,
+  "filament_mm": 13991.4,
+  "filament_g": 41.7,
+  "moves_by_type": {
+   "External perimeter": 32507,
+   "Perimeter": 29713,
+   "Solid infill": 24381,
+   "Internal infill": 22136,
+   "Top solid infill": 1372,
+   "Bridge infill": 739,
+   "Skirt/Brim": 49,
+   "Custom": 1
+  },
+  "support_moves": 0,
+  "overhang_perimeters": 0,
+  "bridges": 739,
+  "height_shortfall_mm": 0.0,
+  "geometry_dropped": false,
+  "model_height_mm": 40.0,
+  "verdicts": [
+   "clean -- no supports, no overhang perimeters, full height"
+  ]
+ },
+ "plate1_four_coasters": {
+  "layers": 25,
+  "printed_height_mm": 5.0,
+  "filament_mm": 36119.8,
+  "filament_g": 107.7,
+  "moves_by_type": {
+   "Solid infill": 31412,
+   "Internal infill": 8674,
+   "Top solid infill": 6408,
+   "External perimeter": 6311,
+   "Perimeter": 6204,
+   "Bridge infill": 4101,
+   "Skirt/Brim": 26,
+   "Custom": 1
+  },
+  "support_moves": 0,
+  "overhang_perimeters": 0,
+  "bridges": 4101,
+  "height_shortfall_mm": 0.0,
+  "geometry_dropped": false,
+  "model_height_mm": 5.0,
+  "verdicts": [
+   "clean -- no supports, no overhang perimeters, full height"
+  ]
+ }
+}

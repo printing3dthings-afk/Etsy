@@ -1,0 +1,20 @@
+# FACTS: Art Deco Coaster Set with Holder
+
+Made by Claude on 2026-12-19 for Scott's extra run ("Push out 6 more designs for printing and still do mondays."). Never test-printed.
+
+- **Name:** Art Deco Coaster Set with Holder
+- **Category:** home / tabletop, USEFUL
+- **Differentiator:** four different art deco patterns (a fan, a sunburst, nested diamonds with corner fans, clamshell scales) inside one shared double-line octagon frame, as a flush two-colour inlay that prints face down, so the colour change happens only in the first three layers; plus a fluted holder with a stepped deco crest.
+- **Size:** each coaster 95 x 95 x 5 mm with clipped corners; holder 102.6 x 102.6 mm, walls 17 mm high, crest 40 mm high at its tallest step.
+- **Parts and orientation:** plate 1 holds the four coasters, face down (the drinking face is on the plate). Plate 2 holds the holder, floor down. 2 plates, 5 printed parts.
+- **Inlay:** 0.6 mm deep (3 layers at 0.2 mm), pattern lines 1.3 mm wide; the slicer-width check passes for every pattern and every gap between lines (under 0.2% of the area is thinner than one line).
+- **Underside of each coaster:** four round pockets, 10.6 mm across and 1.0 mm deep, for optional self-adhesive felt or cork dots (10 mm, up to 1 mm thick; not printed).
+- **Holder fit:** 0.8 mm clearance per side around the stacked coasters (unproven). Four coasters stack 20 mm high on a 3 mm floor, so the top coaster stands 6 mm above the walls; the front wall has a stepped notch down to 6 mm for your fingers.
+- **Colours:** coasters navy #0C2340 with Yankees gray #C4CED3 inlay, in `art_deco_coasters_2colour.3mf` (four objects, two parts each, slots set). Bodies checked: 0 mm³ overlap between base and inlay on every coaster, and each pair adds up to its one-colour STL. Holder navy, one colour.
+- **Grams and time (PrusaSlicer with P1S speeds, 0.20 mm, one colour):** each coaster about 26.9 g and 36 to 37 min; plate 1 (all four) about 107.7 g and 2 h 26 min; holder about 41.7 g and 1 h 14 min. The two-colour plate adds AMS swaps on its first three layers and purge waste, not measured (Bambu Studio is not available here). The four coasters are placed by hand in the 3MF to clear the P1S's front-left keep-out corner and the back-right prime tower.
+- **Checks:** mesh gate PASSED on every part; PrusaSlicer slice on every coaster, the four-coaster plate and the holder: 0 support moves, 0 overhang perimeters, full height. The holder's wall flutes run out through the top so they have no ceiling.
+- **Our mark:** OBC engraved under the holder (Russo One, 10 mm caps, 0.6 mm deep, mirrored to read right from below), and on each coaster's underside between the felt pockets (8 mm caps, 0.6 mm deep).
+- **Quality check: passed.** Details a buyer can name: (1) four different deco patterns that share one double-line octagon frame, (2) flush second-colour inlay with crisp lines, (3) clipped octagon corners and a chamfered, rounded rim, (4) a fluted holder with a stepped ziggurat crest, (5) felt-pad pockets underneath. A first draft was redrawn after review: its fan read as a spider web, its chevrons as plain stripes, and its scales were clipped at the frame. Thumbnail at 300 px reads as a deco coaster set. I could not see the photos of the top MakerWorld coaster sets (MakerWorld pages give no labelled counts or photos to this browser), so point 1 of the gate was judged on points 2 to 6 instead.
+- **Demand evidence (thin):** coasters and desk or home organisers are steady functional prints in round-ups (Printworthy, All3DP organisation lists); Etsy home-organiser files sell (Strata Desk Caddy: 678 ratings, seller 2.2k sales). No labelled MakerWorld download counts were readable for coaster sets.
+- **Not checked:** never printed; holder fit, the two-colour print time and heat behaviour are unproven. PLA is not dishwasher safe and hot drinks can soften it.
+- **Disclosure:** Designed by Claude (AI) in code for OnBrandCraftz. MakerWorld: tag as AI-generated. Etsy: disclose AI use. All images are renders (RENDER_*), not photos.
