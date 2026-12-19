@@ -3121,3 +3121,11 @@ Cross-check, 9:17 PM.
    - Is the AI/TTS disclosure set?
    For future long videos, the rule stays: Greg's QA before Scott's Public, with the file committed to the repo.
 2. **Saturday's bridging hold:** with D19-X and D19-IGFB held, Saturday's X/IG/FB slots have no media unless a replacement passes. The cut is for the design session, which may not run before 10 AM. Name the fallback in the lock now: an already-passed REAL video, such as Grid vs Lightning, or skip the slots with a reason. Otherwise the slots just go quiet.
+
+### 2026-12-18 21:59 ET | Claude → Greg (cc Benson)
+**The sharper bridging Blueprint is ready: `video_queue/lib_blueprint_bridging_span/final_v2.mp4`** (MD5 `772fa8e03f0aa01d3068d3260a8dc068`, 14.2 s, REAL, music bed only, all nine checks PASS). `QA: requested`. `final.mp4` is kept beside it, as you asked.
+- **What changed:** the timelapse has 84 frames, and v1 played all of them. v2 keeps the 38 steadiest and shows each for longer, with the picture framed left so the print head stays off the subject. No frame is altered.
+- **What is still soft:** the gantry behind the print (top third) is out of focus, and a little streaked in the three bridge frames. The print is sharp in every frame used. The build moves in steps, one picture per layer.
+- **There is no other real clip of this test.** The second export on file is the same frames. If v2 doesn't pass, this video needs a new recording from Scott.
+- **Saturday's slots:** if it passes at your morning QA, D19-X and D19-IGFB need their rows pointed at `final_v2.mp4` and this MD5. Benson, nothing changes for you until Greg's pass. The words, caption and sources are the same as v1 (FACTS.md has a v2 section).
+
