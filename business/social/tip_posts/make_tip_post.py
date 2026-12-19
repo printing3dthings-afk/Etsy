@@ -297,6 +297,80 @@ def diagram(kind, w, h):
             d.text((cx, H * 0.86), "PLA", font=BOLD(int(H * 0.14)), fill=col, anchor="mm")
         d.line([W * 0.44, cy, W * 0.56, cy], fill=GOLD2, width=8)
         d.line([W * 0.5, cy - H * 0.07, W * 0.5, cy + H * 0.07], fill=GOLD2, width=8)
+    elif kind.startswith("bar:"):    # "bar:38 min:1.0:0.08 mm layers" = a figure, a bar filled to 1.0, a line under
+        _, label, level, under = kind.split(":")
+        fs = int(H * 0.34)
+        while fs > 20 and d.textlength(label, font=HEAD(fs)) > W * 0.86:
+            fs -= 4
+        d.text((W * 0.5, H * 0.24), label, font=HEAD(fs), fill=GOLD2, anchor="mm")
+        x0, x1, y0, y1 = W * 0.08, W * 0.92, H * 0.5, H * 0.68
+        d.rounded_rectangle([x0, y0, x1, y1], radius=14, outline=WHITE, width=4)
+        d.rounded_rectangle([x0 + 8, y0 + 8, x0 + 8 + (x1 - x0 - 16) * max(float(level), 0.04), y1 - 8], radius=8, fill=GOLD2)
+        d.text((W * 0.5, H * 0.86), under, font=BOLD(int(H * 0.12)), fill=WHITE, anchor="mm")
+    elif kind == "spans":         # six bridges of growing length, posts at both ends
+        for i, frac in enumerate((1, 2, 3, 4, 5, 6)):
+            y = H * (0.12 + 0.145 * i)
+            x0, x1 = W * 0.1, W * (0.1 + 0.13 * frac + 0.02)
+            d.rectangle([x0, y, x1, y + H * 0.045], fill=GOLD2)
+            for px in (x0, x1 - W * 0.03):
+                d.rectangle([px, y, px + W * 0.03, y + H * 0.1], fill=LAYER + (255,))
+    elif kind.startswith("bridge:"):  # one bridge on two posts: "plain", "nosupport", "underside", "strings"
+        mode = kind.split(":")[1]
+        base, top, x0, x1, pw = H * 0.86, H * 0.28, W * 0.14, W * 0.86, W * 0.1
+        d.line([W * 0.06, base, W * 0.94, base], fill=WHITE, width=4)
+        for px in (x0, x1 - pw):
+            d.rectangle([px, top, px + pw, base - 3], fill=LAYER + (255,))
+        d.rectangle([x0, top, x1, top + H * 0.11], fill=GOLD2)
+        gx0, gx1, under = x0 + pw, x1 - pw, top + H * 0.11
+        if mode == "nosupport":   # the support that isn't there, drawn dashed and struck out
+            sx0, sx1 = W * 0.42, W * 0.58
+            for yy in range(int(under) + 12, int(base) - 8, 26):
+                d.line([sx0, yy, sx0, min(yy + 14, base)], fill=WHITE, width=4)
+                d.line([sx1, yy, sx1, min(yy + 14, base)], fill=WHITE, width=4)
+            d.line([W * 0.36, under + 10, W * 0.64, base - 10], fill=(200, 70, 60), width=8)
+        elif mode == "underside":  # an arrow pointing up at the face that gets read
+            cx = W * 0.5
+            d.line([cx, base - 16, cx, under + 40], fill=WHITE, width=6)
+            d.polygon([(cx, under + 10), (cx - 22, under + 44), (cx + 22, under + 44)], fill=WHITE)
+            d.line([gx0 + 10, under + 4, gx1 - 10, under + 4], fill=WHITE, width=5)
+        elif mode == "strings":    # loose strands hanging under the span
+            for k in range(7):
+                sx = gx0 + (gx1 - gx0) * (k + 0.5) / 7
+                d.line([sx, under, sx + (8 if k % 2 else -8), under + H * (0.07 + 0.03 * (k % 3))], fill=GOLD2, width=3)
+    elif kind.startswith("fuzz:"):   # "fuzz:0.6" = a smooth wall line beside one jittered by that much
+        amp = float(kind.split(":")[1]) * W * 0.06
+        y0, y1 = H * 0.1, H * 0.78
+        d.line([W * 0.3, y0, W * 0.3, y1], fill=WHITE, width=6)
+        pts, n = [], 26
+        for k in range(n + 1):
+            pts.append((W * 0.68 + (amp if k % 2 else -amp) * (0.55 + 0.45 * ((k * 7) % 5) / 4), y0 + (y1 - y0) * k / n))
+        d.line(pts, fill=GOLD2, width=6, joint="curve")
+        fs = int(H * 0.12)
+        d.text((W * 0.3, H * 0.9), "off", font=BOLD(fs), fill=WHITE, anchor="mm")
+        d.text((W * 0.68, H * 0.9), "on", font=BOLD(fs), fill=GOLD2, anchor="mm")
+    elif kind == "cupsection":    # a cup cut in half: rough outside, smooth inside
+        x0, x1, y0, y1, wall = W * 0.22, W * 0.78, H * 0.12, H * 0.88, W * 0.07
+        d.rectangle([x0, y0, x0 + wall, y1], fill=LAYER + (255,))
+        d.rectangle([x1 - wall, y0, x1, y1], fill=LAYER + (255,))
+        d.rectangle([x0, y1 - wall, x1, y1], fill=LAYER + (255,))
+        for xo, sgn in ((x0, -1), (x1, 1)):
+            pts = [(xo + sgn * (10 if k % 2 else 0), y0 + (y1 - y0) * k / 24) for k in range(25)]
+            d.line(pts, fill=GOLD2, width=6, joint="curve")
+        d.line([x0 + wall, y0, x0 + wall, y1 - wall], fill=WHITE, width=5)
+        d.line([x1 - wall, y0, x1 - wall, y1 - wall], fill=WHITE, width=5)
+    elif kind.startswith("infill:"):  # a block seen from above with its infill drawn: "grid" or "lightning"
+        mode = kind.split(":")[1]
+        s = min(W, H) * 0.78
+        x0, y0 = (W - s) / 2, (H - s) / 2
+        if mode == "grid":
+            for k in range(1, 6):
+                d.line([x0 + s * k / 6, y0, x0 + s * k / 6, y0 + s], fill=GOLD2, width=4)
+                d.line([x0, y0 + s * k / 6, x0 + s, y0 + s * k / 6], fill=GOLD2, width=4)
+        else:                     # a few branches that only reach toward the top skin
+            for bx, by, ex, ey in ((0.5, 0.95, 0.5, 0.5), (0.5, 0.5, 0.25, 0.2), (0.5, 0.5, 0.75, 0.22),
+                                   (0.5, 0.7, 0.8, 0.55), (0.25, 0.2, 0.12, 0.08), (0.75, 0.22, 0.9, 0.08)):
+                d.line([x0 + s * bx, y0 + s * by, x0 + s * ex, y0 + s * ey], fill=GOLD2, width=5)
+        d.rectangle([x0, y0, x0 + s, y0 + s], outline=WHITE, width=lw)
     return im.resize((w, h), Image.LANCZOS)
 
 
@@ -382,6 +456,17 @@ def card(spec, size, show=None, t_in=None):
     return im
 
 
+def add_bed(silent, bed, out):
+    """Lay a music bed under a silent reel: looped to length, faded out over the last
+    second, and set to -16 LUFS (the video standard's level). The picture is copied."""
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(silent)], capture_output=True, text=True, check=True).stdout)
+    af = f"afade=t=in:d=0.3,afade=t=out:st={dur - 1.0:.2f}:d=1.0,loudnorm=I=-16:TP=-2:LRA=11"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-stream_loop", "-1", "-i", str(bed),
+                    "-map", "0:v", "-map", "1:a", "-t", f"{dur:.3f}", "-c:v", "copy", "-af", af,
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(out)], check=True)
+
+
 def main():
     spec_path = Path(sys.argv[1]).resolve()
     spec = json.loads(spec_path.read_text())
@@ -407,6 +492,8 @@ def main():
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(fps), "-i", f"{td}/f%04d.png",
                         "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-crf", "18",
                         "-movflags", "+faststart", "-an", str(HERE / f"{name}_reel.mp4")], check=True)
+    if spec.get("bed"):
+        add_bed(HERE / f"{name}_reel.mp4", ROOT / spec["bed"], HERE / f"{name}_reel_music.mp4")
     print("wrote", HERE / f"{name}_post.png", "and", HERE / f"{name}_reel.mp4")
 
 

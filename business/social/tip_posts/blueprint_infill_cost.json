@@ -1,0 +1,49 @@
+{
+ "headline": [
+  [
+   "What infill",
+   "white"
+  ],
+  [
+   "really costs",
+   "gold"
+  ]
+ ],
+ "sub": "Seven 40 mm blocks on one plate, from our slice.",
+ "tips": [
+  {
+   "title": "Gyroid 5%",
+   "text": "The baseline. Plastic path in a 2 mm band of the block.",
+   "picture": "bar:1x:0.39:7,054 mm"
+  },
+  {
+   "title": "Gyroid 10%",
+   "text": "Double the setting, 19% more plastic than 5%.",
+   "picture": "bar:1.2x:0.47:8,422 mm"
+  },
+  {
+   "title": "Gyroid 15%",
+   "text": "Three times the setting, 48% more plastic than 5%.",
+   "picture": "bar:1.5x:0.58:10,460 mm"
+  },
+  {
+   "title": "Gyroid 40%",
+   "text": "Eight times the setting, 2.6 times the plastic of 5%.",
+   "picture": "bar:2.6x:1.0:18,077 mm"
+  },
+  {
+   "title": "Grid 15%",
+   "text": "11,417 mm: 9% more than gyroid at the same 15%.",
+   "picture": "infill:grid"
+  },
+  {
+   "title": "Lightning 15%",
+   "text": "6,714 mm: the least of all seven, under gyroid at 5%.",
+   "picture": "infill:lightning"
+  }
+ ],
+ "cta": "SAVE THIS BEFORE YOU SET YOUR INFILL",
+ "source": "Source: OnBrandCraftz Infill Sampler slice (P1S). Gcode path, z 5 to 7 mm, walls included.",
+ "theme": "blueprint",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav"
+}

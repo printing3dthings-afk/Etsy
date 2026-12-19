@@ -1,0 +1,49 @@
+{
+ "headline": [
+  [
+   "How far can",
+   "white"
+  ],
+  [
+   "it bridge?",
+   "gold"
+  ]
+ ],
+ "sub": "Six spans on one plate, no supports.",
+ "tips": [
+  {
+   "title": "Six gaps, 10 to 60 mm",
+   "text": "Front row 10, 30 and 50 mm. Back row 20, 40 and 60.",
+   "picture": "spans"
+  },
+  {
+   "title": "Supports off",
+   "text": "The test is the unsupported span, so nothing goes under the bars.",
+   "picture": "bridge:nosupport"
+  },
+  {
+   "title": "Held at both ends",
+   "text": "Each bar is 5 mm wide and 3 mm thick, and lands on a post at each end.",
+   "picture": "bridge:plain"
+  },
+  {
+   "title": "Read the underside",
+   "text": "The face to judge is the bottom of each bar. Flip the print over.",
+   "picture": "bridge:underside"
+  },
+  {
+   "title": "Ours: clean at 10 mm",
+   "text": "The 10 mm bar was clean. The longer ones had slight stringing underneath.",
+   "picture": "bridge:strings"
+  },
+  {
+   "title": "A 51-minute test",
+   "text": "The Standard profile slices at 50 min 42 s and 36 g.",
+   "picture": "fig:51 min:36 g"
+  }
+ ],
+ "cta": "SAVE THIS BEFORE YOU DESIGN A BRIDGE",
+ "source": "Source: OnBrandCraftz Bridging Span Test on our P1S. One print: your limit may differ.",
+ "theme": "blueprint",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav"
+}

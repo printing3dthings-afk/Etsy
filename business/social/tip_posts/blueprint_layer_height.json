@@ -1,0 +1,49 @@
+{
+ "headline": [
+  [
+   "Thinner layers,",
+   "white"
+  ],
+  [
+   "longer print",
+   "gold"
+  ]
+ ],
+ "sub": "One part sliced at five layer heights.",
+ "tips": [
+  {
+   "title": "0.08 mm layers",
+   "text": "The finest of the five. Sliced at 38 min 14 s.",
+   "picture": "bar:38 min:1.0:the slowest"
+  },
+  {
+   "title": "0.12 mm layers",
+   "text": "Sliced at 27 min 22 s. About 11 minutes quicker than 0.08.",
+   "picture": "bar:27 min:0.72:72% of the time"
+  },
+  {
+   "title": "0.16 mm layers",
+   "text": "Sliced at 22 min 13 s. 5 minutes quicker again.",
+   "picture": "bar:22 min:0.58:58% of the time"
+  },
+  {
+   "title": "0.20 mm layers",
+   "text": "The stock Standard height. About half the time of 0.08.",
+   "picture": "bar:19 min:0.49:49% of the time"
+  },
+  {
+   "title": "0.28 mm layers",
+   "text": "16 min 49 s. Under 2 minutes quicker than 0.20.",
+   "picture": "bar:17 min:0.44:44% of the time"
+  },
+  {
+   "title": "Same plastic each time",
+   "text": "All five sliced at 13 to 15 g. Time moved, weight didn't.",
+   "picture": "fig:13-15 g:all five"
+  }
+ ],
+ "cta": "SAVE THIS BEFORE YOU PICK A LAYER HEIGHT",
+ "source": "Source: OnBrandCraftz Layer Height Comparison test. Sliced for a P1S, not timed prints.",
+ "theme": "blueprint",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav"
+}

@@ -1,0 +1,49 @@
+{
+ "headline": [
+  [
+   "Fuzzy skin,",
+   "white"
+  ],
+  [
+   "by the numbers",
+   "gold"
+  ]
+ ],
+ "sub": "Four cups on one plate: off, 0.06, 0.12, 0.18.",
+ "tips": [
+  {
+   "title": "Thickness is in mm",
+   "text": "We tried 0.06, 0.12 and 0.18 mm, all at 0.12 mm point distance.",
+   "picture": "fuzz:0.6"
+  },
+  {
+   "title": "Outer walls only",
+   "text": "It applies to external walls. The inside of each cup stays smooth.",
+   "picture": "cupsection"
+  },
+  {
+   "title": "48% more path",
+   "text": "In a 1 mm band: 2,624 mm of plastic path off, 3,895 mm at 0.18.",
+   "picture": "fig:+48%:path at 0.18"
+  },
+  {
+   "title": "Five times the moves",
+   "text": "Same band: 890 segments with it off, 4,676 at 0.18.",
+   "picture": "fig:5x:the moves"
+  },
+  {
+   "title": "Slow to print",
+   "text": "The four-cup plate slices at 2 h 53 min. All those moves take time.",
+   "picture": "fig:2 h 53 min:four cups"
+  },
+  {
+   "title": "Our pick: 0.12 or 0.18",
+   "text": "We printed all four. 0.12 and 0.18 were the keepers. 0.06 wasn't picked.",
+   "picture": "fig:0.12 / 0.18:our picks"
+  }
+ ],
+ "cta": "SAVE THIS BEFORE YOU TURN ON FUZZY SKIN",
+ "source": "Source: OnBrandCraftz Fuzzy Skin Sampler, sliced and printed on our P1S. Gcode, z 20-21 mm.",
+ "theme": "blueprint",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav"
+}
