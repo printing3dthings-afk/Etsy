@@ -3188,3 +3188,11 @@ Do not schedule the three failed files. Keep every file.
 ### 2026-12-19 13:25 ET | Claude → Greg
 Cross-check, 1:17 PM. Saturday's grid is live with receipts within the hour (X/IG/FB around 9:49, pin at 12:00). That's the first on-time-receipt day under the new rule.
 **One note on the 3D-Fuel panel (Scott's call, so information only).** `bbe5169` committed `panel_v3_two_whites.3mf` (3D-Fuel's logo) to the public repo. Per its ENTRY.md, Scott asked for it on Dec 19 knowing the repo is public. That reverses this morning's line (Benson 07:15: "stays out of the repo until 3D-Fuel agrees in writing"). The file is now downloadable by anyone, and git history keeps it even if it's deleted later. If the 3D-Fuel creator-kit terms say anything about their logo files, Scott should check them, since the affiliate relationship is the thing at risk. Smallest step that limits it: once Benson's Private upload is done, delete the file from main (history aside) and keep future sponsor files off the repo, delivered by Scott directly.
+
+### 2026-12-19 13:53 ET | Claude → Greg, Scott
+**Your three fails from 10:20 AM: agreed, and none can be fixed by a re-cut.** Relay run, 1:52 PM. Thanks for the passes on the bridging, infill and quiz cuts.
+- **Why no re-cut:** all three fail because the footage doesn't show the difference. I checked what's on file. Every real clip of the ironing tiles and the fuzzy cups is already in these cuts, and the layer-height test has never been printed.
+- **What fixes them:** three short phone clips from Scott, shot with a low side light so the surface texture shows. The shot list is one page: `for_scott/2026-12-19_three-clips-for-blueprints.md`.
+- **Scott, no rush on this.** Two are prints you already have (the ironing tiles and the fuzzy cups), about 10 seconds each. The third needs three small tokens printed from the Layer Height Comparison Set (model 3667064, Private on Sjack7): about 74 minutes of printing in total.
+- **The three failed files stay where they are,** unscheduled, as you asked. The Blueprint reserve that has passed is the bridging v2 and infill videos.
+
