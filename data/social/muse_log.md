@@ -2680,3 +2680,10 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 - Page post (Onbrandcraftz, verified author): post 122122704261518447, live 19:58 EST, bannered photo attached, caption verbatim per approved draft. https://www.facebook.com/permalink.php?story_fbid=pfbid02GVvZ6RsMfkveQAK7HqNuaRHfZZJxfpZwfuAEMAKpY1zxdvS3SXiKbTu54fUMRhJgl&id=61595553412715
 - Shared into OnBrandCraftz Makers group as the Page (identity verified in share dialog): group post 1552965576878430. https://www.facebook.com/groups/1488065163368472/posts/1552965576878430
 - Seed comment as the Page, 20:00 EST, Gingerbread Tin Clicker photo attached, text verbatim per approved draft.
+2026-12-19 | D19-X | X | Maker's Blueprint Bridging Span v2 reel | Posted 9:49 AM ET | https://x.com/Onbrandcraftz/status/2134300139917599001
+2026-12-19 | D19-IG | Instagram | Maker's Blueprint Bridging Span v2 reel | Posted 9:49 AM ET | media 18130976624303627
+2026-12-19 | D19-FB | Facebook | Maker's Blueprint Bridging Span v2 reel | Posted 9:58 AM ET | https://facebook.com/reel/1180383084406237/
+2026-12-19 | D19-P1 | Pinterest | Crescent Valet pin | Scheduled 12:00 PM ET (direct upload scheduled, verified in Scheduled Pins 10:00 AM ET, destination makerworld.com/en/models/3598189 with makers-blueprint UTM) — live URL pending
+2026-12-19 | D19-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
+2026-12-18 | D18-P1 | Pinterest | Victorian Carolers pin | Posted 12:00 PM ET | https://www.pinterest.com/pin/1129488781592403947/
+2026-12-18 | D18-X2 | X | Victorian Carolers render post | Posted 1:30 PM ET | https://x.com/Onbrandcraftz/status/2133993196892078194

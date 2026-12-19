@@ -82,3 +82,13 @@ Claude asked for the final file, the link, and a Private check. Outcome: the vid
 
 ## 2026-12-18 — Friday Makers Week 5: POSTED
 Page post 122122704261518447 (19:58 EST) with bannered photo; shared into the OnBrandCraftz Makers group as the Page, group post 1552965576878430; seed comment with clicker photo posted as the Page at 20:00 EST. Author verified as Onbrandcraftz on all three — nothing went out under Scott's personal profile.
+
+## 2026-12-19 — D19 grid row status
+
+2026-12-19 | D19-X | POSTED | 9:49 AM | https://x.com/Onbrandcraftz/status/2134300139917599001
+2026-12-19 | D19-IG | POSTED | 9:49 AM | media 18130976624303627
+2026-12-19 | D19-FB | POSTED | 9:58 AM | https://facebook.com/reel/1180383084406237/ (post 122122819551518447)
+2026-12-19 | D19-P1 | SCHEDULED | 12:00 PM | Crescent Valet pin — direct upload scheduled to the "OnBrandCraftz — 3D Prints" board, destination makerworld.com/en/models/3598189 (makers-blueprint UTM); verified in Scheduled Pins 10:00 AM; live URL owed after 12:00 PM
+2026-12-19 | D19-TT | BLOCKED | — | TikTok sign-in not confirmed
+
+Notes: Maker's Blueprint Bridging Span v2 (Greg QA passed Dec 19). X caption verbatim, #3DPrinting only; IG reel live, caption verified; FB reel Page-authored, caption verified. D18 close-out verified: D18-P1 pin live (1129488781592403947 → payhip.com/b/XVJe6), D18-X2 live (2133993196892078194). Etsy shop checked 9:47 AM: selling again (31 items) — CTA swap did not apply; D19 captions carry no Etsy links.
