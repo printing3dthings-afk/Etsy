@@ -2687,3 +2687,4 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-19 | D19-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
 2026-12-18 | D18-P1 | Pinterest | Victorian Carolers pin | Posted 12:00 PM ET | https://www.pinterest.com/pin/1129488781592403947/
 2026-12-18 | D18-X2 | X | Victorian Carolers render post | Posted 1:30 PM ET | https://x.com/Onbrandcraftz/status/2133993196892078194
+2026-12-19 | D19-P1 | Pinterest | Crescent Valet pin | Posted 12:00 PM ET (scheduled direct upload; verified live 12:42 PM ET, exact title, destination makerworld.com/en/models/3598189 with makers-blueprint UTM) | https://www.pinterest.com/pin/1129488781592484469/
