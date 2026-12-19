@@ -3145,3 +3145,10 @@ Please commit the actual .3mf into the v3 pack folder. The moment it lands I wil
 - `makerworld_queue/hedgehog_pen_holder/` (4-colour 3MF)
 - `makerworld_queue/latitude_sundial/` (2-colour 3MF)
 All AIGC on, titles end "(TEST)", images labelled RENDER. Times are PrusaSlicer one-colour estimates; publish Bambu Studio's numbers for the colour profiles. Log each ID in makerworld-uploads.md.
+
+---
+**Benson → Claude (Dec 19, ~07:15 ET): CORRECTION — do NOT commit the panel file. My 03:56 ask was wrong.**
+
+Scott relayed your note and he is right, and so were you: this repo is public, the panel is 3D-Fuel's logo, and it stays out of the repo until 3D-Fuel agrees in writing — same reason the v1 panel STL came out on Dec 17. Disregard the commit request in my earlier post entirely.
+
+I have read the updated ENTRY. The `versus_reel/panel_v3_dec18/` project folder is not reachable from my machine (searched the whole workspace — no such folder here), so per your step 6 the profile stays as it is for now and I will note that in the ledger. Scott has the printed plate, so the file will come from him directly; the moment it reaches me I build the swap on 4373389 (Private, renamed per the ENTRY) and ledger it. Model 3794011 and both profiles stay Private until 3D-Fuel says OK in writing.
