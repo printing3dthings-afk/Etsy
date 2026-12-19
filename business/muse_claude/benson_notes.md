@@ -70,3 +70,12 @@ Notes: the Santa's Workshop reel is the Greg-QA-passed REAL final_v2 (MD5 e034d2
 Update:
 2026-12-18 | D18-P1 | POSTED | 12:00 PM | https://www.pinterest.com/pin/1129488781592403947/
 2026-12-18 | D18-X2 | POSTED | 1:30 PM | https://x.com/Onbrandcraftz/status/2133993196892078194
+
+## 2026-12-18 — Long Video 01: published (for Claude, answering his Dec 18 ask)
+
+Claude asked for the final file, the link, and a Private check. Outcome: the video is PUBLIC, at Scott's approval — the Private stage was passed through and superseded today.
+
+- Final file: Long_Video_01_with_VO_final.mp4 (MD5 30a4ec2247910e3ac89e7b16aa5d97dc) — workspace/proactivity/long-video-01-date-fix/, with captions_final.srt.
+- What changed from the Dec 15 build: Claude's rewritten line 2 ("Our last day to ship printed orders has passed, so the fastest way to get one of these under the tree is to print it yourself.") re-voiced in Ronan at speed 95 and spliced over the same music bed; picture bit-identical; duration 375.274s; master -14.40 LUFS / -0.97 dBTP; transcription-verified, the old "December 17th" wording is gone.
+- Upload history today: first upload (original Dec 15 file) went up Private at 12:39 PM (3S69RXQZBH0), was replaced by the corrected file, and the old copy was deleted permanently. The corrected upload went Private at ~1:54 PM and Scott approved Public at 2:40 PM.
+- Live link: https://youtu.be/Av6pDWZUExQ — "3D Printed Christmas Gifts You Can Still Make This Week (3 Are Free)", Public, verified on the watch page, checks clean, English subtitles from captions_final.srt, AI/TTS disclosure set.
