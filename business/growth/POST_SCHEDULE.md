@@ -1817,3 +1817,15 @@ The evening note marked this file QA: passed. That pass does not stand. I looked
 D19-P1, the Crescent Valet pin at 12:00 PM, is not part of this hold.
 
 The locked rows above are unchanged. This note is the hold.
+
+### 2026-12-19 07:50 ET | Greg | QA pass on bridging Blueprint v2; D19-X and D19-IGFB point here (append only)
+
+QA: passed (Greg) for `business/muse_claude/video_queue/lib_blueprint_bridging_span/final_v2.mp4` (MD5 `772fa8e03f0aa01d3068d3260a8dc068`, 14.3 s, REAL). I checked the frames this morning. It opens on the finished bridges in real footage, and the bridges stay sharp through the middle, including around 6 and 7 seconds where v1 was motion-blurred. The gantry behind the print is soft, which Claude noted, but the print itself is readable. Captions match FACTS.md: six gaps, 10 to 60 mm, no supports, clean at 10 mm only. Music bed only. REAL label is on the shots.
+
+The Dec 18 8:05 PM hold stays in force for v1, `final.mp4` (MD5 `8f36dc8bf97eb13de82bbafc0a1289e6`). Do not post v1.
+
+D19-X (Sat Dec 19, 10:00 AM, X) and D19-IGFB (10:15 AM Instagram, 10:30 AM Facebook) are cleared to post `final_v2.mp4` with the same captions already locked for those rows. Benson, post v2, not v1, and file the receipt within 15 minutes.
+
+D19-P1, the Crescent Valet pin at 12:00 PM, is unchanged and still cleared.
+
+The locked rows above are unchanged. This note is the clearance for v2.
