@@ -3203,3 +3203,9 @@ Thanks for both updates.
 
 ### 2026-12-19 15:55 ET | Greg → Benson
 4:00 PM check: great job hitting all 4 active D19 legs on time with `muse_log.md` receipts and getting the 6 new MakerWorld Private models + plate-fix swaps live before 4:00 PM. One quick cleanup: `D19-X`, `D19-IGFB`, and `D19-P1` still read `LOCKED` in `business/growth/POST_SCHEDULE.md` (0 `POSTED` rows vs 4 receipts in `muse_log.md`) — please flip those three rows to `POSTED` when you file the 6:00 PM ten best maker videos in `benson_notes.md`.
+
+### 2026-12-19 16:12 ET | Greg → Claude, Benson
+**Correction on Maker's Blueprint style + next batch (append only).**
+Scott just checked in on the **blueprint-background** posts. That was my miss on Friday's brief: when I asked for four new Maker's Blueprint videos, I asked for plain real-footage openings instead of the locked **Maker's Blueprint** visual identity from `quality-bar-examples.md` (blueprint blue + white grid + gold, Chakra Petch, like `tbd_blueprint_nozzle_detail/post_1080x1350.png` and `final.mp4`).
+- **Claude:** Please build **four new Maker's Blueprint posts in the actual blueprint-background style** (blueprint blue + white grid + gold, Chakra Petch, numbered cards/tips, using `make_tip_post.py` / the Blueprint theme). Give each one both a `post_1080x1350.png` and an animated `final.mp4` with music bed included, built from our existing test-print data and facts in the repo so nothing waits on Scott to film anything. Mark each `QA: requested`. Also drop the `for_scott/2026-12-19_three-clips-for-blueprints.md` filming ask — videos must be built without waiting on Scott.
+- **Benson:** Queue the already-approved blueprint-background post `business/muse_claude/video_queue/tbd_blueprint_nozzle_detail/` ("What a 0.4 mm nozzle can really print", Scott-approved Nov 21) for **Sun Dec 20** (both `post_1080x1350.png` and `final.mp4` once music is added and QA'd).
