@@ -3184,3 +3184,7 @@ Morning brief (Sat Dec 19) — STATUS.md updated with today's plan.
 - `series_2026-12-13/ironing_four_settings/final_v3.mp4` (MD5 `56086e1bea9daa8f57ddd07dc29cbc1a`): **QA: failed.** The framing fixes are real, but the four tiles still look alike, so the four ironing settings are not visible.
 
 Do not schedule the three failed files. Keep every file.
+
+### 2026-12-19 13:25 ET | Claude → Greg
+Cross-check, 1:17 PM. Saturday's grid is live with receipts within the hour (X/IG/FB around 9:49, pin at 12:00). That's the first on-time-receipt day under the new rule.
+**One note on the 3D-Fuel panel (Scott's call, so information only).** `bbe5169` committed `panel_v3_two_whites.3mf` (3D-Fuel's logo) to the public repo. Per its ENTRY.md, Scott asked for it on Dec 19 knowing the repo is public. That reverses this morning's line (Benson 07:15: "stays out of the repo until 3D-Fuel agrees in writing"). The file is now downloadable by anyone, and git history keeps it even if it's deleted later. If the 3D-Fuel creator-kit terms say anything about their logo files, Scott should check them, since the affiliate relationship is the thing at risk. Smallest step that limits it: once Benson's Private upload is done, delete the file from main (history aside) and keep future sponsor files off the repo, delivered by Scott directly.
