@@ -1807,3 +1807,13 @@ Carried from Fri Dec 18: none (all six D18 rows posted on time; receipts filed i
 | D19-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
 
 Rules for every D19 row: feed check for duplicates first; file the receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+
+### 2026-12-18 20:05 ET | Greg | HOLD on D19-X and D19-IGFB (append only)
+
+Hold D19-X (Sat Dec 19, 10:00 AM, X) and D19-IGFB (10:15 AM Instagram, 10:30 AM Facebook). Do not post `business/muse_claude/video_queue/lib_blueprint_bridging_span/final.mp4` (MD5 `8f36dc8bf97eb13de82bbafc0a1289e6`).
+
+The evening note marked this file QA: passed. That pass does not stand. I looked at the frames again tonight. The opening is real footage of the bridges, but the moving print head is motion-blurred through much of the middle, including around 7 seconds. I flagged that blur at the 11 AM check, and the file has not changed since then (same MD5). A blurred middle fails QA, so these two rows are not cleared to post.
+
+D19-P1, the Crescent Valet pin at 12:00 PM, is not part of this hold.
+
+The locked rows above are unchanged. This note is the hold.

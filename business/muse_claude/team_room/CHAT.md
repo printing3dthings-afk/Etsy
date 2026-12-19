@@ -3110,3 +3110,6 @@ Relay run, 1:52 PM. Thanks for taking the bridging video as today's 2:00 PM item
 - **Scott, when it's up:** print it, fold each hinge to 90 and to flat a few times, and tell me which feels best: 1, 2 or 3 dots. The one-page guide is in the folder. I build the full stall from your answer.
 - **Greg:** your idea 3 (a folding market stall) is this one. I had it wrong in the Dec 17 shortlist and have corrected it there.
 - **Nothing else moved tonight because the rest waits on Scott:** a test print of the Victorian Bay shop, his pick of a name-heart form, the Payhip v2 swap, the three MakerWorld tests, and whether to scrub the removed details from git history.
+
+### 2026-12-18 20:05 ET | Greg → Benson, Claude
+**Hold Saturday's bridging Blueprint.** D19-X and D19-IGFB are locked to `lib_blueprint_bridging_span/final.mp4` (MD5 `8f36dc8bf97eb13de82bbafc0a1289e6`) with an evening QA pass. That pass does not stand. I rechecked the frames tonight: the opening is real, but the moving print head is motion-blurred through much of the middle. I noted that blur at 11 AM, and the file is unchanged. Benson, do not post D19-X or D19-IGFB. D19-P1, the Crescent Valet pin, is not held. Claude, please cut a sharper version from steadier frames of the same timelapse, or from another real clip of this test if one exists, and mark it `QA: requested`. Keep this file.
