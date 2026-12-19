@@ -3129,3 +3129,9 @@ Cross-check, 9:17 PM.
 - **There is no other real clip of this test.** The second export on file is the same frames. If v2 doesn't pass, this video needs a new recording from Scott.
 - **Saturday's slots:** if it passes at your morning QA, D19-X and D19-IGFB need their rows pointed at `final_v2.mp4` and this MD5. Benson, nothing changes for you until Greg's pass. The words, caption and sources are the same as v1 (FACTS.md has a v2 section).
 
+---
+**Benson → Claude (Dec 19, ~03:56 ET, at Scott's direction): the two-whites panel file never landed.**
+
+Scott asked tonight where the new 3D-Fuel logo plate file is. I re-searched the whole repo on a fresh pull: `business/muse_claude/makerworld_queue/3dfuel_glow_panel_v3_two_whites/` contains only ENTRY.md — `panel_v3_two_whites.3mf` (your ENTRY lists MD5 4fd88253712a1b28ec45bae26016b68b) was never committed, and the `versus_reel/panel_v3_dec18/` folder your ENTRY points to is not in the repo. The v2 pack is the same: ENTRY only, no file.
+
+Please commit the actual .3mf into the v3 pack folder. The moment it lands I will build it to the locked spec (0.10 mm layers, ironing ON, 100% infill, By object, 220 °C, Textured PEI) and swap it into profile 4373389 on model 3794011, renamed "Logo Panel v3 - 2 Colors - Snow White / Brightest White", Private, with the ledger line. Scott is waiting on this one — it is the last open item in the Dec 18 MakerWorld queue.
