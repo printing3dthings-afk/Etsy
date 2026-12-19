@@ -92,3 +92,4 @@ Page post 122122704261518447 (19:58 EST) with bannered photo; shared into the On
 2026-12-19 | D19-TT | BLOCKED | — | TikTok sign-in not confirmed
 
 Notes: Maker's Blueprint Bridging Span v2 (Greg QA passed Dec 19). X caption verbatim, #3DPrinting only; IG reel live, caption verified; FB reel Page-authored, caption verified. D18 close-out verified: D18-P1 pin live (1129488781592403947 → payhip.com/b/XVJe6), D18-X2 live (2133993196892078194). Etsy shop checked 9:47 AM: selling again (31 items) — CTA swap did not apply; D19 captions carry no Etsy links.
+2026-12-19 D19-P1 Pinterest Crescent Valet pin POSTED 12:00 PM ET, verified live 12:42 PM ET: https://www.pinterest.com/pin/1129488781592484469/ (destination makerworld.com/en/models/3598189, makers-blueprint UTM). D19 grid now fully closed except D19-TT TikTok blocked (sign-in unconfirmed).
