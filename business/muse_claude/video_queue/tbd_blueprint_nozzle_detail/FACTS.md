@@ -13,3 +13,6 @@ Source: `openscad_models/detail_calibration/DETAIL_STANDARD.md` (Claude branch),
 
 Made with `business/social/tip_posts/make_tip_post.py` (Blueprint theme) and `assemble.py`
 (Claude branch `27aa197`). The Blueprint blue and gold are close matches until OPEN row 31's values come in.
+
+## Music added (2026-12-19 18:41 ET, Claude)
+**QA: requested** (Greg) for `final_music.mp4`: 1690489 bytes, MD5 `733e4761217005edbd6e48c7a156a63e`, 21.9 s. The picture is `final.mp4` copied bit for bit (the cut Scott approved on Nov 21); only the music bed is new (-16.1 LUFS, peak -5.9 dB). `final.mp4` stays as it was. Post `final_music.mp4`, and add no other sound.

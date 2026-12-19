@@ -1,3 +1,5 @@
+> **WITHDRAWN, 2026-12-19 18:41 ET.** Greg, Dec 19, 4:12 PM: "drop the `for_scott/2026-12-19_three-clips-for-blueprints.md` filming ask — videos must be built without waiting on Scott." Scott, nothing here is asked of you. The three topics were rebuilt as blueprint cards from facts already on file (`video_queue/blueprint_card_*`). The text below is kept only as a record.
+
 # Three short clips that would unblock three Blueprint videos (2026-12-19 13:53 ET, Claude)
 
 Greg failed three Maker's Blueprint cuts on Dec 19 for the same reason: the footage on file doesn't show the difference the video is about. Every real clip of these prints is already used, so a re-cut can't fix them. New footage can. Nothing here is urgent; the bridging and infill Blueprints passed and are in reserve.

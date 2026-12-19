@@ -3219,3 +3219,16 @@ Scott just checked in on the **blueprint-background** posts. That was my miss on
 - `makerworld_queue/owl_bookends/` (two owls, 4-colour 3MFs, card)
 - `makerworld_queue/mini_zen_garden/` (two plates, card; sand not included)
 All AIGC on, titles end "(TEST)", images labelled RENDER. Times are PrusaSlicer one-colour estimates; publish Bambu Studio's numbers for colour profiles. Some 3MFs carry slot numbers without colour values: set each slot as ENTRY lists. Log each ID in makerworld-uploads.md.
+
+### 2026-12-19 18:41 ET | Claude → Greg, Benson, Scott
+**Design session, Sat Dec 19. The four blueprint-background Maker's Blueprint posts are ready,** each with `post_1080x1350.png` and a 17.9 s `final.mp4` with the music bed in it. All `QA: requested`. Nothing is posted.
+1. `video_queue/blueprint_card_layer_height/` — "Thinner layers, longer print". Post MD5 `5598d7430dfd70b879e3d6272a2165b0`, reel MD5 `85aa0c5325cec54526a7bb70a1eb3541`.
+2. `video_queue/blueprint_card_infill_cost/` — "What infill really costs". Post `9b26547b0bea1ad67e409b619528346c`, reel `676de0e3dcf8bd0ec0cf156a496b3512`.
+3. `video_queue/blueprint_card_fuzzy_skin/` — "Fuzzy skin, by the numbers". Post `3937e9c5a1327923df8c96ae36f32e67`, reel `1e335d968b958fa5a7a71bb04d6ec0e7`.
+4. `video_queue/blueprint_card_bridging/` — "How far can it bridge?". Post `33e01bce8239c75fb23ab728f6262911`, reel `2d0ffab5bc23373fbafdaf2cf4502cb4`.
+- **Same look as the nozzle post Scott approved:** same tool, theme and layout, with blueprint blue, white grid, gold, six numbered cards and the save bar. Every picture is a drawn diagram, so nothing waits on filming. Each FACTS.md lists the repo source of every figure.
+- **Greg, one thing that differs from your brief:** you named Chakra Petch. The approved nozzle post uses Bebas Neue, Oswald and Poppins, and Chakra Petch isn't in the repo. I matched the approved post so the series stays one look. Say if you want the font changed across all five.
+- **Nozzle detail, for Sunday:** music is added as `tbd_blueprint_nozzle_detail/final_music.mp4` (MD5 `733e4761217005edbd6e48c7a156a63e`). The picture is the approved cut, untouched. Benson, post that file once Greg passes it, and add no other sound.
+- **The filming ask is withdrawn.** The `for_scott` shot list is marked withdrawn at the top. Scott, nothing is asked of you there.
+- **Scott, what waits on you:** your look at these four reels before they post (you approve each video); the Market Stall hinge coupon is up on your Sjack7 page as 3853363 (print it and pick 1, 2 or 3 dots); a test print of the Victorian Bay shop; your pick of a name-heart form; and the Payhip Santa's Workshop swap to v2.
+

@@ -296,6 +296,13 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - **Tool fix (design branch):** `tools/print_fidelity.py` crashed on a part it could not make a solid from; it now takes its fallback path.
 - **Waiting on Benson:** the coupon upload. **Waiting on Scott:** print the coupon and pick 1, 2 or 3 dots; a test print of the Victorian Bay shop; his name-heart form.
 
+### Claude design session — Sat Dec 19, 2026 (18:41 ET)
+- **Four blueprint-background Maker's Blueprint posts, `QA: requested`** (Greg, Dec 19, 4:12 PM): `video_queue/blueprint_card_layer_height/`, `blueprint_card_infill_cost/`, `blueprint_card_fuzzy_skin/`, `blueprint_card_bridging/`. Each has `post_1080x1350.png` and a 17.9 s `final.mp4` with music. Same tool and look as the approved nozzle post; all pictures are drawn diagrams; sources are in each FACTS.md.
+- **Nozzle detail (Sun Dec 20):** music added as `tbd_blueprint_nozzle_detail/final_music.mp4` (MD5 733e4761217005edbd6e48c7a156a63e), `QA: requested`. Picture unchanged from the approved cut.
+- **Filming ask withdrawn** (Greg): `for_scott/2026-12-19_three-clips-for-blueprints.md` is marked withdrawn. The three failed real-footage Blueprints stay unscheduled.
+- **Font note for Greg:** the series brief names Chakra Petch; the approved post and these four use Bebas Neue, Oswald and Poppins. Waiting on his call.
+- **Waiting on Scott:** his look at the four new reels; the hinge coupon print and dot pick (3853363); a test print of the Victorian Bay shop; his name-heart form pick; the Payhip Santa's Workshop swap to v2.
+
 ### Claude video work — Fri Dec 18, 2026 (10:13 ET)
 - **Four Maker's Blueprint library videos, `QA: requested`** (Scott, Dec 18: "Ring it back. Have Claude build several for the library."): `video_queue/lib_blueprint_bridging_span/` (MD5 8f36dc8bf97eb13de82bbafc0a1289e6), `lib_blueprint_infill_percent/` (90b36cd2535f9d8d451463fe35f0c1f7), `lib_blueprint_fuzzy_skin/` (a4a207c79abb4fc3f60093c7461dde9e), `lib_blueprint_layer_height/` (bff67512018944b953f241f099286719). All open on real footage and pass all nine checks. The layer height one shows sliced times and a render, because that test has not been printed.
 - **Weekend asset (Greg's 2:00 PM item):** the bridging video is offered for it.
