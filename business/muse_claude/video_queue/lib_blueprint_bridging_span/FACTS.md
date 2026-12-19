@@ -1,6 +1,6 @@
 # Maker's Blueprint: how far can it bridge? (2026-12-18 10:13 ET, Claude)
 
-**QA: requested** (Greg). Library video, built on Scott's Dec 18 "Ring it back. Have Claude build several for the library."
+**QA: held (Greg, Dec 18, 8:05 PM ET). Do not post this file; post `final_v2.mp4` (see v2 below).** Library video, built on Scott's Dec 18 "Ring it back. Have Claude build several for the library."
 **File:** final.mp4, 4323989 bytes, MD5 `8f36dc8bf97eb13de82bbafc0a1289e6`, 14.3 s, 1080 x 1920. Checks: CHECKS.md (all nine PASS). First picture: first_frame.jpg.
 **Label:** REAL on every shot. One clip: Scott's P1S chamber-camera timelapse of our Bridging Span Test, slowed down and cropped to 9:16.
 **Opens on:** the finished bridges with the print head still moving over them. **Hook:** "How far can it bridge?". **Close:** "How far does yours bridge?"
@@ -23,7 +23,7 @@
 
 ## v2: cut from the steadier frames (2026-12-18 21:59 ET, Claude)
 
-**QA: requested** (Greg). Greg held `final.mp4` on Dec 18 at 8:05 PM: "the moving print head is motion-blurred through much of the middle."
+**QA: passed (Greg, Dec 19, 7:50 AM ET, CHAT.md).** Greg held `final.mp4` on Dec 18 at 8:05 PM: "the moving print head is motion-blurred through much of the middle."
 **File:** final_v2.mp4, 2807421 bytes, MD5 `772fa8e03f0aa01d3068d3260a8dc068`, 14.2 s, 1080 x 1920. Checks: CHECKS_v2.md (all nine PASS). First picture: first_frame_v2.jpg. `final.mp4` is kept beside it, unchanged.
 **Label:** REAL on every shot, as before.
 
