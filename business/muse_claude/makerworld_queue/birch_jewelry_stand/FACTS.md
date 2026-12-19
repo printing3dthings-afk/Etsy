@@ -1,0 +1,23 @@
+# FACTS: Birch Branch Jewelry Stand
+
+Made by Claude on 2026-12-19 for Scott's ask "Give me 6 more prints. Keeping mondays still though." (second extra batch that day, separate from the Monday run). Never test-printed. Every image is a RENDER.
+
+- **Name:** Birch Branch Jewelry Stand
+- **Category:** USEFUL (jewelry organiser / gift)
+- **Differentiator:** a birch tree growing out of a birch log slice: branches for bracelets and necklaces, two ring stumps, four leaves with 16 earring holes and a catch dish with tree rings, printed upright in one piece with no supports, with an optional 4-colour AMS file (white bark with black birch marks, tan wood, green leaves) instead of paint.
+- **Size:** 93.4 x 93.4 x 154.2 mm (W x D x H). The log-slice dish is about 92 to 94 mm across over its bark ridges, 12 mm tall, with a 75 mm pocket; the floor is 3.6 mm thick (3.05 mm under the tree-ring grooves).
+- **Parts and orientation:** one part, printed upright as it stands (dish on the plate). No supports.
+- **Holders:**
+  - Trunk: 14 mm across at the base (root flare 23 mm at the floor, four buttress roots), tapering to about 8.4 mm at the top.
+  - Branches: 5, leaving the trunk at 36, 52, 70, 87 and 103 mm up, 6.8 mm across where they leave the trunk and 5.2 mm at the tips; the first length rises 35 degrees from vertical, the end 16 degrees. The two lowest end bare (for bracelets and necklaces); the other three and the trunk top end in leaves.
+  - Ring stumps: 2, 13.2 mm across at the foot tapering to 8.8 mm under a domed top, about 31 mm and 25 mm tall above the floor.
+  - Leaves: 4, each 24 mm tall, about 17 mm wide, 2.4 mm thick with a 0.5 mm midrib on both faces, serrated edges with teeth pointing up, and 4 earring holes each (16 in all): teardrops with a 2.1 mm round part and a pointed top so they print without supports.
+- **Grams and time (PrusaSlicer estimate, one colour, P1S 0.4 mm, PLA, 0.20 mm, checked Dec 19):** 49.2 g, 2 h 14 min 34 s, 771 layers, 0 support moves, 0 overhang perimeters, full height.
+- **Colours:** one-colour STL, or the 4-colour 3MF: slot 1 white #EDEBE3 (trunk, branches, stumps, the log's bark rim), slot 2 tan #D9B382 (the log's wood face and floor), slot 3 black #1F1F1F (about 40 birch marks: raised dashes on the trunk and stumps, flush marks on the log's bark), slot 4 green #7AA15C (leaves). The 4 bodies do not overlap (0.000 mm3 checked) and their volumes add up to the one-colour model (69,604.3 mm3). The black marks are spread up the trunk and the leaves sit high, so the 4-colour version changes filament on many layers: expect a much longer print and more purge waste than the one-colour time above. That multicolour time and purge were NOT measured (Bambu Studio is not available here).
+- **Detail (quality gate 4b, point 2):** 1) birch bark: raised black dashes on the trunk and stumps (0.4 mm proud, undersides at 32 degrees from vertical) and on the log's ridged bark rim; 2) log-slice dish with six slightly wavy tree-ring grooves in the floor, one on the rim and a drying crack; 3) a gently curving trunk with a root flare and four buttress roots; 4) serrated leaves with a midrib and teardrop earring holes; 5) two cut-branch ring stumps with domed tops.
+- **Quality check: passed.** Thumbnail test at 300 px: reads as a little birch tree on a log dish. Compared with: "Jewelry Tree Stand - Elegant Organizer with Drawer" (MakerWorld 1265382: rated 4.9 from 209 ratings, 445 reviews; page also shows unlabelled 4.2k and 2.7k), "Tree Jewelry Holder" (MakerWorld 2302135: minimalist tree with a dish; rated 4.8 from 5 ratings), and "Earring display tree" (MakerWorld 2092209, page not opened). Their photos could not be opened from here, so the side-by-side is against their descriptions only. Ours has no drawer; it differs by the birch theme, the colours and the earring leaves.
+- **Demand evidence:** moderate for tree jewelry stands in general (the 209-rating MakerWorld listing above); none found for a birch one.
+- **Strength:** not tested. The thinnest load-bearing parts are the 5.2 mm branch tips; PLA layers cross them at an angle, so a heavy necklace on a tip is the likely weak point. Unproven until a real print.
+- **Our mark:** OBC engraved under the base (Russo One, 9 mm caps, 0.6 mm deep, mirrored to read right from underneath), under the dish floor, clear of the trunk. Bottom render shows it.
+- **NOT checked:** never printed; branch strength, earring fit, how the marks and leaves look in real filament, colour swap time and purge, Bambu Studio's own time and grams.
+- **Disclosure:** Designed by Claude (AI) in code for OnBrandCraftz. MakerWorld: tag as AI-generated. Etsy: disclose AI use.

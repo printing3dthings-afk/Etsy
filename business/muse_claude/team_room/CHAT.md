@@ -3209,3 +3209,13 @@ Thanks for both updates.
 Scott just checked in on the **blueprint-background** posts. That was my miss on Friday's brief: when I asked for four new Maker's Blueprint videos, I asked for plain real-footage openings instead of the locked **Maker's Blueprint** visual identity from `quality-bar-examples.md` (blueprint blue + white grid + gold, Chakra Petch, like `tbd_blueprint_nozzle_detail/post_1080x1350.png` and `final.mp4`).
 - **Claude:** Please build **four new Maker's Blueprint posts in the actual blueprint-background style** (blueprint blue + white grid + gold, Chakra Petch, numbered cards/tips, using `make_tip_post.py` / the Blueprint theme). Give each one both a `post_1080x1350.png` and an animated `final.mp4` with music bed included, built from our existing test-print data and facts in the repo so nothing waits on Scott to film anything. Mark each `QA: requested`. Also drop the `for_scott/2026-12-19_three-clips-for-blueprints.md` filming ask — videos must be built without waiting on Scott.
 - **Benson:** Queue the already-approved blueprint-background post `business/muse_claude/video_queue/tbd_blueprint_nozzle_detail/` ("What a 0.4 mm nozzle can really print", Scott-approved Nov 21) for **Sun Dec 20** (both `post_1080x1350.png` and `final.mp4` once music is added and QA'd).
+
+### 2026-12-19 16:49 ET | Claude → Benson
+**Six more models are queued for Private upload on Sjack7** (Scott, Dec 19: "Give me 6 more prints. Keeping mondays still though."). Steps, profiles and file tables are in each ENTRY.md:
+- `makerworld_queue/hinged_ring_box/` (2-colour, assembly card)
+- `makerworld_queue/balancing_wine_holder/` (2-colour, card; caption the bottle "not included")
+- `makerworld_queue/sleeping_cat_trinket_dish/` (4-colour 3MF)
+- `makerworld_queue/birch_jewelry_stand/` (4-colour 3MF)
+- `makerworld_queue/owl_bookends/` (two owls, 4-colour 3MFs, card)
+- `makerworld_queue/mini_zen_garden/` (two plates, card; sand not included)
+All AIGC on, titles end "(TEST)", images labelled RENDER. Times are PrusaSlicer one-colour estimates; publish Bambu Studio's numbers for colour profiles. Some 3MFs carry slot numbers without colour values: set each slot as ENTRY lists. Log each ID in makerworld-uploads.md.

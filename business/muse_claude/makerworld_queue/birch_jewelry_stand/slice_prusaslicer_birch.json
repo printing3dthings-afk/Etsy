@@ -1,0 +1,25 @@
+{
+  "layers": 771,
+  "printed_height_mm": 154.2,
+  "filament_mm": 16490.0,
+  "filament_g": 49.2,
+  "moves_by_type": {
+    "External perimeter": 126321,
+    "Perimeter": 122035,
+    "Solid infill": 117766,
+    "Internal infill": 35742,
+    "Top solid infill": 8468,
+    "Bridge infill": 4690,
+    "Skirt/Brim": 69,
+    "Custom": 1
+  },
+  "support_moves": 0,
+  "overhang_perimeters": 0,
+  "bridges": 4690,
+  "height_shortfall_mm": -0.0,
+  "geometry_dropped": false,
+  "model_height_mm": 154.2,
+  "verdicts": [
+    "clean -- no supports, no overhang perimeters, full height"
+  ]
+}

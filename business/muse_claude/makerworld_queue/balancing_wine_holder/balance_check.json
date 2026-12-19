@@ -1,0 +1,25 @@
+{
+ "holder_g_slicer": 81.8,
+ "holder_cg_x": 73.42,
+ "foot_x": [
+  -10.61,
+  10.61
+ ],
+ "hole_xy": [
+  131.6,
+  131.6
+ ],
+ "c_balance_centre": 137.8,
+ "c_window_over_foot": [
+  126.4,
+  149.2
+ ],
+ "neck_c_range_assumed": [
+  126.1,
+  175.1
+ ],
+ "bottle_overlap_mm3_at_c0": 0.0,
+ "bottle_min_height_mm": 100.5,
+ "bottle_lowest_point_x": 81.2,
+ "foot_margin_note": "combined CG over the foot centre at c0; the foot spans +/- 10.6 mm"
+}

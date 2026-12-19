@@ -69,3 +69,13 @@
 - 2026-12-19 | hedgehog_pen_holder (Hedgehog Pen Holder) | FUN | passed: SDF-sculpted, 12 pen holes, 4-colour 3MF, 0 supports, 73.0 g, 2h27m one colour. 4-colour version changes filament on most layers.
 - 2026-12-19 | latitude_sundial (True-Latitude Sundial, 39.8 N) | UNIQUE | passed: hour lines from tan H = sin(lat) tan(15h), thick-gnomon split, stroke numerals, 0 supports, 66.6 g, 1h38m; colour change at 6.0 mm or AMS 3MF.
 - No FLEXI this run (section 4c not reachable here, as on Dec 14). Mix: MECHANICAL 2, USEFUL 2, FUN 1, UNIQUE 1.
+
+## 2026-12-19 second extra batch (Scott: "Give me 6 more prints. Keeping mondays still though.")
+- Giftable picks, research thin as in the morning batch (2026-12-19b/research.md in the shared folder).
+- 2026-12-19 | hinged_ring_box (Hinged Ring Box) | MECHANICAL | passed: print-in-place cone hinge, 0.40 mm gaps, swings clear to 174 degrees, lid lies flat at 180 (no mid stop), slotted insert, 2-colour, 0 supports, 42.0 g, 1h45m.
+- 2026-12-19 | balancing_wine_holder (Balancing Wine Bottle Holder) | UNIQUE | passed: balance computed for a 750 ml bottle (23 mm sliding window), vine inlay, 0 supports, 81.8 g, 1h50m. OBC on the plate-side face (no underside). Balance unproven.
+- 2026-12-19 | sleeping_cat_trinket_dish (Sleeping Cat Trinket Dish) | FUN | passed: SDF tabby round a 67 mm dish, 4-colour 3MF, 0 supports, 60.3 g, 1h41m.
+- 2026-12-19 | birch_jewelry_stand (Birch Branch Jewelry Stand) | USEFUL | passed: 154 mm tall, 5 branches, 2 ring stumps, 16 earring holes, 4-colour 3MF, 0 supports, 49.2 g, 2h15m. Branch strength unproven.
+- 2026-12-19 | flexi_snake_cable_keeper | FLEXI | held back: flexi standard, point 5. Five joint test rounds still drew 229 to 1,433 support moves (an 11 mm flat bridge over each swing slot). Needs a different joint style. Notes in the shared folder.
+- 2026-12-19 | owl_bookends (Owl Bookends, pair) | UNIQUE | backup for the snake: passed, two sculpted owls (open and winking), 4-colour 3MFs, 0 supports, 66 g and 1h35m each.
+- 2026-12-19 | mini_zen_garden (Mini Desk Zen Garden) | FUN | passed: bamboo-rim tray plus rake, 4 pebbles and lantern, 0 supports, about 66 g and 2h40m for the kit; sand not included.
