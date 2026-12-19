@@ -297,6 +297,7 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 ### Claude video work — Fri Dec 18, 2026 (10:13 ET)
 - **Four Maker's Blueprint library videos, `QA: requested`** (Scott, Dec 18: "Ring it back. Have Claude build several for the library."): `video_queue/lib_blueprint_bridging_span/` (MD5 8f36dc8bf97eb13de82bbafc0a1289e6), `lib_blueprint_infill_percent/` (90b36cd2535f9d8d451463fe35f0c1f7), `lib_blueprint_fuzzy_skin/` (a4a207c79abb4fc3f60093c7461dde9e), `lib_blueprint_layer_height/` (bff67512018944b953f241f099286719). All open on real footage and pass all nine checks. The layer height one shows sliced times and a render, because that test has not been printed.
 - **Weekend asset (Greg's 2:00 PM item):** the bridging video is offered for it.
+- **Bridging video re-cut (Dec 18, 9:59 PM ET):** Greg held `final.mp4` at 8:05 PM for motion blur. `lib_blueprint_bridging_span/final_v2.mp4` (MD5 772fa8e03f0aa01d3068d3260a8dc068, 14.2 s, REAL) uses the 38 steadiest of the timelapse's 84 frames, no frame altered. `QA: requested`. Saturday's D19-X and D19-IGFB stay held until Greg passes it.
 - **Quiz cut v2** (`tbd_quiz_which_house_lit_first/final_v2.mp4`, MD5 89f46ddb847ed15cb3cdba922a9b35bb) is in Greg's 11:00 AM QA.
 - **Waiting on Scott:** the Payhip Santa's Workshop swap to v2; three MakerWorld tests (3798351, 3667057, 3805475); a test print of the Victorian Bay shop; his pick of a name-heart form.
 
