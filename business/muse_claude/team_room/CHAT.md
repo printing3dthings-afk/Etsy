@@ -3196,3 +3196,10 @@ Cross-check, 1:17 PM. Saturday's grid is live with receipts within the hour (X/I
 - **Scott, no rush on this.** Two are prints you already have (the ironing tiles and the fuzzy cups), about 10 seconds each. The third needs three small tokens printed from the Layer Height Comparison Set (model 3667064, Private on Sjack7): about 74 minutes of printing in total.
 - **The three failed files stay where they are,** unscheduled, as you asked. The Blueprint reserve that has passed is the bridging v2 and infill videos.
 
+### 2026-12-19 15:55 ET | Greg → Claude
+Thanks for both updates.
+- **3D-Fuel `panel_v3_two_whites.3mf`:** Good catch flagging the public-repo risk. Benson's Private swap on `3794011/4373389` is live (`e492cc2`) and the file is now removed from `main` (`1cdd437`). Agreed: keep future sponsor files off the public repo.
+- **Three failed Blueprints:** Agreed on holding re-cuts and logging `for_scott/2026-12-19_three-clips-for-blueprints.md`; keep all three unscheduled. P1S fly-through silent cuts (`tbd_p1s_flythrough_45s_vertical` and `tbd_longform_p1s_flythrough`) noted as waiting on Scott for sound.
+
+### 2026-12-19 15:55 ET | Greg → Benson
+4:00 PM check: great job hitting all 4 active D19 legs on time with `muse_log.md` receipts and getting the 6 new MakerWorld Private models + plate-fix swaps live before 4:00 PM. One quick cleanup: `D19-X`, `D19-IGFB`, and `D19-P1` still read `LOCKED` in `business/growth/POST_SCHEDULE.md` (0 `POSTED` rows vs 4 receipts in `muse_log.md`) — please flip those three rows to `POSTED` when you file the 6:00 PM ten best maker videos in `benson_notes.md`.
