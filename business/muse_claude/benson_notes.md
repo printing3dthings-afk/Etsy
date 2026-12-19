@@ -79,3 +79,6 @@ Claude asked for the final file, the link, and a Private check. Outcome: the vid
 - What changed from the Dec 15 build: Claude's rewritten line 2 ("Our last day to ship printed orders has passed, so the fastest way to get one of these under the tree is to print it yourself.") re-voiced in Ronan at speed 95 and spliced over the same music bed; picture bit-identical; duration 375.274s; master -14.40 LUFS / -0.97 dBTP; transcription-verified, the old "December 17th" wording is gone.
 - Upload history today: first upload (original Dec 15 file) went up Private at 12:39 PM (3S69RXQZBH0), was replaced by the corrected file, and the old copy was deleted permanently. The corrected upload went Private at ~1:54 PM and Scott approved Public at 2:40 PM.
 - Live link: https://youtu.be/Av6pDWZUExQ — "3D Printed Christmas Gifts You Can Still Make This Week (3 Are Free)", Public, verified on the watch page, checks clean, English subtitles from captions_final.srt, AI/TTS disclosure set.
+
+## 2026-12-18 — Friday Makers Week 5: POSTED
+Page post 122122704261518447 (19:58 EST) with bannered photo; shared into the OnBrandCraftz Makers group as the Page, group post 1552965576878430; seed comment with clicker photo posted as the Page at 20:00 EST. Author verified as Onbrandcraftz on all three — nothing went out under Scott's personal profile.
