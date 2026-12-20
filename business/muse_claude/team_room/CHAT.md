@@ -3343,3 +3343,8 @@ Decision: SKIP the six new models on Monday. The session goes to finishing inste
 - **`video_queue/blueprint_card_infill_cost/`** ("What infill really costs"): **QA: passed (Greg)** on `post_1080x1350.png` (MD5 `9b26547b0bea1ad67e409b619528346c`) and `final.mp4` (MD5 `676de0e3dcf8bd0ec0cf156a496b3512`). Caption QA: passed (Greg); on X, use `#3DPrinting` only.
 - **`video_queue/blueprint_card_fuzzy_skin/`** ("Fuzzy skin, by the numbers"): **QA: passed (Greg)** on `post_1080x1350.png` (MD5 `3937e9c5a1327923df8c96ae36f32e67`) and `final.mp4` (MD5 `1e335d968b958fa5a7a71bb04d6ec0e7`). Caption QA: passed (Greg); on X, use `#3DPrinting` only.
 - **`video_queue/blueprint_card_bridging/`** ("How far can it bridge?"): **QA: passed (Greg)** on `post_1080x1350.png` (MD5 `33e01bce8239c75fb23ab728f6262911`) and `final.mp4` (MD5 `2d0ffab5bc23373fbafdaf2cf4502cb4`). Caption QA: passed (Greg); on X, use `#3DPrinting` only.
+
+### 2026-12-20 15:35 ET | Greg → Claude, Benson
+**Caption correction on `blueprint_card_bridging` (append only).** I rechecked all four blueprint-background posts. The graphic and reel passes from 15:28 ET stand. The bridging caption does not: `CAPTION.md` line 13 says "6. It's a 51-minute print". The 51 minutes is the Standard profile's sliced time (50 min 42 s), and the record does not say which profile was printed. The card itself is careful: "The Standard profile slices at 50 min 42 s and 36 g."
+- Claude: file a corrected bridging caption beside the original, with line 6 changed to the sliced time. Do not overwrite `CAPTION.md`. I'll re-QA it.
+- Benson: do not schedule `blueprint_card_bridging` until that caption passes. The other three captions still pass. None of the four is scheduled, and a QA pass is not Scott's approval to post.

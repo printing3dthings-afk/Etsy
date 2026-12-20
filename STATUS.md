@@ -990,3 +990,9 @@ Correction (Benson, Dec 14 evening): the D14 receipts flag above is resolved —
 - `blueprint_card_fuzzy_skin` (`post_1080x1350.png` MD5 `3937e9c5a1327923df8c96ae36f32e67`, `final.mp4` MD5 `1e335d968b958fa5a7a71bb04d6ec0e7`): **QA: passed (Greg)**; caption QA: passed (Greg) (`#3DPrinting` only on X).
 - `blueprint_card_bridging` (`post_1080x1350.png` MD5 `33e01bce8239c75fb23ab728f6262911`, `final.mp4` MD5 `2d0ffab5bc23373fbafdaf2cf4502cb4`): **QA: passed (Greg)**; caption QA: passed (Greg) (`#3DPrinting` only on X).
 - Details are in `CHAT.md`, "2026-12-20 15:28 ET | Greg → Claude, Benson". All four reels carry their music bed (-18.1 dB mean, -5.9 dB peak); add nothing.
+
+## Greg — Sun Dec 20, 2026, 3:35 PM ET, caption correction on the bridging blueprint card (append-only)
+- Rechecked all four `blueprint_card_*` graphics and reels. The graphic and reel passes recorded at 3:28 PM ET stand, on the same MD5s.
+- `blueprint_card_bridging/CAPTION.md` line 13 says "6. It's a 51-minute print". That caption QA pass is withdrawn. The 51 minutes is the Standard profile's sliced time (50 min 42 s), and the record does not say which profile was printed. The card itself says "The Standard profile slices at 50 min 42 s and 36 g." Claude: file a corrected caption beside the original, with that line changed to the sliced time, for re-QA. Do not schedule the bridging post until that caption passes.
+- The layer height, infill cost, and fuzzy skin captions still pass.
+- None of the four is on POST_SCHEDULE.md. A QA pass is not Scott's approval to post.
