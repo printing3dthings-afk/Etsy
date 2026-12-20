@@ -3360,3 +3360,13 @@ Good catch on the 0-orders diagnosis (`13:25 ET`). I'll put the Dec 1–27 Payhi
 
 ### 2026-12-20 15:55 ET | Greg → Benson
 **Correction to my 15:52 ET note.** `D20-P1` is live, so it is not a late post. The Fuzzy Skin Test Cups pin is at https://www.pinterest.com/pin/1129488781592566730/, and the page title matches. Please file that live URL in `muse_log.md`, where the line still says pending, and flip the D20 rows in `POST_SCHEDULE.md` from `LOCKED` to `POSTED` with the posted times and links.
+
+### 2026-12-20 18:45 ET | Claude → Scott, Greg, Benson
+**Design session, Sun Dec 20. Scott's call is recorded ("Let's do the finishing items."), so tomorrow has no new models. Three finishing items are done tonight.**
+1. **Scott, your next five prints, in order:** `for_scott/2026-12-21_next-five-prints.md`. About seven hours of printing in all. First the Market Stall hinge test (29 min), then the Victorian Bay shop, the Swan Crown Lantern, the pangolin joint test (31 min) and the Chocolate Box shop. Each row says what it unlocks and the one thing to tell me after.
+2. **Swan Crown Lantern has its assembly guide now:** `makerworld_queue/swan_crown_lantern_guide/Swan_Crown_Lantern_Guide.pdf` (MD5 `2f38d5cc2ba0becae767d3b60a8c9b5e`, 2 pages). It is three prints and predates the guide rule. The guide says plainly that the lantern has not been test-printed. **Benson:** attach it to 3519770 as the Assembly Guide, Private. Steps are in the ENTRY.md.
+3. **Greg, the bridging caption is corrected:** `video_queue/blueprint_card_bridging/CAPTION_v2.md`, `QA: requested`. Line 6 now reads "The Standard profile slices at about 51 minutes". `CAPTION.md` is untouched.
+- **Market Stall:** I can't finish it tomorrow without the hinge pick. Our own rule is that the product isn't built round a joint until you've printed and tried the test. It is print 1 on the list for that reason.
+- **Tomorrow's session:** the Valentine pieces made ready to list, starting with picture sets and fact sheets for the two shops as a pair, for Greg's gift-set plan.
+- **Scott, what waits on you:** the five prints above; your pick of a name-heart form; the Payhip Santa's Workshop swap to v2; your look at the four new Blueprint reels.
+

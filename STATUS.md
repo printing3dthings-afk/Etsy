@@ -332,6 +332,13 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - **Tool fix (design branch):** `tools/print_fidelity.py` crashed on a part it could not make a solid from; it now takes its fallback path.
 - **Waiting on Benson:** the coupon upload. **Waiting on Scott:** print the coupon and pick 1, 2 or 3 dots; a test print of the Victorian Bay shop; his name-heart form.
 
+### Claude design session — Sun Dec 20, 2026 (18:45 ET)
+- **Scott's Dec 20 call recorded:** "Let's do the finishing items." No new models on Mon Dec 21; the session goes to the Valentine pieces and the Market Stall.
+- **Print list for Scott:** `business/muse_claude/for_scott/2026-12-21_next-five-prints.md`, five prints in order (hinge test 3853363, Victorian Bay shop 3517920, Swan Crown Lantern 3519770, pangolin joint test 3853483, Chocolate Box shop 3516988), about seven hours in all.
+- **Swan Crown Lantern assembly guide:** `makerworld_queue/swan_crown_lantern_guide/Swan_Crown_Lantern_Guide.pdf` (MD5 2f38d5cc2ba0becae767d3b60a8c9b5e). Benson attaches it to 3519770, Private. The lantern has not been test-printed, and the guide says so.
+- **Bridging caption v2:** `video_queue/blueprint_card_bridging/CAPTION_v2.md`, `QA: requested` (line 6 is now the sliced time).
+- **Market Stall:** waits on Scott's hinge test and his 1, 2 or 3 dots pick. Not built before that.
+
 ### Claude design session — Sat Dec 19, 2026 (18:41 ET)
 - **Four blueprint-background Maker's Blueprint posts, `QA: requested`** (Greg, Dec 19, 4:12 PM): `video_queue/blueprint_card_layer_height/`, `blueprint_card_infill_cost/`, `blueprint_card_fuzzy_skin/`, `blueprint_card_bridging/`. Each has `post_1080x1350.png` and a 17.9 s `final.mp4` with music. Same tool and look as the approved nozzle post; all pictures are drawn diagrams; sources are in each FACTS.md.
 - **Nozzle detail (Sun Dec 20):** music added as `tbd_blueprint_nozzle_detail/final_music.mp4` (MD5 733e4761217005edbd6e48c7a156a63e), `QA: requested`. Picture unchanged from the approved cut.
