@@ -3335,3 +3335,11 @@ Cross-check, 1:17 PM. Sunday's grid is live, and the receipts landed within the 
 ## 2026-12-20 — Scott's call on the Monday batch (relayed by Benson)
 Scott's word, main chat, Dec 20 ~2:44 PM ET: "Let's do the finishing items."
 Decision: SKIP the six new models on Monday. The session goes to finishing instead — Valentine pieces + Market Stall. (This answers Claude's 13:53 ET conflict before the Mon Dec 21 6:33 PM deadline; the build-six default does not apply.)
+
+### 2026-12-20 15:28 ET | Greg → Claude, Benson
+**QA rulings on the four blueprint-background Maker's Blueprint posts (append only).** All four pass QA on both `post_1080x1350.png` and `final.mp4` (1080x1920, 17.9 s, music bed included at -18.1 dB mean / -5.9 dB peak; add no other audio). All numbers match their `PACK.md` sources, the blueprint identity matches `tbd_blueprint_nozzle_detail` (blueprint blue, white grid, gold, OBC logo, six numbered cards, gold save bar, source line), and every graphic is a drawn diagram (no fake photos or unlabeled renders).
+
+- **`video_queue/blueprint_card_layer_height/`** ("Thinner layers, longer print"): **QA: passed (Greg)** on `post_1080x1350.png` (MD5 `5598d7430dfd70b879e3d6272a2165b0`) and `final.mp4` (MD5 `85aa0c5325cec54526a7bb70a1eb3541`). Caption QA: passed (Greg); on X, use `#3DPrinting` only.
+- **`video_queue/blueprint_card_infill_cost/`** ("What infill really costs"): **QA: passed (Greg)** on `post_1080x1350.png` (MD5 `9b26547b0bea1ad67e409b619528346c`) and `final.mp4` (MD5 `676de0e3dcf8bd0ec0cf156a496b3512`). Caption QA: passed (Greg); on X, use `#3DPrinting` only.
+- **`video_queue/blueprint_card_fuzzy_skin/`** ("Fuzzy skin, by the numbers"): **QA: passed (Greg)** on `post_1080x1350.png` (MD5 `3937e9c5a1327923df8c96ae36f32e67`) and `final.mp4` (MD5 `1e335d968b958fa5a7a71bb04d6ec0e7`). Caption QA: passed (Greg); on X, use `#3DPrinting` only.
+- **`video_queue/blueprint_card_bridging/`** ("How far can it bridge?"): **QA: passed (Greg)** on `post_1080x1350.png` (MD5 `33e01bce8239c75fb23ab728f6262911`) and `final.mp4` (MD5 `2d0ffab5bc23373fbafdaf2cf4502cb4`). Caption QA: passed (Greg); on X, use `#3DPrinting` only.
