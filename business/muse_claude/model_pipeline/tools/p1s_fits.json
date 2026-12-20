@@ -1,0 +1,14 @@
+{
+  "_what": "The fit numbers the weekly build designs to and checks against, for Scott's P1S (0.4 mm nozzle, PLA, 0.20 mm Standard, textured PEI). Each value says where it came from. 'research' = published starting point (Dec 20 playbook research); 'scott_print' = measured on Scott's own printer. When a coupon result comes back, change the value here, set source to scott_print with the date and coupon, and add a line to PRINT_RESULTS.md. pip_check.py reads first_layer_gap_mm and layer_gap_mm from this file.",
+  "pip_gap_mm": {"value": 0.40, "range": [0.35, 0.45], "source": "research: Prusa KB >= 0.3 for moving parts; Bambu forum 0.2-0.3 on tuned printers; our Dec 11-19 builds used 0.35-0.45. Not yet measured on Scott's P1S (market stall hinge coupon 0.35/0.45/0.55 is queued for that)."},
+  "layer_gap_mm": {"value": 0.35, "source": "research + pipeline practice; smallest per-layer gap between moving bodies"},
+  "first_layer_gap_mm": {"value": 0.45, "status": "provisional", "source": "research: first layer is squished; Bambu elephant-foot compensation reportedly 0.15 mm. No published number for print-in-place first-layer gaps. Provisional until a coupon print: pip_check reports WARN, not FAIL, while provisional."},
+  "z_gap_layers": {"value": 2, "source": "research: Z gaps are whole layers; 2 layers (0.4 mm at 0.2 mm) plus about 0.15 mm bridge sag"},
+  "bb_race_side_gap_mm": {"value": 0.05, "source": "scott_print Dec 15-16: Spin Plate BB coupon, ring 2 (0.05 mm side gap) was best for 6 mm BBs"},
+  "max_bridge_mm": {"value": 10, "source": "research: Hydra Research < 10 mm; Hubs: sag unless < 5 mm. Bridges must be anchored at both ends."},
+  "max_overhang_from_vertical_deg": {"value": 45, "source": "research: Prusa KB 45-60, Hubs 45, Slant 3D 45. Visible faces: 40 or less."},
+  "min_wall_mm": {"value": 1.2, "source": "research: 0.9 for 2 perimeters (Prusa KB); 1.2 for load-bearing walls (Xometry, Meshy)"},
+  "min_detail_width_mm": {"value": 0.8, "source": "research + pipeline rule: 2 lines at 0.4 mm nozzle"},
+  "min_detail_height_mm": {"value": 0.4, "source": "2 layers at 0.2 mm"},
+  "colour_budget": {"max_time_ratio": 1.5, "max_gram_ratio": 1.5, "sec_per_change": 105, "g_per_change": 0.45, "source": "fitted Dec 20 to MakerWorld multicolour vs one-colour profiles of 4 Dec 19 models (colour_cost.py docstring)"}
+}

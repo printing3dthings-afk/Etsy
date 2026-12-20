@@ -1,4 +1,4 @@
-# Weekly new-models routine: prompt (final, Dec 11 2026)
+# Weekly new-models routine: prompt (final, Dec 11 2026; Dec 20 2026: design and production playbook rules, sections 0, 4e, 4f and new checks)
 
 Schedule: Mondays, as part of the Daily design session (6:33 PM ET), exactly 6 new models per Monday (Scott, Dec 14: "I want 6 new prints a week instead of 3"; earlier Dec 11 and Dec 12: "Starting Monday 3 a week", "Yes, merge them"). Volume never lowers the gates below. Quality and detail come first (Scott, Dec 12: "Don't forget quality and detail are top priority"): fewer than 6 in a week is fine, and a plain model is never queued to make up the number. Work in two batches of 3: pick, build, check and hand off (section 6, pushed to main) the first 3 before you start the second 3, so a run that stops early still delivers what passed.
 That session runs outside this project, so it uses the repo copy of this prompt and tools: business/muse_claude/model_pipeline/ in printing3dthings-afk/Etsy (see REPO_MODE at the top of that copy). Keep both copies in step when you change one.
@@ -18,6 +18,12 @@ You are making this run's exactly 6 NEW, ORIGINAL 3D-print designs for OnBrandCr
 - Output: /tmp/model_pipeline/<today YYYY-MM-DD>/<model_slug>/ (scratch, outside the repo; only the hand-off in section 6 is committed)
 - Running log: business/muse_claude/model_pipeline/LOG.md (commit it with the hand-off) (one line per model you made or rejected, with the reason). Read it first so you do not repeat a design or a category used in the last 4 weeks.
 
+## 0. Read what Scott's prints taught us (first, every run)
+Scott, Dec 20: "We need to build a solid production system for these prints." Real prints beat every published number, so the loop starts here.
+- Read PRINT_RESULTS.md and tools/p1s_fits.json (both in the work folder, next to LOG.md). Design every gap, wall, bridge and overhang to the numbers in p1s_fits.json, never to numbers from memory.
+- For every row marked `open`: make the change it calls for (a rule in this prompt, a number in p1s_fits.json with source "scott_print <date>", or a fix to a queued model), mark the row `applied: <what changed>`, and add a LOG.md line. Keep the repo copy and the shared-folder copy in step.
+- Never mark a joint or fit proven, or change a p1s_fits.json value to scott_print, without a row from Scott's own print.
+
 ## 1. Research (about a third of your effort)
 Use your browser and web search, read only. Never sign in anywhere, never download anyone's model file.
 - MakerWorld: the Trending tab and the Household, Toys & Games, Tools, Hobby & DIY and Art tabs; search each idea you are considering and note the download counts of the top 5 results.
@@ -35,6 +41,7 @@ Write research.md in today's folder: 12 to 16 candidate ideas, each with demand 
 - No friction-only spinners (Dec 12, Spin Plate: Scott's print turned by hand but would not spin freely). A part meant to spin freely needs a rolling element: printed balls or rollers in a race, or a standard 608 bearing named in FACTS.md. A sliding V-groove or a pin in a hole never free-spins; check the clearance and say in FACTS.md how long it spins, as unproven until Scott prints it.
 - No chunky segmented flexi animals (Scott rejected the Dec 11 Bubble Seahorse, Dec 12): no animal made of round bead or disc segments joined by visible pins. A flexi creature is allowed only at the section 4c standard (Scott, Dec 14); otherwise a FLEXI pick needs a useful or mechanical angle (a cable organizer, a phone stand that bends, a working linkage).
 - Detail (Scott, Dec 12: quality and detail are top priority): before you build, name at least 3 specific details that will make yours look more finished than the top 5 (sculpted features, a surface texture or pattern, layered relief, a face with expression, crisp rims and lips, cut-outs that form a picture). An idea that only works as a plain shape is rejected here.
+- Characters and creatures (Dec 20 research: top creature designers sculpt in Blender or ZBrush, or sculpt first and cut joints after; no published code-built character reaches that level, and the Dec 11 seahorse showed it): pick one only when (a) Scott has supplied a sculpted or Meshy mesh for it (path named in CHAT.md or the shared folder; cut, articulate and finish it in code), or (b) its appeal comes from simple stylised forms that signed-distance modelling does well (smooth rounded body, big readable eyes, little fine facial detail). Say which in research.md. A FLEXI creature also needs a proven joint (section 4f).
 - Printable: fits 256 x 256 x 256 mm, prints with no supports, under 150 g and about 4 hours per plate.
 - Sellable: something a person would pay $8 to $30 for on Etsy, or a strong free file that leads to a paid set.
 
@@ -43,6 +50,7 @@ Use other people's models only as market signals (titles, counts, photos, commen
 
 ## 4. Build and verify each model (all must pass, in this order)
 1. Build STL(s) in a builder like tools/models.py. Prefer chamfers that rise at 30 degrees from vertical or steeper; never a flat ceiling over air; text and decoration on the bed face only as a flush two-colour inlay.
+   Support-free rules (Dec 20 playbook; numbers in tools/p1s_fits.json): every downward face over air is at most 45 degrees from vertical (40 on a face buyers see), or it is a bridge held at BOTH ends and at most 10 mm long. A lip or ledge held on one side only is a cantilever, not a bridge: put a 45-degree chamfer under it (Dec 19: the snake joint's 11 mm one-sided lip drew supports in all 5 rounds). Holes that run sideways get a teardrop or diamond top. Edges on the bed get a 0.3 to 0.4 mm chamfer. Walls at least 1.2 mm where they carry load. Gaps in Z are whole layers: at least 0.4 mm at 0.2 mm layers.
 2. `python3 tools/mesh_gate.py PART.stl --overhang --thickness` must say PASSED.
 3. `python3 tools/virtual_printer.py PART.stl --gcode PART.gcode --json` must show support_moves 0, overhang_perimeters 0, geometry_dropped false, height_shortfall_mm 0. Read grams from filament_g and time from the gcode line "estimated printing time (normal mode)".
 4. Render: `python3 tools/blender_render.py PART.stl --color R,G,B --views --samples 48 --front=-y -o DIR/RENDER_<slug>` (use --part PATH:R,G,B per colour for multi-colour; keep --samples 48 or renders time out). For a multi-part item, also render it assembled.
@@ -51,7 +59,7 @@ Text and artwork: use tools/print_shapes.py (text_section, svg_section, fit, inl
    - Fonts only from fonts/catalog.json at the repo root (from PR #27; if it is not on main yet, use no lettering except the OBC brand mark, whose font is in business/muse_claude/model_pipeline/assets/fonts/) (all licensed for commercial use). Make the capital letters at least that font's `min_cap_mm_print`, and check with `python3 tools/print_shapes.py check-text "TEXT" --font FILE --cap MM` (printable must be true). Script fonts marked video-only never go on a print.
    - SVG artwork only from assets/svg/ at the repo root (from PR #27; if it is not on main yet, use no SVG artwork) (Scott's own, ours in originals/, or a CC0/public-domain/MIT/Apache file with its licence kept beside it), never anything found online without that. Check it with `python3 tools/print_shapes.py check-svg FILE --width MM --png PREVIEW.png` and look at the PNG; printable must be true.
 Brand mark (Scott, standing): every model carries "OBC" engraved under its base, as on the Printmas polar bear. Put it on the bed face only, 0.4 to 0.6 mm deep, mirrored so it reads right when the part is flipped, caps at least the font's min_cap_mm_print, kept 2 mm from every edge and off any thin wall, hinge, flexi link, mating face or moving gap. On a multi-part item, one mark on the largest part. Check it with check-text, then mesh_gate and virtual_printer must still pass, and look at a bottom render to confirm it is there and readable. Add "Our mark: OBC engraved under the base." to FACTS.md and the ENTRY. If a part has no bed face big enough, say so in FACTS.md instead of skipping silently. Make the mark with `brand_mark(part, cap=MM)` in tools/models.py (Russo One, cuts up from the bed). Never `print_shapes.deboss(..., z=0)`: it cuts down from a top face and removes only 0.01 mm at the bed. Confirm the volume drops by about mark area x depth.
-6. MECHANICAL and FLEXI only (print-in-place): run `python3 tools/mesh_gate.py PART.stl --components N` with N = the number of bodies that must move separately, and `python3 tools/clearance_check.py PART.stl --min-gap 0.3`. Both must pass. Design moving gaps at 0.35 to 0.45 mm, joints at least 2 mm thick, and no gap that the slicer must bridge with nothing under it. Say in FACTS.md that movement is unproven until a real print.
+6. MECHANICAL and FLEXI only (print-in-place): run `python3 tools/mesh_gate.py PART.stl --components N` with N = the number of bodies that must move separately, and `python3 tools/clearance_check.py PART.stl --min-gap 0.3`. Both must pass. Then `python3 tools/pip_check.py PART.stl` (gaps measured layer by layer, including the squashed first layer) must say PASSED or WARN; write any WARN into FACTS.md. Design moving gaps at the p1s_fits.json pip_gap_mm value (0.40 now, range 0.35 to 0.45), joints at least 2 mm thick, and no gap that the slicer must bridge with nothing under it. Say in FACTS.md that movement is unproven until a real print, and follow section 4f.
 If a check fails, fix the design and rerun all checks, at most 3 rounds. Still failing: reject it, log why, and build your next candidate instead.
 
 ## 4b. Quality and detail gate (hard check; Scott, standing, Dec 12: "Don't forget quality and detail are top priority")
@@ -74,6 +82,7 @@ A FLEXI model is queued only if every point holds:
 4. Articulation: at least 10 articulated segments for a body 150 to 230 mm long, tapering smoothly. Each joint turns at least 25 degrees each way and has a built-in stop, so the body curls into at least a half circle. Joints are hidden inside the body: a vertical pin (axis normal to the bed), at least 3 mm across, captured in the next segment's socket by a head or flange so it cannot pull out, with 0.35 to 0.45 mm clearance all round. Each segment's back end tucks under the next one's front lip, so from above it reads as one continuous body, not a row of beads; seams on top no wider than 0.5 mm. Legs are separate articulated parts or fixed to one segment, never fused across a joint.
 5. Print: one plate, print in place, flat on the bed, no supports, at least 0.4 mm between neighbouring segments at the first layer. mesh_gate.py --components N (N = every separately moving body) and clearance_check.py --min-gap 0.3 pass; virtual_printer shows support_moves 0. Render it straight and curled (rotate the segments in code) to show it works.
 6. In section 4b's side-by-side, compare it with Flint's listing (title and counts) and two other top flexi creatures. If yours looks plainer, it fails.
+7. Its joint type is proven on Scott's printer (section 4f). Until then only the joint coupon is built and queued.
 If a FLEXI fails, hold it back and log "held back: flexi standard" with the point it failed. Never swap in a plainer flexi; a week without a flexi is fine.
 
 ## 4d. Colour files and assembly cards (hard checks; Scott, standing, Dec 15)
@@ -83,6 +92,7 @@ If a FLEXI fails, hold it back and log "held back: flexi standard" with the poin
 3. Render with exactly the colours the file assigns. A colour that is only a diagram highlight goes in a diagram, never in a product render.
 4. ENTRY.md: Benson makes a profile from the multicolour file (or the layer changes) named for its colours, with each filament slot set to the render's colour, and checks that the profile preview matches the renders. A one-colour profile may stay as a second option.
 5. Never show more colours than Scott's AMS has slots (4) in one file, unless the extra colours come from layer changes listed for him.
+6. Colour budget (Dec 20): `python3 tools/colour_cost.py <slug>_multicolour.3mf --one-colour-min MIN --one-colour-g G`, with the one-colour minutes and grams from virtual_printer. It must say PASSED (multicolour at most 1.5 x the one-colour time and grams). The AMS swaps filament for every extra colour on every layer that has one, about 1.75 min and 0.45 g each: the Dec 19 hedgehog was 2.1 h / 77 g in one colour and 12.7 h / 230 g in four on MakerWorld, while the colour-by-height sundial cost nothing extra. On FAIL, move the colour into few layers (face-down or top-face inlay, colour by height, eyes or details as a separate insert part, a separate part printed in its own colour) and re-render, or drop to one colour and render one colour. Put the changes and the estimated extra minutes and grams in FACTS.md.
 
 **Assembly card (Scott: "any multi piece you include the visual card on how to put together").** Any model with 2 or more printed parts that go together or are used together, or that needs anything not printed (BBs, magnets, a bearing, glue, an LED tea light), gets an assembly card. A single print-in-place part with nothing to fit needs none.
 1. Render the parts laid out as they print and the model put together. Add a cutaway or step render if a step is hard to see.
@@ -90,8 +100,22 @@ If a FLEXI fails, hold it back and log "held back: flexi standard" with the poin
 3. LOOK at the card: every image shows the right parts, steps are in order, nothing cut off.
 4. ENTRY.md lists the card as one of the model's images (right after the cover), labelled RENDER like the others.
 
+## 4e. Production settings for Benson's profiles (Dec 20)
+ENTRY.md tells Benson, per model:
+1. Layer height: functional parts on 0.20 mm Standard; figures, faces and fine relief on 0.12 or 0.16 mm with variable layer height on (Bambu's own test: 0.08 mm took 1 h 19 min vs 36 min at 0.20). Seam set to Back so the face is clean.
+2. Footprint over 150 mm in X or Y: a 5 mm brim in the profile (Dec 18 and Dec 19: two of Scott's large prints lifted a corner; the reprint with a brim printed clean).
+3. Any setting the look depends on (100 % infill on a lithophane or light panel, a pause height, ironing) is set in the profile file itself and checked in the slice preview, not only written in the text (Dec 18: a lithophane printed at sparse infill and the logo vanished).
+4. Never a 0.2 mm nozzle profile for print-in-place or flexi parts (slow, weaker layers, slow colour changes; Bambu wiki).
+
+## 4f. Joints and fits: coupon first (Dec 20)
+Experts design the joint first and print-test it before the model (McGybeer models joints before the body; every creature designer we read prototypes on a printer). A joint we have not printed is a guess.
+1. A joint or fit type is proven only when PRINT_RESULTS.md has a row from Scott's print saying it worked (so far: the 6 mm BB race at 0.05 mm side gap). Reuse proven joints and their numbers.
+2. A MECHANICAL model that moves on an unproven joint type is built and queued as usual, and also gets a coupon: that joint alone, at most 30 min and 15 g, at three gaps (pip_gap_mm minus 0.05, pip_gap_mm, plus 0.10), marked with 1, 2 and 3 raised dots, OBC under the base, queued as its own private model "<model> joint coupon (TEST)" with its profile named "Print first". If an existing coupon already covers that joint type (the market stall cone-hinge coupon, 0.35 / 0.45 / 0.55 mm, covers cone hinges), name it instead of making a new one.
+3. A FLEXI creature on an unproven joint: build and queue only the coupon this week, and log the creature as "waiting on coupon". Build the creature after Scott's coupon row says the joint works. Do not spend more than one design round on a joint that fails the support gate; switch joint type instead (cone joints need no bridges; a horizontal pin across a slot with a diamond-topped socket; never a one-sided lip over a swing slot).
+
 ## 5. Package each passing model
 In its folder: STL files, the multicolour 3MF when the renders show more than one colour (section 4d), RENDER_*.png including the assembly card for a multi-piece model (section 4d), the slicer JSON, and FACTS.md with: name; category; one-line differentiator; size; parts and print orientation; grams and time per plate (say they are PrusaSlicer estimates); colours; what was NOT checked (it is never test-printed: say so); and this disclosure: "Designed by Claude (AI) in code for OnBrandCraftz. MakerWorld: tag as AI-generated. Etsy: disclose AI use." Images are renders: name every image RENDER_ and never call one a photo.
+Also in FACTS.md (Dec 20): "Print status: render only, never printed." and a First print plan: which plate or coupon to print first and how long it takes, what to check on it (does it move, is anything fused, any sag or stringing, do the colours sit right), and the 3 photos to take: cover (whole model on a plain background, lit from the front, 3:4 upright), in use, and a close-up of the best detail. MakerWorld requires at least one real photo of the print on a model and wants the cover to match the real print, and it does not allow AI images as model images, so a model cannot go public on renders alone.
 
 ## 6. Hand-off to Scott's private MakerWorld
 Route (Scott's yes, Dec 11 15:58 ET): Benson uploads each passed model to Sjack7 as **Private**.
@@ -106,7 +130,7 @@ Scott, standing, Dec 17: "Make sure all of the prints you design get pushed so b
 Never upload anything yourself, never sign in to MakerWorld, never make anything public, never pay or list anything for sale.
 
 ## 7. Post
-A short post: how many models passed, each with its name, category, one-line differentiator, grams and print time, and that it is queued for Benson's private upload; then one line on what you rejected and why, naming any model held back at the quality gate (section 4b) and the point it failed. Nothing needs Scott unless a tool is broken; if one is, say which.
+A short post: how many models passed, each with its name, category, one-line differentiator, grams and print time, and that it is queued for Benson's private upload; then one line on what you rejected and why, naming any model held back at the quality gate (section 4b) and the point it failed. Then a "Print next" list: the 3 prints that teach us most per hour of Scott's printer this week (coupons first, then the shortest models with the best demand), each with minutes and grams. Nothing needs Scott unless a tool is broken; if one is, say which.
 
 ## Known failure modes to watch for
 - Supports creeping in from 45-degree chamfers, embossed text on walls, or cell textures with flat undersides.
@@ -120,3 +144,7 @@ A short post: how many models passed, each with its name, category, one-line dif
 - Browser or site refusals: note and move on; never route around them.
 - Renders in colours the file does not carry, or a multi-piece model with no assembly card (section 4d).
 - Slicer time estimates are PrusaSlicer's; Bambu Studio and MakerWorld will show different times.
+- Colour on every layer: a multicolour split that runs from the bed to the top (the Dec 19 hedgehog, cat, owls, birch stand) multiplies print time 5 to 6 times and purges more plastic than the model weighs. Check with colour_cost.py (section 4d point 6).
+- A one-sided lip or ledge over air read as a "bridge": it is a cantilever and draws supports (Dec 19 snake).
+- Designing a new joint inside a full model before a coupon has proven it (Dec 14 pangolin, Dec 19 snake: many rounds, nothing printable).
+- Treating a render-only model as finished: it is not proven, and MakerWorld will not take it public without a real photo.

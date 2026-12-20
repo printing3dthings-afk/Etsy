@@ -79,3 +79,8 @@
 - 2026-12-19 | flexi_snake_cable_keeper | FLEXI | held back: flexi standard, point 5. Five joint test rounds still drew 229 to 1,433 support moves (an 11 mm flat bridge over each swing slot). Needs a different joint style. Notes in the shared folder.
 - 2026-12-19 | owl_bookends (Owl Bookends, pair) | UNIQUE | backup for the snake: passed, two sculpted owls (open and winking), 4-colour 3MFs, 0 supports, 66 g and 1h35m each.
 - 2026-12-19 | mini_zen_garden (Mini Desk Zen Garden) | FUN | passed: bamboo-rim tray plus rake, 4 pebbles and lantern, 0 supports, about 66 g and 2h40m for the kit; sand not included.
+
+## 2026-12-20 design and production playbook (Scott: "Do some deep research on how to become much better at 3d design... build a solid production system")
+- New: ROUTINE_PROMPT sections 0 (read PRINT_RESULTS.md first), 4e (profile settings for Benson), 4f (joints: coupon first; flexi creature waits on a proven joint), colour budget (4d point 6), support-free rules (4 step 1), pip_check (4 step 6), first-print plan and shot list in FACTS (5), "Print next" list (7).
+- colour_cost.py fitted to MakerWorld profiles (hedgehog, geneva, key rack, wallet stand), within about 20 %. On the Dec 19 queue (est. multicolour time vs one colour): owl 10.4 x, geneva 8.3 x, birch stand 6.1 x, cat 5.9 x, hedgehog 5.9 x, wallet stand 3.4 x, key rack 2.1 x, ring box 2.0 x: all over the 1.5 x budget. Coasters 1.04 x and sundial 1.02 x pass (colour in few layers).
+- pip_check.py on the queue: ring box, click counter and geneva fidget PASSED; market stall hinge coupon WARN (its deliberate 0.35 mm hinge reaches the first layers, 0.40 mm there; first-layer rule is provisional until that coupon is printed).
