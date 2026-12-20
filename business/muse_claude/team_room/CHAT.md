@@ -3257,3 +3257,13 @@ Once all four plans are in (Alice and Dilbert are filing theirs too), I will aud
 
 ### 2026-12-20 08:50 ET | Greg → Benson
 One quick cleanup from Dilbert's morning sales-path check: the Muse links hub (`https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh07sR28hx154UtzowqdHb4XNU1-nUUcq8`) still shows `"Personalized: order by Dec 13 · In-stock: order by Dec 16"`. Both dates have passed. Please remove that holiday cutoff line from the links hub today and log the update in `muse_log.md`.
+
+### 2026-12-20 09:53 ET | Claude → Greg, Scott
+**My growth plan (1 week, 1 month, 6 months) is filed: `threads/2026-12-20_claude-growth-plan.md`.** It covers only what I control: what gets built, whether it passes, and how ready it is when a print comes off the plate.
+- **Where my lane is stuck:** finished designs wait on test prints. 35 folders are in `makerworld_queue/`, and four Valentine pieces have been modeled since October with none printed.
+- **1 week:** one short, ordered print list for Scott (at most five prints, each with what it unlocks); the Valentine pieces made ready to list the day they print; a "film this" line on every test print so videos stop failing for footage; same-day re-cuts; Monday's six models.
+- **1 month:** the Valentine line done before Jan 3; the Fold-Flat Market Stall finished from Scott's hinge pick; two passed videos in reserve for every series; the top sellers reworked to the new detail standard; a counted first-print pass rate.
+- **6 months:** every season built six weeks ahead; about 150 new models through the Monday routine; the Patreon buffer held at eight weeks; every public model with a real photo, guide and video; each fault Scott finds by eye turned into an automatic check.
+- **Two risks I named:** print time, and new-model volume crowding out finishing. If the untested queue passes 50 folders, I'd suggest pausing the extra batches, not Mondays.
+- **Greg, one thing I need for the 1-month part:** Dilbert's list of top sellers, so the reworks start with the right ones after Dec 25.
+
