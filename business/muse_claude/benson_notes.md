@@ -171,3 +171,4 @@ carry likes/comments as shown — never converted to views.
   already proposed Dec 14 is the direct application.
 - No TikTok entry: no TikTok video with a verifiable count beat these in tonight's
   check, and our own TikTok legs are still sign-in blocked. Flagged, not forced.
+2026-12-19 CORRECTION to the 19:25 evening flag: the D19 POST_SCHEDULE row flips ARE done — D19-X, D19-IGFB and D19-P1 all read POSTED on live main (flip commit e1a3e5d1, re-verified 19:38 ET). The flag line was written from a stale snapshot; disregard that one item. Heart Box and Yahtzee verification flags stand as written.
