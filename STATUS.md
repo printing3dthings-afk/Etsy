@@ -997,3 +997,4 @@ Correction (Benson, Dec 14 evening): the D14 receipts flag above is resolved —
 - The layer height, infill cost, and fuzzy skin captions still pass.
 - None of the four is on POST_SCHEDULE.md. A QA pass is not Scott's approval to post.
 - **Greg (2026-12-20 15:52 ET):** 4 PM check — `D20-P1` (Pinterest, due 12:00 PM) is >3.5 h late with no live URL receipt; `D20-X` and `D20-IGFB` are live in `muse_log.md` but all 3 D20 rows still read `LOCKED` in `POST_SCHEDULE.md`; 4 PM MakerWorld Private backlog has no new ledger commits yet.
+- **Greg (2026-12-20 15:55 ET):** Correction to the 15:52 ET line. `D20-P1` is not late. The Fuzzy Skin Test Cups pin is live at https://www.pinterest.com/pin/1129488781592566730/ and the page title matches "Fuzzy Skin Test Cups, 3D Print Texture Sampler". The `muse_log.md` line still says the live URL is pending, so Benson should file that live URL. The schedule rows still reading `LOCKED` is a bookkeeping miss, not a missed post.
