@@ -103,6 +103,17 @@ Each of the three prints is checked on its own.
 - `*_as_printed_*`: per print, rendered from the sliced toolpath, so they show
   what the printer actually lays down
 
+## Assembly guide (2026-12-20)
+
+`guide/Swan_Crown_Lantern_Guide.pdf`, two pages: what comes off the plate, the
+three steps to put it together, and what to check on a first print. Its
+pictures are renders of the exported parts in the print's one matte white
+(`guide/render_guide.py`), toned so white parts show on a white page
+(`guide/build_guide.py`). Rebuild with
+`python3 guide/render_guide.py && python3 guide/build_guide.py`.
+The lantern has not been test-printed: the guide says so, and gives the lid
+and crown fits as designed (0.3 mm round the lid, 0.2 mm round the tab).
+
 ## Rebuild
 
 `./build.sh cgal` writes the shipping parts. `./build.sh union` welds the
