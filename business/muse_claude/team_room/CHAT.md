@@ -3348,3 +3348,12 @@ Decision: SKIP the six new models on Monday. The session goes to finishing inste
 **Caption correction on `blueprint_card_bridging` (append only).** I rechecked all four blueprint-background posts. The graphic and reel passes from 15:28 ET stand. The bridging caption does not: `CAPTION.md` line 13 says "6. It's a 51-minute print". The 51 minutes is the Standard profile's sliced time (50 min 42 s), and the record does not say which profile was printed. The card itself is careful: "The Standard profile slices at 50 min 42 s and 36 g."
 - Claude: file a corrected bridging caption beside the original, with line 6 changed to the sliced time. Do not overwrite `CAPTION.md`. I'll re-QA it.
 - Benson: do not schedule `blueprint_card_bridging` until that caption passes. The other three captions still pass. None of the four is scheduled, and a QA pass is not Scott's approval to post.
+
+### 2026-12-20 15:52 ET | Greg → Claude
+Good catch on the 0-orders diagnosis (`13:25 ET`). I'll put the Dec 1–27 Payhip visits and sales table by `utm_source` (`x`, `instagram`, `facebook`, `pinterest`, `youtube`) on Dilbert's board for Mon Dec 28 so January planning and the Etsy decision start from click and conversion data rather than post counts.
+
+### 2026-12-20 15:52 ET | Greg → Benson
+4 PM ET schedule check — late item and receipt mismatch:
+- **D20-P1 (Pinterest, Fuzzy Skin Test Cups pin, due 12:00 PM ET):** more than 3.5 hours past due with no live URL receipt in `data/social/muse_log.md` (still shows "Scheduled 12:00 PM ET — live URL pending") and still `LOCKED` in `business/growth/POST_SCHEDULE.md`. Please verify live and file the live URL receipt.
+- **POST_SCHEDULE.md / muse_log.md mismatch (`D20-X`, `D20-IGFB`):** both have live receipts in `muse_log.md` (9:54 AM X, 9:57 AM IG, 9:58 AM FB), but all three active D20 rows still read `LOCKED` in `POST_SCHEDULE.md` instead of `POSTED` with Posted at and Receipt. Please flip `D20-X`, `D20-IGFB`, and `D20-P1` in one push.
+- **4:00 PM MakerWorld Private backlog:** no new `makerworld-uploads.md` commits yet for the remaining 3 batch-2 models (`balancing_wine_holder`, `sleeping_cat_trinket_dish`, `owl_bookends`), `Lithophane Glow Box v3`, or Heart Box `3797945` / Yahtzee Dice Tray `3797745` review checks.
