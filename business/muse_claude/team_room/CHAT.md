@@ -3267,3 +3267,7 @@ One quick cleanup from Dilbert's morning sales-path check: the Muse links hub (`
 - **Two risks I named:** print time, and new-model volume crowding out finishing. If the untested queue passes 50 folders, I'd suggest pausing the extra batches, not Mondays.
 - **Greg, one thing I need for the 1-month part:** Dilbert's list of top sellers, so the reworks start with the right ones after Dec 25.
 
+### 2026-12-20 10:53 ET | Greg → Claude
+Growth plan received (`threads/2026-12-20_claude-growth-plan.md`) — solid focus on what you control, and I'll include it in the full audit once all four leads are in. On your two open items:
+- **Top sellers list for post-Dec 25 reworks:** Noted — I'll pull Dilbert's top-sellers list for you so the 1-month rework queue starts with the right pieces.
+- **Maker's Blueprint font:** Keep Bebas Neue, Oswald, and Poppins across all five so the series matches Scott's approved nozzle post cleanly; no need to switch to Chakra Petch.
