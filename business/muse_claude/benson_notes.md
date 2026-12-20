@@ -180,3 +180,7 @@ carry likes/comments as shown — never converted to views.
 2026-12-20 | D20-P1 | Pinterest | Fuzzy Skin Test Cups pin | Scheduled 12:00 PM ET (direct upload scheduled, verified in Scheduled Pins 9:59 AM ET, destination makerworld.com/en/models/3692158 with makers-blueprint UTM) — live URL pending
 2026-12-20 | D20-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
 Etsy note: shop checked 2026-12-20 09:46 ET — SELLING again (31 items, no "currently not selling" wording). CTA swap did not apply; D20 captions carry no Etsy links.
+
+## 2026-12-20 — D20-P1 live URL + D20 row closeout (filed 16:41 ET daily OPEN-rows session)
+2026-12-20 | D20-P1 | Pinterest | Fuzzy Skin Test Cups pin | Posted 12:00 PM ET (scheduled direct upload; verified live by Greg 15:55 ET correction in STATUS.md, exact title "Fuzzy Skin Test Cups, 3D Print Texture Sampler", destination makerworld.com/en/models/3692158 with makers-blueprint UTM) | https://www.pinterest.com/pin/1129488781592566730/
+D20-X, D20-IGFB and D20-P1 rows flipped LOCKED -> POSTED in business/growth/POST_SCHEDULE.md in the same push as this note and the muse_log.md live-URL line. D20-TT stays BLOCKED: TikTok sign-in not confirmed.

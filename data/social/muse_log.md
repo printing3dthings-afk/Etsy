@@ -2693,3 +2693,4 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-20 | D20-FB | Facebook | Maker's Blueprint nozzle-detail Page reel | Posted 9:58 AM ET | https://facebook.com/reel/4481693855376814/
 2026-12-20 | D20-P1 | Pinterest | Fuzzy Skin Test Cups pin | Scheduled 12:00 PM ET (direct upload scheduled, verified in Scheduled Pins 9:59 AM ET, destination makerworld.com/en/models/3692158 with makers-blueprint UTM) — live URL pending
 2026-12-20 | D20-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
+2026-12-20 | D20-P1 | Pinterest | Fuzzy Skin Test Cups pin | Posted 12:00 PM ET (scheduled direct upload; verified live by Greg 15:55 ET correction in STATUS.md, exact title "Fuzzy Skin Test Cups, 3D Print Texture Sampler", destination makerworld.com/en/models/3692158 with makers-blueprint UTM) | https://www.pinterest.com/pin/1129488781592566730/
