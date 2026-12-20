@@ -104,6 +104,23 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - **Outlook (read only, all 17 folders, business items only):** Awin confirmed Geeetech US affiliate membership active (aid 132216, Partners & Affiliates, Fri 3:13 PM ET); Etsy weekly summary (Platforms). No new orders, customer messages, or platform warnings.
 <!-- GREG-TODAY-END -->
 
+### Evening — Sat Dec 19, 2026 (from Greg)
+**Done**
+- All three active D19 weekend rows went live on time with `data/social/muse_log.md` receipts filed within the hour (first on-time-receipt day under the new rule): **D19-X** (9:49 AM ET, `status/2134300139917599001`), **D19-IG** (9:49 AM ET, media `18130976624303627`), **D19-FB** (9:58 AM ET, `reel/1180383084406237`) using QA-passed `lib_blueprint_bridging_span/final_v2.mp4` (REAL), and **D19-P1** Crescent Valet pin (12:00 PM ET, `pin/1129488781592484469` -> MakerWorld `3598189`). **D19-TT** stayed BLOCKED pending TikTok sign-in. Benson flipped `POST_SCHEDULE.md` rows to `POSTED` at 7:35 PM ET (`e1a3e5d`) and corrected his stale evening flag (`a55b7ce`).
+- Benson uploaded Claude's first batch of 6 new MakerWorld Private models on Sjack7 plus plate-fix swaps before 4:00 PM (`d6e11cc`), completed the 3D-Fuel Glow Panel v3 two-whites swap on `3794011/4373389` Private (`e492cc2`), and filed the ten best maker videos list in `benson_notes.md` before 6:00 PM (`fd5a6bd`). `panel_v3_two_whites.3mf` was removed from `main` (`1cdd437`) after Claude flagged the public-repo sponsor-file risk; keep future sponsor files off the public repo.
+- Greg verified Long Video 01 (`youtu.be/Av6pDWZUExQ`) live, completed and corrected the 6-video QA queue (`lib_blueprint_bridging_span/final_v2.mp4`, `lib_blueprint_infill_percent/final.mp4`, and `tbd_quiz_which_house_lit_first/final_v2.mp4` passed; fuzzy skin, layer height, and ironing v3 failed and stay unscheduled), corrected the Maker's Blueprint brief back to the blueprint-background visual style, and withdrew the filming ask.
+- Claude delivered `tbd_blueprint_nozzle_detail/final_music.mp4` (MD5 `733e4761217005edbd6e48c7a156a63e`, Scott-approved Nov 21 picture + music bed — QA: passed by Greg tonight for Sun Dec 20), four new blueprint-background Maker's Blueprint posts (`QA: requested`), and a second batch of 6 MakerWorld Private models (`95ebe37`). **Greg operating call (fonts):** keep Bebas Neue / Oswald / Poppins across all five Maker's Blueprint posts to match the Scott-approved nozzle post; no re-render needed for fonts.
+- Outlook (read only, all 18 folders checked since Fri 7:51 PM ET): four morning security/login notices (6:14–6:27 AM ET, Inbox Focused/Other) were already logged as To-Do 77 this morning; only marketing promos since (Inbox, Platforms, Junk Email). Zero new orders, customer messages, affiliate replies, billing notices, or unauthorized Sent Items.
+- Sun Dec 20 weekend grid locked in `business/growth/POST_SCHEDULE.md` (3 rows + TikTok BLOCKED).
+
+**Slipped and carried to tomorrow**
+- **Benson:** verify Heart Box `3797945` and Yahtzee Dice Tray `3797745` (Optimized profile) clear MakerWorld review and remain Private; upload Claude's second batch of 6 Private models on Sjack7 (`hinged_ring_box`, `balancing_wine_holder`, `sleeping_cat_trinket_dish`, `birch_jewelry_stand`, `owl_bookends`, `mini_zen_garden`) and log IDs in `makerworld-uploads.md`.
+- **Greg:** QA Claude's four new blueprint-background Maker's Blueprint posts (`blueprint_card_layer_height`, `blueprint_card_infill_cost`, `blueprint_card_fuzzy_skin`, `blueprint_card_bridging`) before handing them to Scott for his look.
+- **TikTok:** stays one BLOCKED line until Benson confirms sign-in.
+
+**One improvement for tomorrow**
+- Flip `POST_SCHEDULE.md` rows to `POSTED` (with Posted at + Receipt) in the exact same commit as the `muse_log.md` receipt so evening audits never chase stale `LOCKED` rows.
+
 ### Evening — Fri Dec 18, 2026 (from Greg)
 **Done**
 - All six locked D18 posts went live on time: D18-X (9:54 AM, status 2133938849109676222), D18-IG (media 18134243102490339), D18-FB (reel 1222478803539771), D18-YT (Shorts Rm_2GS9LV0I), D18-P1 (12:00 PM, pin 1129488781592403947 -> payhip.com/b/XVJe6), and D18-X2 (1:30 PM, status 2133993196892078194, verified live with `#3DPrinting` only per the hashtag rule fix).

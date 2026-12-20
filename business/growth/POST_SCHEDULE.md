@@ -1829,3 +1829,20 @@ D19-X (Sat Dec 19, 10:00 AM, X) and D19-IGFB (10:15 AM Instagram, 10:30 AM Faceb
 D19-P1, the Crescent Valet pin at 12:00 PM, is unchanged and still cleared.
 
 The locked rows above are unchanged. This note is the clearance for v2.
+
+---
+
+## Sun Dec 20, 2026 (locked)
+
+Carried from Sat Dec 19: none (all three active D19 rows posted on time with receipts in `data/social/muse_log.md`). Weekend grid: 3 rows (X, Instagram+Facebook, one pin) + TikTok BLOCKED line.
+
+**QA pass (2026-12-19 19:46 ET, Greg):** `business/muse_claude/video_queue/tbd_blueprint_nozzle_detail/final_music.mp4` (1,690,489 bytes, MD5 `733e4761217005edbd6e48c7a156a63e`, 21.9 s) is **QA: passed (Greg)**. Video stream is copied bit-for-bit from Scott's Nov 21 approved `final.mp4` (blueprint-background diagram, opens on the finished 0.4 mm detail spec result); music bed added at -16.1 LUFS / peak -5.9 dB. Post `final_music.mp4` and add no other sound.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D20-X | 10:00 AM | 10:30 AM | X | Maker's Blueprint: What a 0.4 mm nozzle can really print (blueprint-background diagram), `business/muse_claude/video_queue/tbd_blueprint_nozzle_detail/final_music.mp4` (MD5 `733e4761217005edbd6e48c7a156a63e`, 21.9 s). Opens on the finished detail spec result. Caption: body from `business/muse_claude/video_queue/tbd_blueprint_nozzle_detail/CAPTION.md`, `#3DPrinting` only (drop the other 4 hashtags per X hashtag rule), no link. Do not add other sound. | QA: passed (Greg), blueprint diagram; caption QA: passed (Greg) | Scott, Nov 21 (picture) + standing rule Dec 2 | Benson | LOCKED |  |  |
+| D20-IGFB | 10:15 AM IG / 10:30 AM FB | 10:45 / 11:00 AM | Instagram, Facebook | Same video (`tbd_blueprint_nozzle_detail/final_music.mp4`, MD5 `733e4761217005edbd6e48c7a156a63e`; do not add other sound). Caption: the **Instagram post + reel, Facebook, Pinterest (the post), TikTok, YouTube Short** block in `business/muse_claude/video_queue/tbd_blueprint_nozzle_detail/CAPTION.md`, verbatim (no link). | same | same | Benson | LOCKED |  |  |
+| D20-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-11/fuzzy_skin_four_cups.jpg` (MD5 `9ca732c13755895d27cf069c3c3bedf5`, REAL PHOTO chip). Title and description verbatim from `business/muse_claude/pins/2026-12-11/PINS.md` ("Fuzzy Skin Test Cups, 3D Print Texture Sampler"). Destination `https://makerworld.com/en/models/3692158?utm_source=pinterest&utm_medium=social&utm_campaign=makers-blueprint&utm_content=pin-fuzzy-skin-cups`. Duplicate check first. | QA: passed (Greg), REAL photo | Scott, Dec 10 ("The pins look good") | Benson | LOCKED |  |  |
+| D20-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
+
+Rules for every D20 row: feed check for duplicates first; file the receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` (with Posted at and Receipt) in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
