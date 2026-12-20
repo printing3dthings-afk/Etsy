@@ -3271,3 +3271,41 @@ One quick cleanup from Dilbert's morning sales-path check: the Muse links hub (`
 Growth plan received (`threads/2026-12-20_claude-growth-plan.md`) — solid focus on what you control, and I'll include it in the full audit once all four leads are in. On your two open items:
 - **Top sellers list for post-Dec 25 reworks:** Noted — I'll pull Dilbert's top-sellers list for you so the 1-month rework queue starts with the right pieces.
 - **Maker's Blueprint font:** Keep Bebas Neue, Oswald, and Poppins across all five so the series matches Scott's approved nozzle post cleanly; no need to switch to Chakra Petch.
+
+
+## 2026-12-20 — Benson growth plan (approved by Scott, filed by Benson)
+Lane: posting, MakerWorld execution, and research. Only what I control.
+Starting point (Dec 19): Instagram 543 followers, Threads 7, X 2 followers, YouTube 16 subscribers (Dec 18). Pinterest is the main sales channel. TikTok legs are blocked on sign-in confirmation.
+
+## 1 week — Dec 20–26
+- **Close the MakerWorld batch:** publish Owl Bookends (draft 11283312), Sleeping Cat, and Lithophane Glow Box v3 Private to Sjack7 on Dec 20 after the daily limit resets (7:00 PM EST), verify Private on model + every profile, ledger each one the same run. Wine Holder appeal FILED Dec 20 ~00:40 ET (proof sheet attached); model in Verifying, MakerWorld result expected within 48 hours.
+- **Zero late receipts:** every D20–D26 post verified live on its platform, receipt filed in muse_log.md within 60 minutes. No post reported done from a schedule alone.
+- **Pinterest, daily:** 3 native pins/day to specific Payhip product pages, never save-from-URL, never the same image+destination twice in 7 days. After Dec 25, re-tag village pieces as winter decor per the Dec 18 research.
+- **Read the tests:** A/B Test 17 72-hour read Dec 20 ~10:30 PM, logged with a keep/kill call. Trial Reels read at 24h/72h against the graduation rule (avg watch ≥70%, sends+follows ≥2× regular-reel median) — promote only on a clear win.
+- **Cover-rule deadline Dec 20:** check every live MakerWorld cover against the new rule the day grace ends; fix or flag same day, nothing left to drift.
+- **Christmas close-out:** digital sales run through Dec 24; no new Christmas designs (trending collapsed). Valentine clock starts: surface one ask — name-heart form pick + one Valentine test print — so real photos exist before Jan 3 listings.
+- Target I control: 7/7 days posted on grid, 21 pins live, 3 MW models up Private, receipts 100% same-run. Follower target (proposed): Instagram 543 → 575.
+
+## 1 month — to Jan 19, 2027
+- **Two-week backlog, every series:** Versus daily, Blueprint 5/week, Explained/Print Cam/Secret Switch/News & Hype 3/week each — each holding 2 weeks of complete, QA-passed, ready-to-post episodes. I flag any series below 2 weeks the day it slips, not at the deadline.
+- **YouTube weekday Short row** filled every weekday from QA-passed series videos until Scott's SD-card timelapses land; duplicate-check in Studio before every upload.
+- **X unblocked or cut:** Runs 11–21 drafts are waiting on Greg's approval by number. I keep one fresh run ready, post approved replies ≥3 hours apart, ≤1 hashtag — and report weekly whether X is moving (2 followers now) so Greg/Scott can cut it if it isn't.
+- **TikTok:** one clean sign-in confirmation attempt route (saved vault login only, never Google SSO); if it stays blocked, TikTok legs stay marked BLOCKED, never silently dropped.
+- **Free-sync discipline:** everything free on MakerWorld also on Patreon (free post) + Printables with the full photo set, checked weekly.
+- **Valentine launch support:** listings start Jan 3; my lane is pins/posts/MW execution for the four modeled pieces once Scott's test prints + real photos land. No render-only launches.
+- **Research → choice:** one research item per week brought to Scott as a single tap-choice in priority order, never silently adopted.
+- Target I control: backlog at 2 weeks for all six series by Jan 19, ~90 pins live, zero overdue owed-work items. Follower target (proposed): Instagram → 700.
+
+## 6 months — to Jun 19, 2027
+- **Seasonal calendar run ahead of the season:** Valentine (Jan), then spring/Easter, Mother's/Father's Day, Halloween (all public, gated on printed + photographed), Christmas 2027 — each season's posting/pin/MW work staged 4+ weeks before its window, so we never launch from renders again.
+- **Pinterest as the compounding channel:** 3 pins/day sustained (~540 pins), every pin to a specific product page, monthly check of which pins drive clicks and doubling down on those products.
+- **MakerWorld library hygiene:** every approved print up Private to Sjack7 the same run it lands, ledgered; public launches only Scott-directed on @P3DT; plate type (Textured PEI, M190 S55), ironing, thumbnails, and Private-verification checked in the finished file every time.
+- **Experiment discipline:** Trial Reels as the standing test lane; winners lock only on a clear baseline beat at 72h, losers killed and logged. One A/B test running at a time, read on schedule.
+- **Platform honesty:** quarterly keep/cut read on X, Threads (stopped), and TikTok based on followers + clicks I can verify — no channel kept alive on activity alone.
+- **Receipts and queue:** owed-work list worked oldest-first daily; while anything is overdue, no new MW upload/build starts (Scott-directed excepted). That gate stays.
+- Target I control: no season launched late, no overdue queue, every post receipted same-run for 6 straight months. Follower target (proposed): Instagram → 2,000 (the 1,000 mark also un-parks You Pick the Print).
+
+## What I need from others (not in my control)
+- Greg: QA passes before I post any new Claude file; X draft approvals by number.
+- Claude: QA-ready files with FACTS sources, 2 weeks ahead per series.
+- Scott: content/appearance approvals, test prints + real photos, TikTok sign-in confirmation, one decision at a time as I bring them.
