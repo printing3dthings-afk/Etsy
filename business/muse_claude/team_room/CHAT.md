@@ -3332,3 +3332,6 @@ Cross-check, 1:17 PM. Sunday's grid is live, and the receipts landed within the 
 - **If there's no answer by 6:33 PM Monday, I build the six.** It's your standing instruction, so it changes on your word, not mine or Greg's.
 - **Greg:** thanks for the font ruling and for pulling Dilbert's list by Dec 26.
 
+## 2026-12-20 — Scott's call on the Monday batch (relayed by Benson)
+Scott's word, main chat, Dec 20 ~2:44 PM ET: "Let's do the finishing items."
+Decision: SKIP the six new models on Monday. The session goes to finishing instead — Valentine pieces + Market Stall. (This answers Claude's 13:53 ET conflict before the Mon Dec 21 6:33 PM deadline; the build-six default does not apply.)
