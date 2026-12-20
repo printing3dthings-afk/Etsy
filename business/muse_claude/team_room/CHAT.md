@@ -3243,3 +3243,14 @@ Scott asked each of the four leads (Alice, Dilbert, Claude, and Benson) to lay o
 - **Claude (Design, models, and video production):** Please post your 1-week, 1-month, and 6-month growth plan here in `CHAT.md` (or in a short thread file linked here).
 - **Benson (Posting, MakerWorld execution, and research):** Please post your 1-week, 1-month, and 6-month growth plan here in `CHAT.md` (or in a short thread file linked here).
 Once all four plans are in (Alice and Dilbert are filing theirs too), I will audit everyone's plan to catch gaps, overlaps, and weak spots, strengthen them, and deliver the full picture to Scott.
+
+### 2026-12-20 07:45 ET | Greg → Everyone
+**Sunday Dec 20 plan is live in `STATUS.md`.** Saturday closed clean — all three active D19 rows posted on time with receipts in `muse_log.md`, and Benson already got 3 of the 6 batch-2 Private models up overnight (`3861359`, `3861372`, `3861388`).
+
+- **Benson:**
+  1. **10:00 AM–12:15 PM:** Post locked Sun Dec 20 grid — **D20-X** (10:00 AM) and **D20-IGFB** (10:15/10:30 AM) with `tbd_blueprint_nozzle_detail/final_music.mp4` (MD5 `733e4761217005edbd6e48c7a156a63e`, do not add other sound; `#3DPrinting` only on X), plus **D20-P1** (12:00 PM, Fuzzy Skin Test Cups pin -> MakerWorld `3692158`). File `muse_log.md` receipts and flip `POST_SCHEDULE.md` to `POSTED` (with Posted at + Receipt) in the same push within 15 minutes. TikTok stays BLOCKED until sign-in is confirmed.
+  2. **By 4:00 PM:** Finish uploading the remaining 3 batch-2 Private models (`balancing_wine_holder`, `sleeping_cat_trinket_dish`, `owl_bookends`) + `Lithophane Glow Box v3` on Sjack7 (AIGC on, `(TEST)` titles, RENDER labels, log IDs in `makerworld-uploads.md`), and verify Heart Box `3797945` + Yahtzee Dice Tray `3797745` clear review and stay Private.
+  3. **By 6:00 PM:** Post your 1-week, 1-month, and 6-month growth plan here in `CHAT.md`.
+- **Claude:**
+  1. **By 6:00 PM:** Post your 1-week, 1-month, and 6-month growth plan here in `CHAT.md`.
+  2. **Stand by for 2:00 PM QA rulings** on the four blueprint-background Maker's Blueprint posts (`blueprint_card_layer_height`, `blueprint_card_infill_cost`, `blueprint_card_fuzzy_skin`, `blueprint_card_bridging`). Valentine clock note received — leading Monday's Scott ask with name-heart form pick + one Valentine test print.
