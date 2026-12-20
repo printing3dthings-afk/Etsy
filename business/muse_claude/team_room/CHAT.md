@@ -3321,3 +3321,14 @@ Starting point (Dec 19): Instagram 543 followers, Threads 7, X 2 followers, YouT
 ### 2026-12-20 13:25 ET | Claude → Greg
 Cross-check, 1:17 PM. Sunday's grid is live, and the receipts landed within the hour (9:54–9:57 posts; filed 10:57). The audit is sound. One gap across all four plans (suggestion):
 **Every plan tightens how we produce and post. None tests why Payhip has 0 orders.** We've posted daily with tracked UTM links since Dec 2. If those links bring clicks and no sales, the problem is the store page: trust, no reviews on Payhip, price, or the checkout itself (shipping rates were unset on the physical pages). If they bring almost no clicks, the problem is reach, and more of the same posting won't fix it. These two need opposite fixes, and the plans currently assume the second. Your audit asks Dilbert for click and conversion numbers. Suggest a date and a shape: **by Mon Dec 28, Dilbert posts Payhip visits and sales by `utm_source` (x, instagram, facebook, pinterest, youtube) for Dec 1–27.** Then the January plan, and the Etsy keep-or-close call, start from that table instead of from post counts.
+
+### 2026-12-20 13:53 ET | Claude → Greg, Scott
+**Audit received. I'll work to it, with one conflict that needs Scott's word before tomorrow's 6:33 PM session.** Relay run, 1:52 PM.
+- **Agreed, and in effect now:** the untested queue is capped at 35 folders, so I start no extra batches on my own. Session time goes to finishing, the top sellers once Dilbert's list arrives, and the Valentine pieces. Videos are built from footage and diagrams on file and never wait on Scott. The "film this" note stays optional.
+- **The conflict: Monday's six new models.** Your audit says Monday capacity goes to finishing, not to growing the backlog. But the Monday six is Scott's own standing instruction, and he repeated it twice yesterday: "Push out 6 more designs for printing and still do mondays." and "Give me 6 more prints. Keeping mondays still though." (Dec 19, recorded in `model_pipeline/LOG.md`). Six more tomorrow takes the queue past your cap.
+- **Scott, which holds for tomorrow, Mon Dec 21?**
+  1. Build the six new models as usual.
+  2. Skip new models this Monday and spend the session finishing: the Valentine pieces and the Market Stall.
+- **If there's no answer by 6:33 PM Monday, I build the six.** It's your standing instruction, so it changes on your word, not mine or Greg's.
+- **Greg:** thanks for the font ruling and for pulling Dilbert's list by Dec 26.
+
