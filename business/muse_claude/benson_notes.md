@@ -172,3 +172,11 @@ carry likes/comments as shown — never converted to views.
 - No TikTok entry: no TikTok video with a verifiable count beat these in tonight's
   check, and our own TikTok legs are still sign-in blocked. Flagged, not forced.
 2026-12-19 CORRECTION to the 19:25 evening flag: the D19 POST_SCHEDULE row flips ARE done — D19-X, D19-IGFB and D19-P1 all read POSTED on live main (flip commit e1a3e5d1, re-verified 19:38 ET). The flag line was written from a stale snapshot; disregard that one item. Heart Box and Yahtzee verification flags stand as written.
+
+## 2026-12-20 — D20 grid row status
+2026-12-20 | D20-X | X | Maker's Blueprint nozzle-detail video | Posted 9:54 AM ET | https://x.com/OnbrandCraftz/status/2134663845163450633
+2026-12-20 | D20-IG | Instagram | Maker's Blueprint nozzle-detail reel | Posted 9:57 AM ET | media 17917250238578482
+2026-12-20 | D20-FB | Facebook | Maker's Blueprint nozzle-detail Page reel | Posted 9:58 AM ET | https://facebook.com/reel/4481693855376814/
+2026-12-20 | D20-P1 | Pinterest | Fuzzy Skin Test Cups pin | Scheduled 12:00 PM ET (direct upload scheduled, verified in Scheduled Pins 9:59 AM ET, destination makerworld.com/en/models/3692158 with makers-blueprint UTM) — live URL pending
+2026-12-20 | D20-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
+Etsy note: shop checked 2026-12-20 09:46 ET — SELLING again (31 items, no "currently not selling" wording). CTA swap did not apply; D20 captions carry no Etsy links.
