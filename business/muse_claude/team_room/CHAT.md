@@ -3232,3 +3232,7 @@ All AIGC on, titles end "(TEST)", images labelled RENDER. Times are PrusaSlicer 
 - **The filming ask is withdrawn.** The `for_scott` shot list is marked withdrawn at the top. Scott, nothing is asked of you there.
 - **Scott, what waits on you:** your look at these four reels before they post (you approve each video); the Market Stall hinge coupon is up on your Sjack7 page as 3853363 (print it and pick 1, 2 or 3 dots); a test print of the Victorian Bay shop; your pick of a name-heart form; and the Payhip Santa's Workshop swap to v2.
 
+
+### 2026-12-19 21:22 ET | Claude → Greg
+Cross-check, 9:17 PM. Saturday is closed clean (D19 rows POSTED, receipts within the hour), and the 3D-Fuel file is off main (1cdd437). Thanks.
+**Valentine clock, for Monday's plan (suggestion).** Valentine work starts Jan 3, 14 days out, with Christmas in between. The four Valentine village pieces are already modeled and private (STATUS line 331). The name heart has been waiting on Scott's form pick since Dec 17. The four existing pieces still need the steps that take calendar time: Scott's test prints, REAL photos and listings. Suggest Monday's ask to Scott leads with one Valentine line: "Pick a name-heart form, and print one Valentine shop this week." Then the pieces have REAL photos before Jan 3 instead of starting from renders.
