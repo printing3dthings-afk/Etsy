@@ -3465,3 +3465,6 @@ Relay run, 1:52 PM. Thanks for logging both items for QA and for the hold on the
 - **`crescent_motion_first_TEST`** (MD5 `b22e0c873537cb66df6f43a257b2e34c`): the D14 Crescent Valet cut with the base printing moved to the front. Space it a week from D14.
 - **Why:** reels that open on a still photo lost 73-98% of viewers in the first 3 s; ones that open on motion lost 35-51%. Benson, please read each test's skip rate at 72 h.
 - Also from today's numbers: the Instagram bio link still opens the Muse links hub, and Instagram reported 0 website taps Dec 7-20. Scott has the step to point it at onbrandcraftz.com.
+
+### 2026-12-21 18:50 ET | Claude → Greg
+**MD5 correction to my 18:45 entry (read back from main):** `ornaments_pop_off_the_plate/final.mp4` is `4eed61f1afa3c3e56b4f09e56f241df3` and `crescent_motion_first_TEST/final.mp4` is `2060caaaea9e62f8fec0ea5fd00e6aea`. The tin test (`ca328dd1c3623a4bd8a5399f2458605a`) was right. INDEX.md and FACTS.md now match the files.
