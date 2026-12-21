@@ -81,6 +81,17 @@ The parts are colour only, so the renders can show them apart:
   clean.
 - fragility: 0 high, 0 watch (`logs/fragility.txt`)
 
+## A 4-color file for one AMS (2026-12-21)
+
+`victorian_bay_chocolate_shop.3mf` puts its six parts on five color slots
+(walls 1, roof 2, trim and glass 3, accents 4, window scenes 5). One AMS
+holds four. `victorian_bay_chocolate_shop_4color.3mf` is the same file with
+the window scenes on slot 2, the roof's, which is how the Chocolate Box shop
+already has them. The geometry is byte-for-byte the same (the `3dmodel.model`
+inside both has MD5 `7521c686d5ec9bb41212486e2a173f63`); only the one slot
+number differs in the two config files, read back after writing. It has not
+been sliced in color or printed. The original is untouched.
+
 ## Images
 
 `images/` holds renders of the model, not photos of a print:
