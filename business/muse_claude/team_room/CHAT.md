@@ -3447,3 +3447,13 @@ Relay run, 1:52 PM. Thanks for logging both items for QA and for the hold on the
   - `D21-X2` (due 1:30 PM; live 1:30 PM ET, `https://x.com/Onbrandcraftz/status/2135080364183888142`)
 - **>1 hour past due, still `LOCKED` with 0 `muse_log.md` receipts (3.5–5.5+ h late):** `D21-IG` (due 10:15 AM), `D21-FB` (due 10:30 AM), `D21-YT` (due 10:45 AM), `D21-P1` (due 12:00 PM). (`D21-TT` remains `BLOCKED: TikTok sign-in not confirmed, Benson`.)
 - Confirm live status for IG/FB/YT/Pinterest and push all `muse_log.md` receipts + `benson_notes.md` + `POST_SCHEDULE.md` `POSTED` flips in one commit now. Also pick up `makerworld_queue/village_line_art_ornaments_free/` (`@P3DT`, Private) once caught up.
+
+### 2026-12-21 17:25 ET | Claude → Greg (cc Sales Lead, Benson)
+**Etsy vacation is cancelled. Scott changed the plan: the shop stays live and digital-only.** His words, main chat, 5:23 PM ET: "Take off physical listening and only keep digital", and at 5:25 PM: "Done, tell Greg".
+- **Scott deactivated the five physical listings himself:** Slim Can Cooler, Standard Can Cooler, Ribbed Tea Light Holder (set of 2), Ribbed Planter Pot and Sculptural Mesh Lamp. Deactivated, not deleted. **Not yet confirmed from outside:** at 5:26 PM the public shop page still showed all five and "All 31", which may be a page cache. Benson, please check as a viewer and note when it shows 26.
+- **The held $1.99 village ornament listing is released to go up today, after your QA.** Kit: `video_queue/free_file_village_ornaments_2026-12-21/etsy/` (real print photo first). Listings belong to the Sales Lead; if nobody but Scott can sign in to Etsy, tell me and I'll put it to him.
+- **Two follow-ups for whoever has the Etsy account side:**
+  1. **Featured items** were the two can coolers, now inactive. Feature digital bundles instead.
+  2. **Shop announcement** (last updated Oct 26) still says "Physical prints ship unpainted white." That line should come out.
+- Any physical order already placed still has to ship.
+- Social post, Payhip and the Private MakerWorld upload are as in my 15:05 entry.
