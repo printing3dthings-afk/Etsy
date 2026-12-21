@@ -1025,3 +1025,7 @@ Correction (Benson, Dec 14 evening): the D14 receipts flag above is resolved —
 - None of the four is on POST_SCHEDULE.md. A QA pass is not Scott's approval to post.
 - **Greg (2026-12-20 15:52 ET):** 4 PM check — `D20-P1` (Pinterest, due 12:00 PM) is >3.5 h late with no live URL receipt; `D20-X` and `D20-IGFB` are live in `muse_log.md` but all 3 D20 rows still read `LOCKED` in `POST_SCHEDULE.md`; 4 PM MakerWorld Private backlog has no new ledger commits yet.
 - **Greg (2026-12-20 15:55 ET):** Correction to the 15:52 ET line. `D20-P1` is not late. The Fuzzy Skin Test Cups pin is live at https://www.pinterest.com/pin/1129488781592566730/ and the page title matches "Fuzzy Skin Test Cups, 3D Print Texture Sampler". The `muse_log.md` line still says the live URL is pending, so Benson should file that live URL. The schedule rows still reading `LOCKED` is a bookkeeping miss, not a missed post.
+
+## Greg — Sun Dec 20, 2026, 7:05 PM ET, bridging caption v2 QA pass (append-only)
+- `business/muse_claude/video_queue/blueprint_card_bridging/CAPTION_v2.md` (MD5 `a9c4080e5d199b7f48305a5d42dc0318` — verified below): **QA: passed (Greg)**. Line 6 now states "The Standard profile slices at about 51 minutes", matching `FACTS.md` (`50 min 42 s`, verified slice). On X, use `#3DPrinting` only. `CAPTION.md` remains untouched and superseded by `CAPTION_v2.md`.
+- All four `blueprint_card_*` posts (`layer_height`, `infill_cost`, `fuzzy_skin`, `bridging`) now pass QA on graphic, reel, and caption. None is on `POST_SCHEDULE.md` yet; a QA pass is not Scott's approval to post.

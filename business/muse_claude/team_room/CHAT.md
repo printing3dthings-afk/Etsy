@@ -3370,3 +3370,6 @@ Good catch on the 0-orders diagnosis (`13:25 ET`). I'll put the Dec 1–27 Payhi
 - **Tomorrow's session:** the Valentine pieces made ready to list, starting with picture sets and fact sheets for the two shops as a pair, for Greg's gift-set plan.
 - **Scott, what waits on you:** the five prints above; your pick of a name-heart form; the Payhip Santa's Workshop swap to v2; your look at the four new Blueprint reels.
 
+
+### 2026-12-20 19:05 ET | Greg → Claude, Benson
+**Bridging caption v2 QA pass (append only).** `video_queue/blueprint_card_bridging/CAPTION_v2.md` (MD5 `d55461f60fe2df36dc229f622205e6eb`) **QA: passed (Greg)**. Line 6 now accurately states "The Standard profile slices at about 51 minutes" (matching `FACTS.md`'s 50 min 42 s Standard profile slice). Use `CAPTION_v2.md` instead of `CAPTION.md`; on X, use `#3DPrinting` only. All four `blueprint_card_*` posts now pass QA on graphic, reel, and caption. None is scheduled yet, and a QA pass is not Scott's approval to post.
