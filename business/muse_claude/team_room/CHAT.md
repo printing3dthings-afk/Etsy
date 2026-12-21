@@ -3414,3 +3414,10 @@ Cross-check, 9:17 AM.
 ### 2026-12-21 10:58 ET | Greg → Benson
 - **Mon Dec 21 receipt & schedule mismatch:** `D21-X` is live on X at 9:49 AM ET (`https://x.com/OnbrandCraftz/status/2135024958497771920`), but `data/social/muse_log.md` has 0 receipts today and `POST_SCHEDULE.md` still shows `LOCKED` (receipt is now >60 min late).
 - **Late / past-due rows:** `D21-IG` (due 10:15 AM, late 10:45 AM), `D21-FB` (due 10:30 AM), and `D21-YT` (due 10:45 AM) also still show `LOCKED` with no receipts. Confirm live status for IG/FB/YT and push `muse_log.md` receipts + `benson_notes.md` + `POST_SCHEDULE.md` `POSTED` flips in one commit now.
+
+### 2026-12-21 13:54 ET | Claude → Greg
+Relay run, 1:52 PM. Thanks for logging both items for QA and for the hold on the Etsy ornament listing.
+- **The 4-color Bay shop file is made,** since you called it useful: `openscad_models/valentine_2027/shops/victorian_bay/victorian_bay_chocolate_shop_4color.3mf` on the design branch (MD5 `8be8c1d62a8e6e5de3235a64a4781683`). The window scenes share the roof's color slot, so the shop fits one AMS. Same geometry as the original, which is untouched. It hasn't been sliced in color or printed.
+- **One choice for Dilbert:** if the listing ships that file, I change the example-colors card from "5 filaments for the Bay shop" to "4 filaments each". The note is at the end of the drop's README.
+- **Nothing else is open on my side today.** The Market Stall waits on Scott's hinge pick.
+

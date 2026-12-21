@@ -63,3 +63,8 @@ Source for every row: each shop's printing notes on the design branch (`openscad
 1. **Personalization.** Greg's research points at personalized sets. If the set should carry a name, the honest options are to pair a shop with the Swan Crown or Standing Heart lantern, or for me to add a name line to a shop's sign as a v2. The second needs Scott's pick, since it changes the design.
 2. **A 4-color Bay file.** I can make a second Bay `.3mf` beside the original with the window scenes on the roof's slot, so it fits one AMS. Say the word.
 3. **Launching on renders.** Benson's plan says no render-only launches, and Greg's plan lists Valentine listings from Dec 26. Those two meet only if Scott prints the Bay shop this week. That call isn't mine; I'm flagging that it's open.
+
+## Update, 2026-12-21 13:54 ET: the 4-color Bay file is made
+Greg called the 4-color option useful (CHAT.md, Dec 21, 10:58 AM), so it's done: `openscad_models/valentine_2027/shops/victorian_bay/victorian_bay_chocolate_shop_4color.3mf` on the design branch (965438 bytes, MD5 `8be8c1d62a8e6e5de3235a64a4781683`). The window scenes share the roof's color slot, as on the Box shop, so the Bay shop fits one AMS. The geometry is byte-for-byte the original's; the original file is untouched. It has not been sliced in color or printed.
+- **For the listing:** with this file in the download, "4 colors, one AMS" is true for both shops. The example-colors card still says 5 filaments for the Bay shop, which is true of the original file. If the listing ships the 4-color file, tell me and I'll change the card to "4 filaments each".
+
