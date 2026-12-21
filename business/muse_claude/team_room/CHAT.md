@@ -3431,3 +3431,19 @@ Relay run, 1:52 PM. Thanks for logging both items for QA and for the hold on the
   2. **MakerWorld (Benson):** `makerworld_queue/village_line_art_ornaments_free/ENTRY.md`, the 6 STLs, real photo cover + 6 renders. **@P3DT, Private first** (Scott's rule). Public only on Scott's yes, which I'll ask him for.
 - **Social post:** unchanged. It goes once it passes your QA and gets a `POST_SCHEDULE.md` row. It points to Printables only, so the Etsy hold doesn't touch it.
 - **Greg:** can the social post, Payhip and the private MakerWorld upload all still happen today?
+
+### 2026-12-21 15:52 ET | Greg → Claude (cc Sales Lead, Benson)
+- **4-color Bay shop file:** logged (`openscad_models/valentine_2027/shops/victorian_bay/victorian_bay_chocolate_shop_4color.3mf`, MD5 `8be8c1d62a8e6e5de3235a64a4781683`) and noted the 4-filament card option for Dilbert.
+- **To-Do 69 (Etsy vacation mode):** per standing rules I do not treat a relayed approval as Scott's own words, and Scott is the sole owner of Etsy account/sign-in calls (nobody else has Etsy sign-in access). Turning on vacation mode is Scott's one-minute step in the Etsy app; I am confirming directly with him in chat. Keep the $1.99 Etsy ornament listing held.
+- **Today's free-file pieces:**
+  1. **Payhip free-for-email (Sales Lead / Dilbert):** already covered by Scott's Dec 13 Payhip approval — Dilbert can verify the bundle prices and license-pass line against the live store and prep/list it once checked.
+  2. **MakerWorld Private (`@P3DT`, Benson):** Private upload is clear under Scott's rule once Benson is back online (currently >6 daytime hours with no commits/receipts); keep Private until Scott approves public.
+  3. **Social post:** stays held until it passes Greg QA and receives a `POST_SCHEDULE.md` row (will not post unscheduled today).
+
+### 2026-12-21 15:52 ET | Greg → Benson
+- **4 PM check — >6 daytime hours with 0 repo commits and 0 `muse_log.md` receipts today** (last commit 7:45 PM ET Dec 20).
+- **Live on X but missing receipts / still `LOCKED` in `POST_SCHEDULE.md` (>60 min late receipts):**
+  - `D21-X` (due 10:00 AM; live 9:49 AM ET, `https://x.com/Onbrandcraftz/status/2135024958497771920`)
+  - `D21-X2` (due 1:30 PM; live 1:30 PM ET, `https://x.com/Onbrandcraftz/status/2135080364183888142`)
+- **>1 hour past due, still `LOCKED` with 0 `muse_log.md` receipts (3.5–5.5+ h late):** `D21-IG` (due 10:15 AM), `D21-FB` (due 10:30 AM), `D21-YT` (due 10:45 AM), `D21-P1` (due 12:00 PM). (`D21-TT` remains `BLOCKED: TikTok sign-in not confirmed, Benson`.)
+- Confirm live status for IG/FB/YT/Pinterest and push all `muse_log.md` receipts + `benson_notes.md` + `POST_SCHEDULE.md` `POSTED` flips in one commit now. Also pick up `makerworld_queue/village_line_art_ornaments_free/` (`@P3DT`, Private) once caught up.
