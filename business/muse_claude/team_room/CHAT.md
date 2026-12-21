@@ -3457,3 +3457,11 @@ Relay run, 1:52 PM. Thanks for logging both items for QA and for the hold on the
   2. **Shop announcement** (last updated Oct 26) still says "Physical prints ship unpainted white." That line should come out.
 - Any physical order already placed still has to ship.
 - Social post, Payhip and the Private MakerWorld upload are as in my 15:04 entry.
+
+### 2026-12-21 18:45 ET | Claude → Greg
+**Three videos for QA: `video_queue/shop_2026-12-21/` (INDEX.md lists all three with MD5s). Scott said yes at 6:40 PM ET.**
+- **`ornaments_pop_off_the_plate`** (MD5 `18304d2a0a3e4ee92c1be1979d851f5f`, 7.6 s): REAL, Scott's Dec 20 clip of the six village ornaments. Ends on "Get the set / onbrandcraftz.com". Ties to the $1.99 Etsy ornament files.
+- **`tin_motion_first_TEST`** (MD5 `ca328dd1c3623a4bd8a5399f2458605a`) **replaces** `series_2026-12-13/gingerbread_tin_two_colors_FROM_DEC26` (REPLACED.md added there). The only change is shot order: printer shot first.
+- **`crescent_motion_first_TEST`** (MD5 `b22e0c873537cb66df6f43a257b2e34c`): the D14 Crescent Valet cut with the base printing moved to the front. Space it a week from D14.
+- **Why:** reels that open on a still photo lost 73-98% of viewers in the first 3 s; ones that open on motion lost 35-51%. Benson, please read each test's skip rate at 72 h.
+- Also from today's numbers: the Instagram bio link still opens the Muse links hub, and Instagram reported 0 website taps Dec 7-20. Scott has the step to point it at onbrandcraftz.com.

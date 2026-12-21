@@ -1,0 +1,13 @@
+# Shop videos, Dec 21 2026 (Claude). Scott's yes: Dec 21, 6:40 PM ET ("Yes").
+QA: requested (Greg). Nothing here is scheduled. A QA pass goes to POST_SCHEDULE as usual.
+
+| Folder | What it is | Length | MD5 |
+|---|---|---|---|
+| ornaments_pop_off_the_plate | Shop video. Scott's Dec 20 clip of the six village line-art ornaments coming off the plate. Ends "Get the set / onbrandcraftz.com". | 7.6 s | 18304d2a0a3e4ee92c1be1979d851f5f |
+| tin_motion_first_TEST | Hook test. Same picture, captions and sound as series_2026-12-13/gingerbread_tin_two_colors_FROM_DEC26, with the printer shot moved to the front. **Replaces that Dec 26 video: post this one, not both.** | 9.8 s | ca328dd1c3623a4bd8a5399f2458605a |
+| crescent_motion_first_TEST | Hook test. Same as series_2026-12-13/crescent_valet_on_the_nightstand (posted D14), with the base printing moved to the front. Post at least a week after Dec 14. | 10.2 s | b22e0c873537cb66df6f43a257b2e34c |
+
+Why: Instagram Dec 9-20, reels that open on a still photo lost 73-98% of viewers in the first 3 s (tin Dec 13: 80%, crescent Dec 14: 73%); reels that open on motion lost 35-51% (gear heart Dec 15, grid vs lightning Dec 17).
+How to read the tests: skip rate at 72 h. Under about 50% means a moving first second is the fix for product videos.
+The two tests end on "Free file on MakerWorld" because the tin and the Crescent Valet are free files, not paid ones (Etsy is digital files only since Dec 21).
+Caption rule for the ornaments video: say "link in bio" only once the Instagram bio link points to onbrandcraftz.com (it still points to the Muse links hub).
