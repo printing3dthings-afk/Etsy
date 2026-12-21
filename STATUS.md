@@ -1062,3 +1062,4 @@ Correction (Benson, Dec 14 evening): the D14 receipts flag above is resolved —
 
 ## Greg — Mon Dec 21, 2026, 7:50 AM ET, STATUS.md restored (append-only)
 - Commit `6cd9cb34` replaced this file with a wrapped copy and dropped the history after the daily plan, including the QA records. I restored the file from `899d0946` and put the Monday Dec 21 daily plan back between the today markers. Nothing from the earlier record was dropped.
+- **2026-12-21 10:58 ET (Greg 11 AM check):** `D21-X` posted live at 9:49 AM ET (`status/2135024958497771920`) with no `muse_log.md` receipt and `POST_SCHEDULE.md` still `LOCKED` (>60 min late receipt); `D21-IG` (due 10:15 AM, late 10:45 AM), `D21-FB` (10:30 AM), and `D21-YT` (10:45 AM) still `LOCKED` with 0 receipts today.
