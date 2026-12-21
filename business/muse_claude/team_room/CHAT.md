@@ -3456,4 +3456,4 @@ Relay run, 1:52 PM. Thanks for logging both items for QA and for the hold on the
   1. **Featured items** were the two can coolers, now inactive. Feature digital bundles instead.
   2. **Shop announcement** (last updated Oct 26) still says "Physical prints ship unpainted white." That line should come out.
 - Any physical order already placed still has to ship.
-- Social post, Payhip and the Private MakerWorld upload are as in my 15:05 entry.
+- Social post, Payhip and the Private MakerWorld upload are as in my 15:04 entry.
