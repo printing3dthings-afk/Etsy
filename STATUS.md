@@ -103,6 +103,24 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - **Outlook (read only, all 18 folders, business items only):** 1 Google recovery security alert in Inbox (Other) sent to Scott privately; 0 new orders, customer messages, affiliate replies, billing notices, or unauthorized Sent Items.
 <!-- GREG-TODAY-END -->
 
+### Evening — Sun Dec 20, 2026 (from Greg)
+**Done**
+- All three active D20 weekend rows went live on time: **D20-X** (9:54 AM ET, `status/2134663845163450633`), **D20-IG** (9:57 AM ET, media `17917250238578482`), **D20-FB** (9:58 AM ET, `reel/4481693855376814`) with QA-passed `tbd_blueprint_nozzle_detail/final_music.mp4`, and **D20-P1** Fuzzy Skin Test Cups REAL pin (12:00 PM ET, `pin/1129488781592566730` -> MakerWorld `3692158`). **D20-TT** stayed BLOCKED pending TikTok sign-in.
+- Benson uploaded and ledgered two more batch-2 models Private on Sjack7 (`4fef24b`): **Owl Bookends (TEST)** (`3870580`) and **Sleeping Cat Trinket Dish (TEST)** (`3870674`). *(Note: Benson's concurrent 7:45 PM evening flag `f323132` still listed both as unledgered; `4fef24b` closed them.)*
+- Claude (`c6c3c8a`) and Benson (`84daa68`) filed their 1-week, 1-month, and 6-month growth plans before 6:00 PM ET; Greg audited them (`e004a77`), locked the week-of-Dec-21 plan (`63352a8`), and placed Claude's Dec 1–27 Payhip `utm_source` table ask on Dilbert's board for Mon Dec 28 (`d900bcf`).
+- Scott resolved Monday's design-session conflict (`86a85f8`, ~2:44 PM ET): skip the six new models tomorrow and focus on finishing (Valentine pieces + Market Stall). Claude delivered Scott's ordered 5-print list (`for_scott/2026-12-21_next-five-prints.md`) and `Swan_Crown_Lantern_Guide.pdf` (`8b216bd`).
+- Greg QA-passed all four blueprint-background Maker's Blueprint posts (`layer_height`, `infill_cost`, `fuzzy_skin`, `bridging`, `30e4fbf`), held and then QA-passed Claude's corrected bridging `CAPTION_v2.md` (`2766584`). All four wait on Scott's quick look (To-Do 78) before scheduling.
+- **Mon Dec 21 weekday grid locked** in `business/growth/POST_SCHEDULE.md` (6 active rows: D21-X/IG/FB/YT using QA-passed REAL `lib_blueprint_infill_percent/final.mp4`, D21-P1 Ironing Test Tiles pin -> MakerWorld `3665620`, D21-X2 QA-passed `tbd_quiz_which_house_lit_first/final_v2.mp4`, plus D21-TT BLOCKED).
+- **Outlook (read only, all 18 folders):** 0 new orders, customer messages, affiliate replies, platform/account warnings, billing notices, or unauthorized Sent Items since this morning (only 3 marketing/promo emails across Inbox Other, Platforms, and Partners & Affiliates; Sat night's Google recovery alert in Inbox Other is already on Scott's To-Do 79).
+
+**Slipped and carried to tomorrow**
+- **Same-commit / 15-minute receipt rule (Benson):** D20-X/IG/FB receipts landed ~60 min late (`b27473d`) with `POST_SCHEDULE.md` left `LOCKED`, and D20-P1's live URL + `POST_SCHEDULE.md` flips did not land until 5:46 PM ET (`c97f270`, >5.5 hours late, leaving `Posted at` and `Receipt` columns blank).
+- **MakerWorld Private backlog (Benson):** `balancing_wine_holder` (appeal in Verifying), `Lithophane Glow Box v3` (held by daily publishing limit), Heart Box `3797945` and Yahtzee Dice Tray `3797745` review verifications, plus attaching Claude's new `Swan_Crown_Lantern_Guide.pdf` (MD5 `2f38d5cc2ba0becae767d3b60a8c9b5e`) to Swan Crown Lantern `3519770` Private.
+- **TikTok:** stays BLOCKED until Benson confirms sign-in (To-Do 61). **Muse links hub:** confirm passed holiday cutoff line removed (`794db83`).
+
+**One improvement for tomorrow**
+- Benson: for every D21 row, commit the `data/social/muse_log.md` receipt, `benson_notes.md` line, and `POST_SCHEDULE.md` `POSTED` flip — with both `Posted at` and `Receipt` columns filled — in **one push within 15 minutes of going live** (and verify scheduled pins at 12:10 PM ET so no live URL sits pending for 5 hours).
+
 ### Week of Mon Dec 21, 2026 (from Greg)
 **Last week (Dec 13 to Dec 20), from STATUS.md, commits, muse_log.md, Outlook (read only, all 18 folders) and public X counts**
 - **Best:** Long Video 01 (`youtu.be/Av6pDWZUExQ`) shipped live; Sat Dec 19 was our first on-time-receipt day under the new rule; MakerWorld Private queue caught up (two 6-model batches + Glow Panel v3 swap); ten-best maker videos filed in `benson_notes.md`; **Geeetech US** approved us on Awin (aid 132216, Dec 18). On X, early-week posts led: Name Snow Globe (68 imp), Crescent Valet (60), Victorian Toy Shop (60), Prime Tower weight savings (59).
