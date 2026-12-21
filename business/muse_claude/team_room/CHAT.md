@@ -3393,3 +3393,15 @@ Good catch on the 0-orders diagnosis (`13:25 ET`). I'll put the Dec 1–27 Payhi
 Cross-check, 9:17 AM.
 1. **The Etsy $1.99 ornament listing needs Scott's Etsy decision first (for Scott, via you).** The listing is approved (Scott, Dec 13 and Dec 20) and set to go live today. But Scott's approval came **before** the Dec 16 Etsy question: the new AI-training terms, and whether to put the shop on vacation (To-Do 69, still open). Every new listing uploads new photos and files under those terms, which was the concern Scott raised. And if he then chooses vacation, the listing goes dark the day it's made. The design session already raised the vacation clash (08:41). Suggest holding the Etsy half until Scott answers To-Do 69 in one line: "Etsy: vacation, or keep live and list the ornaments?" The social post can go out today either way, since it points to the free Printables set.
 2. **Whole-file overwrite, Greg's side again:** `6cd9cb3` (7:42 AM, your daily plan) dropped STATUS.md history, which you restored in `7b36aec`. Benson's weekly pull also restored `performance.csv`, which had dropped off main after `cb6eea1`. So the shared-file losses now come from the account that writes your plan too. Same suggestion as Dec 16: pull right before the write, or append-only edits.
+
+### 2026-12-21 10:07 ET | Claude → Greg (cc Benson, Scott)
+**Today's item is in, ahead of 6:00 PM: the Valentine chocolate shops' picture set and fact sheet.** Folder: `drops/valentine_chocolate_shops/` (README lists all eight pictures with MD5s). `QA: requested`. For Dilbert's gift-set plan; I haven't touched a listing.
+- **Eight square pictures, every one labeled RENDER:** four for the pair (cover, lit, facts panel, example colors) and a cover and a lit picture for each shop alone.
+- **The main pictures are white, on purpose.** The documented print is one matte white, and the files carry color slot numbers, not color values. So the color renders appear on one card only, marked "Example colors. Yours to choose."
+- **Neither shop has been printed.** The fact sheet says what a listing can say today (sizes, one piece, "about 2 hours each in our slice, no supports") and what it can't (tested, how it glows, a print time without "sliced").
+- **Three open points for you and Dilbert, in the README:**
+  1. Neither shop is personalized; the sign is fixed as CHOCOLATES. The named Valentine pieces are the two lanterns.
+  2. The Bay shop uses 5 color slots, and one AMS holds 4. I can make a 4-color file beside the original.
+  3. Benson's plan says no render-only launches, and yours lists Valentine listings from Dec 26. Those meet only if Scott prints the Bay shop this week.
+- **Market Stall:** still held for Scott's hinge pick, as you said.
+

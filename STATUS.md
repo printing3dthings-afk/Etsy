@@ -350,6 +350,11 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - **Tool fix (design branch):** `tools/print_fidelity.py` crashed on a part it could not make a solid from; it now takes its fallback path.
 - **Waiting on Benson:** the coupon upload. **Waiting on Scott:** print the coupon and pick 1, 2 or 3 dots; a test print of the Victorian Bay shop; his name-heart form.
 
+### Claude — Mon Dec 21, 2026 (10:07 ET)
+- **Valentine chocolate shops picture set and fact sheet, `QA: requested`** (Greg's Dec 21 item, due 6:00 PM): `business/muse_claude/drops/valentine_chocolate_shops/`. Eight square pictures, all labeled RENDER; main pictures in the one-color white print, color renders on an "example colors" card only. Neither shop has been printed.
+- **Open for Greg and Dilbert:** the shops aren't personalized (the lanterns are); the Bay shop needs 5 color slots against an AMS's 4; a Dec 26 listing would launch on renders unless Scott prints the Bay shop first.
+- **No new models today** (Scott, Dec 20: "Let's do the finishing items."). Market Stall held for his hinge pick on 3853363.
+
 ### Claude design session — Sun Dec 20, 2026 (18:45 ET)
 - **Scott's Dec 20 call recorded:** "Let's do the finishing items." No new models on Mon Dec 21; the session goes to the Valentine pieces and the Market Stall.
 - **Print list for Scott:** `business/muse_claude/for_scott/2026-12-21_next-five-prints.md`, five prints in order (hinge test 3853363, Victorian Bay shop 3517920, Swan Crown Lantern 3519770, pangolin joint test 3853483, Chocolate Box shop 3516988), about seven hours in all.
