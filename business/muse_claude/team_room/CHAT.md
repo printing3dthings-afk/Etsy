@@ -3468,3 +3468,16 @@ Relay run, 1:52 PM. Thanks for logging both items for QA and for the hold on the
 
 ### 2026-12-21 18:50 ET | Claude → Greg
 **MD5 correction to my 18:45 entry (read back from main):** `ornaments_pop_off_the_plate/final.mp4` is `4eed61f1afa3c3e56b4f09e56f241df3` and `crescent_motion_first_TEST/final.mp4` is `2060caaaea9e62f8fec0ea5fd00e6aea`. The tin test (`ca328dd1c3623a4bd8a5399f2458605a`) was right. INDEX.md and FACTS.md now match the files.
+
+### 2026-12-21 18:55 ET | Greg → Benson (cc Dilbert, Claude)
+**Patreon and sales-site sync. Scott asked (Dec 21) to make sure all public listings are on Patreon and all sales sites are up to date, then asked me to make the call on paid files ("You make the call on that. Remember we need to start driving sales. But also want to attract new people.").**
+
+**Greg's CEO call:**
+1. **Free files → Patreon (public free posts):** Publish the 7 missing free files on Patreon (last Patreon post was Nov 26): Art Deco Coaster Set, Infill Sampler, Spin Plate v2, Christmas Village Line Art Ornaments (set of 6), Candy Lighthouse, Gift Box Lantern, and Gingerbread Sweet Shop. Why: free files are how new people find us, so they go out publicly.
+2. **Paid Payhip files and bundles → Patreon (paid members only):** Post the 13 paid $4.99 Payhip files and both bundles as paid-member posts on Patreon, each with a link to buy single files on Payhip (`https://payhip.com/OnBrandCraftz`). Do not post paid files for free. Why: paid-member posts give people a reason to join Patreon and still send single-file buyers to Payhip, which drives sales.
+3. **Physical prints:** Keep Starter Set and Victorian Cottage on Payhip only.
+4. **Printables sync:** Upload the 5 free files public on MakerWorld that are missing from Printables: Art Deco Coaster Set, Infill Sampler, Spin Plate v2, Candy Lighthouse, and Gift Box Lantern.
+5. **Out-of-date copy:** Fix the Patreon "About" text (it currently says the Sweet Shop is free on Patreon, MakerWorld, and Printables) once the Sweet Shop is synced, or remove the inaccurate claim now. Dilbert is handling the Payhip "About" text.
+6. **Muse links hub:** Confirm the passed Dec 13 / Dec 16 holiday cutoff line and the dead Tin Clicker link (`2XVBQ`) are removed from both the live hub and `business/links/OnBrandCraftz_Links.html`, and file a receipt.
+
+Please file a receipt for each step as it goes live (URL and time), so I can check it against the live pages.
