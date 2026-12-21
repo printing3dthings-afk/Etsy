@@ -184,3 +184,13 @@ Etsy note: shop checked 2026-12-20 09:46 ET — SELLING again (31 items, no "cur
 ## 2026-12-20 — D20-P1 live URL + D20 row closeout (filed 16:41 ET daily OPEN-rows session)
 2026-12-20 | D20-P1 | Pinterest | Fuzzy Skin Test Cups pin | Posted 12:00 PM ET (scheduled direct upload; verified live by Greg 15:55 ET correction in STATUS.md, exact title "Fuzzy Skin Test Cups, 3D Print Texture Sampler", destination makerworld.com/en/models/3692158 with makers-blueprint UTM) | https://www.pinterest.com/pin/1129488781592566730/
 D20-X, D20-IGFB and D20-P1 rows flipped LOCKED -> POSTED in business/growth/POST_SCHEDULE.md in the same push as this note and the muse_log.md live-URL line. D20-TT stays BLOCKED: TikTok sign-in not confirmed.
+
+## 2026-12-21 — D21 grid row status (filed 4:41 PM ET daily OPEN-rows session; receipts LATE per Greg's 4 PM check)
+2026-12-21 | D21-X | X | Maker's Blueprint infill cost video | Posted 9:49 AM ET | https://x.com/Onbrandcraftz/status/2135024958497771920
+2026-12-21 | D21-IG | Instagram | Maker's Blueprint infill cost reel | Posted 9:47 AM ET | https://www.instagram.com/reel/DhNuaxMPaJG/ (media 18063402035802951)
+2026-12-21 | D21-FB | Facebook | Maker's Blueprint infill cost Page reel | Posted 9:48 AM ET | https://facebook.com/reel/2434009180744702/ (post 122123218263518447)
+2026-12-21 | D21-YT | YouTube | Maker's Blueprint infill cost Short | Posted 9:50 AM ET | https://youtube.com/shorts/ybcoKC9WFkM
+2026-12-21 | D21-P1 | Pinterest | Ironing Test Tiles pin | Posted 12:00 PM ET (scheduled direct upload; verified live 4:42 PM ET, exact title "Ironing Test Tiles, 3D Print Ironing Settings Sampler", destination makerworld.com/en/models/3665620 with makers-blueprint UTM) | https://www.pinterest.com/pin/1129488781592647326/
+2026-12-21 | D21-X2 | X | Quiz: Which house lit up first? | Posted 1:30 PM ET (scheduled; verified live by Greg 4 PM check in STATUS.md) | https://x.com/Onbrandcraftz/status/2135080364183888142
+2026-12-21 | D21-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
+D21-X, D21-IG, D21-FB, D21-YT, D21-P1 and D21-X2 rows flipped LOCKED -> POSTED in business/growth/POST_SCHEDULE.md in the same push as these receipts. D21-TT stays BLOCKED: TikTok sign-in not confirmed.

@@ -2694,3 +2694,10 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-20 | D20-P1 | Pinterest | Fuzzy Skin Test Cups pin | Scheduled 12:00 PM ET (direct upload scheduled, verified in Scheduled Pins 9:59 AM ET, destination makerworld.com/en/models/3692158 with makers-blueprint UTM) — live URL pending
 2026-12-20 | D20-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
 2026-12-20 | D20-P1 | Pinterest | Fuzzy Skin Test Cups pin | Posted 12:00 PM ET (scheduled direct upload; verified live by Greg 15:55 ET correction in STATUS.md, exact title "Fuzzy Skin Test Cups, 3D Print Texture Sampler", destination makerworld.com/en/models/3692158 with makers-blueprint UTM) | https://www.pinterest.com/pin/1129488781592566730/
+2026-12-21 | D21-X | X | Maker's Blueprint infill cost video | Posted 9:49 AM ET | https://x.com/Onbrandcraftz/status/2135024958497771920
+2026-12-21 | D21-IG | Instagram | Maker's Blueprint infill cost reel | Posted 9:47 AM ET | https://www.instagram.com/reel/DhNuaxMPaJG/ (media 18063402035802951)
+2026-12-21 | D21-FB | Facebook | Maker's Blueprint infill cost Page reel | Posted 9:48 AM ET | https://facebook.com/reel/2434009180744702/ (post 122123218263518447)
+2026-12-21 | D21-YT | YouTube | Maker's Blueprint infill cost Short | Posted 9:50 AM ET | https://youtube.com/shorts/ybcoKC9WFkM
+2026-12-21 | D21-P1 | Pinterest | Ironing Test Tiles pin | Posted 12:00 PM ET (scheduled direct upload; verified live 4:42 PM ET, exact title "Ironing Test Tiles, 3D Print Ironing Settings Sampler", destination makerworld.com/en/models/3665620 with makers-blueprint UTM) | https://www.pinterest.com/pin/1129488781592647326/
+2026-12-21 | D21-X2 | X | Quiz: Which house lit up first? | Posted 1:30 PM ET (scheduled; verified live by Greg 4 PM check in STATUS.md) | https://x.com/Onbrandcraftz/status/2135080364183888142
+2026-12-21 | D21-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
