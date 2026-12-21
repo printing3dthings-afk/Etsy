@@ -1846,3 +1846,35 @@ Carried from Sat Dec 19: none (all three active D19 rows posted on time with rec
 | D20-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
 
 Rules for every D20 row: feed check for duplicates first; file the receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` (with Posted at and Receipt) in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+
+## Mon Dec 21, 2026 (locked)
+
+Carried from Sun Dec 20: none (all three active D20 rows posted on time; receipts filed in `data/social/muse_log.md`). Weekday grid: 5 rows + YouTube Short at 10:45 AM + TikTok BLOCKED line.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D21-X | 10:00 AM | 10:30 AM | X | Maker's Blueprint: What does 40% infill cost? (REAL), `business/muse_claude/video_queue/lib_blueprint_infill_percent/final.mp4` (MD5 `90b36cd2535f9d8d451463fe35f0c1f7`). Opens on the finished open-top infill sampler boxes (5% vs 40% gyroid). Caption: the **X** block in `business/muse_claude/video_queue/lib_blueprint_infill_percent/CAPTION.md`, verbatim (`#3DPrinting` only, no link). | QA: passed (Greg), REAL; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D21-IG | 10:15 AM | 10:45 AM | Instagram | Same video (`lib_blueprint_infill_percent/final.mp4`, MD5 `90b36cd2535f9d8d451463fe35f0c1f7`). Caption: the **Instagram, Facebook, YouTube Shorts** block in `business/muse_claude/video_queue/lib_blueprint_infill_percent/CAPTION.md`, verbatim (no link). | same | same | Benson | LOCKED |  |  |
+| D21-FB | 10:30 AM | 11:00 AM | Facebook | Same video (`lib_blueprint_infill_percent/final.mp4`, MD5 `90b36cd2535f9d8d451463fe35f0c1f7` — 5% vs 40% infill comparison; `tbd_versus_grid_vs_lightning` already posted Thu Dec 17). Caption: the **Instagram, Facebook, YouTube Shorts** block in `business/muse_claude/video_queue/lib_blueprint_infill_percent/CAPTION.md`, verbatim (no link). | same | same | Benson | LOCKED |  |  |
+| D21-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same video (`lib_blueprint_infill_percent/final.mp4`, MD5 `90b36cd2535f9d8d451463fe35f0c1f7`). Title "D21 Infill Cost YouTube" below; description: the **Instagram, Facebook, YouTube Shorts** block in `business/muse_claude/video_queue/lib_blueprint_infill_percent/CAPTION.md`, verbatim. Not made for kids. Duplicate check on the channel first. | same | same; Scott, Dec 14 (YouTube back on) | Benson | LOCKED |  |  |
+| D21-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-11/ironing_test_tiles.jpg` (MD5 `376cbee0f09c733c224799a7c3ab4584`, REAL · VIDEO FRAME chip). Title and description verbatim from `business/muse_claude/pins/2026-12-11/PINS.md` ("Ironing Test Tiles, 3D Print Ironing Settings Sampler"). Destination `https://makerworld.com/en/models/3665620?utm_source=pinterest&utm_medium=social&utm_campaign=makers-blueprint&utm_content=pin-ironing-test-tiles`. Duplicate check first. | QA: passed (Greg), REAL video frame | Scott, Dec 10 ("The pins look good") | Benson | LOCKED |  |  |
+| D21-X2 | 1:30 PM | 2:00 PM | X | Quiz: Which house lit up first? (RENDER), `business/muse_claude/video_queue/tbd_quiz_which_house_lit_first/final_v2.mp4` (MD5 `89f46ddb847ed15cb3cdba922a9b35bb`). Opens on the three finished gingerbread houses with battery LED tea lights. Caption "D21 Which House Lit First X" below (no link; answer is `left` — post the answer reply Tue Dec 22). | QA: passed (Greg), RENDER; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D21-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
+
+**D21 Infill Cost YouTube** title:
+
+```
+What Does 40% Infill Really Cost in 3D Printing? #shorts
+```
+
+**D21 Which House Lit First X:**
+
+```
+Three gingerbread houses, three battery LED tea lights. Which one lit up first: left, middle or right?
+
+3D render of our print files. Answer tomorrow.
+
+#3DPrinting
+```
+
+Rules for every D21 row: feed check for duplicates first; file the receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
