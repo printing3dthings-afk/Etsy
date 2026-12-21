@@ -35,13 +35,16 @@ def font(path, size):
     return ImageFont.truetype(path, size)
 
 
-def toned(name):
+def toned(name, folder=None, crop=True):
     """A white render made readable: greyscale, its narrow range stretched, blacks lifted so the
-    shadows stay the greys of a white print. Cropped square round the parts."""
-    im = Image.open(HERE / "renders" / f"{name}.png").convert("L").filter(ImageFilter.GaussianBlur(1.0))
+    shadows stay the greys of a white print. Cropped square round the parts. `folder` is where
+    the render is, for the lanterns' set, which reuses this file."""
+    im = Image.open((folder or HERE / "renders") / f"{name}.png").convert("L").filter(ImageFilter.GaussianBlur(1.0))
     a = np.asarray(im).astype(float)
     lo, hi = np.percentile(a, 0.3), np.percentile(a, 99.9)
     b = 0.22 + 0.78 * np.clip((a - lo) / (hi - lo), 0, 1) ** 1.15
+    if not crop:      # where the floor's own shading trips the test below, use the whole frame
+        return Image.fromarray((b * 255).astype("uint8")).convert("RGB").resize((S, S), Image.LANCZOS)
     ys, xs = np.nonzero(b < 0.70)
     cx, cy = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2
     half = max(xs.max() - xs.min(), ys.max() - ys.min()) * 0.60
