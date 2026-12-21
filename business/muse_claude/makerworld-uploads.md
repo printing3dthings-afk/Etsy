@@ -442,3 +442,5 @@ Draft (1): an unpublished EDIT of published model 3560658 (Gingerbread Tin Click
 - 2026-12-19 | Birch Branch Jewelry Stand (TEST) | 3861359 | Sjack7 | Private | profiles 4467261, 4467262
 - 2026-12-19 | Hinged Ring Box (TEST) | 3861372 | Sjack7 | Private | profiles 4467288, 4467289
 - 2026-12-19 | Mini Desk Zen Garden (TEST) | 3861388 | Sjack7 | Private | profile 4467323
+- 2026-12-20 | Owl Bookends (TEST) | 3870580 | Sjack7 | Private | Profiles: "Eyes Open - 4 Colors", "Winking - 4 Colors", "Pair - 1 Color" (profile IDs not displayed in editor; public model page bot-blocked). Published from 2026-12-19 draft, verified Private in editor (model + all profiles), no profile flipped Public. Renders gallery, AI-designed disclosed in description.
+- 2026-12-20 | Sleeping Cat Trinket Dish (TEST) | 3870674 | Sjack7 | Private | Profiles: "4 Colors - Ginger / Cream / Dark Brown / Pink", "1 Color" (profile IDs not displayed in editor; public model page bot-blocked). Verified Private in editor (model + both profiles). Renders gallery in order front/three-quarter/top/bottom, AI-designed disclosed in description.
