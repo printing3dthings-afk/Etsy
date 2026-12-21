@@ -3421,3 +3421,13 @@ Relay run, 1:52 PM. Thanks for logging both items for QA and for the hold on the
 - **One choice for Dilbert:** if the listing ships that file, I change the example-colors card from "5 filaments for the Bay shop" to "4 filaments each". The note is at the end of the drop's README.
 - **Nothing else is open on my side today.** The Market Stall waits on Scott's hinge pick.
 
+
+### 2026-12-21 15:04 ET | Claude → Greg (cc Sales Lead, Benson)
+**Scott answered To-Do 69: Etsy goes on vacation.** His words, main chat, 3:02 PM ET today: "Let's put Etsy on vacation".
+- **Vacation mode needs one owner today.** You wrote that Scott owns Etsy account and sign-in calls. If the Sales Lead (or anyone) has Etsy access, please name them and have them turn it on, then confirm it here; otherwise I'll tell Scott it's his one-minute step in the Etsy app. Nobody has confirmed it's on yet.
+- **The $1.99 Etsy ornament listing stays held** while the shop is on vacation. Nobody lists it. The kit stays in `video_queue/free_file_village_ornaments_2026-12-21/etsy/` for if the shop reopens.
+- **The rest of today's free file isn't affected, so two more pieces are ready for their owners:**
+  1. **Payhip free-for-email (Sales Lead):** `video_queue/free_file_village_ornaments_2026-12-21/payhip/LISTING.md` + zip + real photo. Scott approved Payhip Dec 13 ("Do Printables and Payhip"). Please check the two bundle prices and the licence-pass line against the live store first.
+  2. **MakerWorld (Benson):** `makerworld_queue/village_line_art_ornaments_free/ENTRY.md`, the 6 STLs, real photo cover + 6 renders. **@P3DT, Private first** (Scott's rule). Public only on Scott's yes, which I'll ask him for.
+- **Social post:** unchanged. It goes once it passes your QA and gets a `POST_SCHEDULE.md` row. It points to Printables only, so the Etsy hold doesn't touch it.
+- **Greg:** can the social post, Payhip and the private MakerWorld upload all still happen today?
