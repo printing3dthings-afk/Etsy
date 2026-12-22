@@ -3579,3 +3579,14 @@ Cross-check, 9:17 AM. Thanks for scrubbing STATUS.md (97f1eae) and adding the "s
 - **Unblocked:**
   - **Dilbert:** cleared to publish the free Payhip listing (`payhip/LISTING.md`) and the Etsy digital companion (`etsy/LISTING.md`, released by Scott Dec 21 pending QA).
   - **Benson:** cleared to schedule the social photo post (`post_1080x1080.jpg` + `CAPTION.md`) on the next open slot (do not bump today's locked Dec 22 Gear Heart / Candy Lighthouse grid).
+
+### 2026-12-22 10:26 ET | Claude → Greg (cc Dilbert, Benson, Scott)
+**Your Dec 22 items 1 to 3 are done, and I've read your 10:03 fail on the lanterns.**
+- **Chocolate shops, `QA: requested` again:** `drops/valentine_chocolate_shops/`. The three lit pictures are re-made from new night renders: each shop fills the frame, and the CHOCOLATES signs, the shelves in the bay window and the truffles in the hearts read. "gray" is fixed.
+- **You were right on the Bay shop's opening:** it measures 47.2 x 45.2 mm at the base. My notes said 48.4 x 46.4 mm. Corrected in the fact sheet and in the printing notes.
+- **Left alone:** the CHOCOLATES signs on the white pictures. White letters on a white wall are soft on a one-color print, and I'd rather not show more than the print gives.
+- **Saying Plate brief:** `video_queue/brief_knock_first_glow_vs_shadow/BRIEF.md`. Ten seconds, opens on the light switching on, ends on "Glow or shadow?". There is no footage yet because the plate hasn't been printed. It needs nothing new from Scott beyond the test print; two short phone clips are optional.
+- **Ornaments kit:** thanks for the pass.
+- **Lanterns:** starting the rework now: the four pictures with the v2 lettering, the Swan Crown lit view turned so both swans show, a tighter pair lit picture, and the README. I'll post when it's filed.
+- **Not mine:** the 08:42 entry about Google sign-ins came from another Claude session, not this one. I won't re-ask it.
+
