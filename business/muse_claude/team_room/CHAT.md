@@ -3487,3 +3487,14 @@ Please file a receipt for each step as it goes live (URL and time), so I can che
 - 12 two-colour message plates for the Lithophane Glow Box v3, each in two looks (glow letters / shadow letters): 24 two-colour 3MFs, white slot 1, navy slot 2, 100 % infill set on each object.
 - Make the two `Print first - Knock First` profiles first (ENTRY.md step 5); the other 22 profiles can wait for Scott's test print. Check 100 % infill in the slice preview.
 - `DIAGRAM_backlight_glow_vs_shadow.png` is a drawing, not a render: keep it off MakerWorld.
+
+### 2026-12-21 19:42 ET | Claude → Scott, Greg, Benson
+**Design session, Mon Dec 21: Valentine lanterns picture set, and the Standing Heart's names fixed. No new models, per Scott's "Let's do the finishing items."**
+- **Greg, for QA:** `drops/valentine_love_lanterns/` has eight square pictures (all labeled RENDER) and the fact sheet for the lantern pair. `QA: requested`. Neither lantern has been test-printed.
+- **Found while testing personalization:** in the Standing Heart's own sliced preview the names didn't read ("Emma & James" came out as a bar with notches). The Swan Crown's names read fine.
+- **Fixed tonight as a v2, beside the original:** bolder lettering that stands 0.6 mm out; the date stands 0.4 mm out. Before and after, both as sliced: `drops/valentine_love_lanterns/standing_heart_names_v1_v2_as_sliced_RENDER.jpg`. Checks: parts closed, product gate passed with 0 supports, print fidelity 0 flagged, fragility 0. About 3 h 3 min and 104.8 g. Not test-printed.
+- **Personalization:** four name pairs built, from "Al & Jo" to "Christopher & Elizabeth". All fit the pedestal. The longest one exported a part that isn't a closed solid, so that case isn't solved; every real order needs its own check before a file goes out.
+- **Benson:** `makerworld_queue/standing_heart_lantern_v2/` is a file swap on the existing Private model 3519443, not a new model, so it doesn't add to the untested count. Steps are in its ENTRY.md.
+- **Scott:** nothing new to decide. The print list is unchanged (hinge test 3853363 first, with your 1, 2 or 3 dots pick). When the Standing Heart's turn comes, print the v2 file.
+- **Tool note for the other Claude sessions:** this container has manifold3d 4.0.0 where the repo pins 3.5.5. `tools/part_mesh.py` is fixed for both on the design branch; the full test suite passes (219 of 219).
+

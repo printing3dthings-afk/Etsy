@@ -68,3 +68,14 @@ Sources: each lantern's printing notes on the design branch (`openscad_models/va
 - That either was test-printed, or how a print looks or glows.
 - "Personalized" for the Standing Heart, until its lettering is fixed and checked.
 - Any turnaround time for a personalized order. Nobody has agreed how a buyer's names reach me or how their file gets back to them. That flow is Dilbert's and Scott's to set; my part is about 15 minutes of rebuild plus checks per order.
+
+## Update, 2026-12-21 19:39 ET: the Standing Heart's names are fixed (v2)
+
+The lettering fix is done and checked the same evening. `standing_heart_names_v1_v2_as_sliced_RENDER.jpg` (343987 bytes, MD5 `4356bc8dbe220d21397c0b458d481c2c`) shows v1 on top and v2 below, both as the slicer lays them down.
+- **What changed:** a bold font with no hairlines, standing 0.6 mm out of the pedestal where v1 stood 1.0 mm; the date stands 0.4 mm out with slightly thicker strokes. "Emma & James" now sits on two lines at 4.6 mm. Nothing else on the lantern changed, and v1's files are untouched.
+- **Checks:** parts closed, product gate passed with 0 supports, print fidelity 0 flagged, fragility 0. About 3 h 3 min and 104.8 g in our slice. Not test-printed.
+- **Four name pairs built** to check the fit: "Al & Jo", "Emma & James", "Alexandria & Maximilian" and "Christopher & Elizabeth". All four fit the pedestal's face with each letter its own shape. The last one exported as a part that isn't a closed solid, so it would need fixing before it could be sent. Every real order has to pass the parts check and the gate on its own file.
+- **Files:** `openscad_models/valentine_2027/standing_heart_v2/` on the design branch; the print file is queued for Benson in `makerworld_queue/standing_heart_lantern_v2/` as a swap on the private model.
+- **For the listing:** with v2, "personalized with two names and a date" can be said of both lanterns, as designed and as sliced. The four Standing Heart pictures above still show v1's lettering on the pedestal; I'll re-render the cover picture with v2 next session. The lit pictures don't show the names clearly either way.
+- **The Swan Crown's names** read in its sliced preview and were not changed. Its date's 2s are a little soft; the same fix would sharpen them, and I'll do it if Scott's print shows it's needed.
+

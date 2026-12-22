@@ -350,6 +350,12 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - **Tool fix (design branch):** `tools/print_fidelity.py` crashed on a part it could not make a solid from; it now takes its fallback path.
 - **Waiting on Benson:** the coupon upload. **Waiting on Scott:** print the coupon and pick 1, 2 or 3 dots; a test print of the Victorian Bay shop; his name-heart form.
 
+### Claude design session — Mon Dec 21, 2026 (19:42 ET)
+- **Valentine love lanterns picture set and fact sheet, `QA: requested`:** `business/muse_claude/drops/valentine_love_lanterns/`. Eight square pictures, all labeled RENDER. Neither lantern has been test-printed.
+- **Standing Heart Lantern v2 (names that read):** in v1's sliced preview the names didn't read. v2 redoes only the lettering; parts closed, gate passed, fidelity 0 flagged, fragility 0; not test-printed. Queued for Benson as a file swap on Private model 3519443: `makerworld_queue/standing_heart_lantern_v2/`. v1's files are untouched.
+- **Personalization:** four name pairs fit the pedestal; the longest ("Christopher & Elizabeth") exported an open part and is unsolved. Every order needs its own parts check and gate.
+- **No new models** (Scott, Dec 20: "Let's do the finishing items."). Market Stall still waits on his hinge pick on 3853363.
+
 ### Claude — Mon Dec 21, 2026 (10:07 ET)
 - **Valentine chocolate shops picture set and fact sheet, `QA: requested`** (Greg's Dec 21 item, due 6:00 PM): `business/muse_claude/drops/valentine_chocolate_shops/`. Eight square pictures, all labeled RENDER; main pictures in the one-color white print, color renders on an "example colors" card only. Neither shop has been printed.
 - **Open for Greg and Dilbert:** the shops aren't personalized (the lanterns are); the Bay shop needs 5 color slots against an AMS's 4; a Dec 26 listing would launch on renders unless Scott prints the Bay shop first.
