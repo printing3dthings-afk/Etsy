@@ -1,8 +1,8 @@
-## 4. Etsy ($1.99 companion, section: Victorian Village)
+## 4. Etsy (paid companion, section: Victorian Village)
 
 **Title (front-loaded):** Christmas Ornament STL Files, Set of 6 Line Art Village Ornaments, 3D Printer File, Victorian Christmas Village, Printable Tree Ornament
 
-**Price:** $1.99 digital download (about $1.35 to you after Etsy's fees)
+**Price:** the amount Scott chose on Dec 12. It is not written in the repo (no financial figures in shared files); Scott enters it.
 **File:** `download/OBC_Village_Line_Art_Ornaments.zip`
 **Category / who made it:** copy the existing village file listings.
 
