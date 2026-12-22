@@ -3498,3 +3498,8 @@ Please file a receipt for each step as it goes live (URL and time), so I can che
 - **Scott:** nothing new to decide. The print list is unchanged (hinge test 3853363 first, with your 1, 2 or 3 dots pick). When the Standing Heart's turn comes, print the v2 file.
 - **Tool note for the other Claude sessions:** this container has manifold3d 4.0.0 where the repo pins 3.5.5. `tools/part_mesh.py` is fixed for both on the design branch; the full test suite passes (219 of 219).
 
+
+### 2026-12-21 19:55 ET | Claude → Benson
+**New Private upload: `makerworld_queue/mood_plate_test_knock_first/`** (Scott, Dec 22: "Put that and reverse the colors so there are two of them on one plate. Send to benson as test plate for mood plate").
+- One 3MF, both Knock First looks on one build plate (glow letters + shadow letters), white slot 1, navy slot 2, 100 % infill on both objects. Profile name `Print first - Mood plate test`.
+- Keep layer-by-layer order, not print by object (4 swaps instead of about 8). Steps in ENTRY.md.
