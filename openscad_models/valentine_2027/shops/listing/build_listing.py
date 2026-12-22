@@ -8,7 +8,7 @@ Same size and naming as business/social/listing_graphics (square 1600, REAL or R
 Neither shop has been printed, so every picture is a render and says RENDER on it:
   white   the exported parts in the print's one matte white (render_listing.py), toned so a
           white print shows on a pale ground, as the Swan Crown guide does
-  lit     each shop's own night render (images/*_night.png)
+  lit     renders/<shop>_night.png (render_listing.py), denoised and lifted: see lit_tile()
   colour  each shop's own colour render, used only on the "example colors" card
 
     python3 render_listing.py && python3 build_listing.py
@@ -56,6 +56,44 @@ def toned(name, folder=None, crop=True):
 def shop_image(key, kind):
     folder, stem = STEM[key]
     return Image.open(SHOPS / folder / "images" / f"{stem}_{kind}.png").convert("RGB")
+
+
+def lit_tile(key, box, wall=True):
+    """A shop's night render for the listing (2026-12-22, after Greg's QA: the first lit
+    pictures were dark, small and grainy). renders/<key>_night.png is night_render.py at 512
+    samples and 1400 px from the front quarter. Here its noise is taken out, the exposure is
+    lifted with a soft shoulder so highlights roll off and nothing clips, and it is cropped to
+    `box`. The boxes are set by hand on the render: finding the building from its lit pixels
+    cut the Box shop's unlit lid off."""
+    import cv2
+    bgr = cv2.imread(str(HERE / "renders" / f"{key}_night.png"))
+    bgr = cv2.fastNlMeansDenoisingColored(bgr, None, 6, 10, 7, 21)
+    a = bgr[:, :, ::-1].astype(float) / 255
+    out = ((1 - np.exp(-a * 3.4)) * 255).astype("uint8")
+    if not wall:
+        # the back wall is one flat colour in the render; where it reaches the top of the frame,
+        # paint it out, so two shops can stand side by side with no seam between their backdrops
+        flat = (np.abs(bgr.astype(int) - bgr[8, 8].astype(int)).max(axis=2) <= 3).astype("uint8")
+        n, lab = cv2.connectedComponents(flat)
+        keep = np.isin(lab, np.unique(lab[0][flat[0] > 0])).astype("float32")
+        keep = cv2.GaussianBlur(cv2.dilate(keep, np.ones((5, 5), np.uint8)), (0, 0), 1.5)[:, :, None]
+        out = (out * (1 - keep) + np.array(NIGHT) * keep).astype("uint8")
+    return Image.fromarray(out).crop(box)
+
+
+LIT_SQUARE = {"bay": (110, 50, 1290, 1230), "box": (80, 0, 1400, 1320)}     # one shop, full frame
+LIT_HALF = {"bay": (300, 40, 1100, 1260), "box": (190, 110, 1330, 1330)}       # the pair, side by side
+
+
+def lit_pair():
+    """Both shops lit, standing on one line, with the renders' back walls painted out so the
+    two backdrops don't meet in a seam. Their sizes keep the real shops' proportion."""
+    im = Image.new("RGB", (S, S), NIGHT)
+    for k, key in enumerate(("bay", "box")):
+        t = lit_tile(key, LIT_HALF[key], wall=False)
+        t = t.resize((S // 2, round(t.height * (S // 2) / t.width)), Image.LANCZOS)
+        feather_paste(im, t, (k * (S // 2), 1540 - t.height), f=24)
+    return im
 
 
 def content(im, lit=False, pad=0.10):
@@ -140,9 +178,7 @@ def build():
     pics = {}
     pair = toned("pair_white")
     pics["valentine_chocolate_shops_1_cover"] = chip(pair.copy())
-    pics["valentine_chocolate_shops_2_lit"] = chip(side_by_side(content(shop_image("bay", "night"), lit=True, pad=0.3),
-                                                                  content(shop_image("box", "night"), lit=True, pad=0.3),
-                                                                  NIGHT, top=120), "RENDER  ·  lit from inside", dark=True)
+    pics["valentine_chocolate_shops_2_lit"] = chip(lit_pair(), "RENDER  ·  lit from inside", dark=True)
     pics["valentine_chocolate_shops_3_details"] = chip(details(pair, "Two Valentine Chocolate Shops", [
         "Two tea-light shops, each printed in one piece",
         "Bay shop 65 × 74 × 104 mm, Box shop 67 × 67 × 70 mm",
@@ -162,10 +198,7 @@ def build():
     for key in ("bay", "box"):
         stem = STEM[key][1]
         pics[f"{stem}_1_cover"] = chip(toned(f"{key}_white"))
-        night = Image.new("RGB", (S, S), NIGHT)
-        n = ImageOps.contain(content(shop_image(key, "night"), lit=True, pad=0.3), (S - 100, S - 240),
-                             method=Image.LANCZOS)
-        feather_paste(night, n, ((S - n.width) // 2, 140 + (S - 240 - n.height) // 2))
+        night = lit_tile(key, LIT_SQUARE[key]).resize((S, S), Image.LANCZOS)
         pics[f"{stem}_2_lit"] = chip(night, "RENDER  ·  lit from inside", dark=True)
     for name, im in pics.items():
         path = OUT / f"{name}_RENDER.jpg"

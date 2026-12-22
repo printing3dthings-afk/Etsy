@@ -52,6 +52,21 @@ def render(name):
                     "--elevation", str(el), "--resolution", "1600", "--timeout", "1500"], check=True)
 
 
+NIGHT = SHOPS.parents[1] / "christmas_lanterns" / "concepts" / "night_render.py"
+NIGHTS = {"bay_night": "victorian_bay", "box_night": "chocolate_box"}
+
+
+def render_night(name):
+    """A shop lit from inside, for the lit pictures (2026-12-22). The shops' own night renders
+    are 160 samples; lifted to a readable exposure they were grainy, so these are 512 samples
+    at 1400 px from the front quarter. About 20 minutes each, two at a time."""
+    shop_dir = NIGHTS[name]
+    parts = [str(SHOPS / shop_dir / f"{STEM[shop_dir]}_{p}.stl") for p in PARTS]
+    OUT.mkdir(exist_ok=True)
+    subprocess.run([sys.executable, str(NIGHT), str(OUT / f"{name}.png"), *parts, "--light-z", "20",
+                    "--az", "-20", "--samples", "512", "--res", "1400"], check=True)
+
+
 if __name__ == "__main__":
-    for n in (sys.argv[1:] or list(SCENES)):
-        render(n)
+    for n in (sys.argv[1:] or list(SCENES) + list(NIGHTS)):
+        render_night(n) if n in NIGHTS else render(n)

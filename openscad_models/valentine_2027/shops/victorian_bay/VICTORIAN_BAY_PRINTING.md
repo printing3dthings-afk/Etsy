@@ -18,7 +18,7 @@ A brick chocolate shop on the village's snow base:
   windows glow plain.
 
 It is one piece, hollow and open underneath. It stands over a battery LED
-tealight; the opening is 48.4 × 46.4 mm. It measures 65 × 74 × 104 mm.
+tealight; the opening is 47.2 × 45.2 mm at the base (measured on the exported parts, 2026-12-22; this note said 48.4 × 46.4 mm before, which was wrong). It measures 65 × 74 × 104 mm.
 
 The maker's mark, OBC, is engraved 0.8 mm into the underside of the base's
 front, between the opening and the edge. It reads O-B-C with the shop tipped
