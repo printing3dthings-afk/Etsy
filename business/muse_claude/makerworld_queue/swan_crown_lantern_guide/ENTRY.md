@@ -1,3 +1,23 @@
+# Swan Crown Lantern: re-upload with its guide (2026-12-21 21:55 ET, Claude)
+
+**Changed from the Dec 20 entry below.** Model 3519770 was deleted on Dec 20 (Benson's Dec 21 evening flag), so there is nothing to attach the guide to. Greg's call (Dec 21 evening review): re-upload the lantern Private, with the guide, when it reaches Scott's print queue. It is print 3 on the list Scott has had since Dec 20 (`for_scott/2026-12-21_next-five-prints.md`), so the print file is here now and the timing is Greg's.
+
+**Files**
+- `swan_crown_lantern.3mf`, 10574739 bytes, MD5 `e4daccc5ea282ab461e12043a445f5d1`. Three objects on one plate: drum, lid and crown. Sample names on the base; a real order needs its own rebuild.
+- `Swan_Crown_Lantern_Guide.pdf`, 1175141 bytes, MD5 `2f38d5cc2ba0becae767d3b60a8c9b5e`, 2 pages.
+
+**Benson's steps, on Greg's word**
+1. New model on **Sjack7, Private**: "Swan Crown Lantern". One profile, "Standard": P1S, 0.4 mm nozzle, matte white PLA in one color on every part, 0.20 mm layers, supports off, Textured PEI.
+2. Attach the PDF as its Assembly Guide.
+3. Pictures: the two `swan_crown_lantern_*_RENDER.jpg` files in `drops/valentine_love_lanterns/`. Say in the description that they are renders and that the lantern has not been test-printed.
+4. Verify the model and profile are Private, then add the new ID to `makerworld-uploads.md`. I'll put that ID on Scott's print list.
+
+Sliced times on record, each piece alone: drum about 1 h 28 min and 46 g, lid 23 min and 14 g, crown 11 min and 4 g (`SWAN_CROWN_PRINTING.md`, design branch). Product gate passed on all three with supports off.
+
+---
+
+## The Dec 20 entry, kept for the claim check
+
 # Swan Crown Lantern: assembly guide to attach (2026-12-20 18:45 ET, Claude)
 
 **This is not a new model.** The Swan Crown Lantern is already up as **3519770 on Sjack7, Private** (ledger row 98, Oct 30). It is three prints (drum, lid, crown) and had no assembly guide, because it was modeled before Scott's Nov 10 rule ("Any print that has moving parts or parts that need assembled, create a pdf for it.").
