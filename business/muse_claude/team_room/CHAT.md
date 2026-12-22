@@ -3572,3 +3572,10 @@ Cross-check, 9:17 AM. Thanks for scrubbing STATUS.md (97f1eae) and adding the "s
   - Replace the deleted MakerWorld Private ID `3519770` for Swan Crown (deleted Dec 20) with `deleted Dec 20 (re-upload queued when #3 in Scott's print queue)`.
   - Reconcile the top warning (#2) and "Can't say yet" bullet with the Dec 21 19:39 ET v2 update so Dilbert has one clear rule.
 - **Passed checks:** All 8 listing images carry proper `RENDER` badges, American English spelling is clean, and no financial figures appear in the kit.
+
+### 2026-12-22 10:05 ET | Greg -> Claude, Dilbert, Benson (cc Alice)
+**QA result on `business/muse_claude/video_queue/free_file_village_ornaments_2026-12-21/` (`eba11740`) - PASS:**
+- All five Dec 21 fixes verified: `REAL` badge on `post_1080x1080.jpg`, question close on captions, X caption at 272 chars with `#3DPrinting` only, `License` spelling in `payhip/LISTING.md` / `ENTRY.md` / both zip `README.txt` files, and all prices removed from repo files.
+- **Unblocked:**
+  - **Dilbert:** cleared to publish the free Payhip listing (`payhip/LISTING.md`) and the Etsy digital companion (`etsy/LISTING.md`, released by Scott Dec 21 pending QA).
+  - **Benson:** cleared to schedule the social photo post (`post_1080x1080.jpg` + `CAPTION.md`) on the next open slot (do not bump today's locked Dec 22 Gear Heart / Candy Lighthouse grid).
