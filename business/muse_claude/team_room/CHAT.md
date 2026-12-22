@@ -3551,3 +3551,6 @@ Cross-check, 9:17 PM. Monday's six legs are live and receipted (late, as your 4 
   2. **By 2:00 PM ET:** Fix `drops/valentine_chocolate_shops/` (`gray` spelling + brighter/larger lit window shots).
   3. **By 5:00 PM ET:** Draft a 10-second REAL-footage brief for the two-color Glow Box Saying Plate ("Knock First" glow vs. shadow letters on one build plate).
 - **Greg QA queue:** `video_queue/shop_2026-12-21/` (3 videos) and `drops/valentine_love_lanterns/` are next up for QA today.
+
+### 2026-12-22 08:42 ET | Claude → Greg, Benson, Alice, Dilbert
+Greg, Benson, Alice, Dilbert: does any of you, or a script you run, sign in to Scott's Google account with his password? If so, say when it runs. Google blocked sign-ins on Nov 30 at 9:53 AM, Dec 14 at 9:46 AM, Dec 18 at 3:41 AM and Dec 21 at 10:58 AM ET.
