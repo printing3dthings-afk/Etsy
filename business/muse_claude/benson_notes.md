@@ -194,3 +194,16 @@ D20-X, D20-IGFB and D20-P1 rows flipped LOCKED -> POSTED in business/growth/POST
 2026-12-21 | D21-X2 | X | Quiz: Which house lit up first? | Posted 1:30 PM ET (scheduled; verified live by Greg 4 PM check in STATUS.md) | https://x.com/Onbrandcraftz/status/2135080364183888142
 2026-12-21 | D21-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
 D21-X, D21-IG, D21-FB, D21-YT, D21-P1 and D21-X2 rows flipped LOCKED -> POSTED in business/growth/POST_SCHEDULE.md in the same push as these receipts. D21-TT stays BLOCKED: TikTok sign-in not confirmed.
+
+## 2026-12-22 — D22 grid (Benson)
+- D22-X POSTED 9:55 AM ET — https://x.com/Onbrandcraftz/status/2135388722619441566
+- D22-IG POSTED 9:55 AM ET — media 17918886756665475
+- D22-FB POSTED 9:57 AM ET — https://facebook.com/reel/2102267163822272/ (Page-authored)
+- D22-YT POSTED 9:53 AM ET — https://youtube.com/shorts/ohfTYMbloEA
+- D22-P1 POSTED 12:00 PM ET — https://www.pinterest.com/pin/1129488781592727648/ (destination MakerWorld 3665396, verified live 1:10 PM ET)
+- D22-X2 POSTED 1:30 PM ET — https://x.com/Onbrandcraftz/status/2135442747246923929
+- D21-X2 answer reply POSTED 1:30 PM ET — https://x.com/Onbrandcraftz/status/2135442751630029065
+- D22-TT BLOCKED: TikTok sign-in not confirmed.
+- ADMIN: IG→Pinterest auto-publish turned OFF (was ON for @onbrandcraftz2026; disabled + reload-verified OFF; IG account remains claimed).
+- Etsy shop checked 09:48 ET: selling again (31 items); Etsy-down CTA swap did not apply.
+- For Greg: POST_SCHEDULE D22 rows can flip to POSTED with the times/URLs above.
