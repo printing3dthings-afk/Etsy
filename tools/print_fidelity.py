@@ -273,6 +273,11 @@ class _Solid:
             mesh = mf.Mesh(vert_properties=tri.astype(np.float32),
                            tri_verts=np.arange(len(tri), dtype=np.uint32).reshape(-1, 3))
             mesh.merge()
+            # 2026-12-21: under manifold3d 4.0 (requirements-cad.txt pins 3.5.5) merge() no longer merges in
+            # place, so the constructor below refuses every part and each one takes the trimesh fallback,
+            # which is slower but tested. Left that way on purpose: taking 4.0's returned mesh here reaches
+            # contains(), which needs Manifold.compose, and 4.0 has dropped it. tools/part_mesh.py does
+            # take the returned mesh, since union has no fallback.
             # 2026-12-18: this manifold3d raises ManifoldError("Not manifold") from the constructor where
             # older builds returned a status, so a part that can't be made a solid (the market stall hinge
             # coupon once its raised OBC mark was added) crashed the check instead of taking the fallback.

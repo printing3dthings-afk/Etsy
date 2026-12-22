@@ -30,7 +30,13 @@ def to_manifold(m: trimesh.Trimesh, name: str) -> mf.Manifold:
     # trimesh's own vertex merge turns into a non-manifold mesh manifold refuses.
     tri = np.asarray(m.vertices, np.float64)[np.asarray(m.faces)].reshape(-1, 3)
     mesh = mf.Mesh(vert_properties=tri.astype(np.float32), tri_verts=np.arange(len(tri), dtype=np.uint32).reshape(-1, 3))
-    mesh.merge()
+    # 2026-12-21: manifold3d 4.0 returns the merged Mesh and leaves this one as it was (3.5.5,
+    # which requirements-cad.txt pins, merged in place and returned a bool). Unmerged, every
+    # part is a triangle soup and the constructor refuses it as "Not manifold", so union failed
+    # on parts that were closed. Take the returned mesh when there is one.
+    merged = mesh.merge()
+    if isinstance(merged, mf.Mesh):
+        mesh = merged
     out = mf.Manifold(mesh)
     if out.status() != mf.Error.NoError:
         sys.exit(f"{name}: manifold3d refuses it ({out.status()}) -- not a closed mesh")

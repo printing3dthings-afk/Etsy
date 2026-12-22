@@ -33,6 +33,14 @@ PIECES = {
              "swans whose necks draw a heart on the back, dark on the glow. One piece, matte white.",
         objects=[[("frame", RED), ("glass", WHITE), ("art", WINE), ("lip", WHITE), ("text", GOLD)]],
         unions=["standing_heart_lantern_union.stl"], light_z=22),
+    # v2 (2026-12-21): the same lantern with names that read. v1's files stay as they are.
+    "standing_heart_v2": dict(
+        name="standing_heart_lantern_v2",
+        label="Standing Heart Love Lantern v2",
+        note="The Standing Heart with its names redone so they read: a bold sans standing 0.6 mm out, "
+             "where v1's hairline serif stood 1.0 mm out and lost its strokes. Every other part is v1's.",
+        objects=[[("frame", RED), ("glass", WHITE), ("art", WINE), ("lip", WHITE), ("text", GOLD)]],
+        unions=["standing_heart_lantern_v2_union.stl"], light_z=22),
     # three prints on one plate: the drum, the lid (stood on the rim's top, ZT
     # in the .scad, for the renders and the fit check) and the crown, printed
     # flat and shown standing in the lid's slot
