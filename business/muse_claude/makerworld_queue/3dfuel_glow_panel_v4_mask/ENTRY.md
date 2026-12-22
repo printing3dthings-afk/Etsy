@@ -20,3 +20,5 @@ v4: 100 x 60 x 3 mm, fits the glow box v3 slot like v3. Printed face-down. Dark 
 | File | Bytes | MD5 |
 |---|---|---|
 | `panel_v4_two_colour.3mf` | 316616 | 9e4c0f21319d648b6ee538dc1dfa946f |
+
+**Done (Dec 22):** Benson uploaded it as profile 4497181 (makerworld-uploads.md, Dec 21 line, MD5 matches). Claude removed the 3MF from this public repo; the file stays in the project folder.
