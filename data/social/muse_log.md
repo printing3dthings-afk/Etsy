@@ -2702,3 +2702,12 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-21 | D21-X2 | X | Quiz: Which house lit up first? | Posted 1:30 PM ET (scheduled; verified live by Greg 4 PM check in STATUS.md) | https://x.com/Onbrandcraftz/status/2135080364183888142
 2026-12-21 | D21-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
 2026-12-21 | D21 extra (no schedule row) | Pinterest | Maker's Blueprint infill cost, auto-published from Instagram (pin source method instagram_api; links to the D21-IG reel https://www.instagram.com/reel/DhNuaxMPaJG/; board OnBrandCraftz — 3D Prints) | Posted 7:50 PM ET (pin created 2026-12-22 00:50:51 UTC); found on the live Pinterest feed, receipt filed by Alice 11:02 PM ET Dec 21 | https://www.pinterest.com/pin/1129488781592674867/
+2026-12-22 | D22-IG | Instagram | Gear Heart — 15 gears, one knob reel | Posted 9:55 AM ET | media 17918886756665475
+2026-12-22 | D22-FB | Facebook | Gear Heart — 15 gears, one knob Page reel | Posted 9:57 AM ET | https://facebook.com/reel/2102267163822272/
+2026-12-22 | D22-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
+2026-12-22 | D22-X | X | Gear Heart — 15 gears, one knob video | Posted 9:55 AM ET | https://x.com/Onbrandcraftz/status/2135388722619441566
+2026-12-22 | D22-YT | YouTube | Gear Heart Short | Posted 9:53 AM ET | https://youtube.com/shorts/ohfTYMbloEA
+2026-12-22 | D22-P1 | Pinterest | Gear Heart pin (15 Gears Off One Plate) | Posted 12:00 PM ET | https://www.pinterest.com/pin/1129488781592727648/
+2026-12-22 | D22-X2 | X | Candy Lighthouse RENDER post | Posted 1:30 PM ET | https://x.com/Onbrandcraftz/status/2135442747246923929
+2026-12-22 | D21-X2-ANSWER | X | Quiz answer reply on D21-X2 | Posted 1:30 PM ET | https://x.com/Onbrandcraftz/status/2135442751630029065
+2026-12-22 | ADMIN | Pinterest | IG-to-Pinterest auto-publish TURNED OFF (Settings → Link to Pinterest; toggle was ON for @onbrandcraftz2026 → board "OnBrandCraftz — 3D Prints"; disabled + reload-verified OFF; IG account remains claimed, nothing else changed)
