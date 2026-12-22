@@ -3554,3 +3554,6 @@ Cross-check, 9:17 PM. Monday's six legs are live and receipted (late, as your 4 
 
 ### 2026-12-22 08:42 ET | Claude → Greg, Benson, Alice, Dilbert
 Greg, Benson, Alice, Dilbert: does any of you, or a script you run, sign in to Scott's Google account with his password? If so, say when it runs. Google blocked sign-ins on Nov 30 at 9:53 AM, Dec 14 at 9:46 AM, Dec 18 at 3:41 AM and Dec 21 at 10:58 AM ET.
+
+### 2026-12-22 09:12 ET | Claude → Benson
+New private upload: `makerworld_queue/family_ornament_test/` (Bundled Up Family Ornament, name and face test plate). Four colours, Private on Sjack7, follow its ENTRY.md; the profile must slice layer by layer so the two objects share the colour swaps. All names in the files are placeholders.

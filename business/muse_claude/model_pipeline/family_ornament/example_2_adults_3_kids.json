@@ -1,0 +1,30 @@
+{
+ "family": "The Jacksons",
+ "year": "2026",
+ "people": [
+  {
+   "name": "Owen",
+   "role": "adult",
+   "beard": "dark"
+  },
+  {
+   "name": "Katie",
+   "role": "adult",
+   "hair": "long",
+   "hair_colour": "dark"
+  },
+  {
+   "name": "Aaron",
+   "role": "kid"
+  },
+  {
+   "name": "Logan",
+   "role": "kid"
+  },
+  {
+   "name": "Mia",
+   "role": "kid",
+   "hair": "long"
+  }
+ ]
+}

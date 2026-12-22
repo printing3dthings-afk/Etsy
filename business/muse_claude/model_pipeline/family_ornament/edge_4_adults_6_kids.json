@@ -1,0 +1,11 @@
+{"family": "The Montgomery-Wellingtons", "year": "2026", "people": [
+ {"name": "Sebastian", "role": "adult", "beard": "white", "glasses": true},
+ {"name": "Elizabeth", "role": "adult", "hair": "long", "hair_colour": "white", "glasses": true},
+ {"name": "Jonathan", "role": "adult", "beard": "dark"},
+ {"name": "Gabriela", "role": "adult", "hair": "long"},
+ {"name": "William", "role": "kid"},
+ {"name": "Isabella", "role": "kid", "hair": "long"},
+ {"name": "Katelyn", "role": "kid"},
+ {"name": "Juliana", "role": "kid", "hair": "long"},
+ {"name": "Jo", "role": "kid"},
+ {"name": "Wyatt", "role": "kid"}]}
