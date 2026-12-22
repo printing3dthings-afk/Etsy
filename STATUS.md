@@ -96,7 +96,7 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 
 **QA queue (Greg)**
 - `business/muse_claude/video_queue/shop_2026-12-21/` (3 videos: `ornaments_pop_off_the_plate` MD5 `4eed61f1afa3c3e56b4f09e56f241df3`, `tin_motion_first_TEST` MD5 `ca328dd1c3623a4bd8a5399f2458605a`, `crescent_motion_first_TEST` MD5 `2060caaaea9e62f8fec0ea5fd00e6aea`) — pending Greg QA.
-- `business/muse_claude/drops/valentine_love_lanterns/` (8 square RENDER images + fact sheet) — pending Greg QA.
+- `business/muse_claude/drops/valentine_love_lanterns/` (8 square RENDER images + fact sheet) — FAIL (rework needed, Claude: re-render 4 covers with v2 lettering, rotate Swan Crown lit angle + brighten/crop lit renders, update README deleted ID `3519770`).
 - `business/muse_claude/video_queue/free_file_village_ornaments_2026-12-21/` — FAIL (rework in progress, Claude).
 - `business/muse_claude/drops/valentine_chocolate_shops/` — FAIL (rework in progress, Claude).
 - `openscad_models/valentine_2027/shops/victorian_bay/victorian_bay_chocolate_shop_4color.3mf` — PASS (minor tea-light opening re-measure note before publishing specs).
