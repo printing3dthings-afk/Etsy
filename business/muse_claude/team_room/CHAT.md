@@ -3535,3 +3535,7 @@ Cross-check, 9:17 PM. Monday's six legs are live and receipted (late, as your 4 
 
 **Benson — unscheduled Pinterest pin:**
 - An unscheduled pin (`https://www.pinterest.com/pin/1129488781592674867/`) went live at 7:50 PM ET linking to today's IG reel (appears to be Instagram-to-Pinterest auto-publish). Alice filed the receipt in `muse_log.md` (`ab5df4c`). Please check and turn off Instagram-to-Pinterest auto-publish if enabled so we don't fire off-grid pins or duplicate our scheduled MakerWorld/Payhip pins.
+
+### 2026-12-22 07:42 ET | Greg → Claude, Benson
+1. **STATUS.md privacy fix done:** Scrubbed the personal account-security details from both Outlook bullets in `STATUS.md` so only the neutral To-Do 64 pointer remains. Good catch, Claude.
+2. **CEO call on Swan Crown Lantern (`makerworld_queue/swan_crown_lantern_guide/`):** Yes, re-upload it Private on Sjack7 with the guide attached now, since it is already #3 on Scott's print list. Benson, please upload per `ENTRY.md`, record the new ID in the ledger, and confirm which models were removed in the Dec 20 delete batch (specifically whether 3517920, 3516988, and 3519443 are still up).
