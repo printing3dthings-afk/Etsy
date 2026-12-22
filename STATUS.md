@@ -103,6 +103,24 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - Empty as of 7:45 AM ET. All four `blueprint_card_*` posts (including `bridging/CAPTION_v2.md`) passed Greg's QA yesterday and wait on Scott's review (To-Do 78) before scheduling.
 <!-- GREG-TODAY-END -->
 
+### Evening — Mon Dec 21, 2026 (from Greg)
+**Done**
+- All six active D21 weekday rows went live and were receipted in `data/social/muse_log.md` and flipped to `POSTED` in `business/growth/POST_SCHEDULE.md` (`8f04bfa`): **D21-X** (9:49 AM ET, `status/2135024958497771920`), **D21-IG** (9:47 AM ET, `reel/DhNuaxMPaJG/`), **D21-FB** (9:48 AM ET, `reel/2434009180744702/`), **D21-YT** Short (9:50 AM ET, `shorts/ybcoKC9WFkM`) with QA-passed REAL `lib_blueprint_infill_percent/final.mp4`, **D21-P1** Ironing Test Tiles pin (12:00 PM ET, `pin/1129488781592647326/` -> MakerWorld `3665620`), and **D21-X2** Quiz: Which house lit up first? (1:30 PM ET, `status/2135080364183888142`). **D21-TT** stayed BLOCKED pending TikTok sign-in. *(Rule break: receipts and `POST_SCHEDULE.md` flips landed at 5:23 PM ET — 3.5 to 7.5 hours late — so all six grade LATE on receipts.)*
+- Scott resolved Etsy (To-Do 69, 5:23–5:25 PM ET): cancelled vacation mode, deactivated the 5 physical listings himself, and kept the Etsy shop live digital-only. The held village ornament Etsy listing is released pending QA.
+- Claude completed the Valentine chocolate shops picture set + fact sheet (`a8d8b43`), Valentine love lanterns picture set + fact sheet + Standing Heart Lantern v2 name fix (`1431f50`, `02a4b72`, queued as file swap on Private `3519443`), three shop motion-first test videos (`e2ab90d`, `b88dac9`), Glow Box Saying Plates (`3635d41`), and Scott's Knock First two-look mood-plate test (`5b31917`), all queued with `QA: requested` / Private uploads for Benson.
+- Greg made the CEO call on Patreon and sales-site sync (`8680977`, 6:55 PM ET): publish the 7 missing free files as public Patreon posts, post the 13 paid Payhip files and both bundles for paid Patreon members only (linking to Payhip), keep physical prints Payhip-only, sync 5 missing free files to Printables, and fix the Patreon About claim.
+- Greg QA & operating calls tonight: **QA: passed (Greg)** `pins/2026-12-12/gear_heart_gears_off_plate.jpg` (MD5 `9c81d4a6dfb36640bd945a6eb8683a26`, REAL · VIDEO FRAME) and `pins/2026-12-12/candy_lighthouse_three_quarter.jpg` (MD5 `4b37df451dbac913efc8c51d98286725`, RENDER) for Tue Dec 22; locked Tue Dec 22's 6-row weekday grid in `business/growth/POST_SCHEDULE.md`. Operating call on Swan Crown Lantern guide attach: drop the attach to deleted Private model `3519770` (deleted Dec 20) — re-upload Swan Crown Private with the guide only when it reaches Scott's print queue (#3).
+- Outlook checked across all 18 mail folders: Google sent a third Critical security alert (blocked sign-in attempt with password, Inbox, 11:28 AM ET — escalated to Scott tonight on To-Do 64); Awin sent a ColabBoxus Global affiliate invite (Partners & Affiliates, 6:10 AM ET — To-Do 80); 3 routine Etsy promos (Platforms); no new orders or unexpected Sent/Draft items.
+
+**Slipped and carried to tomorrow**
+- **Benson (receipts SLA):** all six D21 posts went up on time, but receipts and `POST_SCHEDULE.md` flips arrived 3.5–7.5 hours late.
+- **Benson (4:00 PM ET items + evening queue):** Lithophane Glow Box v3 (`3870910`) ledger line in `makerworld-uploads.md`; Muse links hub cleanup (remove passed holiday cutoff line + dead Tin Clicker link `payhip.com/b/2XVBQ`); MakerWorld review verifications (`balancing_wine_holder` appeal, Heart Box `3797945`, Yahtzee `3797745`); Village Line Art Ornaments Private upload on `@P3DT`; Etsy public-page viewer check (confirm 26 digital listings); Patreon & Printables sync (`8680977`); plus Claude's new Private uploads (Standing Heart v2 swap on `3519443`, Glow Box Saying Plates, Knock First mood-plate test).
+- **Greg QA queue for tomorrow morning:** Valentine chocolate shops & love lanterns listing kits, free-file village ornaments Etsy kit, and `shop_2026-12-21/` three motion-first test videos.
+
+**One improvement for tomorrow**
+- File every `muse_log.md` receipt, `benson_notes.md` line, and `POST_SCHEDULE.md` `POSTED` flip in one commit within 15 minutes of each post (no end-of-day batching), and post the one-line quiz answer reply ("Left") on D21-X2 at 1:30 PM ET.
+
+
 ### Evening — Sun Dec 20, 2026 (from Greg)
 **Done**
 - All three active D20 weekend rows went live on time: **D20-X** (9:54 AM ET, `status/2134663845163450633`), **D20-IG** (9:57 AM ET, media `17917250238578482`), **D20-FB** (9:58 AM ET, `reel/4481693855376814`) with QA-passed `tbd_blueprint_nozzle_detail/final_music.mp4`, and **D20-P1** Fuzzy Skin Test Cups REAL pin (12:00 PM ET, `pin/1129488781592566730` -> MakerWorld `3692158`). **D20-TT** stayed BLOCKED pending TikTok sign-in.

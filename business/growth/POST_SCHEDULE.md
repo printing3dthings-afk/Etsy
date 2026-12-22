@@ -1878,3 +1878,47 @@ Three gingerbread houses, three battery LED tea lights. Which one lit up first: 
 ```
 
 Rules for every D21 row: feed check for duplicates first; file the receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+
+## Tue Dec 22, 2026 (locked)
+
+Carried from Mon Dec 21: none (all six active D21 rows posted; receipts filed in `data/social/muse_log.md`). Weekday grid: 5 rows + YouTube Short at 10:45 AM + TikTok BLOCKED line.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D22-X | 10:00 AM | 10:30 AM | X | Gear Heart — 15 gears, one knob (REAL · EDITED), `business/muse_claude/video_queue/series_2026-12-13/gear_heart_one_turn/final_v2.mp4` (MD5 `eb2e6cc13f56aace50c7599a3283db75`). Opens on the finished 15-gear heart turning from one knob. Caption "D22 Gear Heart X" below (`#3DPrinting` only). | QA: passed (Greg), REAL · EDITED; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D22-IG | 10:15 AM | 10:45 AM | Instagram | Same video (`series_2026-12-13/gear_heart_one_turn/final_v2.mp4`, MD5 `eb2e6cc13f56aace50c7599a3283db75`). Caption: verbatim from `business/muse_claude/video_queue/series_2026-12-13/gear_heart_one_turn/CAPTION.md` (no link). | same | same | Benson | LOCKED |  |  |
+| D22-FB | 10:30 AM | 11:00 AM | Facebook | Same video (`series_2026-12-13/gear_heart_one_turn/final_v2.mp4`, MD5 `eb2e6cc13f56aace50c7599a3283db75`; no remaining unposted Versus backlog reel — `tbd_versus_grid_vs_lightning` posted Thu Dec 17). Caption: verbatim from `series_2026-12-13/gear_heart_one_turn/CAPTION.md`. | same | same | Benson | LOCKED |  |  |
+| D22-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same video (`series_2026-12-13/gear_heart_one_turn/final_v2.mp4`, MD5 `eb2e6cc13f56aace50c7599a3283db75`). Title "D22 Gear Heart YouTube" below; description verbatim from `series_2026-12-13/gear_heart_one_turn/CAPTION.md`. Not made for kids. Duplicate check on the channel first. | same | same; Scott, Dec 14 (YouTube back on) | Benson | LOCKED |  |  |
+| D22-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-12/gear_heart_gears_off_plate.jpg` (MD5 `9c81d4a6dfb36640bd945a6eb8683a26`, REAL · VIDEO FRAME chip). Title and description verbatim from `business/muse_claude/pins/2026-12-12/PINS.md` ("15 Gears Off One Plate, 3D Printed Gear Heart"). Destination: `https://makerworld.com/en/models/3665396?utm_source=pinterest&utm_medium=social&utm_campaign=makers-blueprint&utm_content=pin`. | QA: passed (Greg), REAL · VIDEO FRAME; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D22-X2 | 1:30 PM | 2:00 PM | X | Candy Lighthouse spiral candy dispenser (RENDER), `business/muse_claude/pins/2026-12-12/candy_lighthouse_three_quarter.jpg` (MD5 `4b37df451dbac913efc8c51d98286725`, RENDER chip). Opens on the finished lighthouse candy dispenser. Caption "D22 Candy Lighthouse X" below (`#3DPrinting` only). Also post the one-line answer reply (`Left house lit up first — battery LED tea light.`) on yesterday's D21-X2 quiz (`https://x.com/Onbrandcraftz/status/2135080364183888142`). | QA: passed (Greg), RENDER; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D22-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
+
+**D22 Gear Heart X:**
+
+```
+15 gears, one knob. A REAL video of our own print.
+
+Prints flat on two plates, no supports. Free file on MakerWorld (model 3665396).
+
+One color or two?
+
+#3DPrinting
+```
+
+**D22 Gear Heart YouTube** title:
+
+```
+15 Gears Turning From One Knob (3D Printed Gear Heart) #shorts
+```
+
+**D22 Candy Lighthouse X:**
+
+```
+A 3D printed lighthouse candy dispenser with a spiral slide down to the base — about 255 mm tall. Free file on MakerWorld: https://makerworld.com/en/models/3605973?utm_source=x&utm_medium=social&utm_campaign=makers-blueprint&utm_content=post
+
+This image is a render of the design, not a photo.
+
+#3DPrinting
+```
+
+Rules for every D22 row: feed check for duplicates first; file the receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
