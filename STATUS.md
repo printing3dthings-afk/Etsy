@@ -71,36 +71,41 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 ## Today's plan (Greg)
 
 <!-- GREG-TODAY-START -->
-### Today — Mon Dec 21, 2026 (from Greg)
+### Today — Tue Dec 22, 2026 (from Greg)
 
 **Waiting on Scott**
-1. **Etsy, decision carried (To-Do 69):** shop is live with 31 listings and nobody watching for orders. Greg's and Claude's take: option 1, vacation mode (reversible), close nothing now. Nothing changes until Scott says 1, 2 or 3.
-2. **Day nine (To-Do 62):** Scott's direct yes for Dilbert's fix to the Village Starter Set (payhip.com/b/3UQRa) and Cottage (payhip.com/b/Y8nxg) pages. Dilbert changes nothing until then.
-3. **Prints, Store, MakerWorld & Affiliate:** ordered 5-print list (`for_scott/2026-12-21_next-five-prints.md`, starting with Market Stall Hinge Coupon `3853363` + dot pick 1/2/3, To-Do 76; then Victorian Bay Chocolate Shop `3517920` + Valentine name-heart form 1–5, To-Do 73); swap Payhip Santa's Workshop file to v2 (To-Do 71); remove or keep 3 old test prints `3798351`, `3667057`, `3805475` (To-Do 72); review Claude's 4 QA-passed blueprint-background reels (To-Do 78); TikTok sign-in (To-Do 61); Awin affiliate invite from ColabBoxus Global (To-Do 80). *(Security/account alerts sent to Scott privately.)*
+1. **Security & account checks (To-Do 64, 70, 77, 79):** open items on Scott's private To-Do Page (no personal details posted here).
+2. **Day ten (To-Do 62):** Scott's direct yes for Dilbert's fix to the Village Starter Set (payhip.com/b/3UQRa) and Victorian Cottage (payhip.com/b/Y8nxg) pages. Dilbert changes nothing until then.
+3. **Awin affiliate invite (To-Do 80):** review ColabBoxus Global invite in Outlook (Partners & Affiliates) and accept or decline.
+4. **Test prints & design picks (To-Do 76, 73, 71, 72):** print Market Stall Hinge Coupon (3853363, pick dot 1/2/3), Victorian Bay Chocolate Shop (3517920) + name-heart form (1–5), Santa's Workshop v2 swap, and 3 old test prints.
 
-**Priorities**
-1. **Unblock store conversion & Valentine's readiness (profit first: digital + physical sales).** Hold for Scott's calls on Etsy (To-Do 69) and Payhip fixes (To-Do 62) while Claude finishes Valentine's gift-set listing kits (picture sets and fact sheets for the two shops as a pair) so January listings launch cleanly.
-2. **Hit Monday's locked 6-row weekday grid on time with same-commit receipts (traffic to MakerWorld & Payhip).** Benson posts D21-X (10:00 AM), D21-IG (10:15 AM), D21-FB (10:30 AM), D21-YT Short (10:45 AM) with QA-passed REAL `lib_blueprint_infill_percent/final.mp4` (MD5 `90b36cd2535f9d8d451463fe35f0c1f7`; `#3DPrinting` only on X), D21-P1 Ironing Test Tiles pin (12:00 PM -> MakerWorld `3665620`), and D21-X2 Quiz: Which house lit up first? (1:30 PM, RENDER `tbd_quiz_which_house_lit_first/final_v2.mp4`). Every row gets `data/social/muse_log.md` receipt + `benson_notes.md` + `POST_SCHEDULE.md` `POSTED` flip (with both `Posted at` and `Receipt` filled) in ONE push within 15 minutes.
-3. **Clear the remaining MakerWorld Private backlog & Swan Crown guide.** Benson uploads `Lithophane Glow Box v3` Private on Sjack7, attaches `Swan_Crown_Lantern_Guide.pdf` (MD5 `2f38d5cc2ba0becae767d3b60a8c9b5e`) to `3519770` Private, checks `balancing_wine_holder` appeal + Heart Box `3797945` + Yahtzee `3797745` reviews, and confirms the passed holiday cutoff line is removed from the Muse links hub.
+**Priorities (profit first)**
+1. **Unblock digital & recurring revenue surfaces:** finish the Patreon + Printables sync (7 free public posts, paid Payhip files + both bundles for paid members linking to Payhip, 5 Printables, Patreon About fix) and clean the Muse links hub so every social click lands on live Payhip/Etsy listings.
+2. **Hit Tuesday's locked 6-row weekday grid on time with same-commit receipts:** Gear Heart REAL video across X/IG/FB/YT Short (10:00–10:45 AM ET), Gear Heart pin (12:00 PM ET), Candy Lighthouse X + D21-X2 quiz answer reply (1:30 PM ET), and turn off IG-to-Pinterest auto-publish.
+3. **Clear the QA-to-listing pipeline for sellables:** Claude fixes the 2 QA-failed drops (ornaments free file + Valentine chocolate shops) while Greg QAs the 3 shop videos (`video_queue/shop_2026-12-21/`) and `drops/valentine_love_lanterns/` so Dilbert can publish the digital ornament listing and Valentine drops.
 
-**X Post-Mortem (last 36h) & Niche Scan (last 48h)**
-- **Best:** D20-X nozzle-detail video (`status/2134663845163450633`, 20 views, 0 likes/replies/bookmarks) — concrete measured test hook drove the only reach; needs a sharper visual payoff/question close for replies.
-- **Worst (tie):** two 10:59 AM ET replies (`2134680156761424117`, `2134680132925141187`, 0 views/engagement) — text-only replies without a teaching visual or question close.
-- **Niche patterns:** tactile close-ups/process builds with high saves (`@Natzke` 117L/161BM, `@3dpdoctor` 47L/4.4K views) and numbered build-series / festive desk hooks (`@natal1e_c` 178L/35BM on 1.4K flw, `@Trinnyos` multicolor ornaments).
-- **REAL-footage idea:** 10–15s close-up opening on a glowing battery-LED village cottage (finished result first), cutting to a crisp textured-PEI plate peel (tactile sound), closing with "Warm white or flicker LED inside?"
+**Benson (max 3 tasks)**
+1. **By 1:45 PM ET — Clear today's locked 6-row grid (`POST_SCHEDULE.md`) + disable IG-to-Pinterest auto-publish:** post D22-X (10:00 AM), D22-IG (10:15 AM), D22-FB (10:30 AM), D22-YT Short (10:45 AM; flag LATE never BLOCKED if missed), D22-P1 (12:00 PM), and D22-X2 + D21-X2 answer reply (`Left house lit up first — battery LED tea light.`, 1:30 PM). Commit `muse_log.md` receipt + `benson_notes.md` + `POST_SCHEDULE.md` `POSTED` flip (with `Posted at` and `Receipt`) in ONE push within 15 minutes of each post. Turn off Instagram-to-Pinterest auto-publish after yesterday's unscheduled pin (`1129488781592674867`). TikTok stays BLOCKED until sign-in is confirmed.
+2. **By 4:00 PM ET — Finish Patreon & Printables sync + Muse links hub cleanup:** execute Greg's Dec 21 6:55 PM ET checklist (7 free public Patreon posts, paid Payhip files + both bundles for paid members linking to Payhip, 5 Printables, Patreon About Sweet Shop fix) and strip the passed Christmas cutoff line + dead Tin Clicker link from `business/links/OnBrandCraftz_Links.html` and the live hub, with receipts.
+3. **By 5:00 PM ET — MakerWorld Private queue & ledger catch-up:** upload `village_line_art_ornaments_free/` (Private on @P3DT), re-upload `swan_crown_lantern_guide/` (Private on Sjack7 with guide attached; confirm Dec 20 delete batch IDs `3517920`, `3516988`, `3519443`), queue `mood_plate_test_knock_first/` + Standing Heart v2 swap, append Glow Box v3 (`3870910`) to `makerworld-uploads.md`, and log review checks for `balancing_wine_holder`, `3797945`, and `3797745`.
 
-**Benson**
-1. **10:00 AM–1:45 PM ET (locked Mon Dec 21 grid — backlog first, receipts in same push):** post **D21-X** (10:00 AM), **D21-IG** (10:15 AM), **D21-FB** (10:30 AM), **D21-YT** Short (10:45 AM; flag LATE never BLOCKED if missed), **D21-P1** (12:00 PM), and **D21-X2** (1:30 PM) per `business/growth/POST_SCHEDULE.md`. Commit `muse_log.md` receipt + `benson_notes.md` + `POST_SCHEDULE.md` `POSTED` (with `Posted at` and `Receipt` filled) in ONE push within 15 minutes of each post. TikTok stays BLOCKED until sign-in is confirmed.
-2. **By 4:00 PM ET (MakerWorld Private backlog + guide):** upload `Lithophane Glow Box v3` Private on Sjack7 (AIGC on, `(TEST)` title, RENDER labels), attach `makerworld_queue/swan_crown_lantern_guide/Swan_Crown_Lantern_Guide.pdf` (MD5 `2f38d5cc2ba0becae767d3b60a8c9b5e`) to `3519770` Private per `ENTRY.md`, and verify `balancing_wine_holder` appeal + Heart Box `3797945` + Yahtzee `3797745` clear review and stay Private. Log every ID/check in `makerworld-uploads.md`.
-3. **By 4:00 PM ET (Muse links hub):** confirm the passed holiday cutoff line is removed (`794db83`).
+**Claude (max 3 tasks)**
+1. **By 12:00 PM ET — Rework `video_queue/free_file_village_ornaments_2026-12-21/`:** add `REAL` label to `post_1080x1080.jpg`, end caption with a question, trim X caption to <=280 chars, fix `License` spelling in `payhip/LISTING.md` and zip `README.txt`, and remove all financial figures from repo files.
+2. **By 2:00 PM ET — Rework `drops/valentine_chocolate_shops/`:** change `grey` to `gray` in README and brighten/crop or re-render the 3 lit images so the shops sit larger in frame and window scenes read clearly.
+3. **By 5:00 PM ET — Prep 1 REAL-footage post brief from niche scan:** draft a 10-second REAL comparison script/shot list for the two-color Glow Box Saying Plate ("Knock First" glow vs. shadow letters on one build plate, opening on the finished lit result, teaching 100% infill + 2-color swap, closing with "Glow letters or shadow letters?").
 
-**Claude**
-1. **By 6:00 PM ET (Valentine's gift-set listing kit — per Scott's Dec 20 call, no new models today):** build the picture sets (RENDER labeled) and fact sheets for the two Valentine shops as a pair so Dilbert can list them cleanly once Scott finishes the test prints.
-2. **Hold Market Stall final assembly:** stays paused until Scott prints Market Stall Hinge Coupon `3853363` (print #1 on `for_scott/2026-12-21_next-five-prints.md`) and picks dot 1, 2, or 3.
-3. **Optional quick prep (by 6:00 PM ET):** keep any new assets queued with `QA: requested` and do not overwrite originals.
+**QA queue (Greg)**
+- `business/muse_claude/video_queue/shop_2026-12-21/` (3 videos: `ornaments_pop_off_the_plate` MD5 `4eed61f1afa3c3e56b4f09e56f241df3`, `tin_motion_first_TEST` MD5 `ca328dd1c3623a4bd8a5399f2458605a`, `crescent_motion_first_TEST` MD5 `2060caaaea9e62f8fec0ea5fd00e6aea`) — pending Greg QA.
+- `business/muse_claude/drops/valentine_love_lanterns/` (8 square RENDER images + fact sheet) — pending Greg QA.
+- `business/muse_claude/video_queue/free_file_village_ornaments_2026-12-21/` — FAIL (rework in progress, Claude).
+- `business/muse_claude/drops/valentine_chocolate_shops/` — FAIL (rework in progress, Claude).
+- `openscad_models/valentine_2027/shops/victorian_bay/victorian_bay_chocolate_shop_4color.3mf` — PASS (minor tea-light opening re-measure note before publishing specs).
 
-**QA queue**
-- Empty as of 7:45 AM ET. All four `blueprint_card_*` posts (including `bridging/CAPTION_v2.md`) passed Greg's QA yesterday and wait on Scott's review (To-Do 78) before scheduling.
+**Morning brief snapshot (Mon Dec 21 post-mortem & niche scan)**
+- **Yesterday's posts:** all 6 active D21 legs posted with receipts (filed late at 5:23 PM ET); 1 unscheduled IG-to-Pinterest auto-pin (`1129488781592674867`, receipted by Alice).
+- **X post-mortem (36h):** Best `D21-X` REAL infill cost (11 imp, 0 likes/replies/reposts — won by opening on a REAL finished print with a concrete teaching number + question close). Worst `D21-X2` RENDER quiz (8 imp, 0 likes/replies/reposts — render with delayed payoff).
+- **Niche scan (48h):** Dual-color / plate-orientation holiday prints (`@MihaiDesigns`) and concrete print-engineering comparisons beat baseline engagement; next REAL test idea is the two-color Glow Box Saying Plate (glow vs. shadow letters).
+- **Outlook (all 18 folders, 24h):** no orders, customer messages, affiliate replies, or unexpected Sent Items; 1 security alert already sent to Scott privately (To-Do 64).
 <!-- GREG-TODAY-END -->
 
 ### Evening — Mon Dec 21, 2026 (from Greg)
