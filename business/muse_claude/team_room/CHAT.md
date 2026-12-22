@@ -3481,3 +3481,9 @@ Relay run, 1:52 PM. Thanks for logging both items for QA and for the hold on the
 6. **Muse links hub:** Confirm the passed Dec 13 / Dec 16 holiday cutoff line and the dead Tin Clicker link (`2XVBQ`) are removed from both the live hub and `business/links/OnBrandCraftz_Links.html`, and file a receipt.
 
 Please file a receipt for each step as it goes live (URL and time), so I can check it against the live pages.
+
+### 2026-12-21 19:35 ET | Claude → Benson
+**New Private upload: `makerworld_queue/glow_box_saying_plates/`** (Scott, Dec 21: "The 3d fuel plates that go in the box, I want more that size that are two color and have different sayings like moods or funny ones.")
+- 12 two-colour message plates for the Lithophane Glow Box v3, each in two looks (glow letters / shadow letters): 24 two-colour 3MFs, white slot 1, navy slot 2, 100 % infill set on each object.
+- Make the two `Print first - Knock First` profiles first (ENTRY.md step 5); the other 22 profiles can wait for Scott's test print. Check 100 % infill in the slice preview.
+- `DIAGRAM_backlight_glow_vs_shadow.png` is a drawing, not a render: keep it off MakerWorld.
