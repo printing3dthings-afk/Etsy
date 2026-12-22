@@ -58,7 +58,7 @@ def shop_image(key, kind):
     return Image.open(SHOPS / folder / "images" / f"{stem}_{kind}.png").convert("RGB")
 
 
-def lit_tile(key, box, wall=True):
+def lit_tile(key, box, wall=True, folder=None, enclosed=False, ground=None):
     """A shop's night render for the listing (2026-12-22, after Greg's QA: the first lit
     pictures were dark, small and grainy). renders/<key>_night.png is night_render.py at 512
     samples and 1400 px from the front quarter. Here its noise is taken out, the exposure is
@@ -66,7 +66,7 @@ def lit_tile(key, box, wall=True):
     `box`. The boxes are set by hand on the render: finding the building from its lit pixels
     cut the Box shop's unlit lid off."""
     import cv2
-    bgr = cv2.imread(str(HERE / "renders" / f"{key}_night.png"))
+    bgr = cv2.imread(str((folder or HERE / "renders") / f"{key}_night.png"))
     bgr = cv2.fastNlMeansDenoisingColored(bgr, None, 6, 10, 7, 21)
     a = bgr[:, :, ::-1].astype(float) / 255
     out = ((1 - np.exp(-a * 3.4)) * 255).astype("uint8")
@@ -74,10 +74,13 @@ def lit_tile(key, box, wall=True):
         # the back wall is one flat colour in the render; where it reaches the top of the frame,
         # paint it out, so two shops can stand side by side with no seam between their backdrops
         flat = (np.abs(bgr.astype(int) - bgr[8, 8].astype(int)).max(axis=2) <= 3).astype("uint8")
-        n, lab = cv2.connectedComponents(flat)
-        keep = np.isin(lab, np.unique(lab[0][flat[0] > 0])).astype("float32")
+        n, lab, stats, _ = cv2.connectedComponentsWithStats(flat)
+        ids = set(np.unique(lab[0][flat[0] > 0]).tolist())
+        if enclosed:      # wall seen through an opening in the piece (the swans' heart): no path to the top
+            ids |= {i for i in range(1, n) if stats[i, cv2.CC_STAT_AREA] >= 1500}
+        keep = np.isin(lab, sorted(ids)).astype("float32")
         keep = cv2.GaussianBlur(cv2.dilate(keep, np.ones((5, 5), np.uint8)), (0, 0), 1.5)[:, :, None]
-        out = (out * (1 - keep) + np.array(NIGHT) * keep).astype("uint8")
+        out = (out * (1 - keep) + np.array(ground or NIGHT) * keep).astype("uint8")
     return Image.fromarray(out).crop(box)
 
 
@@ -85,14 +88,26 @@ LIT_SQUARE = {"bay": (110, 50, 1290, 1230), "box": (80, 0, 1400, 1320)}     # on
 LIT_HALF = {"bay": (300, 40, 1100, 1260), "box": (190, 110, 1330, 1330)}       # the pair, side by side
 
 
-def lit_pair():
-    """Both shops lit, standing on one line, with the renders' back walls painted out so the
-    two backdrops don't meet in a seam. Their sizes keep the real shops' proportion."""
-    im = Image.new("RGB", (S, S), NIGHT)
-    for k, key in enumerate(("bay", "box")):
-        t = lit_tile(key, LIT_HALF[key], wall=False)
-        t = t.resize((S // 2, round(t.height * (S // 2) / t.width)), Image.LANCZOS)
-        feather_paste(im, t, (k * (S // 2), 1540 - t.height), f=24)
+def floor_colour(key, folder=None):
+    """The night render's floor, lifted as lit_tile lifts it: the ground a pair can stand on."""
+    import cv2
+    px = cv2.imread(str((folder or HERE / "renders") / f"{key}_night.png"))[-8, 8, ::-1].astype(float) / 255
+    return tuple(int(v) for v in (1 - np.exp(-px * 3.4)) * 255)
+
+
+def lit_pair(keys=("bay", "box"), boxes=None, folder=None, widths=None, enclosed=False, on_floor=False):
+    """Two pieces lit, standing on one line, with the renders' back walls painted out so the
+    two backdrops don't meet in a seam. The shops keep their real proportion at half the
+    picture each; `widths` sets each tile's width where that would not (the lanterns' set)."""
+    # on_floor: the ground is the render's own floor colour, not NIGHT. With more room light
+    # (the lanterns) the floor is lighter than NIGHT and its edge would show.
+    ground = floor_colour(keys[0], folder) if on_floor else None
+    im = Image.new("RGB", (S, S), ground or NIGHT)
+    for k, key in enumerate(keys):
+        t = lit_tile(key, (boxes or LIT_HALF)[key], wall=False, folder=folder, enclosed=enclosed, ground=ground)
+        w = (widths or {}).get(key, S // 2)
+        t = t.resize((w, round(t.height * w / t.width)), Image.LANCZOS)
+        feather_paste(im, t, (k * (S // 2) + (S // 2 - w) // 2, 1540 - t.height), f=24)
     return im
 
 

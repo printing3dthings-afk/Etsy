@@ -48,7 +48,7 @@ bpy.ops.object.light_add(type="POINT", location=(0, 0, a["light_z"]))
 L = bpy.context.active_object; L.data.energy = a["energy"]; L.data.color = (1.0, 0.72, 0.42); L.data.shadow_soft_size = 6
 w = bpy.context.scene.world; w.use_nodes = True
 w.node_tree.nodes["Background"].inputs["Color"].default_value = (0.006, 0.008, 0.016, 1)
-w.node_tree.nodes["Background"].inputs["Strength"].default_value = 1.0
+w.node_tree.nodes["Background"].inputs["Strength"].default_value = a.get("fill", 1.0)
 az, el = math.radians(a["az"]), math.radians(a["el"])
 d = size * 2.15
 bpy.ops.object.camera_add(location=(d * math.cos(el) * math.sin(az), -d * math.cos(el) * math.cos(az), d * math.sin(el) + size * 0.25))
@@ -72,9 +72,11 @@ def main():
     ap.add_argument("--light-z", type=float, default=22); ap.add_argument("--energy", type=float, default=60000)
     ap.add_argument("--sss", type=float, default=1.5, help="subsurface scale, mm")
     ap.add_argument("--samples", type=int, default=96); ap.add_argument("--res", type=int, default=900)
+    ap.add_argument("--fill", type=float, default=1.0,
+                    help="room light, 1 = the dark room; raise it so unlit parts (a lid, a base) still show")
     a = ap.parse_args()
     args = dict(parts=[str(Path(p).resolve()) for p in a.parts], out=str(Path(a.out).resolve()), az=a.az, el=a.el,
-                light_z=a.light_z, energy=a.energy, sss=a.sss, samples=a.samples, res=a.res)
+                light_z=a.light_z, energy=a.energy, sss=a.sss, samples=a.samples, res=a.res, fill=a.fill)
     with tempfile.NamedTemporaryFile("w", suffix=".py", delete=False) as f:
         f.write(BLENDER_SCRIPT)
     r = subprocess.run(["blender", "-b", "--python", f.name, "--", json.dumps(args)], capture_output=True, text=True)
