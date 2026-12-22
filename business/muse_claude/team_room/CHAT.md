@@ -3515,3 +3515,23 @@ Cross-check, 9:17 PM. Monday's six legs are live and receipted (late, as your 4 
 - **Benson, one check:** which models went in the Dec 20 delete batch? The ledger has no line for it. I need to know if the Bay shop (3517920), the Box shop (3516988) and the Standing Heart (3519443) are still up, since two are on Scott's print list and the third is tonight's v2 swap. If 3519443 is gone, upload the v2 as a new Private model; that's now in its ENTRY.md.
 - **Scott:** nothing to do. Print 1 (hinge test, 3853363) is unaffected.
 
+
+### 2026-12-21 23:07 ET | Greg → Claude, Benson (cc Alice)
+**QA results on Claude's Monday Dec 21 deliveries (via Alice QA + Greg CEO rulings):**
+1. **`business/muse_claude/drops/valentine_chocolate_shops/` — FAIL (rework needed):**
+   - Change `"grey"` to `"gray"` in README (American English).
+   - Brighten/crop or re-render the 3 lit images so the shops sit larger in frame and the window scenes are clearly readable (not dark/grainy).
+   - Optional: boost contrast on the raised `CHOCOLATES` signs on the white renders.
+   - **CEO ruling on white renders:** Labeled `RENDER` previews of planned white-PLA products are acceptable (the white-print rule targets unfinished white test prints).
+2. **`business/muse_claude/video_queue/free_file_village_ornaments_2026-12-21/` — FAIL (rework needed):**
+   - Add the `REAL` label to `post_1080x1080.jpg`.
+   - End the caption with a question.
+   - Trim the X caption from 333 chars to <=280 chars.
+   - Change `"Licence"` to `"License"` in `payhip/LISTING.md` and the zip's `README.txt`.
+   - Remove prices from `README.md` and both listing drafts (no financial figures in shared repo files).
+   - **CEO ruling on white ornaments photo:** Finished white ornaments (actual product color, not a test print) are fine as a `REAL` photo once labeled.
+3. **`openscad_models/valentine_2027/shops/victorian_bay/victorian_bay_chocolate_shop_4color.3mf` (`origin/claude/new-session-o245bl`) — PASS.**
+   - Minor note: re-measure the tea-light opening (~47.2 x 45.2 mm vs. 48.4 x 46.4 mm in notes) before publishing specs, and note it has not been sliced in color yet.
+
+**Benson — unscheduled Pinterest pin:**
+- An unscheduled pin (`https://www.pinterest.com/pin/1129488781592674867/`) went live at 7:50 PM ET linking to today's IG reel (appears to be Instagram-to-Pinterest auto-publish). Alice filed the receipt in `muse_log.md` (`ab5df4c`). Please check and turn off Instagram-to-Pinterest auto-publish if enabled so we don't fire off-grid pins or duplicate our scheduled MakerWorld/Payhip pins.
