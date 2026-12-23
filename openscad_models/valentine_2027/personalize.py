@@ -20,8 +20,9 @@ hand. This does the whole order the same way every time and says PASS or FAIL:
 A buyer's names are customer data and the Etsy repo is public, so the order folder must be
 outside the repository. The tool refuses a folder inside it.
 
-Pieces: heart (the Standing Heart v2). The Swan Crown's names are wrapped round its plinth by
-its own build.sh and are not wired in here yet.
+Pieces: heart (the Standing Heart v2) and swan (the Swan Crown, 2026-12-23). The Swan Crown's
+names are built flat and wrapped round its plinth, as its own build.sh does; its lid and crown
+carry no names and go into the print file as the product's own committed parts.
 """
 import argparse
 import hashlib
@@ -41,28 +42,50 @@ sys.path.insert(0, str(HERE))
 # NW, the sizes and the two-line rule mirror standing_heart_lantern_v2.scad (names2d). MIN is
 # not a printability limit: it is the smallest letter size that has been built, sliced and read
 # ("Christopher & Elizabeth", 3.23 mm). Smaller has simply not been tested.
+#
+# per, dtwo, dpad, dper, omax, tat and tmax are the piece's own numbers in the same formulas:
+# the width a letter takes as a share of its size, the date's size under two-line names, the
+# date's fit, the largest one-line letters, the size under which a pair goes to two lines, and
+# the largest two-line letters.
 PIECES = {
     "heart": dict(key="standing_heart_v2", fixed=("frame", "glass", "art", "lip"), text="text",
                   # fontconfig offers two files for "Montserrat:style=ExtraBold" here; a character has
                   # to be in both, whichever OpenSCAD is handed
                   fonts=(ROOT / "assets" / "fonts" / "Montserrat-ExtraBold.ttf", ROOT / "fonts" / "Montserrat-Bold.ttf"),
-                  NW=42.0, MIN=3.2),
+                  NW=42.0, MIN=3.2, per=1.0, dtwo=3.2, dpad=8, dper=0.9, omax=6.0, tat=3.6, tmax=4.6,
+                  crop=(0.25, 0.60, 0.75, 0.95)),
+    # swan_crown_lantern_v2.scad (names2d): the Standing Heart v2's lettering on a wider band.
+    # The names are built flat (text_flat) and wrapped round the plinth; wrap = the flat part's
+    # name. Only the drum carries names, so only object 0 (check) is gated, sliced and looked
+    # at; the lid and crown are the product's own files. v1 (swan_crown/) is not offered: its
+    # serif names close up below about 5 mm (2026-12-23, as sliced).
+    "swan": dict(key="swan_crown_v2", fixed=("frame", "glass", "art", "lid", "crown", "crown_shown"), text="text",
+                 fonts=(ROOT / "assets" / "fonts" / "Montserrat-ExtraBold.ttf", ROOT / "fonts" / "Montserrat-Bold.ttf"),
+                 # MIN 4.0: at 3.3 mm ("Anne-Marie & Christopher-James") every check passed and the
+                 # picture did not read: the e's filled and an i read as an l
+                 NW=56.0, MIN=4.0, per=1.0, dtwo=3.0, dpad=8, dper=0.9, omax=5.6, tat=4.0, tmax=4.0,
+                 crop=(0.20, 0.62, 0.80, 0.97),
+                 wrap="text_flat", check=(0,)),
 }
 
 
-def layout(names, date, nw):
+def layout(names, date, nw, per=1.0, dtwo=3.2, dpad=8, dper=0.9, omax=6.0, tat=3.6, tmax=4.6):
     """The lines and letter sizes the .scad will produce, so a bad order stops before the build."""
-    one = min(6.0, nw / max(len(names), 1))
+    one = min(omax, nw / (max(len(names), 1) * per))
     amp = names.find("&")
-    two = amp >= 0 and one < 3.6
+    two = amp >= 0 and one < tat
     if two:
         n1, n2 = names[:amp + 1], names[amp + 2:]
-        size = min(4.6, nw / max(len(n1), len(n2)))
+        size = min(tmax, nw / (max(len(n1), len(n2)) * per))
         lines = [n1, n2]
     else:
         size, lines = one, [names]
-    dsize = min(3.2 if two else 3.8, (nw - 8) / (len(date) * 0.9))
+    dsize = min(dtwo if two else 3.8, (nw - dpad) / (len(date) * dper))
     return lines, size, dsize
+
+
+def piece_layout(P, names, date):
+    return layout(names, date, P["NW"], P["per"], P["dtwo"], P["dpad"], P["dper"], P["omax"], P["tat"], P["tmax"])
 
 
 def glyphs_missing(fonts, text):
@@ -113,12 +136,12 @@ def main():
             problems.append("not in the font: " + " ".join(miss))
     elif not re.fullmatch(r"[A-Za-z0-9 &.'/\-]+", names + date):
         problems.append("the font file is not here to check against, and these are not all plain letters and digits")
-    lines, size, dsize = layout(names, date, P["NW"])
+    lines, size, dsize = piece_layout(P, names, date)
     print(f"names: {' / '.join(lines)}   letters {size:.2f} mm   date {date} at {dsize:.2f} mm")
     if size < P["MIN"]:
         longest = max(len(x) for x in lines)
         problems.append(f"the letters would be {size:.2f} mm; the smallest size that has been sliced and read is "
-                        f"{P['MIN']} mm. The longest line is {longest} characters and {int(P['NW'] / P['MIN'])} fit. "
+                        f"{P['MIN']} mm. The longest line is {longest} characters and {int(P['NW'] / (P['MIN'] * P['per']))} fit. "
                         "Ask the buyer for a shorter form (first names, or initials).")
     if dsize < 2.6:
         problems.append(f"the date would be {dsize:.2f} mm; under 2.6 mm has not been tested")
@@ -139,39 +162,85 @@ def main():
 
     # ---- 2. the lettering: the shipping part, and the one sunk into the body for the weld ----
     t0 = time.time()
-    jobs = [subprocess.Popen(["openscad", *D, "-D", f'part="{P["text"]}"', "-o", str(out / f"{name}_{P['text']}.stl"), str(scad)],
-                             stdout=open(logs / "text.log", "w"), stderr=subprocess.STDOUT),
-            subprocess.Popen(["openscad", *D, "-D", f'part="{P["text"]}"', "-D", "EMB=0.05", "-o", str(logs / "u_text.stl"), str(scad)],
-                             stdout=open(logs / "u_text.log", "w"), stderr=subprocess.STDOUT)]
-    # the fixed parts sunk for the weld do not depend on the names: built once, kept in the
-    # product's own logs/ (not committed), reused by every order after
-    cache = src / "logs"
+    cache = src / "logs"     # not committed: the weld's fixed parts, built once and reused by every order
     cache.mkdir(exist_ok=True)
-    need = [p for p in P["fixed"] if not (cache / f"u_{p}.stl").exists()]
-    if need:
-        print(f"first order on this machine: building the fixed parts for the weld ({', '.join(need)}), about 15 minutes")
-        jobs += [subprocess.Popen(["openscad", "-D", f'part="{p}"', "-D", "EMB=0.05", "-o", str(cache / f"u_{p}.stl"), str(scad)],
-                                  stdout=open(cache / f"u_{p}.log", "w"), stderr=subprocess.STDOUT) for p in need]
+    ptxt = out / f"{name}_{P['text']}.stl"
+
+    def scad_job(part, dest, log, *more):
+        return subprocess.Popen(["openscad", *more, "-D", f'part="{part}"', "-o", str(dest), str(scad)],
+                                stdout=open(log, "w"), stderr=subprocess.STDOUT)
+
+    if P.get("wrap"):
+        # built flat once, then wrapped twice: cut back to touch the plinth (the shipping part),
+        # and left 0.03 into it (the weld). The radii and heights are build.sh's own line.
+        k = dict(re.findall(r"\b(RI|RP|ZA|ZN)=([\d.]+)", (src / "build.sh").read_text()))
+        flat, stamp = logs / "text_flat.stl", logs / "text_flat.key"
+        # the flat lettering takes 12 minutes: an order run again (after a failed check, say)
+        # keeps it if the names, the date and the sources are the same
+        libs = [scad, ROOT / "openscad_models" / "christmas_lanterns" / "lantern_scenes.scad"]
+        key = hashlib.sha256("\n".join([names, date, *[hashlib.sha256(f.read_bytes()).hexdigest() for f in libs]]).encode()).hexdigest()
+        jobs, text_logs = [], []
+        if not (flat.exists() and stamp.exists() and stamp.read_text().strip() == key):
+            stamp.unlink(missing_ok=True)
+            jobs, text_logs = [scad_job(P["wrap"], flat, logs / "text.log", *D)], [logs / "text.log"]
+        need = [x for x in ("o_glass.stl", "o_art_flat.stl") if not (cache / x).exists()]
+        if need:
+            print("first order on this machine: building the drum's glass and pond for the weld, about 13 minutes")
+        if "o_glass.stl" in need:
+            jobs.append(scad_job("glass", cache / "o_glass.stl", cache / "o_glass.log", "-D", "EMB=0.05"))
+        if "o_art_flat.stl" in need:
+            (cache / "o_art.stl").unlink(missing_ok=True)
+            jobs.append(scad_job("art_flat", cache / "o_art_flat.stl", cache / "o_art_flat.log"))
+    else:
+        jobs = [scad_job(P["text"], ptxt, logs / "text.log", *D),
+                scad_job(P["text"], logs / "u_text.stl", logs / "u_text.log", *D, "-D", "EMB=0.05")]
+        text_logs = [logs / "text.log", logs / "u_text.log"]
+        # the fixed parts sunk for the weld do not depend on the names
+        need = [x for x in P["fixed"] if not (cache / f"u_{x}.stl").exists()]
+        if need:
+            print(f"first order on this machine: building the fixed parts for the weld ({', '.join(need)}), about 15 minutes")
+            jobs += [scad_job(x, cache / f"u_{x}.stl", cache / f"u_{x}.log", "-D", "EMB=0.05") for x in need]
     codes = [j.wait() for j in jobs]
     if any(codes):
         sys.exit(f"FAIL: OpenSCAD stopped with an error. See {logs}/text.log")
-    for log in (logs / "text.log", logs / "u_text.log"):
+    for log in text_logs:
         bad = [line for line in log.read_text().splitlines() if "WARNING" in line or "ERROR" in line]
         if bad:
             sys.exit("FAIL: OpenSCAD warned while building the lettering:\n  " + "\n  ".join(bad[:5]))
+    for x in P["fixed"]:
+        shutil.copy(src / f"{name}_{x}.stl", out / f"{name}_{x}.stl")
+    pm = [sys.executable, TOOLS / "part_mesh.py"]
+    if P.get("wrap"):
+        stamp.write_text(key)
+        if not (cache / "o_art.stl").exists():
+            r = sh([*pm, "wrap", cache / "o_art_flat.stl", cache / "o_art.stl", "--radius", f"{float(k['RI']) + 0.03:.2f}",
+                    "--z", k["ZA"], "--step", "2.5"], cache / "o_art_wrap.txt")
+            if r.returncode:
+                sys.exit(f"FAIL: the pond did not wrap. See {cache}/o_art_wrap.txt")
+        rt = f"{float(k['RP']) - 0.03:.2f}"
+        r1 = sh([*pm, "wrap", flat, ptxt, "--radius", rt, "--z", k["ZN"], "--step", "1.0", "--minus", src / f"{name}_frame.stl"],
+                logs / "wrap.txt")
+        r2 = sh([*pm, "wrap", flat, logs / "u_text.stl", "--radius", rt, "--z", k["ZN"], "--step", "1.0"], logs / "u_wrap.txt")
+        if r1.returncode or r2.returncode or not ptxt.exists():
+            sys.exit(f"FAIL: the names did not wrap round the plinth. See {logs}/wrap.txt")
+        weld = [src / f"{name}_frame.stl", cache / "o_glass.stl", cache / "o_art.stl", logs / "u_text.stl"]
+    else:
+        weld = [*[cache / f"u_{x}.stl" for x in P["fixed"]], logs / "u_text.stl"]
     print(f"lettering built in {time.time() - t0:.0f} s")
-    for p in P["fixed"]:
-        shutil.copy(src / f"{name}_{p}.stl", out / f"{name}_{p}.stl")
     union = out / V["unions"][0]
-    r = sh([sys.executable, TOOLS / "part_mesh.py", "union", union, *[cache / f"u_{p}.stl" for p in P["fixed"]], logs / "u_text.stl"],
-           logs / "union.txt")
+    r = sh([*pm, "union", union, *weld], logs / "union.txt")
     if r.returncode or not union.exists():
         sys.exit(f"FAIL: the parts did not weld into one body. See {logs}/union.txt")
 
     # ---- 3. the product's own checks, on this order's files ---------------------------------
     from model_checks import run_checks
-    cfg = dict(label=V["label"], note=V["note"], objects=V["objects"], unions=V["unions"],
+    # the objects that carry names (all of a one-object piece; the Swan Crown's drum) are gated,
+    # sliced and checked; any others are the product's own files and go into the print file as is
+    keep = P.get("check") or tuple(range(len(V["objects"])))
+    cfg = dict(label=V["label"], note=V["note"], objects=[V["objects"][i] for i in keep],
+               unions=[V["unions"][i] for i in keep],
                source=f"order/{name}.3mf", gate_args=["--wall", "0.8"], work=str(logs / "work"))
+    whole = dict(cfg, objects=V["objects"])
     read = lambda f: (logs / f).read_text() if (logs / f).exists() else ""
     # parts and gate first: a failed gate ends the order there, without the eight minutes of
     # slicing and rendering that follow (the first order through this tool failed its gate)
@@ -180,7 +249,8 @@ def main():
         why = [line.strip() for line in (read("parts.txt") + read("gate.txt")).splitlines() if "FAIL" in line or "OPEN" in line]
         print("\nORDER FAIL at the first checks. Nothing goes to the buyer.\n  " + "\n  ".join(why[:8]) + f"\nLogs: {logs}")
         sys.exit(1)
-    run_checks(out, name, cfg, ["3mf", "fidelity", "fragility"])
+    run_checks(out, name, whole, ["3mf"])
+    run_checks(out, name, cfg, ["fidelity", "fragility"])
     flagged = re.search(r"flagged for review[^:]*:\s*(\d+)", read("fidelity.txt"))
     frag = re.search(r"FRAGILITY\s+(\d+) high.*?(\d+) watch", read("fragility.txt"))
     results = [
@@ -206,8 +276,9 @@ def main():
         if picture.exists():
             from PIL import Image
             im = Image.open(picture)
-            w, h = im.size      # the pedestal: the lower middle of the front view
-            im.crop((int(w * 0.25), int(h * 0.60), int(w * 0.75), int(h * 0.95))).resize((1600, 1120), Image.LANCZOS) \
+            w, h = im.size      # where the names are in the front view
+            x0, y0, x1, y1 = P["crop"]
+            im.crop((int(w * x0), int(h * y0), int(w * x1), int(h * y1))).resize((1600, 1120), Image.LANCZOS) \
               .save(out / "names_as_sliced_closeup.png")
         results.append(("as-sliced picture rendered", picture.exists()))
 

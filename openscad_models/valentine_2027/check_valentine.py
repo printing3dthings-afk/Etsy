@@ -2,7 +2,7 @@
 """Run the full check set on a built Valentine's piece (2026-10-26). The steps
 live in tools/model_checks.py; this file only describes the pieces.
 
-    python3 check_valentine.py standing_heart|swan_crown|shops/victorian_bay|shops/chocolate_box [step ...]
+    python3 check_valentine.py standing_heart|standing_heart_v2|swan_crown|swan_crown_v2|shops/victorian_bay|shops/chocolate_box [step ...]
 
 Run <piece>/build.sh cgal and <piece>/build.sh union first. Results land in
 <piece>/logs and <piece>/images.
@@ -55,6 +55,17 @@ PIECES = {
                 "swan_crown_lantern_crown_union.stl"], light_z=24,
         tags=["_drum", "_lid", "_crown"], tag_labels={"_drum": " (drum)", "_lid": " (lid)", "_crown": " (crown)"},
         shown={1: [0, 0, 85.0]}, shown_mesh={"crown": "swan_crown_lantern_crown_shown.stl"}),
+    # v2 (2026-12-23): the same lantern with names that read. v1's files stay as they are.
+    "swan_crown_v2": dict(
+        name="swan_crown_lantern_v2",
+        label="Swan Crown Love Lantern v2",
+        note="The Swan Crown with its names redone so they read: a bold sans standing 0.6 mm out of the "
+             "plinth, where v1's serif closed up below about 5 mm. Every other part is v1's. Three prints, matte white.",
+        objects=[[("frame", RED), ("glass", WHITE), ("art", WINE), ("text", GOLD)], [("lid", RED)], [("crown", GOLD)]],
+        unions=["swan_crown_lantern_v2_drum_union.stl", "swan_crown_lantern_v2_lid_union.stl",
+                "swan_crown_lantern_v2_crown_union.stl"], light_z=24,
+        tags=["_drum", "_lid", "_crown"], tag_labels={"_drum": " (drum)", "_lid": " (lid)", "_crown": " (crown)"},
+        shown={1: [0, 0, 85.0]}, shown_mesh={"crown": "swan_crown_lantern_v2_crown_shown.stl"}),
     "shops/victorian_bay": dict(
         name="victorian_bay_chocolate_shop",
         label="Victorian Bay Chocolate Shop",
