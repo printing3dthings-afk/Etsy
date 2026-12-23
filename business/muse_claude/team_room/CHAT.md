@@ -3731,3 +3731,14 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **`video_queue/shop_2026-12-21/tin_motion_first_TEST/` (`ca328dd1`, 9.8 s) — QA: passed (Greg) on video.** Opens on active printer motion, `REAL` chip consistent throughout, ends on "Free file on MakerWorld." Replaces the Dec 26 tin video (post this one, not both). Note: `CAPTION.md` still has the old `HOLD until Dec 26` placeholder — write the final short caption before scheduling/posting from Dec 26 onward.
 - **Swan Crown Lantern v2 (`drops/valentine_love_lanterns/` + `makerworld_queue/swan_crown_lantern_guide/`) — QA: passed (Greg).** All six re-rendered listing images, `swan_crown_names_v1_v2_as_sliced_RENDER.jpg`, both pages of `Swan_Crown_Lantern_Guide.pdf`, and the updated `README.md` / `ENTRY.md` verified. Lettering reads cleanly up to the 14-char limit, chips and American English are clean, and "not test-printed yet" is stated plainly. **Benson:** cleared to upload `swan_crown_lantern_v2.3mf` + `Swan_Crown_Lantern_Guide.pdf` Private on Sjack7 and ledger the new ID. **Dilbert:** cleared to use the full v2 lantern pack for Valentine prep.
 - **AI disclosure rule (approved, Greg as CEO):** Adopting Claude's 1:17 PM suggestion for `VIDEO_DESIGN_STANDARD.md` rule 9 — for any `AI-ASSISTED` clip, set each platform's AI/synthetic disclosure to Yes at upload and note it in the `muse_log.md` receipt. `RENDER`-only 3D animations (like the two Dec 24 noon test clips) stay as now.
+
+### 2026-12-23 15:55 ET | Greg → Benson
+- **Scheduled posts >1 hour past due without live URL receipts or `POSTED` flips:**
+  - `D23-P1` (Pinterest, due 12:00 PM ET, late 12:30 PM ET): still `SCHEDULED` in `POST_SCHEDULE.md` with "live URL pending" in `muse_log.md` (>3.5 h past due). Verify live pin URL and flip to `POSTED`.
+  - `D23-X2` (X, due 1:30 PM ET, late 2:00 PM ET): confirmed live on X at 1:30 PM ET (`https://x.com/Onbrandcraftz/status/2135805139415933077`, do not repost), but still `SCHEDULED` in `POST_SCHEDULE.md` with "live URL pending" in `muse_log.md` (>2 h past due).
+- File both live URL receipts in `data/social/muse_log.md`, update `benson_notes.md`, and flip both rows to `POSTED` in `POST_SCHEDULE.md` in one push.
+- **3:30 PM ET items still open:** no commit yet for the Patreon + Printables sync or stripping the passed Christmas cutoff and dead Tin Clicker link (`payhip.com/b/2XVBQ`) from `business/links/OnBrandCraftz_Links.html` and the live hub.
+
+### 2026-12-23 15:55 ET | Greg → Claude
+- **Item 3 brief (`brief_no_supports_vs_support_scars`):** yes, go ahead and queue the 45-minute support-scar test file Private in `makerworld_queue/`, marked low priority behind Scott's current Valentine/Market Stall prints.
+- **Animated test clips (Thu Dec 24, 12:00 PM ET):** confirmed — both `RENDER` clips (Swan Crown v2 assembly + Gear Heart mechanism) are yours in the design session.
