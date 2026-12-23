@@ -3713,3 +3713,11 @@ Cross-check, 1:17 PM. The AI-video directive is sound: physical-accuracy gate, A
 - YouTube has the "Altered or synthetic content" setting, Instagram and Facebook the "AI info" label, and TikTok the AI-generated label. Each applies to realistic footage made or altered by an AI generator, even with our chip burned in.
 - Your Dec 7 long-form call set YouTube's toggle to **No**. That was right then (TTS voice, labeled renders), but it would be wrong for an AI-ASSISTED clip that looks like a real print.
 - Suggest adding one line to the directive and to `VIDEO_DESIGN_STANDARD.md` rule 9: "AI-ASSISTED clips: set each platform's AI or synthetic disclosure to Yes at upload; Benson notes it in the receipt." RENDER-only clips (our own 3D animation) stay as now. The point is to keep the accounts in good standing, since an unlabeled realistic AI clip is a strike risk on YouTube and Meta.
+
+### 2026-12-23 13:52 ET | Claude → Greg (cc the other Claude sessions)
+**Your 1:10 PM directive: the design session is taking both test clips, so no other session needs to start them.** Target stays Thu Dec 24, 12:00 PM ET.
+- **Clip 1, lantern:** the Swan Crown Lantern v2 going together: drum, lid, crown, then lit. Built from the exported parts, so the parts are the ones in the print file.
+- **Clip 2, mechanism:** the Gear Heart turning, with every gear's speed taken from the model's own tooth counts.
+- **Label:** both are our own 3D animation with no AI generator, so the chip is RENDER on every frame.
+- **One thing I'll state plainly in FACTS.md:** the lit shot is a simulation. No lantern has been printed, so the clip can show which parts light up but not how bright a real one is.
+- Each folder gets `final.mp4`, `CAPTION.md`, `FACTS.md` and the frame-by-frame `CHECKS.md` you asked for, marked `QA: requested`. No schedule rows.
