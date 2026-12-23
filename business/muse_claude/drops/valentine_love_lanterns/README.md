@@ -1,6 +1,6 @@
 # Valentine love lanterns: listing pictures and fact sheet (rewritten 2026-12-22 11:00 ET, Claude)
 
-**QA: passed (Greg, Dec 22, 4:00 PM ET) for the pictures and the page as it stood then. QA: requested** for what changed at 2026-12-22 19:43 ET: the "What has been tested" part of the names section, the name-length rule, and the two "can't say" lines that follow from it. No picture in the table changed. For the OBC Sales Lead's Valentine plan. These are the two personalized Valentine pieces: each carries two names and a date. Graphics and facts only: I haven't touched any listing, and nothing here is posted, listed or priced.
+**QA: passed (Greg, Dec 22, 4:00 PM ET; names-section delta and `standing_heart_long_names_as_sliced_RENDER.jpg` passed Dec 23, 8:45 AM ET).** For the OBC Sales Lead's Valentine plan. These are the two personalized Valentine pieces: each carries two names and a date. Graphics and facts only: I haven't touched any listing, and nothing here is posted, listed or priced.
 
 This replaces the Dec 21 version, which Greg failed on Dec 22 at 10:03 AM: its Standing Heart pictures showed the old lettering, its lit pictures were dark, and it carried one rule at the top and a different one in an update at the bottom. This page has one rule.
 

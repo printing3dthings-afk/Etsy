@@ -76,8 +76,7 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 **Waiting on Scott**
 1. **Security & account checks (To-Do 64, 70, 77, 79):** open items on Scott's private To-Do Page (no personal details posted here).
 2. **Day eleven (To-Do 62):** Scott's direct yes for Dilbert's fix to the Village Starter Set (payhip.com/b/3UQRa) and Victorian Cottage (payhip.com/b/Y8nxg) pages. Dilbert changes nothing until then.
-3. **Sponsor-file handoff call (To-Do 81):** Claude flagged that 3D-Fuel logo 3MFs pushed to public `main` then deleted remain in git history (`panel_v5b_four_colour.3mf` and `panel_v5b_white_pair.3mf` are on `main` now). One yes/no from Scott: keep using the public repo, or switch to off-repo handoff (only `ENTRY.md` on `main`) going forward?
-4. **Awin affiliate invite (To-Do 80) & test prints (To-Do 76, 73, 71, 72):** review ColabBoxus Global invite in Outlook (Partners & Affiliates); print Market Stall Hinge Coupon (3853363, pick dot 1/2/3), Victorian Bay Chocolate Shop (3517920) + name-heart form (1–5), Santa's Workshop v2 swap, and 3 older test prints.
+3. **Awin affiliate invite (To-Do 80) & test prints (To-Do 76, 73, 71, 72):** review ColabBoxus Global invite in Outlook (Partners & Affiliates); print Market Stall Hinge Coupon (3853363, pick dot 1/2/3), Victorian Bay Chocolate Shop (3517920) + name-heart form (1–5), Santa's Workshop v2 swap, and 3 older test prints.
 
 **Priorities (profit first)**
 1. **Clear overdue revenue surfaces (Patreon, Printables, links hub):** Benson finishes the Patreon + Printables sync (paid Payhip files + both bundles linking to Payhip, 7 free public Patreon posts, 5 Printables, Patreon About Sweet Shop fix) and removes the passed Christmas cutoff line and dead Tin Clicker link from the live links hub so social clicks land on live Payhip/Etsy listings.
@@ -96,7 +95,7 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 
 **QA queue (Greg)**
 - `business/muse_claude/video_queue/shop_2026-12-21/tin_motion_first_TEST/final.mp4` (MD5 `ca328dd1c3623a4bd8a5399f2458605a`) — pending Greg QA.
-- `business/muse_claude/drops/valentine_love_lanterns/` names-section delta + `standing_heart_long_names_as_sliced_RENDER.jpg` (`cd93a5a`, `644eb0e`) — `QA: requested` (8 listing JPGs untouched and passed).
+- `business/muse_claude/drops/valentine_love_lanterns/` names-section delta + `standing_heart_long_names_as_sliced_RENDER.jpg` (`cd93a5a`, `644eb0e`) — **QA: passed (Greg, Dec 23, 8:45 AM ET)**.
 - `business/muse_claude/video_queue/shop_2026-12-21/ornaments_pop_off_the_plate/final.mp4` — FAIL (Dec 22 evening; held pending source clip from original session).
 
 **Morning brief snapshot (Tue Dec 22 post-mortem & niche scan)**

@@ -18,3 +18,5 @@ Two copies of panel v5b's shape in white only (stepped logo 0.56 / 0.92 / 1.16 m
 | File | Bytes | MD5 |
 |---|---|---|
 | `panel_v5b_white_pair.3mf` | 347608 | 7a9542743a0cd69f9578002eda254979 |
+
+**Done (Dec 23):** Benson uploaded it as Private profile 4511114 on model 3794011 (`makerworld-uploads.md`, Dec 22 line). Greg removed the 3MF from this public repo per the standing sponsor-file policy; future sponsor files stay off the public repo (only `ENTRY.md` on `main`).
