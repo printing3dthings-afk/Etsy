@@ -1,0 +1,63 @@
+{
+ "name": "gear_heart_mechanism",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "business/social/design_process/out/gear_heart/shots_anim/h_wide",
+   "start": 0,
+   "dur": 3.0,
+   "label": "RENDER",
+   "zoom": 1.15,
+   "focus_y": 0.5,
+   "sfx": [
+    0.0
+   ],
+   "texts": [
+    {
+     "t0": 0.9,
+     "t1": 3.0,
+     "text": "15 gears\none knob",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "business/social/design_process/out/gear_heart/shots_anim/h_close",
+   "start": 0,
+   "dur": 3.5,
+   "label": "RENDER",
+   "zoom": 1.0,
+   "focus_y": 0.5,
+   "sfx": [
+    0.0
+   ],
+   "texts": [
+    {
+     "t0": 0.3,
+     "t1": 3.5,
+     "text": "Each gear turns\nthe next one.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/design_process/out/gear_heart/shots_anim/h_wide",
+   "start": 6.5,
+   "dur": 2.5,
+   "label": "RENDER",
+   "zoom": 1.15,
+   "focus_y": 0.5,
+   "sfx": [
+    0.0
+   ],
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.5,
+     "text": "Free file on MakerWorld\nFollow for the next print",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}

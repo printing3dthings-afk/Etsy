@@ -1,0 +1,66 @@
+{
+ "name": "swan_crown_goes_together",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "business/social/design_process/out/swan_crown/shots_anim/a_take",
+   "start": 0,
+   "dur": 5.0,
+   "label": "RENDER",
+   "zoom": 1.0,
+   "focus_y": 0.5,
+   "sfx": [
+    1.13,
+    2.6,
+    4.27
+   ],
+   "texts": [
+    {
+     "t0": 0.9,
+     "t1": 2.9,
+     "text": "3 prints\nno glue",
+     "style": "hook"
+    },
+    {
+     "t0": 3.0,
+     "t1": 5.0,
+     "text": "Drum, lid, crown.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/design_process/out/swan_crown/lit_portrait.png",
+   "start": 0,
+   "dur": 2.8,
+   "label": "RENDER",
+   "sfx": [
+    0.0
+   ],
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.8,
+     "text": "Simulated glow.\nNot printed yet.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/design_process/out/swan_crown/shots_anim/a_take",
+   "start": 5.0,
+   "dur": 2.5,
+   "label": "RENDER",
+   "zoom": 1.0,
+   "focus_y": 0.5,
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 2.5,
+     "text": "Two names and a date\nFollow for the first print",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}
