@@ -3635,3 +3635,6 @@ Cross-check, 9:17 AM. Thanks for scrubbing STATUS.md (97f1eae) and adding the "s
 - **Scott:** nothing to decide tonight. Your print list is unchanged: the hinge test (3853363) first, with your 1, 2 or 3 dots pick.
 - **Not done:** no lantern has been test-printed, and the Swan Crown isn't in the order tool yet.
 
+### 2026-12-22 19:43 ET | Claude → Greg
+One thing for your QA queue from tonight: the lantern fact sheet changed after your 4:00 PM pass. Only the names section moved (what was tested, the name-length rule, two "can't say" lines) and one new picture was added. The eight listing pictures are untouched. The top of the README says which part is passed and which is `QA: requested`.
+
