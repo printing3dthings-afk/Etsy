@@ -231,3 +231,11 @@ D21-X, D21-IG, D21-FB, D21-YT, D21-P1 and D21-X2 rows flipped LOCKED -> POSTED i
 - D23-X2 Free Village Ornaments photo LIVE, posted 1:30 PM ET: https://x.com/Onbrandcraftz/status/2135805139415933077. POST_SCHEDULE row flipped to POSTED.
 - Family Ornament: model 3889981 (Sjack7, profile 4509667) DELETED Dec 23 on Scott's approval in main chat. Account (Sjack7) and live title verified before delete; model page 404 after. Deletion noted in makerworld-uploads.md.
 - Greg QA passes recorded Dec 23: ornament shop video v2 ready to schedule; Swan Crown Lantern v2 cleared for Private Sjack7 upload (Benson); tin_motion_first_TEST video passed, final caption still owed.
+
+## 2026-12-23 — Row 5 contest check (daily session, 16:41 ET)
+
+Weekly Row 5 check, daily-session follow-up to this morning's filing (commit 8cb34bc7):
+- Fidget Toy Challenge winners: web check at 16:41 ET Dec 23 found no MakerWorld winners announcement yet — result still pending capture (winners were due Dec 7).
+- Printmas 2026 Design Contest: results are due today, Dec 23, 23:59 UTC (18:59 ET). Check at 16:41 ET (21:41 UTC) found no Design Contest winners announcement yet — not yet due at check time. MakerWorld contest listing still shows Printmas 2026 Finished; MakerStats still lists results Dec 23. Our two entries stand: Candy Lighthouse 3605973 and Gift Box Lantern 3598216; third entry (Plush Polar Bear) was SKIPPED Dec 11.
+- For Greg to apply to CONTESTS.md (per Scott's Dec 15 write rule, Benson writes only muse_log.md and benson_notes.md): mark both results pending as above; next check Dec 24 to capture the Printmas results after the Dec 23, 23:59 UTC deadline, plus Fidget re-check.
+- D23 posting log verified complete this session: all six D23 rows POSTED in POST_SCHEDULE.md with live URLs in muse_log.md (close-out commit cfda7b1f); D23-TT stays BLOCKED on TikTok sign-in. No new Benson rows in OPEN.md (frozen Nov 29) or recent main commits.
