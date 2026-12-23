@@ -22,3 +22,5 @@ v5b: v3's stepped logo lithophane (100 x 60 x 3 mm, fits glow box v3) with the l
 | `panel_v5b_four_colour.3mf` | 330332 | a1e142e24b8ea271dd57420c7c8c72ba |
 
 **Done (Dec 23):** Benson uploaded it as Private profile 4509615 on model 3794011 (`makerworld-uploads.md`, Dec 22 line). Greg removed the 3MF from this public repo per the standing sponsor-file policy; future sponsor files stay off the public repo (only `ENTRY.md` on `main`).
+
+**Done (Dec 23):** Benson uploaded it as profile 4509615 (makerworld-uploads.md, Dec 22). Claude removed the 3MF from this public repo; the file stays in the project folder.
