@@ -190,10 +190,21 @@ module glow_clean() offset(delta = 0.4, chamfer = true) offset(delta = -1.0, cha
 // C into its H and its E into its S (2026-10-27). letter_clean closes only
 // gaps under 0.4 and drops only strokes under 0.4.
 module letter_clean() offset(delta = 0.2, chamfer = true) offset(delta = -0.4, chamfer = true) offset(delta = 0.2, chamfer = true) children();
-module glow_out(h, n, sh = SH, lc = false) let (m = art_n(h, n, sh)) for (i = [0 : m - 1]) let (t0 = i == 0 ? -0.01 : i * h / m - 0.01,
+// op > 0 opens each step by that much after the cut-back (2026-12-22). On small letters the
+// cut-back can leave a sliver joined to its letter at one point: the crown of an "h" on the
+// Standing Heart's 3.2 mm names, a triangle about 0.1 mm across. Extruded, that point is an
+// edge shared by four faces, and the part exports as not a closed solid. Opening by op drops
+// anything under 2 * op wide, which no nozzle could lay down, and leaves the rest as it was.
+// The offsets are chamfered: mitred, the grow-back shot a spike out of every sharp corner the
+// shrink left (the tips of a "C"), and the slicer propped them (1012 support moves on one order).
+// op = 0 is the old path, untouched, so every lantern built before this exports as before.
+module glow_out(h, n, sh = SH, lc = false, op = 0) let (m = art_n(h, n, sh)) for (i = [0 : m - 1]) let (t0 = i == 0 ? -0.01 : i * h / m - 0.01,
         k = ceil(sh * (i + 1) * h / m / 0.2 - 0.05))
-    translate([0, 0, t0]) linear_extrude((i + 1) * h / m - t0) offset(delta = 0.01) intersection_for(j = [0 : k]) translate([0, j * 0.2])
-        if (lc) letter_clean() children(); else glow_clean() children();
+    translate([0, 0, t0]) linear_extrude((i + 1) * h / m - t0)
+        if (op > 0) offset(delta = 0.01) offset(delta = op, chamfer = true) offset(delta = -op, chamfer = true) intersection_for(j = [0 : k]) translate([0, j * 0.2])
+            if (lc) letter_clean() children(); else glow_clean() children();
+        else offset(delta = 0.01) intersection_for(j = [0 : k]) translate([0, j * 0.2])
+            if (lc) letter_clean() children(); else glow_clean() children();
 
 // ---- the drum's panorama, about 251 x 80, wrapping all the way round ---------------------
 // Nothing crosses x = 0 / w except the ground, so the two ends meet cleanly.

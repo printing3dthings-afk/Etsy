@@ -31,6 +31,9 @@ DFAT   = 0.12;
 // And it stands 0.4 out, not 0.6: the cut-back under each stroke is then 0.64, which leaves
 // the digits' bottoms (the as-printed render at 0.6 showed them soft).
 DRELIEF = 0.4;
+// Slivers under 0.16 mm wide are dropped from every step of the lettering (glow_out's op). Without
+// it "Christopher & Elizabeth" exported open: its two h's each kept a sliver joined at a point.
+OPEN = 0.08;
 
 part = "all";       // frame | glass | art | lip | text | all | union
 EMB  = 0;           // for the gate's one-body union: parts sink this far into each other
@@ -149,14 +152,24 @@ N1 = TWO ? sub(NAMES, 0, AMP[0]) : NAMES;
 N2 = TWO ? sub(NAMES, AMP[0] + 2, len(NAMES) - 1) : "";
 NSZ = TWO ? min(4.6, NW / (max(len(N1), len(N2)) * 1.0)) : ONE;
 DSZ = min(TWO ? 3.2 : 3.8, (NW - 8) / (len(DATE) * 0.9));
+// Names under 4.4 mm get the date's treatment (2026-12-22). At 3.8 and 3.2 mm the slice dropped
+// strokes 0.47 to 0.54 mm wide (print_fidelity: 3 flags on "Elizabeth & Nathaniel", 15 on
+// "Christopher & Elizabeth"), while the date beside them, the same size but grown and set back,
+// lost nothing. So small names are grown SFAT a side, stand SRELIEF out like the date, and are
+// spaced a little wider so the growth does not run one letter into the next.
+SFAT = 0.06; SRELIEF = 0.4; SSP = 1.12;
+SMALL = NSZ < 4.4;
+NFAT = SMALL ? SFAT : FAT;
+NREL = SMALL ? SRELIEF : RELIEF;
+NSP = SMALL ? SSP : 1.08;
 module names2d(which = "names") {
     module line(t, y, sz, sp = 1.08, fat = FAT) translate([0, y]) offset(r = fat)
         text(t, size = sz, font = FONT, halign = "center", valign = "baseline", spacing = sp);
     // which = "names" | "date": the date stands less far out than the names (DRELIEF)
-    if (which == "names") { if (TWO) { line(N1, 12.0, NSZ); line(N2, 6.8, NSZ); } else line(NAMES, 9.6, NSZ); }
+    if (which == "names") { if (TWO) { line(N1, 12.0, NSZ, NSP, NFAT); line(N2, 6.8, NSZ, NSP, NFAT); } else line(NAMES, 9.6, NSZ, NSP, NFAT); }
     else line(DATE, TWO ? 2.4 : 3.6, DSZ, 1.25, DFAT);
 }
-module text_part() on_front(PD / 2) translate([0, 0, -EMB]) { glow_out(RELIEF, 2, lc = true) names2d("names"); glow_out(DRELIEF, 2, lc = true) names2d("date"); }
+module text_part() on_front(PD / 2) translate([0, 0, -EMB]) { glow_out(NREL, 2, lc = true, op = OPEN) names2d("names"); glow_out(DRELIEF, 2, lc = true, op = OPEN) names2d("date"); }
 
 // ---- parts ---------------------------------------------------------------------------------
 // The colour parts stand clear of the body, so the parts check sees them

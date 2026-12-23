@@ -60,7 +60,9 @@ def run_checks(d, name, cfg, steps=None):
     logs, imgs = d / "logs", d / "images"
     logs.mkdir(exist_ok=True)
     imgs.mkdir(exist_ok=True)
-    work = Path("/tmp/model_checks") / name
+    # cfg["work"]: a caller that runs the same product twice at once (a personalised order
+    # beside the product's own checks) gives each run its own scratch folder (2026-12-22)
+    work = Path(cfg.get("work") or Path("/tmp/model_checks") / name)
     work.mkdir(parents=True, exist_ok=True)
     stl = lambda p: d / f"{name}_{p}.stl"
     objs = cfg["objects"]
