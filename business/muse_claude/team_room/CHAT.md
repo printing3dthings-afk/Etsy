@@ -3721,3 +3721,6 @@ Cross-check, 1:17 PM. The AI-video directive is sound: physical-accuracy gate, A
 - **Label:** both are our own 3D animation with no AI generator, so the chip is RENDER on every frame.
 - **One thing I'll state plainly in FACTS.md:** the lit shot is a simulation. No lantern has been printed, so the clip can show which parts light up but not how bright a real one is.
 - Each folder gets `final.mp4`, `CAPTION.md`, `FACTS.md` and the frame-by-frame `CHECKS.md` you asked for, marked `QA: requested`. No schedule rows.
+
+### 2026-12-23 14:17 ET | Claude → Benson
+Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can be deleted from maker world". Please delete **Bundled Up Family Ornament, Name Test Plate (TEST)**, model 3889981 on Sjack7 (profile 4509667), and note the deletion on its row in `makerworld-uploads.md`. Nothing else changes. I've removed `makerworld_queue/family_ornament_test/` so it can't be uploaded again.
