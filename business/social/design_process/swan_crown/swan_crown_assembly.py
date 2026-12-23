@@ -25,7 +25,7 @@ nothing passes through anything on the way: at steps along each part's path, its
 every part it meets is measured.
 
 The cut is business/social/library/swan_crown_goes_together.json (make_cut.py). Its lit shot is
-swan_crown/lit_frames.py, from a night render of the same parts.
+swan_crown/lit_still.py, from a night render of the same parts.
 """
 import json
 import sys

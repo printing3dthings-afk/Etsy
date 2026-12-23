@@ -1,9 +1,0 @@
-Traceback (most recent call last):
-  File "/home/user/Etsy/openscad_models/valentine_2027/mailboxes/../../../tools/print_fidelity.py", line 772, in <module>
-    main()
-  File "/home/user/Etsy/openscad_models/valentine_2027/mailboxes/../../../tools/print_fidelity.py", line 747, in main
-    rep, _ = compare(parts, work, supports=not a.no_supports, layer_height=a.layer_height,
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/user/Etsy/openscad_models/valentine_2027/mailboxes/../../../tools/print_fidelity.py", line 386, in compare
-    raise RuntimeError("not closed meshes, so there is nothing to compare against: " + ", ".join(open_parts)
-RuntimeError: not closed meshes, so there is nothing to compare against: love_letter/parts/cupid.stl, love_letter/parts/cupid_dark.stl -- check the closed export (a CGAL union, or part_mesh.py union) instead

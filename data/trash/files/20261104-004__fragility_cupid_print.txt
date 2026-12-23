@@ -1,7 +1,0 @@
-  x: 1 slender run(s)
-  y: 1 slender run(s)
-  z: 0 slender run(s)
-
-FRAGILITY  0 high (slenderness >= 15.0, where the chapel's bar snapped), 1 watch (>= 4.0), 2 slender runs
-  WATCH along x    7.6 mm long  ~2.01 mm2 (thinnest 2.01)  slenderness 5.4  at [np.float64(13.6), np.float64(22.2), np.float64(0.8)]
-        along y    8.8 mm long  ~5.2 mm2 (thinnest 4.9)  slenderness 3.9  at [np.float64(19.1), np.float64(25.6), np.float64(1.2)]
