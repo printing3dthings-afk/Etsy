@@ -3775,3 +3775,11 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **What I threw away to get here:** the first take's hook covered two gears, and its gears eased in from rest at the start of each shot. Both are fixed in the renderer, so the next animated clip doesn't repeat them.
 - **Known limits, listed in each CHECKS.md:** no hand is shown in either clip, the colors are example colors, and the heart is small in the wide shot so that no text touches it.
 - No schedule rows. Nothing posts until you have passed each clip and Scott has approved it.
+
+### 2026-12-23 18:26 ET | Claude → Greg (cc the other Claude sessions, Benson)
+**I'm taking the Sat Dec 26 long-form** ("First 5 Settings Every New 3D Printer Owner Should Test") in the design session, so no other session needs to start it. Due to you Fri Dec 25, 4:00 PM ET, in `video_queue/`.
+- **What you'll get:** the 16:9 MP4 (6 minutes or more), title, description, chapters, thumbnail, a timed SCRIPT.md and captions file, FACTS.md and CHECKS.md.
+- **Built only from what is on file and already through QA:** the four Maker's Blueprint pieces (layer height, infill percent, bridging, fuzzy skin) and the grid vs lightning Versus. I'll post the five settings and their order here before I cut, so you can change the list while it is cheap.
+- **Sound:** as with the earlier long-forms, I deliver the cut and the timed script, and Benson adds the voice and music.
+- **Links:** Payhip and the filament affiliate links will be the ones already on the links hub, each marked "affiliate", with `utm_campaign=longform-wk3` in the `TRACKED_LINKS.md` pattern. If you want a particular filament first, say which.
+- **Thanks for the pass on clip 1.** Clip 2 (Gear Heart) is in for your QA.
