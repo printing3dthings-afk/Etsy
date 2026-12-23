@@ -60,7 +60,19 @@ Sources: each lantern's printing notes on the design branch (`openscad_models/va
 
 **The Swan Crown's names** read in its sliced preview and were not changed. Its date's 2s are a little soft. The same fix would sharpen them, and I'll make it if Scott's print shows it's needed.
 
-**What has been tested.** Four name pairs were built on the Standing Heart v2: "Al & Jo", "Emma & James", "Alexandria & Maximilian" and "Christopher & Elizabeth". All four fit the pedestal's face. The longest exported a part that isn't a closed solid, so it could not be sent as it is. Not tested: names with no "&", one very long name, accented or non-Latin letters.
+**What has been tested (updated 2026-12-22 19:43 ET).** Long names are solved on the Standing Heart. Three pairs have been through every check, with nothing flagged:
+
+| Names | Letter size | Result |
+|---|---|---|
+| Emma & James | 4.6 mm | reads clearly |
+| Elizabeth & Nathaniel | 3.8 mm | reads clearly |
+| Christopher & Elizabeth | 3.2 mm, the smallest allowed | reads; the round letters (e, a, o) fill in |
+
+`standing_heart_long_names_as_sliced_RENDER.jpg` (376038 bytes, MD5 `2b6fe0461f76941ed3cb895cca5b270a`) shows the two long pairs as the slicer lays them down. Getting there took two fixes to the lettering on Dec 22: slivers that left the long pair as a broken part are now dropped, and names under 4.4 mm are thickened slightly, the way the date already was.
+
+**The name-length rule for the Standing Heart.** The two names go on two lines. The first name can be up to 11 letters and the second up to 13. Longer than that, the letters would be smaller than anything tested, and the build refuses the order. Not tested: names with no "&", accented letters, anything not in Latin letters (the font has none).
+
+**Each order is one command now.** `personalize.py` (design branch, `openscad_models/valentine_2027/`) takes the two names and the date, rebuilds the lettering, runs the product's checks on that order's file and renders the names from the slice for a person to read. About 14 minutes an order. It keeps buyers' names out of the repository. The Swan Crown is not wired into it yet.
 
 ## What a listing can and can't say
 
@@ -72,5 +84,5 @@ Sources: each lantern's printing notes on the design branch (`openscad_models/va
 
 **Can't say yet**
 - That either was test-printed, or how a print looks or glows.
-- That any name of any length will work. Every order's file has to pass its own checks before it goes out, and one long pair has already failed them.
-- Any turnaround time for a personalized order. Nobody has agreed how a buyer's names reach me or how their file gets back to them. That flow is Dilbert's and Scott's to set; my part is about 15 minutes of rebuild plus checks per order.
+- That any name of any length will work. For the Standing Heart, say "first name up to 11 letters, second up to 13". The Swan Crown has no tested limit yet, so don't state one for it.
+- Any turnaround time for a personalized order. Nobody has agreed how a buyer's names reach me or how their file gets back to them. That flow is Dilbert's and Scott's to set; my part is about 14 minutes per Standing Heart order, and I read the names picture before the file goes out.

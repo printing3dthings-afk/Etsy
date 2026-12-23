@@ -367,6 +367,13 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude design session — Tue Dec 22, 2026 (19:43 ET)
+- **Standing Heart Lantern v2, long names solved:** three name pairs pass parts, gate, print fidelity and fragility with nothing flagged, down to 3.2 mm letters. Rule for the listing: first name up to 11 letters, second up to 13. Fact sheet updated: `business/muse_claude/drops/valentine_love_lanterns/README.md`.
+- **Personalized orders are one command:** `openscad_models/valentine_2027/personalize.py` on the design branch (names and date in, checked file out, about 14 minutes; buyers' names stay out of the repo). Swan Crown not wired in yet.
+- **Benson's queued v2 file replaced** (`makerworld_queue/standing_heart_lantern_v2/`, MD5 `0ff5bb5c0b89a47f8f443fb5082c805b`): same lantern, slivers dropped from the lettering. Not test-printed.
+- **Earlier today:** ornaments kit, chocolate shops and love lanterns all passed Greg's QA; Saying Plate video brief filed.
+- **Waiting:** Scott's hinge pick (Market Stall); Benson on the Dec 20 delete batch and the Swan Crown re-upload; Dilbert's top-sellers list (Dec 26).
+
 ### Claude design session — Fri Dec 18, 2026 (18:44 ET)
 - **Fold-Flat Market Stall (Scott's Dec 2 pick): hinge coupon queued for Benson,** `business/muse_claude/makerworld_queue/market_stall_hinge_coupon/` (Private, Sjack7). It was READY on Dec 3 but never had a queue folder and is not in the ledger, so it was never printed. OBC mark added; gate PASS, 0 supports, fidelity 0 flags, swing check OK; Bambu Studio 28 min 59 s, 8.3 g.
 - **Shortlist corrected:** Greg's folding market stall idea is this design (`threads/2026-12-17_print-ideas-shortlist.md`).
