@@ -20,7 +20,7 @@ import build_listing as b  # noqa: E402
 OUT = HERE / "out"
 S = b.S
 # the Standing Heart is v2 since 2026-12-22 (Greg's QA): v1's names don't read as sliced
-STEM = {"heart": ("standing_heart_v2", "standing_heart_lantern_v2"), "swan": ("swan_crown", "swan_crown_lantern")}
+STEM = {"heart": ("standing_heart_v2", "standing_heart_lantern_v2"), "swan": ("swan_crown_v2", "swan_crown_lantern_v2")}
 
 
 def image(key, kind):
@@ -69,7 +69,7 @@ def build():
     pics["standing_heart_lantern_1_cover"] = b.chip(b.toned("heart_white", HERE / "renders", crop=False))
     if lit:
         pics["standing_heart_lantern_2_lit"] = lit_single("heart")
-    pics["swan_crown_lantern_1_cover"] = b.chip(b.toned("done", VAL / "swan_crown" / "guide" / "images"))
+    pics["swan_crown_lantern_1_cover"] = b.chip(b.toned("done", VAL / "swan_crown_v2" / "guide" / "images"))
     if lit:
         pics["swan_crown_lantern_2_lit"] = lit_single("swan")
     for name, im in pics.items():

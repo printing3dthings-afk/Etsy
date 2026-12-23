@@ -4,7 +4,7 @@
 Same reason as shops/listing: the documented print is one matte white and the files carry
 slot numbers, not colour values, so the main pictures show the white print from the
 exported parts. The Swan Crown alone is already rendered that way for its guide
-(swan_crown/guide/images/done.png); this adds the Standing Heart and the pair.
+(swan_crown_v2/guide/images/done.png); this adds the Standing Heart and the pair.
 
     python3 render_listing.py [name ...]
 """
@@ -30,10 +30,11 @@ def heart(dx=0.0):
 
 
 def swan(dx=0.0):
-    s = VAL / "swan_crown"
-    out = [trimesh.load(s / f"swan_crown_lantern_{p}.stl", force="mesh") for p in ("frame", "glass", "art", "text")]
-    out.append(trimesh.load(s / "swan_crown_lantern_lid.stl", force="mesh").apply_translation([0, 0, ZT]))
-    out.append(trimesh.load(s / "swan_crown_lantern_crown_shown.stl", force="mesh"))
+    # v2 since 2026-12-23: the names redone so they read; every other part is v1's file
+    s = VAL / "swan_crown_v2"
+    out = [trimesh.load(s / f"swan_crown_lantern_v2_{p}.stl", force="mesh") for p in ("frame", "glass", "art", "text")]
+    out.append(trimesh.load(s / "swan_crown_lantern_v2_lid.stl", force="mesh").apply_translation([0, 0, ZT]))
+    out.append(trimesh.load(s / "swan_crown_lantern_v2_crown_shown.stl", force="mesh"))
     return [m.apply_translation([dx, 0, 0]) for m in out]
 
 
