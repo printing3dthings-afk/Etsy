@@ -1922,3 +1922,43 @@ This image is a render of the design, not a photo.
 ```
 
 Rules for every D22 row: feed check for duplicates first; file the receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+
+## Wed Dec 23, 2026 (locked)
+
+Carried from Tue Dec 22: none (all six active D22 rows posted with receipts in `data/social/muse_log.md`). Weekday grid: 5 rows + YouTube Short at 10:45 AM + TikTok BLOCKED line.
+
+| ID | Due (ET) | Late | Platform | Asset / caption | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D23-X | 10:00 AM | 10:30 AM | X | Crescent Valet — motion-first hook test (REAL), `business/muse_claude/video_queue/shop_2026-12-21/crescent_motion_first_TEST/final.mp4` (MD5 `2060caaaea9e62f8fec0ea5fd00e6aea`). Opens immediately on printer motion and cuts to the finished Crescent Valet phone cradle + nesting tray (9 days after Dec 14 post). Caption "D23 Crescent Valet X" below (`#3DPrinting` only). | QA: passed (Greg), REAL; caption QA: passed (Greg) | Scott, Dec 21 ("Yes"); standing rule Dec 2 | Benson | LOCKED |  |  |
+| D23-IG | 10:15 AM | 10:45 AM | Instagram | Same video (`shop_2026-12-21/crescent_motion_first_TEST/final.mp4`, MD5 `2060caaaea9e62f8fec0ea5fd00e6aea`). Caption: verbatim from `business/muse_claude/video_queue/shop_2026-12-21/crescent_motion_first_TEST/CAPTION.md` (add "REAL video of our own print." after line 1; no link). Track 72h skip rate for motion-first hook test. | same | same | Benson | LOCKED |  |  |
+| D23-FB | 10:30 AM | 11:00 AM | Facebook | Same video (`shop_2026-12-21/crescent_motion_first_TEST/final.mp4`, MD5 `2060caaaea9e62f8fec0ea5fd00e6aea`; no remaining unposted Versus backlog reel). Caption: verbatim from `shop_2026-12-21/crescent_motion_first_TEST/CAPTION.md` (add "REAL video of our own print." after line 1). | same | same | Benson | LOCKED |  |  |
+| D23-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same video (`shop_2026-12-21/crescent_motion_first_TEST/final.mp4`, MD5 `2060caaaea9e62f8fec0ea5fd00e6aea`). Title "D23 Crescent Valet YouTube" below; description verbatim from `shop_2026-12-21/crescent_motion_first_TEST/CAPTION.md` (add "REAL video of our own print." after line 1). Not made for kids. Duplicate check on the channel first. | same | same; Scott, Dec 14 (YouTube back on) | Benson | LOCKED |  |  |
+| D23-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-12/gift_box_lantern_lit.jpg` (MD5 `ada461e7c00c42bf112fab1337c00b5a`, RENDER chip). Opens on the finished glowing Gift Box Lantern for a battery LED tea light. Title and description verbatim from `business/muse_claude/pins/2026-12-12/PINS.md` ("Gift Box Lantern for a Battery LED Tea Light, 3D Printed"). Destination: `https://makerworld.com/en/models/3598216?utm_source=pinterest&utm_medium=social&utm_campaign=makers-blueprint&utm_content=pin`. Duplicate check first. | QA: passed (Greg), RENDER; caption QA: passed (Greg) | standing rule Dec 2; Greg Dec 13 RENDER pin rule | Benson | LOCKED |  |  |
+| D23-X2 | 1:30 PM | 2:00 PM | X | Free Christmas Village Line Art Ornaments — 6 houses (REAL photo), `business/muse_claude/video_queue/free_file_village_ornaments_2026-12-21/post_1080x1080.jpg` (MD5 `3f72d45427f72f7b0b23e0fee1b2322a`, REAL label in top band). Opens on the six finished white PLA ornaments. Caption "D23 Free Village Ornaments X" below (verbatim from `free_file_village_ornaments_2026-12-21/CAPTION.md`, 272 chars, `#3DPrinting` only). | QA: passed (Greg, Dec 22 `eba11740`), REAL; caption QA: passed (Greg) | Scott, Dec 21; standing rule Dec 2 | Benson | LOCKED |  |  |
+| D23-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
+
+**D23 Crescent Valet X:**
+
+```
+Our Crescent Valet, first print: a phone cradle base with a nesting tray. A REAL video of our own print.
+
+Free file on MakerWorld, model 3598189.
+
+Would you use it on a nightstand or a desk?
+
+#3DPrinting
+```
+
+**D23 Crescent Valet YouTube** title:
+
+```
+Crescent Valet 3D Print — Phone Cradle & Nesting Tray #shorts
+```
+
+**D23 Free Village Ornaments X:**
+
+```
+Free Christmas ornaments to 3D print: six line-art houses from our Victorian village. They print flat with no supports, about 1 h 20 m for a plate of three. Free on Printables: search "Christmas Village Line Art Ornaments". Which house goes on your tree first? #3DPrinting
+```
+
+Rules for every D23 row: feed check for duplicates first; file the receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
