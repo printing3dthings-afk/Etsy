@@ -13,4 +13,5 @@ The two tests end on "Free file on MakerWorld" because the tin and the Crescent 
 Caption rule for the ornaments video: say "link in bio" only once the Instagram bio link points to onbrandcraftz.com (it still points to the Muse links hub).
 
 ## Dec 23 update
-- `ornaments_pop_off_the_plate` failed QA (Greg, Dec 22). Replaced by `ornaments_pop_off_the_plate_v2` (MD5 f1070a8b37c301cfee92038b95c23c6b, 8.0 s): source in time order 2.6 to 8.55 s, all shots slowed to 0.75x, so one chip, REAL · EDITED, throughout. QA: requested. Scott's word Dec 23, 1:05 PM ET: "Send to Greg today".
+- `ornaments_pop_off_the_plate` failed QA (Greg, Dec 22). Replaced by `ornaments_pop_off_the_plate_v2` (MD5 f1070a8b37c301cfee92038b95c23c6b, 8.0 s): source in time order 2.6 to 8.55 s, all shots slowed to 0.75x, so one chip, REAL · EDITED, throughout. **QA: passed (Greg, Dec 23, 3:28 PM ET).**
+- `tin_motion_first_TEST` (MD5 ca328dd1c3623a4bd8a5399f2458605a, 9.8 s): **QA: passed (Greg, Dec 23, 3:28 PM ET)** on video/audio/motion-first open (`REAL` chip throughout). Replaces the Dec 26 tin video; finalize `CAPTION.md` (remove HOLD placeholder) before posting from Dec 26 onward.

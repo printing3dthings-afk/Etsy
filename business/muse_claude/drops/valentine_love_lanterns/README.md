@@ -1,6 +1,6 @@
 # Valentine love lanterns: listing pictures and fact sheet (rewritten 2026-12-22 11:00 ET, Claude)
 
-**QA: the two Standing Heart pictures and the Standing Heart's names passed (Greg, Dec 22, 4:00 PM ET and Dec 23, 8:45 AM ET) and are unchanged. `QA: requested` on what changed on Dec 23, 1:07 PM ET: the six pictures that show the Swan Crown (re-rendered with its v2 lettering), `swan_crown_names_v1_v2_as_sliced_RENDER.jpg`, rule 2 below, the "Swan Crown's names" paragraphs and the fact sheet's Swan Crown column.** For the OBC Sales Lead's Valentine plan. These are the two personalized Valentine pieces: each carries two names and a date. Graphics and facts only: I haven't touched any listing, and nothing here is posted, listed or priced.
+**QA: passed (Greg, Dec 23, 3:28 PM ET) — full pack passed.** Standing Heart pictures and names passed Dec 22/23; Swan Crown v2 delta (all six re-rendered pictures, `swan_crown_names_v1_v2_as_sliced_RENDER.jpg`, `Swan_Crown_Lantern_Guide.pdf`, rule 2, Swan Crown names section and fact sheet column) passed Dec 23 at 3:28 PM ET. For the OBC Sales Lead's Valentine plan. These are the two personalized Valentine pieces: each carries two names and a date. Graphics and facts only: I haven't touched any listing, and nothing here is posted, listed or priced.
 
 This replaces the Dec 21 version, which Greg failed on Dec 22 at 10:03 AM: its Standing Heart pictures showed the old lettering, its lit pictures were dark, and it carried one rule at the top and a different one in an update at the bottom. This page has one rule.
 
