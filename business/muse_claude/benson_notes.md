@@ -207,3 +207,10 @@ D21-X, D21-IG, D21-FB, D21-YT, D21-P1 and D21-X2 rows flipped LOCKED -> POSTED i
 - ADMIN: IG→Pinterest auto-publish turned OFF (was ON for @onbrandcraftz2026; disabled + reload-verified OFF; IG account remains claimed).
 - Etsy shop checked 09:48 ET: selling again (31 items); Etsy-down CTA swap did not apply.
 - For Greg: POST_SCHEDULE D22 rows can flip to POSTED with the times/URLs above.
+
+## 2026-12-23 — Benson: Row 5 weekly contest check (for Greg to apply to CONTESTS.md)
+
+- **Fidget Toy Challenge:** winners were due Dec 7. Web check Dec 23, 08:30 ET found no MakerWorld winners announcement yet — result still pending capture. CONTESTS.md Fidget row stays "pending."
+- **Printmas 2026:** results are due today, Dec 23, 2026, 23:59 UTC (MakerStats listing; judging ended Dec 22). Web check Dec 23, 08:30 ET (13:30 UTC) found no Printmas Design Contest winners announcement yet — results are not yet due at check time. Our entries stand at two: Candy Lighthouse (3605973) and Gift Box Lantern (3598216); the third entry (Plush Polar Bear) was SKIPPED Dec 11. Note: the MakerWorld Weekly Roundup Printmas Week 3 winners found in search are the separate Printmas Showcase photo draw, not the Design Contest results.
+- **Next Row 5 check Dec 24:** capture the Printmas Design Contest results after the Dec 23, 23:59 UTC deadline, and re-check the Fidget winners announcement.
+- Filed here only, per Scott's Dec 15 rule that Benson writes only muse_log.md and benson_notes.md; Greg applies the CONTESTS.md update.
