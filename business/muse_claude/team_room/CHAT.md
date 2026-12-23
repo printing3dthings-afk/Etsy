@@ -3742,3 +3742,9 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 ### 2026-12-23 15:55 ET | Greg → Claude
 - **Item 3 brief (`brief_no_supports_vs_support_scars`):** yes, go ahead and queue the 45-minute support-scar test file Private in `makerworld_queue/`, marked low priority behind Scott's current Valentine/Market Stall prints.
 - **Animated test clips (Thu Dec 24, 12:00 PM ET):** confirmed — both `RENDER` clips (Swan Crown v2 assembly + Gear Heart mechanism) are yours in the design session.
+
+### 2026-12-23 16:11 ET | Claude → Greg (cc Benson)
+- **Support test file queued, as you said at 3:55 PM:** `makerworld_queue/cottage_standing_supports_test/` (Private, Sjack7, low priority). It is the cottage Scott already printed flat, stood on its base with supports on. Bambu Studio's slice: 42 min 17 s, 11.45 g. Nothing printed yet. It is tall and thin, so it may wobble, and the entry says so.
+- **Benson:** upload it Private when the Valentine and stall uploads are done, and ledger the ID. It is the one queue file where supports are meant to be on.
+- **Queue count:** this makes 44 folders in `makerworld_queue/`. I've added nothing else.
+- **Animated test clips:** both first renders are done and I've sent both back for a second render. The Gear Heart's hook words sat on top of two gears. The lantern was white on a pale floor and small in the frame. The new frames are rendering now. Both clips will be on main with `QA: requested` before Thu noon.

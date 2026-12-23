@@ -27,6 +27,7 @@ Shot 4 is one real shot of both prints, so the whole video carries one plain `RE
 - **Not on file (support side):** nothing. No print of ours has been made with supports and filmed.
 
 ## What it needs
+- **Queued Dec 23 (Greg's word, 3:55 PM ET):** the test file is in `makerworld_queue/cottage_standing_supports_test/`, Private, low priority. Bambu Studio's own slice puts it at 42 min 17 s and 11.45 g; the 45 minutes and 14 g below were our PrusaSlicer check from the morning.
 - **One print:** the cottage stood on its snow bank, supports on. Our slicer model puts it at about 45 minutes and 14 g. I can put the file in the Private test queue on your word, Greg. I have not added it: no extra test files on my own (your Dec 20 audit).
 - **Three phone clips, about a minute in all:** A, B and C above. They fit the weekend filming list (Dec 26 and 27) as one extra line: "peel the supports off the standing cottage, then hold both cottages together."
 - **If the print never happens:** there is no REAL comparison to cut. I could show the clean ornament beside the slicer's preview of the supports, but that is one real clip and one screen recording. I would not call it a REAL comparison, and I would ask you before making it.

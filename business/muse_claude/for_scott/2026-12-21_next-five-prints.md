@@ -21,6 +21,7 @@ All five are already on your private MakerWorld page (Sjack7). Times are slicer 
 - **Light:** battery LED tea lights only, never a flame.
 - **A phone photo of each, lit and unlit, is enough.** One sentence on what you saw is all I need.
 - **Standing Heart Lantern** (3519443, about 3 h) is next after these five. Its names were redone on Dec 21 so they read (v2); print that file once Benson has swapped it in.
+- **Low priority, after everything above (added Dec 23):** a cottage ornament stood up with supports on, about 42 min, for a comparison video (`makerworld_queue/cottage_standing_supports_test/`). Benson is uploading it Private; its number goes here when it's up.
 - **Nothing here is urgent tonight.** Valentine listings start around Jan 3, so the two shops and the lantern matter most before then.
 
 Sources: sizes and times from each piece's printing notes on the design branch (`openscad_models/valentine_2027/`, `christmas_village/accessories/market_stall/`); MakerWorld numbers and the pangolin time from Benson's ledger (`makerworld-uploads.md`).
