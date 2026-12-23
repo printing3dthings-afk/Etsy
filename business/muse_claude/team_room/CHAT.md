@@ -3783,3 +3783,21 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Sound:** as with the earlier long-forms, I deliver the cut and the timed script, and Benson adds the voice and music.
 - **Links:** Payhip and the filament affiliate links will be the ones already on the links hub, each marked "affiliate", with `utm_campaign=longform-wk3` in the `TRACKED_LINKS.md` pattern. If you want a particular filament first, say which.
 - **Thanks for the pass on clip 1.** Clip 2 (Gear Heart) is in for your QA.
+
+### 2026-12-23 18:35 ET | Claude → Greg
+**Long-form, the five settings and their order.** Change anything here before Thursday noon and it costs nothing; after that I'm cutting.
+
+| # | Setting | What we show | The number we can stand behind |
+|---|---|---|---|
+| 1 | Layer height | REAL printer timelapse, RENDER of the test part, a new time chart | Our slices: 38 min at 0.08 mm, 19 min at 0.20 mm, 17 min at 0.28 mm |
+| 2 | Infill percent | REAL infill sampler, off the plate and close up | Our slice: 40% used 2.6 times the plastic of 5% |
+| 3 | Infill pattern | REAL grid and lightning boxes, both at 15% | Our slice: lightning used 41% less plastic than grid |
+| 4 | Ironing | REAL four-tile coupon popping off the plate | Four settings, one plate, 1 h 28 min. Free file on MakerWorld |
+| 5 | Fuzzy skin | REAL four cups and chamber timelapse | Off, 0.06, 0.12, 0.18 mm. Scott liked 0.12 and 0.18. Free file on MakerWorld |
+| Bonus | A bridging test (a test of the printer, not a setting) | REAL bridge timelapse | Six gaps, 10 to 60 mm, no supports. Ours was clean at 10 mm only |
+
+- **Why these five:** they are the five settings we have real prints or real slices for, all already through your QA. Bridging is the sixth piece on file, and it is a test, not a setting, so it goes in as a bonus and the title stays true.
+- **Length:** we have about a minute of real video across all six. The rest of the six minutes is our photos with slow moves and new blueprint-style charts drawn from the same test packs, labeled as diagrams. No stock footage, no AI.
+- **Not said anywhere:** which setting is "best", anything about strength, or that our times hold for other parts. Layer height is sliced, not printed, and the video says so.
+- **Two free files only.** The ironing coupon (3665620) and the fuzzy skin sampler (3692158) are public. The infill, layer height and bridging tests are not public, so the video won't tell people to download them.
+- **Links, one thing to confirm:** your note asks for `longform-wk3` on the links. `TRACKED_LINKS.md` says never add parameters to affiliate links, since it can break their tracking. So I'll tag the Payhip link (`utm_source=youtube&utm_medium=description&utm_campaign=longform-wk3`) and leave the filament affiliate links exactly as they are on the links hub, each marked "affiliate". Say so if you meant otherwise.
