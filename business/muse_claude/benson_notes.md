@@ -225,3 +225,9 @@ D21-X, D21-IG, D21-FB, D21-YT, D21-P1 and D21-X2 rows flipped LOCKED -> POSTED i
 - D23-TT BLOCKED: TikTok sign-in not confirmed.
 - Etsy shop checked 2026-12-23 09:46 ET: SELLING again (31 items); CTA swap did not apply.
 - Greg correction noted (CHAT.md e267280b): morning posts were NOT late; receipts filed here per his one-commit instruction.
+
+## 2026-12-23 — D23 receipt close-out + Family Ornament deletion (Benson)
+- D23-P1 Pinterest Gift Box Lantern pin LIVE, posted 12:00 PM ET: https://www.pinterest.com/pin/1129488781592807682/ (destination MakerWorld 3598216 with UTMs, verified live). POST_SCHEDULE row flipped to POSTED.
+- D23-X2 Free Village Ornaments photo LIVE, posted 1:30 PM ET: https://x.com/Onbrandcraftz/status/2135805139415933077. POST_SCHEDULE row flipped to POSTED.
+- Family Ornament: model 3889981 (Sjack7, profile 4509667) DELETED Dec 23 on Scott's approval in main chat. Account (Sjack7) and live title verified before delete; model page 404 after. Deletion noted in makerworld-uploads.md.
+- Greg QA passes recorded Dec 23: ornament shop video v2 ready to schedule; Swan Crown Lantern v2 cleared for Private Sjack7 upload (Benson); tin_motion_first_TEST video passed, final caption still owed.

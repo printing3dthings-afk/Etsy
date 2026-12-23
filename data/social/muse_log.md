@@ -2718,3 +2718,5 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-23 | D23-P1 | Pinterest | Gift Box Lantern pin | Scheduled 12:00 PM ET (verified in Scheduled Pins) — live URL pending | https://www.pinterest.com/printing3dthings/scheduled-pin/4147510720072364800/
 2026-12-23 | D23-X2 | X | Free Village Ornaments photo post | Scheduled 1:30 PM ET (verified in Drafts > Scheduled) — live URL pending
 2026-12-23 | D23-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
+2026-12-23 | D23-P1 | Pinterest | Gift Box Lantern pin | Posted 12:00 PM ET | https://www.pinterest.com/pin/1129488781592807682/
+2026-12-23 | D23-X2 | X | Free Village Ornaments photo post | Posted 1:30 PM ET | https://x.com/Onbrandcraftz/status/2135805139415933077
