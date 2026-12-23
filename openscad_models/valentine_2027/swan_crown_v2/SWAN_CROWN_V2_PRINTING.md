@@ -95,10 +95,22 @@ Heart's smallest names. The names still read. A listing should not promise crisp
 letters. A lighter weight of the same font for names under 4.4 mm might keep the e open;
 that is not tried.
 
+## Images and guide
+
+`images/` holds renders of the model, not photos of a print: the color renders, the
+as-printed renders of each of the three prints (from the sliced toolpath), and
+`names_v1_v2_as_sliced_RENDER.jpg`.
+
+`guide/Swan_Crown_Lantern_Guide.pdf` is v1's assembly guide rebuilt from v2's parts
+(`guide/render_guide.py`, `guide/build_guide.py`), so its pictures show v2's lettering.
+The steps are unchanged.
+
+The listing set (`../lantern_listing/`) was re-rendered from v2's parts the same day.
+
 ## Not done
 
 - **Not test-printed.** Neither v1 nor v2. Every picture here is a render.
-- The listing pictures in `drops/valentine_love_lanterns/` on main still show v1's
-  lettering on the Swan Crown. They need re-rendering before a listing shows v2.
-- The assembly guide (`../swan_crown/guide/`) shows v1's parts. The lid and crown steps
-  are the same; only the lettering in its pictures differs.
+- No night render of v2 on its own in `images/`: the lettering does not glow, and the
+  listing set's lit pictures were re-rendered from v2's parts.
+- A Swan Crown order has not been timed on an idle machine. One run end to end took 33
+  minutes with four other heavy jobs on the same four cores.
