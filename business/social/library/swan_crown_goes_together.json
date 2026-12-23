@@ -3,7 +3,7 @@
  "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
  "shots": [
   {
-   "src": "business/social/design_process/out/swan_crown/shots_anim/a_take",
+   "src": "business/social/design_process/out/swan_crown/shots_anim/a_take2",
    "start": 0,
    "dur": 5.0,
    "label": "RENDER",
@@ -20,12 +20,6 @@
      "t1": 2.9,
      "text": "3 prints\nno glue",
      "style": "hook"
-    },
-    {
-     "t0": 3.0,
-     "t1": 5.0,
-     "text": "Drum, lid, crown.",
-     "style": "cap"
     }
    ]
   },
@@ -47,7 +41,7 @@
    ]
   },
   {
-   "src": "business/social/design_process/out/swan_crown/shots_anim/a_take",
+   "src": "business/social/design_process/out/swan_crown/shots_anim/a_take2",
    "start": 5.0,
    "dur": 2.5,
    "label": "RENDER",

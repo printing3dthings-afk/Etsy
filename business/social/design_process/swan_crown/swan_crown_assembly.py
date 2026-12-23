@@ -3,12 +3,14 @@
 
     python3 swan_crown_assembly.py            # render the missing frames
     python3 swan_crown_assembly.py --check    # the fit check only (no rendering)
+    python3 swan_crown_assembly.py --motion   # each movement as a table, read back from the animation
 
 Greg, 2026-12-23, passing on Scott's "I'm ok using ai video as long as it looks correct. Like
 correct parts correct movement": two short animated test clips, every part and every movement
 physically accurate. No AI generator here. The parts are the v2 lantern's exported STLs
 (openscad_models/valentine_2027/swan_crown_v2/): the drum's four parts, the lid, and the crown
-as it stands in the lid (crown_shown). The print is one matte white, so every part is that white.
+as it stands in the lid (crown_shown). The print is one matte white, so every part is that white,
+on a rose floor so the white has an edge (the floor is a backdrop, not a part).
 The tea light is a plain stand-in cylinder with a cone for its flame, drawn gray so it cannot be
 taken for a printed part; it is the guide's stand-in (swan_crown_v2/guide/render_guide.py).
 
@@ -51,7 +53,7 @@ def lin(h):
     return [v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in c]
 
 
-WHITE, GRAY = lin("#F4F1EA"), lin("#6E6E73")
+WHITE, GRAY, ROSE = lin("#F4F1EA"), lin("#6E6E73"), lin("#C27E8A")
 PORT = dict(res=[1080, 1920], look="soft", samples=16, horizon_rgb=[1.22, 1.22, 1.22])
 # keys: [frame, [dx, dy, dz], turn]. The drum's first key is before frame 1, so it is already
 # coming down on the first frame.
@@ -79,8 +81,12 @@ def shots():
              *[part(stl(n), WHITE, DRUM) for n in ("frame", "glass", "art", "text")],
              part(stl("lid"), WHITE, LID),
              part(stl("crown_shown"), WHITE, CROWN)]
-    cam = dict(keys=[[1, 30, 22, 1.0], [128, 14, 17, 1.05], [FRAMES, -12, 13, 1.12]])
-    return {"a_take": (dict(PORT, frames=FRAMES, camera=cam, parts=parts), dict(target=[0, 0, 66], radius=96))}
+    cam = dict(keys=[[1, 30, 22, 1.0], [128, 14, 17, 1.03], [FRAMES, -12, 13, 1.06]])
+    # a_take2 (2026-12-23): the first take (a_take) was white parts on the light floor, small in the
+    # frame: it read as a gray can. This one is closer, on a rose floor (ROSE), with the horizon
+    # set to the floor's lit color (measured off test frames) so no line shows behind it.
+    return {"a_take2": (dict(PORT, frames=FRAMES, camera=cam, parts=parts, floor_rgb=ROSE, horizon_rgb=[0.74, 0.345, 0.405]),
+                        dict(target=[0, 0, 51], radius=74))}
 
 
 def fit():
@@ -106,7 +112,33 @@ def fit():
     return rows
 
 
+def motion():
+    """The take's movements as a markdown table, each height read back from the animation
+    (storyboard.positions), with the time it has in the cut (shot 1 is frames 1-150 from 0.0 s;
+    the lit still follows; shot 3 is frames 151-225)."""
+    from storyboard import positions
+    s, cam = shots()["a_take2"]
+    pos = positions("a_take2", s, SHOTS, cam)
+    names = ["tea light", "frame", "glass", "art", "text", "lid", "crown"]
+    assert all(abs(v) < 1e-6 for row in pos.values() for part_row in row for v in (part_row[0], part_row[1], part_row[3])), "a part moves sideways or turns"
+    assert all(pos[f][1][2] == pos[f][i][2] for f in pos for i in (2, 3, 4)), "the drum's four parts do not move as one"
+    assert all(pos[f][0][2] == 0 for f in pos), "the tea light moves"
+    moving = lambda f: [n for i, n in ((1, "drum"), (5, "lid"), (6, "crown")) if f < FRAMES and abs(pos[f + 1][i][2] - pos[f][i][2]) > 1e-6]
+    rows = ["| Frame | Time in the cut | Drum above its seat | Lid above the rim | Crown above its seat | Moving on this frame |", "|---|---|---|---|---|---|"]
+    for f in (1, 10, 20, 30, 34, 40, 50, 60, 70, 78, 85, 95, 105, 114, 120, 128, 150, 151, 225):
+        t = (f - 1) / 30 if f <= 150 else 7.8 + (f - 151) / 30
+        rows.append(f"| {f} | {t:.2f} s | {pos[f][1][2]:.1f} mm | {pos[f][5][2] - ZT:.1f} mm | {pos[f][6][2]:.1f} mm | {', '.join(moving(f)) or 'nothing (camera only)'} |")
+    last = {n: max(f for f in pos if f < FRAMES and abs(pos[f + 1][i][2] - pos[f][i][2]) > 1e-6) + 1 for i, n in ((1, "drum"), (5, "lid"), (6, "crown"))}
+    first = {n: min(f for f in pos if f < FRAMES and abs(pos[f + 1][i][2] - pos[f][i][2]) > 1e-6) for i, n in ((1, "drum"), (5, "lid"), (6, "crown"))}
+    rows.append("")
+    rows.append("First and last frame each part moves: " + "; ".join(f"{n} {first[n]} to {last[n]}" for n in ("drum", "lid", "crown")) + ".")
+    return "\n".join(rows)
+
+
 if __name__ == "__main__":
+    if "--motion" in sys.argv:
+        print(motion())
+        sys.exit()
     if "--check" in sys.argv:
         rows = fit()
         for what, dz, v in rows:

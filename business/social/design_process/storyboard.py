@@ -49,6 +49,21 @@ def render_shots(shots, shots_dir, cam):
             raise SystemExit(f"{name} failed:\n{r.stdout[-2000:]}\n{r.stderr[-2000:]}")
 
 
+def positions(name, s, shots_dir, cam):
+    """Every part's offset on every frame of a shot, read back from the animation Blender builds
+    for it (blender_anim.py's "dump"): {frame: [[dx, dy, dz, turn_deg] per part]}. Nothing is
+    rendered. For a video's CHECKS.md, so its movement table comes from the curves, not a guess."""
+    sp, out = Path(shots_dir).parent / f"{name}_dump.json", Path(shots_dir).parent / f"{name}_positions.json"
+    spec = dict(s, camera=dict(cam, **s["camera"]), res=s.get("res", RES), engine=ENGINE, out_dir=str(Path(shots_dir) / name),
+                dump=str(out), dump_only=True)
+    sp.write_text(json.dumps(spec))
+    r = subprocess.run(["xvfb-run", "-a", "-s", "-screen 0 1280x1024x24", "blender", "-b", "-P",
+                        str(HERE / "blender_anim.py"), "--", str(sp)], capture_output=True, text=True)
+    if "ANIM_OK dump only" not in r.stdout:
+        raise SystemExit(f"{name} positions failed:\n{r.stdout[-2000:]}\n{r.stderr[-2000:]}")
+    return {int(k): v for k, v in json.loads(out.read_text()).items()}
+
+
 def kit(out_dir, title):
     k = Path(out_dir) / "kit" / "product"
     if not (k / "product_opener.mp4").exists():

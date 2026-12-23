@@ -3,11 +3,11 @@
  "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
  "shots": [
   {
-   "src": "business/social/design_process/out/gear_heart/shots_anim/h_wide",
+   "src": "business/social/design_process/out/gear_heart/shots_anim/h_wide2",
    "start": 0,
    "dur": 3.0,
    "label": "RENDER",
-   "zoom": 1.15,
+   "zoom": 1.0,
    "focus_y": 0.5,
    "sfx": [
     0.0
@@ -22,7 +22,7 @@
    ]
   },
   {
-   "src": "business/social/design_process/out/gear_heart/shots_anim/h_close",
+   "src": "business/social/design_process/out/gear_heart/shots_anim/h_close2",
    "start": 0,
    "dur": 3.5,
    "label": "RENDER",
@@ -41,11 +41,11 @@
    ]
   },
   {
-   "src": "business/social/design_process/out/gear_heart/shots_anim/h_wide",
+   "src": "business/social/design_process/out/gear_heart/shots_anim/h_wide2",
    "start": 6.5,
    "dur": 2.5,
    "label": "RENDER",
-   "zoom": 1.15,
+   "zoom": 1.0,
    "focus_y": 0.5,
    "sfx": [
     0.0

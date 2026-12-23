@@ -7,8 +7,11 @@ design-review stills it cuts to look like one camera.
 Spec keys:
   res [w, h], frames N, engine "CYCLES"|"EEVEE", samples, lens, out_dir,
   frame_from/frame_to (optional, to render part of a shot)
+  dump: path (optional: write every part's offset [dx, dy, dz, turn] on every frame as JSON);
+  dump_only: true (with dump: write it and render nothing)
   parts: [{path, rgb, keys: [[frame, [dx, dy, dz], rot], ...], show: [from, to] (optional),
            clip: true (optional: hide everything with y < the clip value),
+           linear: true (optional: a steady speed between keys, no easing in or out),
            pivot: [x, y, z] (optional, mm in the mesh's own coordinates: it turns about this point,
                   and keys move the point),
            parent: index (optional, an earlier part: this one rides on it, its pivot and keys in
@@ -17,6 +20,7 @@ Spec keys:
   camera: {target [x,y,z] / target_z / radius (mm, optional),
            keys: [[frame, az_deg, el_deg, zoom(, aim: z or [x, y, z] mm)], ...]}
   clip_keys: [[frame, y_mm], ...]   the cut plane's position over time (y: + is away from az 0)
+  floor_rgb [r, g, b] (optional, linear): the floor's color, for a white part; set horizon_rgb with it
   look: "soft" (optional, template v2): matte PLA (roughness 0.8), a wide high key so shadows
         fall soft and close under the parts, more fill. A part may set its own "roughness".
 Positions are in the parts' own frame (mm); the camera is fitted once, to the assembled parts.
@@ -70,7 +74,7 @@ def material(name, rgb, clip, roughness=None):
     return mat
 
 
-objs = []
+objs, rest = [], []
 for i, p in enumerate(spec["parts"]):
     bpy.ops.object.select_all(action="DESELECT")
     bpy.ops.wm.stl_import(filepath=p["path"])
@@ -100,6 +104,14 @@ for i, p in enumerate(spec["parts"]):
                             else tuple(math.radians(a) for a in rot))
         o.keyframe_insert("location", frame=f)
         o.keyframe_insert("rotation_euler", frame=f)
+    if p.get("linear") and o.animation_data and o.animation_data.action:
+        # 2026-12-23: Blender eases in and out of the first and last key. A gear turned by a steady
+        # hand has no such start and stop, and two shots cut together stuttered at the cut (the
+        # first frames of the Gear Heart take moved a sixth as far as the rest). "linear": true
+        # holds the speed between keys.
+        for fc in o.animation_data.action.fcurves:
+            for kp in fc.keyframe_points:
+                kp.interpolation = "LINEAR"
     if "show" in p:
         a, b = p["show"]
         for f, hide in ((1, True), (a, False), (b + 1, True)):
@@ -108,6 +120,7 @@ for i, p in enumerate(spec["parts"]):
             o.hide_render = hide and not (a <= f <= b)
             o.keyframe_insert("hide_render", frame=f)
     objs.append(o)
+    rest.append(base.copy())
 
 for val in clip_node_values:
     for f, y in spec.get("clip_keys", [[1, -1e4]]):
@@ -143,7 +156,9 @@ bpy.ops.mesh.primitive_plane_add(size=size * 80, location=(target.x, target.y, m
 floor = bpy.context.active_object
 fm = bpy.data.materials.new("floor")
 fm.use_nodes = True
-fm.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.93, 0.92, 0.90, 1)
+# floor_rgb (2026-12-23): a white print on the light floor has no edge (the Swan Crown lantern read as
+# a gray can). A shot may give the floor a color; give it a horizon_rgb to match, or the horizon shows.
+fm.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (*spec.get("floor_rgb", [0.93, 0.92, 0.90]), 1)
 fm.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.85
 floor.data.materials.append(fm)
 
@@ -257,5 +272,18 @@ scene.render.image_settings.file_format = "PNG"
 scene.frame_start = spec.get("frame_from", 1)
 scene.frame_end = spec.get("frame_to", spec["frames"])
 scene.render.filepath = spec["out_dir"].rstrip("/") + "/f_"
+if spec.get("dump"):
+    # 2026-12-23: where every part is on every frame, read back from the animation itself (mm from where
+    # the mesh sits in its own file, and degrees about z), so a video's CHECKS.md can list each
+    # movement from the same curves the frames were rendered from, easing included.
+    rows = {}
+    for f in range(1, spec["frames"] + 1):
+        scene.frame_set(f)
+        rows[f] = [[round((o.location[k] - rest[i][k]) / K, 3) for k in range(3)] + [round(math.degrees(o.rotation_euler[2]), 3)]
+                   for i, o in enumerate(objs)]
+    open(spec["dump"], "w").write(json.dumps(rows))
+    if spec.get("dump_only"):
+        print("ANIM_OK dump only")
+        sys.exit()
 bpy.ops.render.render(animation=True)
 print("ANIM_OK size", size, "scale", objs[0].scale[:])
