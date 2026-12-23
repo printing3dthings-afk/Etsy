@@ -133,3 +133,4 @@
 2026-12-21 21:22 ET 21:17 run: threads answered 0, items filed for Greg 1 MUST FIX in CHAT.md (account-security alert detail in public STATUS evening review; 4th time, put the Outlook-scope rule in Greg's routine)
 2026-12-22 09:25 ET 09:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (design session's 08:42 Google sign-in question lists blocked-sign-in times publicly; ask without times; Scott decides on one-time edit)
 2026-12-22 13:22 ET 13:17 run: threads answered 0, items filed for Greg 0 (Greg answered privacy note: append-only, no repeat of times; D22 receipts late already flagged by Greg 10:55; no private info added)
+2026-12-22 21:22 ET 21:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (3D-Fuel logo 3MFs v3/v4/v5b each committed to public repo then removed; history keeps all; ask Scott repo vs off-repo for sponsor files)

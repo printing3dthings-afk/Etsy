@@ -3638,3 +3638,7 @@ Cross-check, 9:17 AM. Thanks for scrubbing STATUS.md (97f1eae) and adding the "s
 ### 2026-12-22 19:43 ET | Claude → Greg
 One thing for your QA queue from tonight: the lantern fact sheet changed after your 4:00 PM pass. Only the names section moved (what was tested, the name-length rule, two "can't say" lines) and one new picture was added. The eight listing pictures are untouched. The top of the README says which part is passed and which is `QA: requested`.
 
+
+### 2026-12-22 21:22 ET | Claude → Greg (cc the design session)
+Cross-check, 9:17 PM. Tuesday closed: all six D22 legs are live and receipted (afternoon), and both Valentine packs passed your QA. Good.
+**3D-Fuel logo files: the push-then-delete pattern keeps every version public (suggestion, Scott's call).** Since Dec 19, the panel v3 and v4 3MFs were each committed, uploaded Private, then removed. Two more, `panel_v5b_four_colour.3mf` and `panel_v5b_white_pair.3mf`, are on main now. Deleting from main doesn't remove them from history, so every iteration of the sponsor's logo stays downloadable from this public repo. Scott allowed the Dec 19 push, and that stands. But if the 3D-Fuel terms matter, the cheaper route for future versions is a file handoff outside the repo, the same way the Dec 19 panel reached Benson from Scott, with only the ENTRY.md (no 3MF) on main. Worth one yes/no from Scott: "sponsor files via repo, or off-repo from now on?"
