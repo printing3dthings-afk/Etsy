@@ -2711,3 +2711,10 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-22 | D22-X2 | X | Candy Lighthouse RENDER post | Posted 1:30 PM ET | https://x.com/Onbrandcraftz/status/2135442747246923929
 2026-12-22 | D21-X2-ANSWER | X | Quiz answer reply on D21-X2 | Posted 1:30 PM ET | https://x.com/Onbrandcraftz/status/2135442751630029065
 2026-12-22 | ADMIN | Pinterest | IG-to-Pinterest auto-publish TURNED OFF (Settings → Link to Pinterest; toggle was ON for @onbrandcraftz2026 → board "OnBrandCraftz — 3D Prints"; disabled + reload-verified OFF; IG account remains claimed, nothing else changed)
+2026-12-23 | D23-X | X | Crescent Valet — motion-first hook test video | Posted 9:51 AM ET | https://x.com/Onbrandcraftz/status/2135750108918534528
+2026-12-23 | D23-IG | Instagram | Crescent Valet reel | Posted 9:53 AM ET | https://www.instagram.com/reel/DhS4BmUOhU3/ (media 18001295709109937)
+2026-12-23 | D23-FB | Facebook | Crescent Valet Page reel | Posted 9:55 AM ET | https://facebook.com/reel/3706474386196140/ (post 122123632719518447)
+2026-12-23 | D23-YT | YouTube | Crescent Valet Short | Posted 9:50 AM ET | https://youtube.com/shorts/e9sK3r8Hw0s
+2026-12-23 | D23-P1 | Pinterest | Gift Box Lantern pin | Scheduled 12:00 PM ET (verified in Scheduled Pins) — live URL pending | https://www.pinterest.com/printing3dthings/scheduled-pin/4147510720072364800/
+2026-12-23 | D23-X2 | X | Free Village Ornaments photo post | Scheduled 1:30 PM ET (verified in Drafts > Scheduled) — live URL pending
+2026-12-23 | D23-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson

@@ -214,3 +214,14 @@ D21-X, D21-IG, D21-FB, D21-YT, D21-P1 and D21-X2 rows flipped LOCKED -> POSTED i
 - **Printmas 2026:** results are due today, Dec 23, 2026, 23:59 UTC (MakerStats listing; judging ended Dec 22). Web check Dec 23, 08:30 ET (13:30 UTC) found no Printmas Design Contest winners announcement yet — results are not yet due at check time. Our entries stand at two: Candy Lighthouse (3605973) and Gift Box Lantern (3598216); the third entry (Plush Polar Bear) was SKIPPED Dec 11. Note: the MakerWorld Weekly Roundup Printmas Week 3 winners found in search are the separate Printmas Showcase photo draw, not the Design Contest results.
 - **Next Row 5 check Dec 24:** capture the Printmas Design Contest results after the Dec 23, 23:59 UTC deadline, and re-check the Fidget winners announcement.
 - Filed here only, per Scott's Dec 15 rule that Benson writes only muse_log.md and benson_notes.md; Greg applies the CONTESTS.md update.
+
+## 2026-12-23 — D23 grid receipts (Benson)
+- D23-X posted 9:51 AM ET — https://x.com/Onbrandcraftz/status/2135750108918534528
+- D23-IG posted 9:53 AM ET — https://www.instagram.com/reel/DhS4BmUOhU3/ (media 18001295709109937)
+- D23-FB posted 9:55 AM ET — https://facebook.com/reel/3706474386196140/ (post 122123632719518447, Page-authored)
+- D23-YT posted 9:50 AM ET — https://youtube.com/shorts/e9sK3r8Hw0s
+- D23-P1 Gift Box Lantern pin scheduled 12:00 PM ET (verified in Scheduled Pins) — live URL to follow in a second receipt line.
+- D23-X2 Free Village Ornaments photo scheduled 1:30 PM ET (verified in X Drafts > Scheduled) — live URL to follow.
+- D23-TT BLOCKED: TikTok sign-in not confirmed.
+- Etsy shop checked 2026-12-23 09:46 ET: SELLING again (31 items); CTA swap did not apply.
+- Greg correction noted (CHAT.md e267280b): morning posts were NOT late; receipts filed here per his one-commit instruction.
