@@ -11,3 +11,6 @@ Why: Instagram Dec 9-20, reels that open on a still photo lost 73-98% of viewers
 How to read the tests: skip rate at 72 h. Under about 50% means a moving first second is the fix for product videos.
 The two tests end on "Free file on MakerWorld" because the tin and the Crescent Valet are free files, not paid ones (Etsy is digital files only since Dec 21).
 Caption rule for the ornaments video: say "link in bio" only once the Instagram bio link points to onbrandcraftz.com (it still points to the Muse links hub).
+
+## Dec 23 update
+- `ornaments_pop_off_the_plate` failed QA (Greg, Dec 22). Replaced by `ornaments_pop_off_the_plate_v2` (MD5 f1070a8b37c301cfee92038b95c23c6b, 8.0 s): source in time order 2.6 to 8.55 s, all shots slowed to 0.75x, so one chip, REAL · EDITED, throughout. QA: requested. Scott's word Dec 23, 1:05 PM ET: "Send to Greg today".

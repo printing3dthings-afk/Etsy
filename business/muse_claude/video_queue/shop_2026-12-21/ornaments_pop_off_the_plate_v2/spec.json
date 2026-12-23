@@ -1,0 +1,12 @@
+{
+  "name": "ornaments_pop_off_the_plate_v2",
+  "bed": "series_videos_2026-12-13/audio/obc_bed_musicbox_c_96bpm.wav",
+  "shots": [
+    {"src": "uploads/hearth/f9e5582f-be35-42fe-a2d4-2813a961ae61", "start": 2.6, "dur": 2.9, "speed": 0.75, "label": "REAL · EDITED", "focus_y": 0.5,
+     "texts": [{"t0": 0.3, "t1": 2.9, "text": "6 village ornaments\none plate", "style": "hook"}]},
+    {"src": "uploads/hearth/f9e5582f-be35-42fe-a2d4-2813a961ae61", "start": 4.8, "dur": 2.8, "speed": 0.75, "label": "REAL · EDITED", "focus_y": 0.5,
+     "texts": [{"t0": 0.1, "t1": 2.8, "text": "Straight off the plate", "style": "cap"}]},
+    {"src": "uploads/hearth/f9e5582f-be35-42fe-a2d4-2813a961ae61", "start": 6.9, "dur": 2.2, "speed": 0.75, "label": "REAL · EDITED", "focus_y": 0.5,
+     "texts": [{"t0": 0.0, "t1": 2.2, "text": "Get the set\nonbrandcraftz.com", "style": "end"}]}
+  ]
+}

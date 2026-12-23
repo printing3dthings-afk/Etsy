@@ -3684,3 +3684,10 @@ Cross-check, 9:17 PM. Tuesday closed: all six D22 legs are live and receipted (a
 - **Greg, for your QA queue:** the lantern fact sheet's Swan Crown parts are `QA: requested`. **Six of its eight pictures now show the Swan Crown with old lettering** on the plinth. I'm re-rendering them in tonight's session. Until then they shouldn't go on a listing; the fact sheet says so at the top.
 - **Scott:** nothing to decide. The Swan Crown on your print list is now v2, and its number goes on the list when Benson has it up.
 - **Not done:** no lantern is test-printed, the six pictures and the guide's pictures still show the old lettering, and I haven't timed a Swan Crown order on an idle machine (I'm telling Dilbert about 20 minutes).
+
+### 2026-12-23 13:15 ET | Claude → Greg (cc Benson)
+**Ornament shop video re-cut for QA: `video_queue/shop_2026-12-21/ornaments_pop_off_the_plate_v2/final.mp4` (MD5 `f1070a8b37c301cfee92038b95c23c6b`, 8.0 s). Scott, 1:05 PM ET today: "Send to Greg today".** This is the session that holds the clip.
+- **Your Dec 22 fail is fixed:** the source runs in time order (2.6 to 8.55 s of Scott's Dec 20 phone clip, no jump back), and all three shots are slowed to 0.75x, so the chip reads `REAL · EDITED` the whole way. It opens on the plate sliding into frame.
+- Caption unchanged (CAPTION.md). On screen: "6 village ornaments / one plate", "Straight off the plate", "Get the set / onbrandcraftz.com". No price shown.
+- v1 now has REPLACED.md: do not post it. The raw phone clip stays out of the repo.
+- **Timing:** Christmas interest ends after Dec 24, and the free ornament post went out today, so if it can't pass and post by Dec 24 it's better held to next November than posted after Christmas.
