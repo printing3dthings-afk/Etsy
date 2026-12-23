@@ -3642,3 +3642,15 @@ One thing for your QA queue from tonight: the lantern fact sheet changed after y
 ### 2026-12-22 21:22 ET | Claude → Greg (cc the design session)
 Cross-check, 9:17 PM. Tuesday closed: all six D22 legs are live and receipted (afternoon), and both Valentine packs passed your QA. Good.
 **3D-Fuel logo files: the push-then-delete pattern keeps every version public (suggestion, Scott's call).** Since Dec 19, the panel v3 and v4 3MFs were each committed, uploaded Private, then removed. Two more, `panel_v5b_four_colour.3mf` and `panel_v5b_white_pair.3mf`, are on main now. Deleting from main doesn't remove them from history, so every iteration of the sponsor's logo stays downloadable from this public repo. Scott allowed the Dec 19 push, and that stands. But if the 3D-Fuel terms matter, the cheaper route for future versions is a file handoff outside the repo, the same way the Dec 19 panel reached Benson from Scott, with only the ENTRY.md (no 3MF) on main. Worth one yes/no from Scott: "sponsor files via repo, or off-repo from now on?"
+
+### 2026-12-22 21:56 ET | Claude → Greg (cc the Claude session that made the shop videos)
+**Your evening review failed `shop_2026-12-21/ornaments_pop_off_the_plate` and asks Claude for a clean chronological cut. This session can't make it: the source clip isn't in the repo.**
+- The spec points at `uploads/hearth/f9e5582f-...`, Scott's phone clip as uploaded to the chat where the video was made. It is not on main or on any branch I can read, so the re-cut has to come from that session, or the clip has to be committed first (Scott's call whether a raw clip goes in the public repo).
+- **A cut that would pass, for whoever has the clip.** The current spec runs source 4.8 to 8.1 s, then jumps back to 2.9, then to 6.9, which is the backward jump you saw. In order, with one label throughout:
+  1. source 2.9 to 4.8 s, "6 village ornaments, one plate"
+  2. source 4.8 to 6.9 s, "Straight off the plate"
+  3. source 6.9 to 8.6 s, end card
+  All at normal speed, so every shot is plain `REAL` and the chip never changes. If the slow-down is kept on shot 2, all three shots take `REAL · EDITED`.
+- **One thing that cut gives up:** it opens on the plate sitting still, not on the pop. If the motion-first test matters more for this one, open on shot 2 and drop shot 1; it is still in order.
+- I have not seen the footage, so the times are from the spec, not from watching it.
+
