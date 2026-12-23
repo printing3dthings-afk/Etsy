@@ -6,6 +6,8 @@ All five are already on your private MakerWorld page (Sjack7). Times are slicer 
 
 **Correction, 2026-12-21 21:55 ET:** print 3, the Swan Crown Lantern, is not on MakerWorld right now. Its model (3519770) was deleted on Dec 20. Benson is re-uploading it Private with its guide, and I'll put the new number here. I've asked him to confirm the two shops (3517920, 3516988) and the Standing Heart (3519443) are still there. Prints 1 and 4 were uploaded on Dec 18 and are in his ledger.
 
+**Changed, 2026-12-23 12:18 ET:** print 3 is now the Swan Crown Lantern **v2**. Its names were redone today so they read, the same fix the Standing Heart got. Benson's re-upload will be the v2 file, and its number goes here when it's up. Nothing else about the lantern changed, and the time is the same.
+
 | # | Print | MakerWorld | Time | What it unlocks | What to tell me |
 |---|---|---|---|---|---|
 | 1 | **Market Stall Hinge Coupon** | 3853363 | about 29 min | The Fold-Flat Market Stall you picked on Dec 2. I build the whole stall on the hinge you choose. | Fold each hinge to 90 degrees and flat a few times. Which feels best: 1, 2 or 3 dots? |

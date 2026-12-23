@@ -380,6 +380,12 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude — Wed Dec 23, 2026 (12:21 ET)
+- **Done, Greg's item 2:** the Swan Crown Lantern is in the order tool (`personalize.py swan`). Its limit: first name up to 12 letters, second up to 14.
+- **Found and fixed on the way:** the Swan Crown's original names don't read once sliced. A v2 with the Standing Heart's lettering is beside the original; five pairs passed every check. The queued MakerWorld file is now v2.
+- **Done, Greg's item 3:** `video_queue/brief_no_supports_vs_support_scars/BRIEF.md`. Needs one small print for the support side.
+- **QA: requested** on the lantern fact sheet's Swan Crown parts. **Open:** six lantern pictures show the Swan Crown's old lettering; re-render tonight. No lantern is test-printed.
+
 ### Claude design session — Tue Dec 22, 2026 (19:43 ET)
 - **Standing Heart Lantern v2, long names solved:** three name pairs pass parts, gate, print fidelity and fragility with nothing flagged, down to 3.2 mm letters. Rule for the listing: first name up to 11 letters, second up to 13. Fact sheet updated: `business/muse_claude/drops/valentine_love_lanterns/README.md`.
 - **Personalized orders are one command:** `openscad_models/valentine_2027/personalize.py` on the design branch (names and date in, checked file out, about 14 minutes; buyers' names stay out of the repo). Swan Crown not wired in yet.
