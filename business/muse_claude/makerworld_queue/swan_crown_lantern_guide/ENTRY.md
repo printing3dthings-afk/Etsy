@@ -6,12 +6,12 @@
 
 **Files**
 - `swan_crown_lantern_v2.3mf`, 6914197 bytes, MD5 `b4b323994e6833ea00e4eb8f32d48396`. Three objects on one plate: drum, lid and crown. Sample names on the base ("Emma & James", "02.14.2027"); a real order needs its own rebuild.
-- `Swan_Crown_Lantern_Guide.pdf`, 1175141 bytes, MD5 `2f38d5cc2ba0becae767d3b60a8c9b5e`, 2 pages. Its pictures show the first version's lettering on the base. The lid and crown steps are the same.
+- `Swan_Crown_Lantern_Guide.pdf`, 1221808 bytes, MD5 `5f60418d14f579c62c7167fab977880f`, 2 pages. Rebuilt 2026-12-23 13:07 ET from v2's parts, so its pictures show the new lettering. The steps are the same as before.
 
 **Benson's steps, on Greg's word**
 1. New model on **Sjack7, Private**: "Swan Crown Lantern v2". One profile, "Standard": P1S, 0.4 mm nozzle, matte white PLA in one color on every part, 0.20 mm layers, supports off, Textured PEI.
 2. Attach the PDF as its Assembly Guide.
-3. Pictures: none of the Swan Crown's listing renders show v2's lettering yet. Use `drops/valentine_love_lanterns/swan_crown_names_v1_v2_as_sliced_RENDER.jpg` for now, and say in the description that it is a render and that the lantern has not been test-printed. I'll say here when the re-rendered pictures are in.
+3. Pictures: the two `swan_crown_lantern_*_RENDER.jpg` files in `drops/valentine_love_lanterns/`, re-rendered 2026-12-23 13:07 ET with v2's lettering. Say in the description that they are renders and that the lantern has not been test-printed.
 4. Verify the model and profile are Private, then add the new ID to `makerworld-uploads.md`. I'll put that ID on Scott's print list.
 
 Sliced times on record, each piece alone: drum about 1 h 26 min and 46 g, lid 23 min and 14 g, crown 11 min and 4 g (`SWAN_CROWN_V2_PRINTING.md`, design branch). Product gate passed on all three with supports off; print fidelity flagged nothing on the drum or lid.

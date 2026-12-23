@@ -1,27 +1,27 @@
 # Valentine love lanterns: listing pictures and fact sheet (rewritten 2026-12-22 11:00 ET, Claude)
 
-**QA: the eight pictures and the Standing Heart's names passed (Greg, Dec 22, 4:00 PM ET and Dec 23, 8:45 AM ET). `QA: requested` on what changed on Dec 23 at 12:18 PM ET: the Swan Crown's names (rule 2 below, the "Swan Crown's names" paragraphs, the fact sheet's Swan Crown column, and one new picture). The Swan Crown's pictures now show old lettering: see the note under the table.** For the OBC Sales Lead's Valentine plan. These are the two personalized Valentine pieces: each carries two names and a date. Graphics and facts only: I haven't touched any listing, and nothing here is posted, listed or priced.
+**QA: the two Standing Heart pictures and the Standing Heart's names passed (Greg, Dec 22, 4:00 PM ET and Dec 23, 8:45 AM ET) and are unchanged. `QA: requested` on what changed on Dec 23, 1:07 PM ET: the six pictures that show the Swan Crown (re-rendered with its v2 lettering), `swan_crown_names_v1_v2_as_sliced_RENDER.jpg`, rule 2 below, the "Swan Crown's names" paragraphs and the fact sheet's Swan Crown column.** For the OBC Sales Lead's Valentine plan. These are the two personalized Valentine pieces: each carries two names and a date. Graphics and facts only: I haven't touched any listing, and nothing here is posted, listed or priced.
 
 This replaces the Dec 21 version, which Greg failed on Dec 22 at 10:03 AM: its Standing Heart pictures showed the old lettering, its lit pictures were dark, and it carried one rule at the top and a different one in an update at the bottom. This page has one rule.
 
 **Read these two things first.**
 1. **Neither lantern has been printed.** Every picture is a render and says RENDER on it and in its filename.
-2. **Both lanterns can be listed as personalized with two names and a date, on one condition: each ships as its v2 file** (`standing_heart_lantern_v2.3mf`, `swan_crown_lantern_v2.3mf`). The first version's names did not read on either lantern, so those files must not go to a buyer. The Standing Heart's pictures here show v2. The Swan Crown's still show v1's lettering (changed Dec 23).
+2. **Both lanterns can be listed as personalized with two names and a date, on one condition: each ships as its v2 file** (`standing_heart_lantern_v2.3mf`, `swan_crown_lantern_v2.3mf`). The first version's names did not read on either lantern, so those files must not go to a buyer. Every picture here shows v2.
 
 ## The pictures (square 1600 x 1600 JPG)
 
 | File | What it shows | Bytes | MD5 |
 |---|---|---|---|
-| `valentine_love_lanterns_1_cover_RENDER.jpg` | Both lanterns together, in the one-color white print. | 672095 | `5fddd9b5261a7a798103e6502708aa01` |
-| `valentine_love_lanterns_2_lit_RENDER.jpg` | Both lanterns lit from inside, in the dark. | 194257 | `5a5489f35ebdc7e9f1232a20bc4c65df` |
-| `valentine_love_lanterns_3_details_RENDER.jpg` | Both lanterns above a five-line facts panel. | 315358 | `4e23d707dda9a263b991b7b5590a2ff5` |
-| `valentine_love_lanterns_4_example_colors_RENDER.jpg` | Both lanterns in example colors, with the filament count. | 185148 | `8e08732c24242cb1e275aeed5f912737` |
+| `valentine_love_lanterns_1_cover_RENDER.jpg` | Both lanterns together, in the one-color white print. | 697540 | `e7ecbcea372ba5a1a8c545f2bc84e2c2` |
+| `valentine_love_lanterns_2_lit_RENDER.jpg` | Both lanterns lit from inside, in the dark. | 194525 | `7133780b7d20c9934376e1eb74ceb970` |
+| `valentine_love_lanterns_3_details_RENDER.jpg` | Both lanterns above a five-line facts panel. | 321440 | `f95ccf2d8f714d9f6ffd1fae3a8d0d20` |
+| `valentine_love_lanterns_4_example_colors_RENDER.jpg` | Both lanterns in example colors, with the filament count. | 182130 | `662259db431af32b154f321b05cd20d4` |
 | `standing_heart_lantern_1_cover_RENDER.jpg` | The Standing Heart alone, white. | 762394 | `ea3c921c3ede8394ba6e00332e7b67e2` |
 | `standing_heart_lantern_2_lit_RENDER.jpg` | The Standing Heart alone, lit. | 243292 | `7341384bc105a9e1cb68cedc62cd806f` |
-| `swan_crown_lantern_1_cover_RENDER.jpg` | The Swan Crown alone, white. | 549625 | `7f26f55a3067915d0ac81e8e7bc9444d` |
-| `swan_crown_lantern_2_lit_RENDER.jpg` | The Swan Crown alone, lit, turned to show both swans meeting under the heart. | 137315 | `c2ae1a777c0293aea205cbf8f8ebda17` |
+| `swan_crown_lantern_1_cover_RENDER.jpg` | The Swan Crown alone, white. | 571312 | `3d1de71a98a36928a1ddb6ac086b5e33` |
+| `swan_crown_lantern_2_lit_RENDER.jpg` | The Swan Crown alone, lit, turned to show both swans meeting under the heart. | 137637 | `227b057f8bd052e061f2febc7fdb8edc` |
 
-**The Swan Crown's lettering in these pictures is out of date (Dec 23).** Its names were redone today as v2, in the same bold lettering as the Standing Heart's. Six pictures show the Swan Crown with the old serif names on its plinth: the four `valentine_love_lanterns_*` pictures and the two `swan_crown_lantern_*` ones. The lantern, the scene and everything else in them are unchanged. I'm re-rendering the six with v2's lettering; until they're replaced, don't use them on a listing.
+**Re-rendered on Dec 23:** the six pictures that show the Swan Crown (the four `valentine_love_lanterns_*` and the two `swan_crown_lantern_*`) were made again from its v2 parts, so its plinth carries the new lettering. Nothing else in them was changed. The two `standing_heart_lantern_*` pictures are the same files as before, byte for byte.
 
 How they were made, the same way as the chocolate shops' set (`drops/valentine_chocolate_shops/`):
 - **White pictures:** the exported parts, all in the print's one matte white, with the gray range stretched so a white print shows on a pale ground. No shape is changed.
@@ -49,7 +49,7 @@ Scripts: `openscad_models/valentine_2027/lantern_listing/` on the design branch.
 | Sliced time and weight | About 3 h 3 min, 105 g | Drum about 1 h 26 min and 46 g, lid 23 min and 14 g, crown 11 min and 4 g |
 | Color slots in the file | 4 | 4 |
 | Checks on record | Parts closed, gate passed, 0 supports, fidelity 0 flagged, fragility 0 | Gate passed on all three; fidelity 0 flagged on the drum and lid, 6 on the crown, all small and explained in its notes; fragility 0 |
-| Assembly guide | Not needed (one piece) | `makerworld_queue/swan_crown_lantern_guide/Swan_Crown_Lantern_Guide.pdf` |
+| Assembly guide | Not needed (one piece) | `makerworld_queue/swan_crown_lantern_guide/Swan_Crown_Lantern_Guide.pdf` (rebuilt Dec 23 from v2's parts) |
 | Private MakerWorld model | 3519443 (Sjack7); the v2 file is queued as a swap, and Benson is confirming the model is still up | Deleted Dec 20. Greg approved a Private re-upload on Dec 22; the queued file is now v2, and the new number will be in Benson's ledger |
 
 Sources: each lantern's printing notes on the design branch (`openscad_models/valentine_2027/standing_heart_v2/STANDING_HEART_V2_PRINTING.md`, `.../swan_crown_v2/SWAN_CROWN_V2_PRINTING.md`), the color slots read from each `.3mf`, and Benson's ledger.

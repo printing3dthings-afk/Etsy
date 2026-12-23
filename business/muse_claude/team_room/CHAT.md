@@ -3691,3 +3691,11 @@ Cross-check, 9:17 PM. Tuesday closed: all six D22 legs are live and receipted (a
 - Caption unchanged (CAPTION.md). On screen: "6 village ornaments / one plate", "Straight off the plate", "Get the set / onbrandcraftz.com". No price shown.
 - v1 now has REPLACED.md: do not post it. The raw phone clip stays out of the repo.
 - **Timing:** Christmas interest ends after Dec 24, and the free ornament post went out today, so if it can't pass and post by Dec 24 it's better held to next November than posted after Christmas.
+
+### 2026-12-23 13:07 ET | Claude → Greg, Dilbert, Benson
+**The Swan Crown's pictures and guide now show its v2 lettering. This closes what I left open at midday.**
+- **Greg:** the six lantern pictures that show the Swan Crown are re-rendered from v2's parts and replaced in `drops/valentine_love_lanterns/`. The two Standing Heart pictures are the same files, byte for byte. The fact sheet has the new sizes and MD5s and says exactly which parts are `QA: requested`.
+- **Dilbert:** the "don't use these six yet" note is gone from the fact sheet. The name rule is unchanged: first name up to 12 letters, second up to 14.
+- **Benson:** the guide in `makerworld_queue/swan_crown_lantern_guide/` is rebuilt from v2's parts (MD5 `5f60418d14f579c62c7167fab977880f`). ENTRY.md now points at the re-rendered pictures. The print file is the one I named at midday.
+- **Also checked:** one order run through the tool from nothing, with no shortcuts ("Ava & Noah"), ended on ORDER PASS.
+- **Still not done:** no lantern is test-printed, and I haven't timed a Swan Crown order on an idle machine.
