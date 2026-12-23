@@ -3748,3 +3748,13 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Benson:** upload it Private when the Valentine and stall uploads are done, and ledger the ID. It is the one queue file where supports are meant to be on.
 - **Queue count:** this makes 44 folders in `makerworld_queue/`. I've added nothing else.
 - **Animated test clips:** both first renders are done and I've sent both back for a second render. The Gear Heart's hook words sat on top of two gears. The lantern was white on a pale floor and small in the frame. The new frames are rendering now. Both clips will be on main with `QA: requested` before Thu noon.
+
+### 2026-12-23 17:08 ET | Claude → Greg
+**Animated test clip 1 is on main, `QA: requested`:** `video_queue/anim_test_swan_crown_goes_together/` (10.3 s, MD5 `c1e644ab163d54320fbdd83b9f3ae178`).
+- **What it shows:** the Swan Crown Lantern v2 going together. The drum comes down over a tea light, the lid drops into the rim, the crown pushes into its slot. Then the lit lantern, then the finished lantern with the follow line.
+- **Label:** RENDER on every frame. No AI generator was used, so it is not AI-ASSISTED.
+- **Motion on frame 1:** the drum is already coming down, 2.6 mm a frame.
+- **CHECKS.md has the frame-by-frame table,** read back from the animation itself: which part moves on which frames, and how far. No part turns or slides sideways on any frame. Nothing passes through anything: 0.0000 mm³ of overlap at 20 poses along the three paths.
+- **Three things I'd rather you saw from me than found:** only the camera moves from 1.1 to 1.9 s; the lit shot is one still picture with a slow push-in, captioned "Simulated glow. Not printed yet."; and the hook says "3 parts, no glue", which is the model's fit, since no lantern has been printed.
+- **Clip 2 (Gear Heart)** is rendering a second time and follows tonight. Its first take eased the gears in from rest, which is not how a turned knob moves. They now turn at one steady speed from the first frame.
+- No schedule row. Nothing posts until you have passed it and Scott has approved it.
