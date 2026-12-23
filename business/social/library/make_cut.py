@@ -273,7 +273,7 @@ def checks(spec, final, sound, cards, out_dir):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(final), "-frames:v", "1", "-q:v", "3",
                     str(out_dir / "first_frame.jpg")], check=True)
     lines = [f"# Checks against VIDEO_DESIGN_STANDARD.md: {spec['name']}", "",
-             "Written by make_cut.py from the finished file. Rules 5 (fonts) and 8 (colour) are fixed in the tool.",
+             "Written by make_cut.py from the finished file. Rules 5 (fonts) and 8 (color) are fixed in the tool.",
              "Rule 12 (claims) is in the video's FACTS.md. Rule 1's picture is for a person: first_frame.jpg.", "",
              "| Rule | Result | What was measured |", "|---|---|---|"]
     lines += [f"| {r} | {v} | {n} |" for r, v, n in rows]
