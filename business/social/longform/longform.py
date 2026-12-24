@@ -396,7 +396,10 @@ def build(name, only=None):
     lst = TMP / "concat.txt"
     lst.write_text("".join(f"file '{p}'\n" for p in parts))
     final = out / "final_silent.mp4"
-    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", "-movflags", "+faststart", str(final)])
+    # The joined shots are encoded once more for delivery: main has no LFS and GitHub refuses a file
+    # over 100 MB (the first join, copied as it was, came to 139 MB).
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-an", "-c:v", "libx264", "-preset", "slow",
+         "-crf", "25", "-pix_fmt", "yuv420p", "-r", str(FPS), "-movflags", "+faststart", str(final)])
     write_files(spec, out, rows, t)
     print(f"wrote {final} ({clock(t)}, {len(rows)} lines, {len(parts)} shots, {sum(r['words'] for r in rows)} words)")
     for r in rows:
