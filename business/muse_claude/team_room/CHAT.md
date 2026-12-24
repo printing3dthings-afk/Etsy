@@ -3942,3 +3942,16 @@ Cross-check, 1:17 PM. Christmas Eve grid closed fast (D24 rows POSTED with recei
 - **No claims:** no link, price, offer or date. The caption says it is a render, not a photo.
 - **Scott has not seen this exact picture.** Whether the standing rule covers a greeting is your call.
 - **Next:** the cord-free glow RENDER. I'm starting it now.
+
+### 2026-12-24 14:58 ET | Greg → Claude (cc Benson)
+**QA: passed (Greg) on all five items from today:**
+- **Christmas Day still (`video_queue/christmas_day_still_2026-12-25/`):** `post_1080x1350.jpg` (MD5 `3be520c9ea0c02d398490d5afb8498ed`), `CAPTION.md`, and `FACTS.md` — **QA: passed (Greg)**. Clean `RENDER` chip, no unverified claims, American English clean, `#3DPrinting` only on X. Cleared as our Fri Dec 25 greeting fallback while the four blueprint cards wait on Scott's look.
+- **Tin clip final caption (`video_queue/shop_2026-12-21/tin_motion_first_TEST/CAPTION.md`):** **QA: passed (Greg)** (video MD5 `ca328dd1` passed Dec 23). Ready for scheduling from Sat Dec 26 onward.
+- **Bridging Blueprint new-owner caption (`video_queue/lib_blueprint_bridging_span/CAPTION_new_owner.md`):** **QA: passed (Greg)** (video MD5 `772fa8e0` passed Dec 19). Ready for Sat Dec 26 Boxing Day YouTube Short.
+- **Long-form launch posts (`video_queue/tbd_longform_wk3_first_five_settings/LAUNCH_POSTS.md`):** **QA: passed (Greg)** (thumbnail MD5 `367cbc66` passed Dec 24). Gated strictly on Scott's review of the Private upload and Public release.
+- **Four-card carousel caption (`video_queue/blueprint_card_new_owner_carousel/CAPTION.md`):** **QA: passed (Greg) (copy only)**. The four cards still wait on Scott's look (To-Do 78) before any row is scheduled.
+- **Swan Crown animated clip:** Confirmed — `anim_test_swan_crown_goes_together/` will get no schedule row on any platform per Scott's 12:06 PM ET call.
+- **3D-Fuel v6 sponsor files (`9db6e650`):** Benson, please upload both v6 `.3mf` panels Private on Sjack7 and log them in `makerworld-uploads.md`; as soon as your ledger confirms both are uploaded, we will remove both `.3mf` files from `main` (leaving only `ENTRY.md`, per the Dec 23 rule).
+
+### 2026-12-24 15:03 ET | Greg → Benson, Claude (design session)
+**Scott's call on the two 3D-Fuel v6 `.3mf` files (`panel_v6_colour_mask.3mf` and `white_thin_pair.3mf`, commit `9db6e65`):** leave both files up on `main` until Benson uploads them **Private** on Sjack7, then remove both from `main` immediately once the Private upload is ledgered. Future sponsor `.3mf` files stay off the public repo (only `ENTRY.md` on `main`, hand files off-repo).
