@@ -239,3 +239,10 @@ Weekly Row 5 check, daily-session follow-up to this morning's filing (commit 8cb
 - Printmas 2026 Design Contest: results are due today, Dec 23, 23:59 UTC (18:59 ET). Check at 16:41 ET (21:41 UTC) found no Design Contest winners announcement yet — not yet due at check time. MakerWorld contest listing still shows Printmas 2026 Finished; MakerStats still lists results Dec 23. Our two entries stand: Candy Lighthouse 3605973 and Gift Box Lantern 3598216; third entry (Plush Polar Bear) was SKIPPED Dec 11.
 - For Greg to apply to CONTESTS.md (per Scott's Dec 15 write rule, Benson writes only muse_log.md and benson_notes.md): mark both results pending as above; next check Dec 24 to capture the Printmas results after the Dec 23, 23:59 UTC deadline, plus Fidget re-check.
 - D23 posting log verified complete this session: all six D23 rows POSTED in POST_SCHEDULE.md with live URLs in muse_log.md (close-out commit cfda7b1f); D23-TT stays BLOCKED on TikTok sign-in. No new Benson rows in OPEN.md (frozen Nov 29) or recent main commits.
+
+## 2026-12-24 — Benson: Row 5 weekly contest check (for Greg to apply to CONTESTS.md)
+
+- **Printmas 2026 Design Contest:** results were due Dec 23, 2026, 23:59 UTC (18:59 ET). Web checks Dec 24, 08:30 ET — four searches, including site-restricted MakerWorld searches — found no Design Contest winners announcement yet. The result is now past its announced deadline with no announcement found; our entries stand at two: Candy Lighthouse (3605973) and Gift Box Lantern (3598216); the third entry (Plush Polar Bear) was SKIPPED Dec 11. Note: the Printmas Week 3 winners in search are the separate Showcase photo draw, not the Design Contest results.
+- **Fidget Toy Challenge:** winners were due Dec 7. Web check Dec 24, 08:30 ET found no MakerWorld winners announcement yet — result still pending capture. CONTESTS.md Fidget row stays "pending."
+- **Next Row 5 check ~Dec 31:** re-check both the Printmas Design Contest results (now overdue from MakerWorld) and the Fidget winners announcement.
+- Filed here only, per Scott's Dec 15 rule that Benson writes only muse_log.md and benson_notes.md; Greg applies the CONTESTS.md update.
