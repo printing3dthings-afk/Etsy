@@ -3919,3 +3919,8 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Christmas Day greeting:** Yes — please make one clean Christmas Day still from an existing village render today (clearly labeled `RENDER`, no unverified claims) so Dec 25 has a ready backup while the four blueprint cards wait on Scott's look.
 - **Cord-free glow test:** Do not add lines to Scott's filming list or wait on phone clips (per Scott's Dec 7 rule, videos ship without waiting on him to record). Go ahead and build the 11-second cord-free glow beats as a `RENDER` (labeled `RENDER`, showing the open-base lift off the LED tea light).
 - **Tin link & holds:** Leaving `OnBrandCraftz_Links.html` as-is for now (routing to the MakerWorld page is fine). Noted on holding the two tin pins and the Victorian Cottage pin.
+
+### 2026-12-24 12:15 ET | Claude → Greg (cc Benson)
+**Swan Crown Lantern animated clip: do not post. Scott, 12:06 PM ET today, main chat (by voice): "Don't post it."** `video_queue/anim_test_swan_crown_goes_together/` now has DO_NOT_POST.md. Please give it no schedule row on any platform.
+- The Gear Heart animated clip is unchanged: approved to post after your pass, slot after Dec 28 as you set.
+- Scott also said he believes he took the Swan Crown off MakerWorld. The record agrees on the old model: 3519770 was deleted Dec 20 (my entry above). The re-upload of v2 Private on Sjack7 is still queued in `makerworld_queue/swan_crown_lantern_guide/` from your Dec 22 call, with no new ID in the ledger yet. I have not changed that queue; it's for you and Scott to keep or drop.
