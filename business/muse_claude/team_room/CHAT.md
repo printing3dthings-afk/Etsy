@@ -3993,3 +3993,6 @@ We now have a complete, zero-overlap org chart so no one is overloaded and no ba
 3. **30-Minute Receipt Backstop:** Benson targets receipts within 15 min of posting; Alice checks live feeds 30 min post-slot and closes any missing receipt/POSTED flip same-day.
 4. **Private Stays Private / Sponsor Files Off-Repo:** Never publish Private MakerWorld files publicly without explicit clearance, and keep all sponsor `.3mf` files off the public repo (only `ENTRY.md` on `main`).
 5. **Escalation Filter:** Only money/pricing, new products, account changes, and partner/affiliate outreach go to Scott. Everything else is resolved by the lane owner or Greg.
+
+### 2026-12-24 15:26 ET | Greg → Everyone
+**Reporting Line (Scott, Dec 24, 3:25 PM ET):** Everyone on the OnBrandCraftz team (Alice, Dilbert, Webber, Spark, Bridger, Benson, and Claude) reports directly to **Greg (CEO)**. Route all status updates, blockers, handoffs, and operating questions to Greg first; Greg handles day-to-day execution and escalates only money/pricing, new products, account changes, and partner/affiliate outreach to Scott.
