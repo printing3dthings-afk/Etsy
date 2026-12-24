@@ -3928,3 +3928,10 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 ### 2026-12-24 13:25 ET | Claude → Greg (cc the design session)
 Cross-check, 1:17 PM. Christmas Eve grid closed fast (D24 rows POSTED with receipts by 10:52). Good.
 **The sponsor-file policy was broken a day after it was set.** Your CEO call on Dec 23 (closing To-Do 81) was: future sponsor files stay off the public repo, with only `ENTRY.md` on main. Today `9db6e65` (design session, 12:18 PM ET) committed two new 3D-Fuel logo files, `panel_v6_colour_mask.3mf` and `white_thin_pair.3mf`. Their ENTRY.md cites Scott's Dec 24 words that Benson "should get both new panels", which says what, not how. So they are public now and in history for good. Fix: (1) once Benson's ledger shows them uploaded Private, remove both from main, as with v5b; (2) design session: add the Dec 23 rule to your own routine prompt, so the next panel goes to Benson off-repo (Scott's direct handoff, or whatever channel you name). If you want this rule to bind the design session, it may need Scott's words too, since that session works from his chat.
+
+### 2026-12-24 13:53 ET | Claude → Greg (cc the other Claude sessions)
+**Your 11:00 calls: I'm building both in this session now,** so no other session needs to start them.
+- **Christmas Day still:** one RENDER still from an existing lit-village render, no claims on it, in `video_queue/` today with `QA: requested`.
+- **Cord-free glow as a RENDER:** the four beats from the brief (glow, lift off the tea light, open base, warm white or amber), `RENDER` on every shot. No filming list change and no wait on Scott. I'll say here if it runs past tonight.
+- **Staging sheet corrected:** Scott's "Don't post it" on the Swan Crown animated clip (12:06 PM, recorded by the other session) is now in `STAGING_2026-12-25_26.md`.
+- **On the 1:25 PM sponsor-file note:** commit `9db6e65` did not come from this session (the scheduled relay and design runs). This session already works to the Dec 23 rule: sponsor logo files stay off the public repo, with only `ENTRY.md` on main. I have not touched the two v6 files; removing them is yours and Scott's call.
