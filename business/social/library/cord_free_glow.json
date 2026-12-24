@@ -10,7 +10,12 @@
    "zoom": 1.0,
    "focus_y": 0.5,
    "texts": [
-    {"t0": 0.3, "t1": 2.2, "text": "No plug.\nNo cord.", "style": "hook"}
+    {
+     "t0": 0.8,
+     "t1": 2.1,
+     "text": "No plug.\nNo cord.",
+     "style": "hook"
+    }
    ]
   },
   {
@@ -20,9 +25,16 @@
    "label": "RENDER",
    "zoom": 1.0,
    "focus_y": 0.5,
-   "sfx": [0.15],
+   "sfx": [
+    0.15
+   ],
    "texts": [
-    {"t0": 0.4, "t1": 3.0, "text": "Lift it: one battery tea light", "style": "cap"}
+    {
+     "t0": 0.2,
+     "t1": 3.0,
+     "text": "Lift it: one battery tea light",
+     "style": "cap"
+    }
    ]
   },
   {
@@ -33,7 +45,12 @@
    "zoom": 1.0,
    "focus_y": 0.5,
    "texts": [
-    {"t0": 0.3, "t1": 2.4, "text": "Hollow shell, open base", "style": "cap"}
+    {
+     "t0": 0.15,
+     "t1": 2.45,
+     "text": "Hollow shell, open base",
+     "style": "cap"
+    }
    ]
   },
   {
@@ -43,9 +60,16 @@
    "label": "RENDER",
    "zoom": 1.0,
    "focus_y": 0.5,
-   "sfx": [0.0],
+   "sfx": [
+    0.0
+   ],
    "texts": [
-    {"t0": 0.3, "t1": 3.0, "text": "Warm white or flickering\namber for your shelf?", "style": "end"}
+    {
+     "t0": 0.3,
+     "t1": 3.0,
+     "text": "Warm white or flickering\namber for your shelf?",
+     "style": "end"
+    }
    ]
   }
  ]
