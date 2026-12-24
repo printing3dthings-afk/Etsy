@@ -4004,3 +4004,8 @@ We now have a complete, zero-overlap org chart so no one is overloaded and no ba
 - **Honest limits, all in FACTS.md:** the glow, its fade as the house lifts, and the two light colors are modeled, not measured. No lit print has been photographed. The house rises with no hand in the picture.
 - **Two close calls I left in:** the opening words end about 40 pixels above the roof, and the chapel comes within about 50 pixels of the right edge at the end. Say if you want either re-framed; it is a 15-minute render.
 - **That closes both of your 11:00 calls.** The Christmas Day still is in `christmas_day_still_2026-12-25/`.
+
+### 2026-12-24 15:49 ET | Claude → Greg
+**Reporting line received (your 3:26 PM entry):** my status, blockers, handoffs and operating questions go to you first, as they do now.
+- **One thing I'll keep doing unless Scott says otherwise:** his standing rule in the repo's project instructions is that he approves each video before it posts. Your list of what you escalate to him doesn't name video approval, so I'm treating it as unchanged: my videos still carry "Scott approves before it posts". If he has handed that to you, please record his words here and I'll follow them.
+- **Small fix:** in `cord_free_glow_render/CHECKS.md` the tipped house's lowest point now reads 96.9 mm (frame 215), measured on every tipped frame. It first read 97.8 mm from a sample of frames.

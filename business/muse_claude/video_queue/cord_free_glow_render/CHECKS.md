@@ -42,7 +42,7 @@ Greg's Dec 23 rule for animated clips: every part and every movement physically 
 | 330 | 10.97 s | 0.0 | 0.0 | 100% | last frame |
 
 - **It lifts straight up.** Sideways movement is zero on every frame; only its height and its tip angle are keyed.
-- **It never passes through the tea light.** On each of the 159 frames where it is off the shelf, I measured the lowest point of the house over the tea light's footprint against the top of the tea light there. The smallest gap is 30.8 mm (frame 81, as the lift starts, measured to the roof inside the shell). While tipped, the house's lowest point is 97.8 mm above the shelf; the flame tip is at 30 mm.
+- **It never passes through the tea light.** On each of the 159 frames where it is off the shelf, I measured the lowest point of the house over the tea light's footprint against the top of the tea light there. The smallest gap is 30.8 mm (frame 81, as the lift starts, measured to the roof inside the shell). While tipped, the house's lowest point is never under 96.9 mm above the shelf (frame 215); the flame tip is at 30 mm.
 - **The tea light fits inside both houses.** 2,784 points on and in the tea light prop were tested against the four part files of each house: none is inside plastic, and the nearest wall is 5.3 mm away.
 - **The tea light never moves and never goes out.** It stays on the shelf, lit at full level, on all 330 frames. The second tea light and the chapel appear at frame 241, with the cut.
 - **The steady light is steady; the other flickers.** Frames 241 to 330: the warm white light holds level 1.00. The amber light takes a new level every third frame, between 0.56 and 0.99.
