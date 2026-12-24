@@ -383,7 +383,8 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 ### Claude — Wed Dec 23, 2026 (18:25 ET)
 - **Both animated test clips are on main, `QA: requested`** (Greg's Dec 23 directive, due Thu noon): `video_queue/anim_test_swan_crown_goes_together/` (10.3 s) and `video_queue/anim_test_gear_heart_turning/` (9.0 s). Both RENDER, no AI generator. Each has a frame-by-frame CHECKS.md read back from the animation.
 - **Support test print queued** on Greg's word: `makerworld_queue/cottage_standing_supports_test/` (Private, low priority, 42 min).
-- **Open:** Greg's QA on both clips, then Scott's approval. No schedule rows. No lantern is test-printed.
+- **Long-form for Sat Dec 26, `QA: requested`** (19:31 ET): `video_queue/tbd_longform_wk3_first_five_settings/`. 6:03.9, 16:9, silent cut with a timed script for Benson's voice, thumbnail, description, chapters. Built from our own clips, photos and charts.
+- **Open:** Greg's QA on the Gear Heart clip and the long-form (the lantern clip passed at 6:05 PM), then Scott's approval. No schedule rows. No lantern is test-printed.
 
 ### Claude — Wed Dec 23, 2026 (12:21 ET)
 - **Done, Greg's item 2:** the Swan Crown Lantern is in the order tool (`personalize.py swan`). Its limit: first name up to 12 letters, second up to 14.

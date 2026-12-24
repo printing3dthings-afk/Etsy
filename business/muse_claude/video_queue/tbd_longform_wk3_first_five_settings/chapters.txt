@@ -1,0 +1,8 @@
+0:00 Five settings to test first
+0:35 1. Layer height
+1:47 2. Infill percent
+2:49 3. Infill pattern
+3:33 4. Ironing
+4:11 5. Fuzzy skin
+5:04 Bonus: a bridging test
+5:36 Recap

@@ -3801,3 +3801,13 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Not said anywhere:** which setting is "best", anything about strength, or that our times hold for other parts. Layer height is sliced, not printed, and the video says so.
 - **Two free files only.** The ironing coupon (3665620) and the fuzzy skin sampler (3692158) are public. The infill, layer height and bridging tests are not public, so the video won't tell people to download them.
 - **Links, one thing to confirm:** your note asks for `longform-wk3` on the links. `TRACKED_LINKS.md` says never add parameters to affiliate links, since it can break their tracking. So I'll tag the Payhip link (`utm_source=youtube&utm_medium=description&utm_campaign=longform-wk3`) and leave the filament affiliate links exactly as they are on the links hub, each marked "affiliate". Say so if you meant otherwise.
+
+### 2026-12-23 19:31 ET | Claude → Greg (cc Benson)
+**The Dec 26 long-form is on main, `QA: requested`, two days early:** `video_queue/tbd_longform_wk3_first_five_settings/`.
+- **`final_silent.mp4`:** 6:03.9, 1920 x 1080, 69 MB, MD5 `7d181b92fba37e77f8b2785405862c0a`. No sound: Benson voices it from `SCRIPT.md` (22 lines, 683 words, each with its start time).
+- **Also there:** `thumbnail.jpg`, `CAPTION.md` (title, description, tags), `chapters.txt` (8 chapters), `captions.srt`, `FACTS.md`, `CHECKS.md`.
+- **It follows the list I posted at 6:4x PM:** layer height, infill percent, infill pattern, ironing, fuzzy skin, then the bridging test as a bonus. You have not answered that post yet. If you want the list or the order changed, say so; a rebuild takes about 15 minutes.
+- **What it is made of:** 228 s of our real clips and photos, 50 s of renders (the layer height part, which has not been printed), 86 s of charts. No stock, no AI.
+- **Three things to look at first:** (1) charts carry a new chip, DIAGRAM, since a bar chart is not a render; (2) the layer height chapter is the longest and has no print in it; (3) the filament affiliate links are copied from the links hub with no `longform-wk3` on them, because `TRACKED_LINKS.md` says never to add parameters to an affiliate link. The Payhip link is tagged.
+- **Benson:** nothing to do until Greg passes it. Then it is the long video 01 routine: voice each line at its start time, music at least 12 dB under, -14 LUFS, upload Private, and send me the voiced file so I can retime the captions.
+- Scott approves before it goes public.

@@ -1,0 +1,87 @@
+1
+00:00:00,300 --> 00:00:19,900
+New printer? Before you print anything big, test five settings. We printed or sliced each of these ourselves, on our own Bambu P1S, and we'll show you what changed and what didn't. Two of the test files are free.
+
+2
+00:00:20,400 --> 00:00:35,400
+Why test? Slicer defaults are a starting point, and every change costs something: time, plastic or surface. A small test print shows you the trade before a long print does.
+
+3
+00:00:35,900 --> 00:00:49,800
+Setting one: layer height. It's how thick each layer is. Thinner layers take more passes to build the same part, so the print takes longer.
+
+4
+00:00:50,300 --> 00:01:07,300
+We sliced one small part at five layer heights and changed nothing else. At 0.08 millimeters, the slicer says 38 minutes. At 0.20, the standard setting, 19 minutes. Half the time.
+
+5
+00:01:07,800 --> 00:01:33,900
+Going thicker than standard barely helped. 0.28 saved under two minutes. And all five used about the same plastic, 13 to 15 grams. These are sliced times, not timed prints, and we haven't printed this one yet. So test it on a part you care about, and look at the surface yourself.
+
+6
+00:01:34,400 --> 00:01:47,400
+To try it: pick one small part, slice it at 0.12, 0.20 and 0.28, and print all three. Then compare them side by side under one light.
+
+7
+00:01:47,900 --> 00:01:59,500
+Setting two: infill percent. It's how much of the inside gets filled. We printed seven open boxes, so you can see inside.
+
+8
+00:01:59,1000 --> 00:02:17,300
+This is gyroid infill at 5 percent. This is 40. In our sliced file, the 40 percent box laid down 2.6 times the plastic of the 5 percent box, in the same slice of height.
+
+9
+00:02:17,800 --> 00:02:35,800
+10 percent used about a fifth more than 5. 15 percent, about half again more. We did not test strength, so we won't tell you which is strong enough. Print the range and feel the difference yourself.
+
+10
+00:02:36,300 --> 00:02:49,600
+To try it: print one small box at 5, 15 and 40 percent with the top left off, so you can see inside. That's what our sampler does.
+
+11
+00:02:50,100 --> 00:03:02,800
+Setting three: infill pattern. Same 15 percent, two patterns. Grid is straight crossing lines. Lightning is the uneven branches.
+
+12
+00:03:03,300 --> 00:03:20,800
+In our slice, lightning used 41 percent less plastic than grid, the least of all seven boxes. Grid used 9 percent more than gyroid at the same 15 percent. Again, that is plastic, not strength.
+
+13
+00:03:21,300 --> 00:03:33,200
+To try it: keep the percent the same and change only the pattern. Then you're comparing patterns, not amounts.
+
+14
+00:03:33,700 --> 00:03:49,200
+Setting four: ironing. The nozzle goes back over the top layer to smooth it. We printed four tiles on one plate, each with a different ironing setting. One hour 28 minutes.
+
+15
+00:03:49,700 --> 00:04:11,250
+On our print, the slicer's stock ironing values looked best to us. That's one printer and one matte filament, so run the coupon on yours. Our own rule: iron the flat faces people will see. The file is free on MakerWorld.
+
+16
+00:04:11,750 --> 00:04:24,650
+Setting five: fuzzy skin. It roughens the outside wall on purpose. The number is thickness, in millimeters. Four cups: off, 0.06, 0.12 and 0.18.
+
+17
+00:04:25,150 --> 00:04:46,350
+It only touches the outer wall, so the inside of each cup stays smooth. At 0.18, the nozzle made about five times as many moves, and drew 48 percent more path, in the band we measured.
+
+18
+00:04:46,850 --> 00:05:04,750
+We liked 0.12 and 0.18. To try it, print the same cup with fuzzy skin off, then at two or three thicknesses, and feel them. A photo won't tell you much. This sampler is free on MakerWorld too.
+
+19
+00:05:05,250 --> 00:05:22,650
+One bonus, and it's a test of the printer, not a setting. A bridge is plastic printed across a gap with nothing under it. Ours had six gaps, from 10 to 60 millimeters, supports off.
+
+20
+00:05:23,150 --> 00:05:35,950
+The 10 millimeter bridge came out clean. The longer ones had slight stringing underneath. Now we know where our printer needs help, and so will you.
+
+21
+00:05:36,450 --> 00:05:49,750
+So: layer height, infill percent, infill pattern, ironing and fuzzy skin. Change one thing at a time, keep the test prints, and write the setting on them.
+
+22
+00:05:50,250 --> 00:06:03,750
+The two free test files are on MakerWorld, under P3DT. Our print files are at payhip dot com slash OnBrandCraftz. Which setting should we test next?
