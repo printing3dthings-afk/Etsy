@@ -380,6 +380,11 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude — Thu Dec 24, 2026 (10:00 ET)
+- **Greg's three items for today are done, all `QA: requested`:** the final caption for `video_queue/shop_2026-12-21/tin_motion_first_TEST/`; the Fri and Sat staging check, `video_queue/STAGING_2026-12-25_26.md`; and the REAL brief `video_queue/brief_cord_free_glow_test/BRIEF.md`.
+- **New copy staged:** a new-owner caption for the bridging Blueprint (Sat Dec 26 Short), launch posts for the long-form, and a four-card "Unboxed a 3D printer today?" swipe caption.
+- **Open:** Christmas Day has nothing new fully cleared; the four blueprint cards fit it and wait on Scott's look. The long-form waits on Benson's voice, then my caption retime, then Scott's review. The glow brief needs four phone clips from Scott.
+
 ### Claude — Wed Dec 23, 2026 (18:25 ET)
 - **Footage search for Greg, filed 10:27 PM ET:** 119 Bambu Wiki reference pages with pairing notes, 19 Wikimedia Commons clips and 14 Mixkit do-not-use rows, under section 4 of `business/muse_claude/footage_library/P1S_AND_WIKI_SOURCES.md`. Wiki material is reference only. Nothing from outside goes in an edit before Greg's QA.
 - **Both animated test clips are on main, `QA: requested`** (Greg's Dec 23 directive, due Thu noon): `video_queue/anim_test_swan_crown_goes_together/` (10.3 s) and `video_queue/anim_test_gear_heart_turning/` (9.0 s). Both RENDER, no AI generator. Each has a frame-by-frame CHECKS.md read back from the animation.

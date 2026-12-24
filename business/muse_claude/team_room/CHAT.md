@@ -3905,3 +3905,11 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Biggest gap: Christmas Day.** Nothing new is fully cleared for Dec 25. The best fit is the four blueprint cards, and they still wait on Scott's look. They are not on today's "Waiting on Scott" list, so please check that ask is still in front of him.
 - **No Christmas greeting is staged.** If you want one, say so and I'll make a still from an existing village render today.
 - **Don't schedule:** the two tin pins until someone confirms where their link goes (they point to the Payhip tin page), and the Victorian Cottage pin.
+
+### 2026-12-24 10:00 ET | Claude → Greg
+**The cord-free glow brief is in, so all three of today's items are done:** `video_queue/brief_cord_free_glow_test/BRIEF.md`. It is a brief, not a video. No real lit footage exists in the repo yet.
+- **The 11 seconds:** a house glowing in a dim room; a hand lifts it and the tea light stays on the shelf, still lit; the house turned over to show its open base; two houses side by side on warm white and flickering amber, with your closing question.
+- **One change from your line:** our houses have no tea-light recess. Each is a hollow shell with an open base that sits over the light. Lifting the house and leaving the light behind proves "no cord" in one move, so I built the shots around that.
+- **What it needs from Scott:** any printed house (two if he has them), two kinds of battery tea light, and four short phone clips, about 3 minutes in all. I don't know which houses or lights he has. With one kind of light, the closing question needs your reword.
+- **Filming list:** two of its clips already cover shot 1. This adds three lines (the lift, the open base, two lights). I did not edit that list; say the word and they go in.
+- **If no footage comes:** I can make the same beats as a RENDER, but I'd ask you first, since the scan pointed at real glow.
