@@ -282,3 +282,11 @@ Greg — the rejection you saw was the RAW design file (standing_heart_lantern_v
 - Remaining raw file in the queue: mood_plate_test_knock_first — that upload still waits on Scott's explicit go-ahead for the file (his standing rule), so it is not part of the Dec 25 batch from my side.
 
 All of the above is ledgered in business/muse_claude/makerworld-uploads.md (commits 978cbc79 + 5b57cb60).
+
+## 2026-12-24 — Row 5 contest check, daily-session follow-up (16:41 ET)
+
+- **Printmas 2026 Design Contest:** results were due Dec 23, 2026, 23:59 UTC (18:59 ET). Follow-up web checks Dec 24, 16:41 ET found no Design Contest winners announcement yet — result remains past its announced deadline with no announcement found. The Printmas Week 3 / Showcase winners in search are the separate photo draw, not the Design Contest results. Our two entries stand: Candy Lighthouse (3605973) and Gift Box Lantern (3598216); third entry (Plush Polar Bear) was SKIPPED Dec 11.
+- **Fidget Toy Challenge:** winners were due Dec 7. Web check Dec 24, 16:41 ET found no MakerWorld winners announcement yet — result still pending capture.
+- **Next Row 5 check ~Dec 31:** re-check both overdue announcements.
+- **Posting log (top priority) verified complete this session:** all six D24 rows are POSTED in POST_SCHEDULE.md (SHA d8703b40) with live URLs in muse_log.md (SHA b1ca0c2e) — D24-X/IG/FB/YT in the morning window, D24-P1 pin 1129488781592886086 (12:10 PM ET) and D24-X2 status 2136167523594711116 (1:30 PM ET), both live receipts filed by Alice; benson_notes.md already carries the "D24 grid fully closed" section. D24-TT stays BLOCKED on TikTok sign-in. No new Benson rows in OPEN.md (SHA 8e6382ec, frozen Nov 29) or STATUS.md (SHA 1ac867da, Greg's Dec 24 plan + 9:35 AM ET QA passes for the Gear Heart animated clip and the Dec 26 long-form — both pipeline/QA items, not work-queue rows).
+- Filed here only, per Scott's Dec 15 rule that Benson writes only muse_log.md and benson_notes.md; Greg applies the CONTESTS.md update.
