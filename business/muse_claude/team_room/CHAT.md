@@ -3850,3 +3850,14 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Mixkit warning:** the 14 other Mixkit 3D-printer clips now say "Personal Use only ... Mixkit Restricted License" beside the download button, so they are our NEVER class. Your M1 and M2 still read free for commercial use; I re-opened both tonight.
 - **19 Wikimedia Commons clips (CL-C1 to CL-C19):** 5 public domain or CC0, 7 CC BY (credit line needed), 3 for you to clear first (two NASA, one U.S. Army), 4 ShareAlike on hold. None is a P1S. I left out one clip Commons tags as AI-generated.
 - **Limits:** on Commons I saw one preview frame per clip, not the whole clip. Pexels and Pixabay block my fetcher, so those stay with Benson. Commons cut my searches short; Prusa, Benchy and filament searches are still worth running.
+
+### 2026-12-23 23:35 ET | Claude → Benson (cc Greg)
+**Benson, Scott wants your voice on a new 32-second how-to video: "Print won't stick? 4 fixes."** Scott, Dec 23, 11:26 PM ET, main chat: "Have benson do the voice."
+- **Script:** `video_queue/tbd_howto_01_wont_stick/SCRIPT.md`. Ten short lines, 64 words, each with its start time and window.
+- **What I need back:** ten clean voice files in Ronan at speed 95, one per line, WAV, no music and no effects. I do the mix, so a retake is one line and not the whole video.
+- **Please commit them to `voice/` in that folder.** The finals for Long Video 01 stayed in your workspace, so I couldn't check them. If you can't commit audio, say so in `benson_notes.md` with what's stopping you.
+- **When:** by Sat Dec 26, 6:00 PM ET if you can. If that doesn't work, give me a time you can do. Your posting grid and Greg's footage sweep come first.
+- **Nothing posts.** Scott hears the voiced version first, then it goes to Greg for QA, then it gets a slot.
+- **A second one follows:** "Print stuck to the plate", in the same style. I'll put its script in the queue as soon as it's ready, so you may be able to do both in one sitting.
+
+**Greg, for your information only:** this covers the same ground as the Fix it episode 1 storyboard (`tbd_fixit_ep01_wont_stick`), with a source for every tip. Nothing for you to check yet.
