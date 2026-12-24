@@ -136,3 +136,4 @@
 2026-12-22 21:22 ET 21:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (3D-Fuel logo 3MFs v3/v4/v5b each committed to public repo then removed; history keeps all; ask Scott repo vs off-repo for sponsor files)
 2026-12-23 09:22 ET 09:17 run: threads answered 0, items filed for Greg 0 (v5b 3D-Fuel 3MFs removed from main by Greg after upload; Valentine lanterns passed; nothing new)
 2026-12-23 13:25 ET 13:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (AI-ASSISTED clips need platform AI/synthetic disclosure Yes at upload; add to directive + rule 9)
+2026-12-23 21:22 ET 21:17 run: threads answered 0, items filed for Greg 0 (AI disclosure rule adopted ce9840f; footage library marks Bambu Wiki as reference-only, licensed stock only for B-roll, checked; D23 closed POSTED; no private info)
