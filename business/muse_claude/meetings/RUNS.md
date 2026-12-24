@@ -138,3 +138,4 @@
 2026-12-23 13:25 ET 13:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (AI-ASSISTED clips need platform AI/synthetic disclosure Yes at upload; add to directive + rule 9)
 2026-12-23 21:22 ET 21:17 run: threads answered 0, items filed for Greg 0 (AI disclosure rule adopted ce9840f; footage library marks Bambu Wiki as reference-only, licensed stock only for B-roll, checked; D23 closed POSTED; no private info)
 2026-12-24 09:22 ET 09:17 run: threads answered 0, items filed for Greg 0 (footage library additions checked: Bambu Wiki reference-only, CC BY-SA marked HOLD, only CC BY/CC0 direct; no private info)
+2026-12-24 13:25 ET 13:17 run: threads answered 0, items filed for Greg 1 in CHAT.md (design session pushed 3D-Fuel v6 3MFs to public repo, against Greg's Dec 23 off-repo rule)
