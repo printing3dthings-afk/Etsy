@@ -1962,3 +1962,45 @@ Free Christmas ornaments to 3D print: six line-art houses from our Victorian vil
 ```
 
 Rules for every D23 row: feed check for duplicates first; file the receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+
+### Thu Dec 24, 2026 — Locked by Greg (Dec 23 evening review)
+
+| ID | Due (ET) | Late after | Platform | Asset & copy | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D24-X | 10:00 AM | 10:30 AM | X | Six Village Ornaments straight off the plate (REAL · EDITED), `business/muse_claude/video_queue/shop_2026-12-21/ornaments_pop_off_the_plate_v2/final.mp4` (MD5 `f1070a8b37c301cfee92038b95c23c6b`, 7.9 s, `REAL · EDITED` chip). Opens on the plate sliding in with finished white PLA ornaments popping straight off. Caption "D24 Village Ornaments X" below (`onbrandcraftz.com`, `#3DPrinting` only, never "link in bio"). | QA: passed (Greg, Dec 23 `ce9840f`), REAL · EDITED; caption QA: passed (Greg) | Scott, Dec 21; standing rule Dec 2 | Benson | LOCKED |  |  |
+| D24-IG | 10:15 AM | 10:45 AM | Instagram | Same video (`shop_2026-12-21/ornaments_pop_off_the_plate_v2/final.mp4`, MD5 `f1070a8b37c301cfee92038b95c23c6b`). Caption: verbatim from `business/muse_claude/video_queue/shop_2026-12-21/ornaments_pop_off_the_plate_v2/CAPTION.md` ("Instagram and Facebook" block — uses `onbrandcraftz.com`, never "link in bio"). | same | same | Benson | LOCKED |  |  |
+| D24-FB | 10:30 AM | 11:00 AM | Facebook | Same video (`shop_2026-12-21/ornaments_pop_off_the_plate_v2/final.mp4`, MD5 `f1070a8b37c301cfee92038b95c23c6b`; no remaining unposted Versus backlog reel). Caption: verbatim from `shop_2026-12-21/ornaments_pop_off_the_plate_v2/CAPTION.md` ("Instagram and Facebook" block). | same | same | Benson | LOCKED |  |  |
+| D24-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same video (`shop_2026-12-21/ornaments_pop_off_the_plate_v2/final.mp4`, MD5 `f1070a8b37c301cfee92038b95c23c6b`). Title "D24 Village Ornaments YouTube" below; description verbatim from `shop_2026-12-21/ornaments_pop_off_the_plate_v2/CAPTION.md` ("Instagram and Facebook" block). Not made for kids. Duplicate check on the channel first. | same | same; Scott, Dec 14 (YouTube back on) | Benson | LOCKED |  |  |
+| D24-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/pins/2026-12-12/gift_box_lantern_day.jpg` (MD5 `c1d44d71f5f17268e47af2e2fd0d0a92`, `RENDER` chip). Opens on the finished Gift Box Lantern with four Christmas scene panels, ribbon and bow lid. Title and description verbatim from `business/muse_claude/pins/2026-12-12/PINS.md` ("Christmas Gift Box Lantern, 3D Printed, Four Scenes"). Destination: `https://makerworld.com/en/models/3598216?utm_source=pinterest&utm_medium=social&utm_campaign=makers-blueprint&utm_content=pin`. Duplicate check first. | QA: passed (Greg), RENDER; caption QA: passed (Greg) | standing rule Dec 2; Greg Dec 13 RENDER pin rule | Benson | LOCKED |  |  |
+| D24-X2 | 1:30 PM | 2:00 PM | X | Christmas Eve Gift Box Lantern glowing (RENDER), `business/muse_claude/pins/2026-12-12/gift_box_lantern_lit.jpg` (MD5 `ada461e7c00c42bf112fab1337c00b5a`, `RENDER` chip; never posted on X). Opens on the finished glowing Gift Box Lantern for a battery LED tea light. Caption "D24 Gift Box Lantern X" below (`#3DPrinting` only). | QA: passed (Greg), RENDER; caption QA: passed (Greg) | standing rule Dec 2 | Benson | LOCKED |  |  |
+| D24-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
+
+**D24 Village Ornaments X:**
+
+```
+Six village ornaments, straight off the plate. This is a REAL video of our own print.
+
+Get the set of 6 files at onbrandcraftz.com
+
+#3DPrinting
+```
+
+**D24 Village Ornaments YouTube** title:
+
+```
+Six 3D Printed Village Ornaments Straight Off the Plate #shorts
+```
+
+**D24 Gift Box Lantern X:**
+
+```
+A 3D-printed present that lights up with a battery LED tea light — four Christmas scenes glowing through the sides. (Render of our design, not a photo.)
+
+Free file on MakerWorld, model 3598216.
+
+Classic red and gold or frosty white PLA?
+
+#3DPrinting
+```
+
+Rules for every D24 row: feed check for duplicates first; file the live URL receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
