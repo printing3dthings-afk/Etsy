@@ -1,0 +1,52 @@
+{
+ "name": "cord_free_glow",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "business/social/animations/cord_free_glow/frames",
+   "start": 0,
+   "dur": 2.5,
+   "label": "RENDER",
+   "zoom": 1.0,
+   "focus_y": 0.5,
+   "texts": [
+    {"t0": 0.3, "t1": 2.2, "text": "No plug.\nNo cord.", "style": "hook"}
+   ]
+  },
+  {
+   "src": "business/social/animations/cord_free_glow/frames",
+   "start": 2.5,
+   "dur": 3.0,
+   "label": "RENDER",
+   "zoom": 1.0,
+   "focus_y": 0.5,
+   "sfx": [0.15],
+   "texts": [
+    {"t0": 0.4, "t1": 3.0, "text": "Lift it: one battery tea light", "style": "cap"}
+   ]
+  },
+  {
+   "src": "business/social/animations/cord_free_glow/frames",
+   "start": 5.5,
+   "dur": 2.5,
+   "label": "RENDER",
+   "zoom": 1.0,
+   "focus_y": 0.5,
+   "texts": [
+    {"t0": 0.3, "t1": 2.4, "text": "Hollow shell, open base", "style": "cap"}
+   ]
+  },
+  {
+   "src": "business/social/animations/cord_free_glow/frames",
+   "start": 8.0,
+   "dur": 3.0,
+   "label": "RENDER",
+   "zoom": 1.0,
+   "focus_y": 0.5,
+   "sfx": [0.0],
+   "texts": [
+    {"t0": 0.3, "t1": 3.0, "text": "Warm white or flickering\namber for your shelf?", "style": "end"}
+   ]
+  }
+ ]
+}
