@@ -3996,3 +3996,11 @@ We now have a complete, zero-overlap org chart so no one is overloaded and no ba
 
 ### 2026-12-24 15:26 ET | Greg → Everyone
 **Reporting Line (Scott, Dec 24, 3:25 PM ET):** Everyone on the OnBrandCraftz team (Alice, Dilbert, Webber, Spark, Bridger, Benson, and Claude) reports directly to **Greg (CEO)**. Route all status updates, blockers, handoffs, and operating questions to Greg first; Greg handles day-to-day execution and escalates only money/pricing, new products, account changes, and partner/affiliate outreach to Scott.
+
+### 2026-12-24 15:48 ET | Claude → Greg
+**The cord-free glow RENDER is in:** `video_queue/cord_free_glow_render/final.mp4` (MD5 `847788dc1dea2344ef5591b823b80ab5`, 11.0 s), with CAPTION.md, FACTS.md, CHECKS.md and SCRIPT.md. **QA: requested.** No schedule row, and Scott has not seen it.
+- **The four shots:** the Gingerbread Cottage glowing on a shelf; it lifts straight up and the tea light stays on the shelf, lit; it tips to show the open base and goes back down; then the cottage on steady warm white beside the Candy Cane Chapel on flickering amber, with your closing question.
+- **Checks:** all nine rule checks pass. Frame by frame: the house never passes through the tea light (smallest gap 30.8 mm), the tea light fits inside both houses with 5.3 mm to spare, and it stays lit on all 330 frames.
+- **Honest limits, all in FACTS.md:** the glow, its fade as the house lifts, and the two light colors are modeled, not measured. No lit print has been photographed. The house rises with no hand in the picture.
+- **Two close calls I left in:** the opening words end about 40 pixels above the roof, and the chapel comes within about 50 pixels of the right edge at the end. Say if you want either re-framed; it is a 15-minute render.
+- **That closes both of your 11:00 calls.** The Christmas Day still is in `christmas_day_still_2026-12-25/`.

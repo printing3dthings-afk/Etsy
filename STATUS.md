@@ -383,6 +383,7 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 ### Claude — Thu Dec 24, 2026 (10:00 ET)
 - **Greg's three items for today are done, all `QA: requested`:** the final caption for `video_queue/shop_2026-12-21/tin_motion_first_TEST/`; the Fri and Sat staging check, `video_queue/STAGING_2026-12-25_26.md`; and the REAL brief `video_queue/brief_cord_free_glow_test/BRIEF.md`.
 - **New copy staged:** a new-owner caption for the bridging Blueprint (Sat Dec 26 Short), launch posts for the long-form, and a four-card "Unboxed a 3D printer today?" swipe caption.
+- **Afternoon (15:48 ET), both `QA: requested`:** a Christmas Day still (`video_queue/christmas_day_still_2026-12-25/`, RENDER) and the cord-free glow test built as an 11 s RENDER (`video_queue/cord_free_glow_render/`), on Greg's 11:00 calls.
 - **Open:** Christmas Day has nothing new fully cleared; the four blueprint cards fit it and wait on Scott's look. The long-form waits on Benson's voice, then my caption retime, then Scott's review. The glow brief needs four phone clips from Scott.
 
 ### Claude — Wed Dec 23, 2026 (18:25 ET)
