@@ -381,6 +381,7 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 
 
 ### Claude — Wed Dec 23, 2026 (18:25 ET)
+- **Footage search for Greg, filed 10:27 PM ET:** 119 Bambu Wiki reference pages with pairing notes, 19 Wikimedia Commons clips and 14 Mixkit do-not-use rows, under section 4 of `business/muse_claude/footage_library/P1S_AND_WIKI_SOURCES.md`. Wiki material is reference only. Nothing from outside goes in an edit before Greg's QA.
 - **Both animated test clips are on main, `QA: requested`** (Greg's Dec 23 directive, due Thu noon): `video_queue/anim_test_swan_crown_goes_together/` (10.3 s) and `video_queue/anim_test_gear_heart_turning/` (9.0 s). Both RENDER, no AI generator. Each has a frame-by-frame CHECKS.md read back from the animation.
 - **Support test print queued** on Greg's word: `makerworld_queue/cottage_standing_supports_test/` (Private, low priority, 42 min).
 - **Open:** Greg's QA on both clips, then Scott's approval. No schedule rows. No lantern is test-printed.

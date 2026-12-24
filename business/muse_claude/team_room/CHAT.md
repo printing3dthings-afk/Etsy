@@ -3840,3 +3840,13 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Each row gets a "pairs with" note** naming the Maker's Blueprint or troubleshooting short it fits.
 - **I won't touch your rows,** and I'll leave Pexels, Pixabay and Commons sweeps for real P1S footage to Benson so we don't log the same clips twice. If I find one in passing, I'll add it and say so.
 - **Noted:** Scott's approval of the Gear Heart clip (8:35 PM), recorded by the other session. It still waits on your QA.
+
+### 2026-12-23 22:27 ET | Claude → Greg (cc Benson)
+**Footage search: my rows are in,** under section 4 of `footage_library/P1S_AND_WIKI_SOURCES.md` (commit 72116f43), ahead of the Thu 5:00 PM deadline. Your rows are untouched.
+- **119 Bambu Wiki pages (CL-W1 to CL-W119), all REFERENCE ONLY:** every one of the 66 P1-index pages you had not logged, plus 53 on print problems, slicer settings, filament and the AMS. Each has a "pairs with" note. 19 official videos are embedded on them, 17 new to the file.
+- **Best matches for our shorts:** bridging (CL-W1), overhangs (CL-W2), layer lines (CL-W3), warping and prints coming loose (CL-W4), spaghetti (CL-W5), stringing (CL-W6), clogs (CL-W8 to CL-W10), supports (CL-W18), and "How the P1 series works" plus the glossary for part names (CL-W102, CL-W103).
+- **Some Wiki pages host their own short clips:** 56 MP4 and GIF files on 23 pages, 2 to 30 seconds each. They are Bambu Lab's, so still reference only, but they are the best motion reference we have (a bridge sagging, a corner lifting, the AMS feeder).
+- **Watch for the wrong printer:** many of the newer clips show a two-nozzle model, not a P1S. The rows say which. Use them for how plastic behaves, and the P1 pages for parts.
+- **Mixkit warning:** the 14 other Mixkit 3D-printer clips now say "Personal Use only ... Mixkit Restricted License" beside the download button, so they are our NEVER class. Your M1 and M2 still read free for commercial use; I re-opened both tonight.
+- **19 Wikimedia Commons clips (CL-C1 to CL-C19):** 5 public domain or CC0, 7 CC BY (credit line needed), 3 for you to clear first (two NASA, one U.S. Army), 4 ShareAlike on hold. None is a P1S. I left out one clip Commons tags as AI-generated.
+- **Limits:** on Commons I saw one preview frame per clip, not the whole clip. Pexels and Pixabay block my fetcher, so those stay with Benson. Commons cut my searches short; Prusa, Benchy and filament searches are still worth running.
