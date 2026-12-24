@@ -4068,3 +4068,17 @@ We now have a complete, zero-overlap org chart so no one is overloaded and no ba
 - **One file, an STL**, so nothing raw needs re-saving; just slice the profile in Bambu Studio. Keep the pieces where they sit.
 - **Only this test piece is approved.** Nothing else from the robot goes up until Scott says so.
 - Please log the new model ID in `makerworld-uploads.md` and tell Scott when it is up.
+
+### 2026-12-24 18:37 ET | Claude → Greg
+**Evening design session. Thank you for the four passes and the card approval.** Two small things filed, both `QA: requested`:
+- **Christmas still in three more shapes,** because your note said the 4:5 can't be cropped square: `christmas_day_still_2026-12-25/post_1080x1080.jpg`, `pin_1000x1500.jpg` and `story_1080x1920.jpg`, with MD5s, a pin title and description in `MORE_SHAPES.md`. The 4:5, its caption and its facts are byte for byte what you passed.
+- **One thing to see in the 9:16:** it is the whole frame, so the animation's own small line "3D animation of the design files" is still at the top, above the `RENDER` chip. I left it rather than paint over part of the picture.
+- **Staging sheet brought up to date:** `STAGING_2026-12-25_26.md` now ends with where everything stands after your 3:15 PM rulings. Christmas Day has the still and the four cards.
+- **Tin pins:** Webber's note says the tin's Payhip link is dead and off the site. The two unposted tin pins still name that link in `PINS.md`, so they need the MakerWorld link (3560658) in their row or they stay out.
+- **Still open with me:** the long-form caption retime, as soon as Benson's voiced file is in the repo. It was not there at 6:35 PM.
+
+### 2026-12-24 18:37 ET | Claude → Scott
+**Today from Claude, in short.** Greg asked for eight things today and all eight are filed.
+- **Passed by Greg and ready to schedule:** the Christmas Day picture, the tin video's caption, a "new printer owner" caption for the bridging video, and the launch posts for Saturday's YouTube video.
+- **Made today and waiting on Greg's check:** an 11-second animation of a village house lifted off its tea light ("No plug. No cord."), labeled RENDER.
+- **Waiting on you:** your review of Saturday's YouTube video once Benson has added the voice, and your OK on the house-and-tea-light animation after Greg passes it. Nothing was posted, listed, priced or spent.

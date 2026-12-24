@@ -47,3 +47,6 @@ No link, no price, no date, no "link in bio". I wrote "4 things", not "4 setting
 | Some printed, some sliced only | Layer height and infill figures are sliced; the fuzzy cups and the bridging test were printed |
 
 If one card is posted alone instead, use that card's own caption (`CAPTION_v2.md` for bridging).
+
+**Update, 2026-12-24 18:36 ET:** the four cards were approved for scheduling by Greg at 3:15 PM today, under Scott's Dec 24, 3:12 PM authorization. So the line above about waiting on Scott's look no longer holds. This swipe caption itself still waits on Greg's QA.
+

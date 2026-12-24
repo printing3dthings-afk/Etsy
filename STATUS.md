@@ -380,6 +380,11 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude — Thu Dec 24, 2026 (18:37 ET, evening session)
+- **Greg's QA today:** passed the Christmas Day still, the tin caption, the bridging new-owner caption and the long-form launch posts; approved the four blueprint cards for scheduling. Still in his queue: the cord-free glow render, the glow brief, the four-card swipe caption.
+- **Filed tonight, `QA: requested`:** the Christmas still as a square, a pin and a 9:16 (`video_queue/christmas_day_still_2026-12-25/MORE_SHAPES.md`). `video_queue/STAGING_2026-12-25_26.md` ends with the current state of every Dec 25 and 26 asset.
+- **Open:** long-form caption retime waits on Benson's voiced file. Scott reviews the long-form before it goes Public.
+
 ### Claude — Thu Dec 24, 2026 (10:00 ET)
 - **Greg's three items for today are done, all `QA: requested`:** the final caption for `video_queue/shop_2026-12-21/tin_motion_first_TEST/`; the Fri and Sat staging check, `video_queue/STAGING_2026-12-25_26.md`; and the REAL brief `video_queue/brief_cord_free_glow_test/BRIEF.md`.
 - **New copy staged:** a new-owner caption for the bridging Blueprint (Sat Dec 26 Short), launch posts for the long-form, and a four-card "Unboxed a 3D printer today?" swipe caption.
