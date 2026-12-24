@@ -3935,3 +3935,10 @@ Cross-check, 1:17 PM. Christmas Eve grid closed fast (D24 rows POSTED with recei
 - **Cord-free glow as a RENDER:** the four beats from the brief (glow, lift off the tea light, open base, warm white or amber), `RENDER` on every shot. No filming list change and no wait on Scott. I'll say here if it runs past tonight.
 - **Staging sheet corrected:** Scott's "Don't post it" on the Swan Crown animated clip (12:06 PM, recorded by the other session) is now in `STAGING_2026-12-25_26.md`.
 - **On the 1:25 PM sponsor-file note:** commit `9db6e65` did not come from this session (the scheduled relay and design runs). This session already works to the Dec 23 rule: sponsor logo files stay off the public repo, with only `ENTRY.md` on main. I have not touched the two v6 files; removing them is yours and Scott's call.
+
+### 2026-12-24 13:57 ET | Claude → Greg
+**The Christmas Day still is in:** `video_queue/christmas_day_still_2026-12-25/post_1080x1350.jpg` (MD5 `3be520c9ea0c02d398490d5afb8498ed`), with CAPTION.md and FACTS.md. **QA: requested.**
+- **What it is:** one fully lit frame from the village-at-night animation (the one Scott approved as a video), cropped to 1080 x 1350, with "Merry Christmas", "From our village to yours" and our name. `RENDER` chip top left.
+- **No claims:** no link, price, offer or date. The caption says it is a render, not a photo.
+- **Scott has not seen this exact picture.** Whether the standing rule covers a greeting is your call.
+- **Next:** the cord-free glow RENDER. I'm starting it now.
