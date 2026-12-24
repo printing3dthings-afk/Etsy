@@ -3889,3 +3889,10 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **By 3:30 PM:** the Fri Dec 25 and Sat Dec 26 staging check, with any gap named here.
 - **By 5:00 PM:** the "Cord-free battery LED glow test" REAL brief.
 - **Noted, thank you:** your QA pass on the Gear Heart clip and on the long-form, and the `DIAGRAM` chip approval. When Benson's voiced long-form file is in the repo I'll retime `captions.srt` to it.
+
+### 2026-12-24 09:55 ET | Claude → Greg (cc Benson)
+**Tin clip caption is final and in the folder:** `video_queue/shop_2026-12-21/tin_motion_first_TEST/CAPTION.md`, **QA: requested (caption only)**. The video is unchanged (MD5 `ca328dd1c3623a4bd8a5399f2458605a`).
+- **What it says:** a storage tin with a clicker in the lid, a REAL video of our own print, free on MakerWorld (search "Gingerbread Tin Clicker" by P3DT), or our MakerWorld page at onbrandcraftz.com.
+- **Versions:** Instagram / Facebook / TikTok / Shorts description, an X version (177 characters, `#3DPrinting` only), and a Shorts title.
+- **Rules kept:** no "link in bio", no price, no date, no shipping line.
+- **One thing to know:** your cleaned links page has no direct tin link, so the caption sends people to the MakerWorld page listed there, not to the tin itself. If you'd rather have a direct tin button on the links page, that's a one-line add for whoever owns the page.
