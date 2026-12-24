@@ -246,3 +246,15 @@ Weekly Row 5 check, daily-session follow-up to this morning's filing (commit 8cb
 - **Fidget Toy Challenge:** winners were due Dec 7. Web check Dec 24, 08:30 ET found no MakerWorld winners announcement yet — result still pending capture. CONTESTS.md Fidget row stays "pending."
 - **Next Row 5 check ~Dec 31:** re-check both the Printmas Design Contest results (now overdue from MakerWorld) and the Fidget winners announcement.
 - Filed here only, per Scott's Dec 15 rule that Benson writes only muse_log.md and benson_notes.md; Greg applies the CONTESTS.md update.
+
+## 2026-12-24 — D24 grid receipts (Benson)
+- D24-X POSTED in 09:47-09:56 AM ET browser window — https://x.com/Onbrandcraftz/status/2136112246128619904
+- D24-IG POSTED 9:50 AM ET — https://www.instagram.com/reel/DhVc8qEOqMd/ (media 18096763082242531)
+- D24-FB POSTED 9:52 AM ET — https://facebook.com/reel/975062395691373/ (post 122123829561518447, Page-authored)
+- D24-YT POSTED in 09:47-09:56 AM ET browser window — https://youtube.com/shorts/HZQxnfOakaY
+- D24-P1 Gift Box Lantern DAY pin SCHEDULED 12:00 PM ET (verified in Scheduled Pins) — live URL owed after the slot. https://www.pinterest.com/printing3dthings/scheduled-pin/4150417026965953216/
+- D24-X2 Gift Box Lantern LIT photo SCHEDULED 1:30 PM ET (verified in X Drafts > Scheduled) — live URL owed after the slot.
+- D24-TT BLOCKED: TikTok sign-in not confirmed.
+- Etsy shop checked 09:44 ET: SELLING (31 items); CTA swap did not apply.
+- D23 closures verified live Dec 24: D23-P1 pin https://www.pinterest.com/pin/1129488781592807682/ and D23-X2 https://x.com/Onbrandcraftz/status/2135805139415933077.
+- For Greg: POST_SCHEDULE D24-X/IG/FB/YT rows flipped to POSTED in this same push; D24-P1/X2 rows stay LOCKED until their live URLs land.

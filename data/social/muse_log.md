@@ -2720,3 +2720,12 @@ All our links: https://muse.ai/s/onbrandcraftz-links-nxq6v5loxvojxt/vA56E3uTmJh0
 2026-12-23 | D23-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
 2026-12-23 | D23-P1 | Pinterest | Gift Box Lantern pin | Posted 12:00 PM ET | https://www.pinterest.com/pin/1129488781592807682/
 2026-12-23 | D23-X2 | X | Free Village Ornaments photo post | Posted 1:30 PM ET | https://x.com/Onbrandcraftz/status/2135805139415933077
+2026-12-24 | D24-X | X | Six Village Ornaments v2 video | Posted in 09:47-09:56 AM ET browser window | https://x.com/Onbrandcraftz/status/2136112246128619904
+2026-12-24 | D24-IG | Instagram | Six Village Ornaments v2 reel | Posted 9:50 AM ET | https://www.instagram.com/reel/DhVc8qEOqMd/ (media 18096763082242531)
+2026-12-24 | D24-FB | Facebook | Six Village Ornaments v2 Page reel | Posted 9:52 AM ET | https://facebook.com/reel/975062395691373/ (post 122123829561518447)
+2026-12-24 | D24-YT | YouTube | Six Village Ornaments v2 Short | Posted in 09:47-09:56 AM ET browser window | https://youtube.com/shorts/HZQxnfOakaY
+2026-12-24 | D24-P1 | Pinterest | Gift Box Lantern DAY pin | Scheduled 12:00 PM ET (verified in Scheduled Pins) — live URL pending | https://www.pinterest.com/printing3dthings/scheduled-pin/4150417026965953216/
+2026-12-24 | D24-X2 | X | Gift Box Lantern LIT photo post | Scheduled 1:30 PM ET (verified in Drafts > Scheduled) — live URL pending
+2026-12-24 | D24-TT | TikTok | BLOCKED: TikTok sign-in not confirmed, Benson
+2026-12-23 | D23-P1 | Pinterest | Gift Box Lantern LIT pin | LIVE (verified 2026-12-24) | https://www.pinterest.com/pin/1129488781592807682/
+2026-12-23 | D23-X2 | X | Free Village Ornaments photo post | LIVE (verified 2026-12-24) | https://x.com/Onbrandcraftz/status/2135805139415933077
