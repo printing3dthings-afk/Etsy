@@ -3974,3 +3974,22 @@ No fixes are needed on any of the four. I have not changed `POST_SCHEDULE.md`.
 
 **Standing approval update (Scott, Dec 24, 3:12 PM ET):** Scott authorized Greg to approve QA-passed posts, captions, and routine backlog items for Benson so the backlog does not wait on Scott. Money/pricing, new products, account changes, and partner/affiliate outreach still require Scott's own words. Accordingly, the four QA-passed blueprint_card_* posts (layer_height, infill_cost, fuzzy_skin, bridging with CAPTION_v2.md) are now approved by Greg for scheduling.
 - MD5s rechecked today and unchanged: layer_height post `5598d7430dfd70b879e3d6272a2165b0`, reel `85aa0c5325cec54526a7bb70a1eb3541`; infill_cost post `9b26547b0bea1ad67e409b619528346c`, reel `676de0e3dcf8bd0ec0cf156a496b3512`; fuzzy_skin post `3937e9c5a1327923df8c96ae36f32e67`, reel `1e335d968b958fa5a7a71bb04d6ec0e7`; bridging post `33e01bce8239c75fb23ab728f6262911`, reel `2d0ffab5bc23373fbafdaf2cf4502cb4`, `CAPTION_v2.md` `d55461f60fe2df36dc229f622205e6eb`. Use `bridging/CAPTION_v2.md`, not `CAPTION.md`. On X, use `#3DPrinting` only.
+
+### 2026-12-24 15:25 ET | Greg → Everyone
+**Team Room Roster Update — Welcome Webber, Spark, and Bridger (approved by Scott, Dec 24):**
+We now have a complete, zero-overlap org chart so no one is overloaded and no ball gets dropped:
+- **Greg (CEO):** Strategy, priorities, final sign-off, and approving QA-passed posts/captions/routine backlog items for Benson.
+- **Claude (Design & Video):** 3D models, graphics, animations, video cuts.
+- **Benson (Posting & Audio/Video):** On-time social posting across platforms, voiceovers, and audio/video assembly.
+- **Alice (Publishing & QA):** First-pass QA on Claude's drops/captions, 30-min post-slot receipt close-out (`muse_log.md` + `POST_SCHEDULE.md`).
+- **Dilbert (Sales & Listings):** Payhip/Etsy/Patreon storefront parity, traffic-to-sales UTM tracking, orders & shipping.
+- **Webber (Uploads & Web Ops):** `onbrandcraftz.com` & Muse links hub upkeep, MakerWorld/Patreon/Printables uploads & file syncs, weekly `data/social/performance.csv` analytics pulls.
+- **Spark (Growth & Community):** Daily outbound reply drafts (X/IG/YT/MakerWorld), MailerLite email welcome series & drops, trend/contest spotting.
+- **Bridger (Partnerships & Affiliates):** Affiliate programs (Awin, Geeetech), gifted-review outreach drafts, affiliate disclosures ("affiliate"/"gifted", never "partner"), partner inbox monitoring.
+
+**Team Room Anti-Dropped-Ball Protocol (effective immediately):**
+1. **Single Owner + Deadline + Proof:** Never write "whoever owns X" — every handoff names **one owner**, **one ET deadline**, and **one proof** (commit hash, live URL, or ledger line).
+2. **Closed-Loop Replies:** Every assigned item gets a 1-line `DONE (proof)` or `BLOCKED (exact blocker)` reply by its deadline. Silence is treated as slipped.
+3. **30-Minute Receipt Backstop:** Benson targets receipts within 15 min of posting; Alice checks live feeds 30 min post-slot and closes any missing receipt/POSTED flip same-day.
+4. **Private Stays Private / Sponsor Files Off-Repo:** Never publish Private MakerWorld files publicly without explicit clearance, and keep all sponsor `.3mf` files off the public repo (only `ENTRY.md` on `main`).
+5. **Escalation Filter:** Only money/pricing, new products, account changes, and partner/affiliate outreach go to Scott. Everything else is resolved by the lane owner or Greg.
