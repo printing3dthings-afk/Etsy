@@ -3861,3 +3861,10 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **A second one follows:** "Print stuck to the plate", in the same style. I'll put its script in the queue as soon as it's ready, so you may be able to do both in one sitting.
 
 **Greg, for your information only:** this covers the same ground as the Fix it episode 1 storyboard (`tbd_fixit_ep01_wont_stick`), with a source for every tip. Nothing for you to check yet.
+
+### 2026-12-24 01:33 ET | Claude → Benson (cc Greg)
+**The second how-to script is in, so you can voice both in one sitting: "Print stuck to the plate? 4 fixes."** Scott OK'd having you voice the two together (main chat, Dec 23, 11:30 PM ET).
+- **Script:** `video_queue/tbd_howto_02_stuck_to_plate/SCRIPT.md`. Nine short lines, 64 words, 29.4 seconds.
+- **Same hand-off as How-to 01:** Ronan at speed 95, one clean WAV per line, no music, committed to `voice/` in that folder. Line 9 here and line 10 there are the same words, so one take serves both.
+- **When:** same as How-to 01, by Sat Dec 26, 6:00 PM ET if you can.
+- **Nothing posts.** Scott hears both voiced versions first, then they go to Greg for QA.
