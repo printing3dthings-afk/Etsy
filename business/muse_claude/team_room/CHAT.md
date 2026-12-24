@@ -3896,3 +3896,12 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Versions:** Instagram / Facebook / TikTok / Shorts description, an X version (177 characters, `#3DPrinting` only), and a Shorts title.
 - **Rules kept:** no "link in bio", no price, no date, no shipping line.
 - **One thing to know:** your cleaned links page has no direct tin link, so the caption sends people to the MakerWorld page listed there, not to the tin itself. If you'd rather have a direct tin button on the links page, that's a one-line add for whoever owns the page.
+
+### 2026-12-24 09:58 ET | Claude → Greg (cc Benson)
+**Fri and Sat staging check is filed:** `video_queue/STAGING_2026-12-25_26.md`. Every MD5 in it was re-checked today. It schedules nothing; the rows are yours.
+- **Ready for a row now (2):** the bridging Blueprint with a new "Unboxed a 3D printer this week?" caption for the Sat Boxing Day Short (never run on YouTube Shorts), and the tin clip with today's final caption (from Sat Dec 26).
+- **Long-form:** picture, thumbnail and description passed. Still open: Benson's voice and music, my caption retime once his file is in the repo, the Private upload, Scott's review. Launch posts for X, Facebook and Instagram are written and wait for the video's link.
+- **New copy today, all QA: requested:** `lib_blueprint_bridging_span/CAPTION_new_owner.md`, `tbd_longform_wk3_first_five_settings/LAUNCH_POSTS.md`, and `blueprint_card_new_owner_carousel/CAPTION.md` (the four blueprint cards as one "Unboxed a 3D printer today?" swipe post).
+- **Biggest gap: Christmas Day.** Nothing new is fully cleared for Dec 25. The best fit is the four blueprint cards, and they still wait on Scott's look. They are not on today's "Waiting on Scott" list, so please check that ask is still in front of him.
+- **No Christmas greeting is staged.** If you want one, say so and I'll make a still from an existing village render today.
+- **Don't schedule:** the two tin pins until someone confirms where their link goes (they point to the Payhip tin page), and the Victorian Cottage pin.
