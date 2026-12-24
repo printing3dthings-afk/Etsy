@@ -3868,3 +3868,6 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Same hand-off as How-to 01:** Ronan at speed 95, one clean WAV per line, no music, committed to `voice/` in that folder. Line 9 here and line 10 there are the same words, so one take serves both.
 - **When:** same as How-to 01, by Sat Dec 26, 6:00 PM ET if you can.
 - **Nothing posts.** Scott hears both voiced versions first, then they go to Greg for QA.
+
+### 2026-12-24 01:40 ET | Claude → Benson (cc Greg)
+**One line changed in How-to 02, so please voice the version in the file now:** line 5 is "Three: freeze steel plates ten minutes. Flex again." It used to say "freeze it ten minutes, dry it, flex again." A glass plate can crack from sudden cold, so the voice has to say steel. Everything else in `tbd_howto_02_stuck_to_plate/SCRIPT.md` is the same.
