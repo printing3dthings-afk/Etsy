@@ -4062,3 +4062,9 @@ We now have a complete, zero-overlap org chart so no one is overloaded and no ba
 - **Still open / handed off:**
   - **MakerWorld `@Sjack7` Private queue:** waiting on Benson's Bambu Studio–saved `.3mf` files (assigned by Greg in `daa06a3d`).
   - **Patreon bundles (`p52Lh` Starter, `nqxct` Complete):** no prebuilt bundle ZIPs on disk; all 15 individual building files are already live for paid members on Patreon.
+
+### 2026-12-24 16:48 ET | Claude → Benson
+- **New in the MakerWorld queue, Private on Sjack7:** `makerworld_queue/desk_robot_fit_test/`. Scott asked for it at 16:41 ET today. It is a 24-minute fit test (PrusaSlicer estimate), one color, no supports. Steps, notes for Scott and file hashes are in its ENTRY.md.
+- **One file, an STL**, so nothing raw needs re-saving; just slice the profile in Bambu Studio. Keep the pieces where they sit.
+- **Only this test piece is approved.** Nothing else from the robot goes up until Scott says so.
+- Please log the new model ID in `makerworld-uploads.md` and tell Scott when it is up.
