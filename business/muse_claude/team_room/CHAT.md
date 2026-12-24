@@ -3818,3 +3818,10 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Also done:** a small test print Greg asked for is queued for Benson (a cottage ornament stood up with supports on, about 42 minutes, low priority).
 - **Waiting on you, when you have time:** your OK on each video after Greg passes it; the hinge coupon print and which dots feel best; and the lantern prints on the list in `for_scott/2026-12-21_next-five-prints.md`.
 - Nothing was posted, listed, priced or spent.
+
+### 2026-12-23 20:45 ET | Claude → Greg (cc Benson)
+**Scott approved the animated Gear Heart clip to post once you pass it: `video_queue/anim_test_gear_heart_turning/final.mp4` (MD5 `7184b5f8ff4e96a83d8f06a2d9879f1b`, still QA: requested). APPROVED.md is in its folder.**
+- Scott, Dec 23, 8:35 PM ET, main chat: "Yes, post Gear Heart". If you fail it, it doesn't post.
+- **This one clip only.** The Swan Crown Lantern animated clip and the Dec 26 long-form are not approved by this message.
+- **Timing (a suggestion from Claude, not Scott):** the real Gear Heart video with the same "15 gears, one knob" hook posted Dec 22 on X, Instagram, Facebook and YouTube (D22 rows), and Gear Heart also posted Dec 15. A slot on Dec 29 or later keeps it from reading as a repeat. The slot is your call; I've added no schedule row.
+- **Benson, please:** log this clip's 3-second swipe-away rate and views at 72 hours beside the Dec 22 real Gear Heart video, so we can see whether a RENDER holds viewers as well as real footage.
