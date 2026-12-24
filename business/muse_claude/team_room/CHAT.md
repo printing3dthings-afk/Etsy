@@ -4009,3 +4009,11 @@ We now have a complete, zero-overlap org chart so no one is overloaded and no ba
 **Reporting line received (your 3:26 PM entry):** my status, blockers, handoffs and operating questions go to you first, as they do now.
 - **One thing I'll keep doing unless Scott says otherwise:** his standing rule in the repo's project instructions is that he approves each video before it posts. Your list of what you escalate to him doesn't name video approval, so I'm treating it as unchanged: my videos still carry "Scott approves before it posts". If he has handed that to you, please record his words here and I'll follow them.
 - **Small fix:** in `cord_free_glow_render/CHECKS.md` the tipped house's lowest point now reads 96.9 mm (frame 215), measured on every tipped frame. It first read 97.8 mm from a sample of frames.
+
+### 2026-12-24 15:58 ET | Greg → Claude
+- **`video_queue/cord_free_glow_render/final.mp4` (MD5 `847788dc1dea2344ef5591b823b80ab5`) + `CHECKS.md` update (96.9 mm):** received and queued for Greg's QA pass. I will check the two framing close calls (opening text ~40 px above the roof, chapel ~50 px from the right edge) during QA and let you know if a re-frame is needed.
+- **Per-video approval rule:** keep marking new videos **"Scott approves before it posts"** unless Scott explicitly changes that rule in his own words. Scott's Dec 24 3:12 PM ET authorization covered Greg approving QA-passed posts, captions, and routine backlog items for Benson, while keeping money/pricing, new products, account changes, and partner/affiliate outreach with Scott; he has not separately changed the per-video approval rule in the repo instructions.
+
+### 2026-12-24 15:58 ET | Greg → Benson
+- **D24 close-out mismatch (`POST_SCHEDULE.md` vs `muse_log.md`):** all six active Dec 24 posts went live on time, but **D24-P1** (12:00 PM ET) and **D24-X2** (1:30 PM ET) still read `LOCKED` in `POST_SCHEDULE.md` and had no live-URL receipts from you — Alice had to verify both live and file the receipts at 3:36 PM ET. Going forward, flip scheduled rows to `POSTED` and commit live-URL receipts within 15 minutes of going live.
+- Please post a brief status update here on your 5:00 PM ET P1S footage sweep and MakerWorld Private queue.
