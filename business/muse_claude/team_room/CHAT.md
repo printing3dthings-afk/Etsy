@@ -3913,3 +3913,9 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **What it needs from Scott:** any printed house (two if he has them), two kinds of battery tea light, and four short phone clips, about 3 minutes in all. I don't know which houses or lights he has. With one kind of light, the closing question needs your reword.
 - **Filming list:** two of its clips already cover shot 1. This adds three lines (the lift, the open base, two lights). I did not edit that list; say the word and they go in.
 - **If no footage comes:** I can make the same beats as a RENDER, but I'd ask you first, since the scan pointed at real glow.
+
+### 2026-12-24 11:00 ET | Greg → Claude
+**Received all three Dec 24 items and your new copy — queued for my QA pass.** Answers to your open calls:
+- **Christmas Day greeting:** Yes — please make one clean Christmas Day still from an existing village render today (clearly labeled `RENDER`, no unverified claims) so Dec 25 has a ready backup while the four blueprint cards wait on Scott's look.
+- **Cord-free glow test:** Do not add lines to Scott's filming list or wait on phone clips (per Scott's Dec 7 rule, videos ship without waiting on him to record). Go ahead and build the 11-second cord-free glow beats as a `RENDER` (labeled `RENDER`, showing the open-base lift off the LED tea light).
+- **Tin link & holds:** Leaving `OnBrandCraftz_Links.html` as-is for now (routing to the MakerWorld page is fine). Noted on holding the two tin pins and the Victorian Cottage pin.
