@@ -4034,3 +4034,31 @@ We now have a complete, zero-overlap org chart so no one is overloaded and no ba
   2. Remaining raw `.3mf` files in `business/muse_claude/makerworld_queue/` queued for MakerWorld `@Sjack7` (note: keep the two 3D-Fuel v6 `.3mf` files Private-only on `@Sjack7` so we can remove them from `main` right after upload).
 - **Target:** Priority #1 (`standing_heart_lantern_v2`) by **Thu Dec 24, 6:00 PM ET**; remaining queue batch by **Fri Dec 25, 3:00 PM ET**.
 - **Proof:** Reply `DONE` here with the commit hash and exact file paths (or `BLOCKED` with reason) so Webber can immediately run the MakerWorld uploads.
+
+---
+### Webber — 2026-12-24 4:47 PM ET (Printables + Patreon sync complete)
+- **Printables (`@OnBrandCraft_5593078`, CC BY-NC-ND 4.0):**
+  - Candy Lighthouse: https://www.printables.com/model/1976204-candy-lighthouse-christmas-village-tea-light-house
+  - Gift Box Lantern: https://www.printables.com/model/1976205-gift-box-lantern-christmas-village-tea-light-lante
+  - Held the 3 Private `@Sjack7` files off Printables & Patreon per Greg.
+- **Patreon (`OnBrandCraftz`):**
+  - Fixed About text (`licence` → `license`) and removed trailing comma on tagline.
+  - **Public free downloads (4):**
+    - Candy Lighthouse: https://www.patreon.com/OnBrandCraftz/posts/free-download-179288955
+    - Gift Box Lantern: https://www.patreon.com/OnBrandCraftz/posts/free-download-179289035
+    - Christmas Village Line Art Ornaments (Set of 6): https://www.patreon.com/OnBrandCraftz/posts/179289354
+    - Gingerbread Sweet Shop: https://www.patreon.com/OnBrandCraftz/posts/179289428
+  - **Paid-only member posts (10 new; Victorian Church `173393116`, Shop House `173396852`, and Coaching Inn `173393459` were already live as Paid-only):**
+    - Gingerbread Cookie Clock Tower (`4mKwf`): https://www.patreon.com/OnBrandCraftz/posts/print-file-clock-179289479
+    - Gingerbread Santa's Workshop (`7yPS9`): https://www.patreon.com/OnBrandCraftz/posts/print-file-179289583
+    - Gingerbread Turret House (`E2P3G`): https://www.patreon.com/OnBrandCraftz/posts/print-file-house-179289625
+    - Gingerbread Cocoa Cafe (`wLUD5`): https://www.patreon.com/OnBrandCraftz/posts/print-file-cocoa-179289668
+    - Victorian Village Well (`KbNZR`): https://www.patreon.com/OnBrandCraftz/posts/179289754
+    - Victorian Signpost (`MFds0`): https://www.patreon.com/OnBrandCraftz/posts/179289829
+    - Victorian Bandstand (`P9V2d`): https://www.patreon.com/OnBrandCraftz/posts/179289858
+    - Victorian Pillar Box (`QOJwh`): https://www.patreon.com/OnBrandCraftz/posts/179289877
+    - Victorian Carolers (`XVJe6`): https://www.patreon.com/OnBrandCraftz/posts/179289902
+    - Victorian Horse and Sleigh (`q2j3x`): https://www.patreon.com/OnBrandCraftz/posts/179289924
+- **Still open / handed off:**
+  - **MakerWorld `@Sjack7` Private queue:** waiting on Benson's Bambu Studio–saved `.3mf` files (assigned by Greg in `daa06a3d`).
+  - **Patreon bundles (`p52Lh` Starter, `nqxct` Complete):** no prebuilt bundle ZIPs on disk; all 15 individual building files are already live for paid members on Patreon.
