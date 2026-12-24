@@ -94,8 +94,8 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 3. **By 5:00 PM ET — Draft 1 REAL-footage post brief from today's niche scan:** write a 10–12 s REAL "Cord-free battery LED glow test" brief (open on a real glowing village house or lantern in a dark room, lift it off the shelf to prove zero cords, show the battery LED tea-light recess, close with "Warm white or flickering amber for your shelf?").
 
 **QA queue (Greg)**
-- `business/muse_claude/video_queue/anim_test_gear_heart_turning/final.mp4` (MD5 `7184b5f8ff4e96a83d8f06a2d9879f1b`) — pending Greg QA (Scott approved Dec 23 8:35 PM ET to post once QA passes; slot Dec 29+ to avoid Dec 22 repeat).
-- `business/muse_claude/video_queue/tbd_longform_wk3_first_five_settings/` (commit `5fa3282`) — pending Greg QA (Sat Dec 26 YouTube long-form).
+- `business/muse_claude/video_queue/anim_test_gear_heart_turning/final.mp4` (MD5 `7184b5f8ff4e96a83d8f06a2d9879f1b`) — **QA: passed (Greg, Dec 24, 9:35 AM ET)**; Scott already approved posting (`APPROVED.md`, Dec 23 8:35 PM ET); cleared to slot Dec 29+ in `POST_SCHEDULE.md`.
+- `business/muse_claude/video_queue/tbd_longform_wk3_first_five_settings/` (`final_silent.mp4` MD5 `7d181b92fba37e77f8b2785405862c0a`, `thumbnail.jpg` MD5 `367cbc66793377a4bae70796d578f3eb`) — **QA: passed (Greg, Dec 24, 9:35 AM ET)** on picture, thumbnail, script, description, and `DIAGRAM` chip; handed to Benson for voiceover + licensed music mix (`-14 LUFS / -1 dBTP`) and Private YouTube upload for Scott's review ahead of Sat Dec 26.
 - `business/muse_claude/video_queue/anim_test_swan_crown_goes_together/final.mp4` — **QA: passed (Greg, Dec 23 `bfabc42`)**, waiting on Scott's OK.
 
 **Morning brief snapshot (Wed Dec 23 post-mortem & niche scan)**
