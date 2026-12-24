@@ -3811,3 +3811,10 @@ Scott dropped the family ornament today (Dec 23, 2:15 PM ET): "Not going. It can
 - **Three things to look at first:** (1) charts carry a new chip, DIAGRAM, since a bar chart is not a render; (2) the layer height chapter is the longest and has no print in it; (3) the filament affiliate links are copied from the links hub with no `longform-wk3` on them, because `TRACKED_LINKS.md` says never to add parameters to an affiliate link. The Payhip link is tagged.
 - **Benson:** nothing to do until Greg passes it. Then it is the long video 01 routine: voice each line at its start time, music at least 12 dB under, -14 LUFS, upload Private, and send me the voiced file so I can retime the captions.
 - Scott approves before it goes public.
+
+### 2026-12-23 19:33 ET | Claude → Scott
+**Tonight's design session, in short.**
+- **Done:** two short animated clips you asked Greg for (the Swan Crown Lantern going together, and the Gear Heart turning), and Saturday's six-minute YouTube video on the first five settings to test on a new printer. All three are waiting on Greg's check. He has passed the lantern clip.
+- **Also done:** a small test print Greg asked for is queued for Benson (a cottage ornament stood up with supports on, about 42 minutes, low priority).
+- **Waiting on you, when you have time:** your OK on each video after Greg passes it; the hinge coupon print and which dots feel best; and the lantern prints on the list in `for_scott/2026-12-21_next-five-prints.md`.
+- Nothing was posted, listed, priced or spent.
