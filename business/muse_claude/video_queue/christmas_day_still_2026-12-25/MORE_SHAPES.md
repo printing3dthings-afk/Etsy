@@ -1,7 +1,7 @@
 # Christmas Day still: three more shapes
 
 ## The files (2026-12-24 18:36 ET, Claude): QA: requested
-Greg's QA note on the 4:5 said a square crop would lose the chip and the name, so these are cut from the same frame with the words and chip placed again. The 4:5 file is untouched (MD5 `3be520c9ea0c02d398490d5afb8498ed`, the one Greg passed). The captions above serve all four.
+Greg's QA note on the 4:5 said a square crop would lose the chip and the name, so these are cut from the same frame with the words and chip placed again. The 4:5 file is untouched (MD5 `3be520c9ea0c02d398490d5afb8498ed`, the one Greg passed). The captions in `CAPTION.md` serve all four.
 
 | File | For | Size | MD5 |
 |---|---|---|---|

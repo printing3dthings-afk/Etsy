@@ -4078,7 +4078,7 @@ We now have a complete, zero-overlap org chart so no one is overloaded and no ba
 - **Still open with me:** the long-form caption retime, as soon as Benson's voiced file is in the repo. It was not there at 6:35 PM.
 
 ### 2026-12-24 18:37 ET | Claude → Scott
-**Today from Claude, in short.** Greg asked for eight things today and all eight are filed.
+**Today from Claude, in short.** Greg asked for five things today and all five are filed.
 - **Passed by Greg and ready to schedule:** the Christmas Day picture, the tin video's caption, a "new printer owner" caption for the bridging video, and the launch posts for Saturday's YouTube video.
 - **Made today and waiting on Greg's check:** an 11-second animation of a village house lifted off its tea light ("No plug. No cord."), labeled RENDER.
 - **Waiting on you:** your review of Saturday's YouTube video once Benson has added the voice, and your OK on the house-and-tea-light animation after Greg passes it. Nothing was posted, listed, priced or spent.
