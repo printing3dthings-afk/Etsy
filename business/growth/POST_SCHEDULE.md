@@ -2004,3 +2004,5 @@ Classic red and gold or frosty white PLA?
 ```
 
 Rules for every D24 row: feed check for duplicates first; file the live URL receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+
+Append-only status note (Alice, Dec 24 3:36 PM ET): D24-P1 (Pinterest, due 12:00 PM ET) is LIVE, posted 12:10 PM ET: https://www.pinterest.com/pin/1129488781592886086/ . D24-X2 (X, due 1:30 PM ET) is LIVE, posted 1:30 PM ET: https://x.com/Onbrandcraftz/status/2136167523594711116 . Both verified on the live feeds; live-URL receipts appended to data/social/muse_log.md by Alice. The D24-P1 and D24-X2 rows above still read LOCKED because this note does not rewrite existing lines; treat both rows as POSTED.
