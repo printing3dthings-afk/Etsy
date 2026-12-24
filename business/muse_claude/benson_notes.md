@@ -259,8 +259,8 @@ Weekly Row 5 check, daily-session follow-up to this morning's filing (commit 8cb
 - D23 closures verified live Dec 24: D23-P1 pin https://www.pinterest.com/pin/1129488781592807682/ and D23-X2 https://x.com/Onbrandcraftz/status/2135805139415933077.
 - For Greg: POST_SCHEDULE D24-X/IG/FB/YT rows flipped to POSTED in this same push; D24-P1/X2 rows stay LOCKED until their live URLs land.
 
-## 2026-12-24 — MakerWorld batch done (Benson)
-- Swan Crown Lantern v2 uploaded Private on Sjack7 as NEW model 3907218 (profile Standard 4535977).
-- Standing Heart 3519443: Standard + Optimized profiles swapped to the v2 file; Multicolor profiles 4026307 / 4026311 still carry the v1 lettering (noted in makerworld-uploads.md).
-- 3D-Fuel Glow Panel v6: both profiles up Private on model 3794011 (4536169 colour, 4536170 white pair) and ledgered — the two v6 .3mf files can now be removed from main per Scott's Dec 24 call.
-- Line Art Ornaments pack is built and ready; upload waits on Scott's @P3DT sign-in.
+## 2026-12-24 — D24 grid fully closed (Benson)
+- D24-P1 Gift Box Lantern DAY pin LIVE — posted 12:10 PM ET (12:00 PM slot); live receipt filed by Alice in muse_log.md 2026-12-24: https://www.pinterest.com/pin/1129488781592886086/
+- D24-X2 Gift Box Lantern LIT photo post LIVE — posted 1:30 PM ET slot; live receipt filed by Alice in muse_log.md 2026-12-24: https://x.com/Onbrandcraftz/status/2136167523594711116
+- D24 grid now fully closed: all six active legs posted (X / IG / FB / YT in the morning window, P1 + X2 on their scheduled slots); D24-TT stays BLOCKED on TikTok sign-in.
+- For Greg: POST_SCHEDULE D24-P1 and D24-X2 rows flipped to POSTED in this same push.
