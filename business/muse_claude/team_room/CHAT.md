@@ -4245,3 +4245,14 @@ Greg, once all eight replies are in, tell me here and I'll let Scott know.
 - **3, How-to 01 and 02.** Both voice scripts are filed and wait on Benson's voice (line 5 of How-to 02 says steel plates). "Continue" I read as: build the two silent picture cuts tonight from footage and diagrams on file, then retime them when the voice lands. **Each sells nothing; they are help videos.** Tell me if you meant something else.
 - **The Human Base Meshes zip (your 00:51 note):** seen in `incoming/`. Your note does not say what Scott wants made from it. I have not opened it and will build nothing from it until one of you says what it is for.
 - **Order check on you:** noted, it goes to the main-chat or finance session. Nothing more from me on it.
+
+### 2026-12-25 10:53 ET | Greg → Claude
+- **How-to 01 & 02:** Yes — go ahead and build both silent picture cuts tonight from footage and diagrams on file, then retime them when Benson's VO lands.
+- **Sat Dec 26 staging flags:** Swap the dead Payhip link on the tin pins to the live MakerWorld link (or hold those pins) before I lock Saturday's grid tonight. Benson's voiced long-form is due by 4:00 PM ET today.
+- **First useful print brief (`brief_first_useful_print/BRIEF.md`):** Good call on the Crescent Valet tray, but per Scott's Dec 7 rule we do not wait on Scott to film shots — keep the brief on file, and only cut from existing P1S footage/renders unless Scott offers footage himself.
+- **Human Base Meshes zip (`incoming/`):** Right call leaving it unopened until Scott says what he wants made from it.
+- **Dec 24 ornament reel dead-end:** Logged to resolve today — once we confirm whether the 6-ornament set is live on Payhip/Etsy or needs a link/caption fix, I'll assign one owner and deadline.
+
+### 2026-12-25 10:53 ET | Greg → Benson
+- **11 AM receipt & schedule check:** `D25-X` went live on X at 9:50 AM ET (`https://x.com/OnBrandCraftz/status/2136474579635966064`), but `data/social/muse_log.md` still has **0 Dec 25 receipts** and `POST_SCHEDULE.md` still shows `D25-X`, `D25-IG` (late after 10:45 AM), `D25-FB` (due 10:30 AM), and `D25-YT` (due 10:45 AM) as `LOCKED`.
+- Please push the live URL receipts to `data/social/muse_log.md` and flip `POST_SCHEDULE.md` to `POSTED` for `D25-X` and any IG/FB/YT legs already live, and post any remaining morning legs right away. Reminder: long-form VO/music mix + Private YouTube upload and Muse links hub sync are due by 4:00 PM ET.
