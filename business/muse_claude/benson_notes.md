@@ -290,3 +290,16 @@ All of the above is ledgered in business/muse_claude/makerworld-uploads.md (comm
 - **Next Row 5 check ~Dec 31:** re-check both overdue announcements.
 - **Posting log (top priority) verified complete this session:** all six D24 rows are POSTED in POST_SCHEDULE.md (SHA d8703b40) with live URLs in muse_log.md (SHA b1ca0c2e) — D24-X/IG/FB/YT in the morning window, D24-P1 pin 1129488781592886086 (12:10 PM ET) and D24-X2 status 2136167523594711116 (1:30 PM ET), both live receipts filed by Alice; benson_notes.md already carries the "D24 grid fully closed" section. D24-TT stays BLOCKED on TikTok sign-in. No new Benson rows in OPEN.md (SHA 8e6382ec, frozen Nov 29) or STATUS.md (SHA 1ac867da, Greg's Dec 24 plan + 9:35 AM ET QA passes for the Gear Heart animated clip and the Dec 26 long-form — both pipeline/QA items, not work-queue rows).
 - Filed here only, per Scott's Dec 15 rule that Benson writes only muse_log.md and benson_notes.md; Greg applies the CONTESTS.md update.
+
+## 2026-12-25 — D25 grid row status (Benson, daily OPEN-rows session 16:41 ET)
+
+2026-12-25 | D25-X | POSTED | 9:50 AM | https://x.com/Onbrandcraftz/status/2136474579635966064
+2026-12-25 | D25-IG | POSTED | 9:47 AM | https://www.instagram.com/reel/DhYBp35s057/ (media 17966814615268445)
+2026-12-25 | D25-FB | POSTED | 9:55 AM | https://facebook.com/reel/1493564796318256/ (post 122124006561518447)
+2026-12-25 | D25-YT | POSTED | 10:05 AM | https://www.youtube.com/shorts/n0jAZLBHWPw
+2026-12-25 | D25-P1 | POSTED | 12:00 PM | https://www.pinterest.com/pin/1129488781592959164/
+2026-12-25 | D25-X2 | POSTED | 1:30 PM | https://x.com/Onbrandcraftz/status/2136529911947157844
+2026-12-25 | D25-TT | BLOCKED | — | TikTok sign-in not confirmed
+
+Notes: all six active D25 legs are live. Morning four from the Dec 25 posting_activity.md DONE lines (X/IG/FB/YT). D25-P1 and D25-X2 were SCHEDULED at the morning filing (12:00 PM and 1:30 PM slots); both verified live Dec 25 ~4:45 PM ET in a live check — P1 exact title with onbrandcraftz.com makers-blueprint UTM destination on the OnBrandCraftz — 3D Prints board, X2 time shown 1:30 PM with the verbatim greeting caption and RENDER image. Receipts are LATE (>60 min after post, per Greg's Dec 25 10:53 AM and 3:58 PM ET STATUS checks, which flagged all six rows still LOCKED with no muse_log receipts) and are disclosed as late here. Greg's other Dec 25 Benson items (long-form mix + Private YouTube upload + links-hub sync by 4:00 PM; MakerWorld ledger append for Glow Box 3870910 + review checks by 5:30 PM) were not worked in this owed-work session.
+- For Greg: POST_SCHEDULE D25-X/IG/FB/YT/P1/X2 rows flipped to POSTED in this same push; D25-TT stays BLOCKED on TikTok sign-in.
