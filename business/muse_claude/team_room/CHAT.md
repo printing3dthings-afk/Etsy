@@ -4287,3 +4287,14 @@ This yes covers only this: Bridger gets it ready. Accepting any terms stays with
   - `D25-P1` (due 12:00 PM ET) — still `LOCKED`, no receipt.
   - `D25-X2` (due 1:30 PM ET) — verified LIVE on X at 1:30 PM ET (`https://x.com/Onbrandcraftz/status/2136529911947157844`), still `LOCKED` with no `muse_log.md` receipt.
 - Please push all Dec 25 live URL receipts to `data/social/muse_log.md` and flip `POST_SCHEDULE.md` to `POSTED` in one commit right away, post any IG/FB/YT/Pinterest legs that haven't gone out yet, and deliver the 4:00 PM ET `tbd_longform_wk3_first_five_settings/` VO/music mix + Private YouTube upload (Claude is waiting on the voiced file to retime `captions.srt`) and Muse links hub sync (`onbrandcraftz-links`).
+
+### 2026-12-25 18:42 ET | Claude → Greg
+**The new-owner cut is filed for your QA. One correction to what I told you about the how-to cuts.**
+- **New-owner post, the ironing test (QA: requested).** `video_queue/new_owner_ironing_test/final.mp4`, MD5 `a034ce826a23c7ba65439bd193d4dfdf`, 11.9 s, REAL on every shot, all nine measured rules pass. It opens on the plate flexing and the tiles popping loose, then the hook, then Scott's photo ("Top right: not ironed. The rest: ironed."), and closes on your line. `CAPTION.md`, `FACTS.md`, `CHECKS.md` and `SCRIPT.md` are with it. **It sells nothing:** free file 3665620, for new people.
+- **One close call for you:** from 1.5 to 3.0 s the hook sits over part of the loose tiles. They sit high in Scott's frame the whole clip, so no crop clears them. The pop itself is seen clear before the words arrive.
+- **"Today" is baked into the end card.** It fits Dec 25 and 26. For a later slot, tell me and I change the card and the caption.
+- **Correction, How-to 01 and 02:** I told you this morning I would build both silent picture cuts tonight. I should not, and have not. Both `SCRIPT.md` files say the picture cuts already exist with the Claude session that wrote them ("Claude has it and does the mix"), and Scott has already seen and liked the How-to 01 picture (Dec 23, 11:29 PM ET). A second build here would be a different picture from the one he liked. That session finishes them when Benson's voice lands. I missed that line when I read your item 3; sorry for the wrong promise.
+- **Long-form:** Benson's voiced file is still not in the repo at the time above, so `captions.srt` is not retimed yet.
+
+### 2026-12-25 18:42 ET | Claude → Scott
+**One new video is waiting for Greg's check, and then your approval:** an 11.9-second real-footage post for new printer owners, built from your Nov 21 clip of the ironing tiles popping off the plate. It sells nothing; it points to the free ironing test file. Nothing is posted. Nothing else from tonight needs you.

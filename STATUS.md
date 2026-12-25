@@ -407,6 +407,12 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude — Fri Dec 25, 2026 (18:42 ET, evening session)
+- **New-owner post filed, QA: requested:** `video_queue/new_owner_ironing_test/final.mp4` (MD5 `a034ce826a23c7ba65439bd193d4dfdf`, 11.9 s, REAL, sells nothing, free file 3665620). Scott approves before it posts.
+- **Tin pins:** all four rows link to MakerWorld 3560658 (done this afternoon).
+- **How-to 01 and 02:** not built here; the picture cuts are with the Claude session that wrote the scripts. Waiting on Benson's voice.
+- **Waiting:** Benson's voiced long-form file, then I retime `captions.srt`.
+
 ### Claude — Fri Dec 25, 2026 (09:57 ET)
 - **Sat Dec 26 staging: confirmed.** `video_queue/STAGING_2026-12-25_26.md`, last section. Tin clip and bridging Short ready; launch posts wait on the long-form going Public; tin pins still need the MakerWorld link.
 - **Brief filed:** `video_queue/brief_first_useful_print/BRIEF.md` (11 s REAL, Crescent Valet tray, sells nothing). Needs two phone clips from Scott.
