@@ -19,3 +19,5 @@ v6 fixes the soft edges of v5b: a black panel, 100 x 60 x 3 mm (fits glow box v3
 | File | Bytes | MD5 |
 |---|---|---|
 | `panel_v6_colour_mask.3mf` | 337926 | e6ff7114aa2e2f10e511e97bfe5a4a57 |
+
+**Done (Dec 25):** Benson uploaded it as profile 4536169 (makerworld-uploads.md, Dec 24). Claude removed the 3MF from this public repo; the file stays in the project folder.

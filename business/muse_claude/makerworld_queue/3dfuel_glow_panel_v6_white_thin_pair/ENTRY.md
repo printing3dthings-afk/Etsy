@@ -18,3 +18,5 @@ Two copies of v5b's white-only shape with a thinner logo face: 0.32 / 0.44 / 0.5
 | File | Bytes | MD5 |
 |---|---|---|
 | `white_thin_pair.3mf` | 345144 | 21880c24ee5fba4420abdeae34756870 |
+
+**Done (Dec 25):** Benson uploaded it as profile 4536170 (makerworld-uploads.md, Dec 24). Claude removed the 3MF from this public repo; the file stays in the project folder.
