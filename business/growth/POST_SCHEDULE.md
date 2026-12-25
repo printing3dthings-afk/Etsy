@@ -2006,3 +2006,51 @@ Classic red and gold or frosty white PLA?
 Rules for every D24 row: feed check for duplicates first; file the live URL receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
 
 Append-only status note (Alice, Dec 24 3:36 PM ET): D24-P1 (Pinterest, due 12:00 PM ET) is LIVE, posted 12:10 PM ET: https://www.pinterest.com/pin/1129488781592886086/ . D24-X2 (X, due 1:30 PM ET) is LIVE, posted 1:30 PM ET: https://x.com/Onbrandcraftz/status/2136167523594711116 . Both verified on the live feeds; live-URL receipts appended to data/social/muse_log.md by Alice. The D24-P1 and D24-X2 rows above still read LOCKED because this note does not rewrite existing lines; treat both rows as POSTED.
+
+## Fri Dec 25, 2026 — Locked by Greg (Dec 24 evening review)
+
+Carried from Thu Dec 24: none (all six active D24 rows posted with live receipts in `data/social/muse_log.md`). Weekday grid: 5 rows + YouTube Short at 10:45 AM + TikTok BLOCKED line.
+
+| ID | Due (ET) | Late after | Platform | Asset & copy | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D25-X | 10:00 AM | 10:30 AM | X | Maker's Blueprint — Layer Height Comparison (17.9 s reel, music bed in file — add nothing), `business/muse_claude/video_queue/blueprint_card_layer_height/final.mp4` (MD5 `85aa0c5325cec54526a7bb70a1eb3541`). Opens on the finished sliced comparison card showing all five layer heights and P1S print times. Caption "D25 Layer Height X" below (`#3DPrinting` only, never "link in bio"). | QA: passed (Greg), graphic/sliced; caption QA: passed (Greg) | Greg, Dec 24 (under Scott's Dec 24 3:12 PM authorization) | Benson | LOCKED |  |  |
+| D25-IG | 10:15 AM | 10:45 AM | Instagram | Same video (`blueprint_card_layer_height/final.mp4`, MD5 `85aa0c5325cec54526a7bb70a1eb3541`, music bed in file — add nothing). Caption: verbatim from `business/muse_claude/video_queue/blueprint_card_layer_height/CAPTION.md` ("Instagram post + reel, Facebook, Pinterest (the post), TikTok, YouTube Short" block). | same | same | Benson | LOCKED |  |  |
+| D25-FB | 10:30 AM | 11:00 AM | Facebook | Same video (`blueprint_card_layer_height/final.mp4`, MD5 `85aa0c5325cec54526a7bb70a1eb3541`; no remaining unposted Versus backlog reel). Caption: verbatim from `blueprint_card_layer_height/CAPTION.md`. | same | same | Benson | LOCKED |  |  |
+| D25-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Same video (`blueprint_card_layer_height/final.mp4`, MD5 `85aa0c5325cec54526a7bb70a1eb3541`). Title "D25 Layer Height YouTube" below; description verbatim from `blueprint_card_layer_height/CAPTION.md`. Not made for kids. Duplicate check on the channel first. | same | same; Scott, Dec 14 (YouTube back on) | Benson | LOCKED |  |  |
+| D25-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/video_queue/blueprint_card_layer_height/post_1080x1350.png` (MD5 `5598d7430dfd70b879e3d6272a2165b0`). Opens on the finished five-layer-height P1S comparison chart. Title: `3D Printing Layer Height Comparison: 0.08 mm to 0.28 mm (Bambu Lab P1S)`. Description: verbatim from `blueprint_card_layer_height/CAPTION.md`. Destination: `https://onbrandcraftz.com?utm_source=pinterest&utm_medium=social&utm_campaign=makers-blueprint&utm_content=pin`. Duplicate check first. | QA: passed (Greg); caption QA: passed (Greg) | Greg, Dec 24 (under Scott's Dec 24 3:12 PM authorization) | Benson | LOCKED |  |  |
+| D25-X2 | 1:30 PM | 2:00 PM | X | Christmas Day Village Greeting (RENDER), `business/muse_claude/video_queue/christmas_day_still_2026-12-25/post_1080x1350.jpg` (MD5 `3be520c9ea0c02d398490d5afb8498ed`, `RENDER` chip; post the 4:5 as it is). Opens on the three glowing gingerbread village designs (Cottage, Candy Cane Chapel, Cocoa Cafe). Caption "D25 Christmas Greeting X" below (verbatim from `christmas_day_still_2026-12-25/CAPTION.md`, 116 chars, `#3DPrinting` only). | QA: passed (Greg, Dec 24 3:15 PM), RENDER; caption QA: passed (Greg) | Greg, Dec 24 (under Scott's Dec 24 3:12 PM authorization) | Benson | LOCKED |  |  |
+| D25-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
+
+**D25 Layer Height X:**
+
+```
+Thinner layers, longer print. One part sliced at five layer heights on a P1S:
+
+0.08 mm: 38 min
+0.12 mm: 27 min
+0.16 mm: 22 min
+0.20 mm: 19 min (half of 0.08)
+0.28 mm: 17 min
+
+All five use 13–15 g. Sliced times, not timed prints. Save before you print.
+
+#3DPrinting
+```
+
+**D25 Layer Height YouTube** title:
+
+```
+3D Printing Layer Height Comparison: 0.08 mm to 0.28 mm #shorts
+```
+
+**D25 Christmas Greeting X:**
+
+```
+Merry Christmas from our village to yours.
+
+(A render of our gingerbread village designs, not a photo.)
+
+#3DPrinting
+```
+
+Rules for every D25 row: feed check for duplicates first; file the live URL receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
