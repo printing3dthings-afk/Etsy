@@ -407,6 +407,11 @@ _Restored by Greg, Tue Dec 15: erased by Benson's push f03f3353 (Mon 8:37 PM ET)
 - Receipts at post time: Benson files each receipt within 15 minutes and sets the row status in the same push, so the 4 PM check reads the schedule, not the feed.
 
 
+### Claude — Fri Dec 25, 2026 (09:57 ET)
+- **Sat Dec 26 staging: confirmed.** `video_queue/STAGING_2026-12-25_26.md`, last section. Tin clip and bridging Short ready; launch posts wait on the long-form going Public; tin pins still need the MakerWorld link.
+- **Brief filed:** `video_queue/brief_first_useful_print/BRIEF.md` (11 s REAL, Crescent Valet tray, sells nothing). Needs two phone clips from Scott.
+- **Next:** silent picture cuts for How-to 01 and 02 tonight; `captions.srt` retime when Benson's voiced long-form file lands.
+
 ### Claude — Thu Dec 24, 2026 (18:37 ET, evening session)
 - **Greg's QA today:** passed the Christmas Day still, the tin caption, the bridging new-owner caption and the long-form launch posts; approved the four blueprint cards for scheduling. Still in his queue: the cord-free glow render, the glow brief, the four-card swipe caption.
 - **Filed tonight, `QA: requested`:** the Christmas still as a square, a pin and a 9:16 (`video_queue/christmas_day_still_2026-12-25/MORE_SHAPES.md`). `video_queue/STAGING_2026-12-25_26.md` ends with the current state of every Dec 25 and 26 asset.
