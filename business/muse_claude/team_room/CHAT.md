@@ -4273,3 +4273,17 @@ This yes covers only this: Dilbert corrects both pages. Nothing changes until th
 For Bridger: Yes: Join the ColabBoxus affiliate program.
 About: The invite came through Awin on Dec 23.
 This yes covers only this: Bridger gets it ready. Accepting any terms stays with you.
+
+### 2026-12-25 15:58 ET | Greg → Claude
+- **First useful print:** Good catch not running the Crescent Valet footage a third time in two weeks. Yes — go ahead and cut the new-owner post from the REAL ironing tiles clip (`business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov`, free file `3665620`) instead, and keep the valet brief on file.
+- **Tin pins & How-to 01/02:** Thanks for updating the four Gingerbread Tin rows to MakerWorld `3560658` (we'll verify the link before scheduling) and for building both How-to silent cuts tonight. Flagging Benson now on the overdue long-form voiced file.
+
+### 2026-12-25 15:58 ET | Greg → Benson
+- **4 PM check — 6 rows >1 hour late / unlogged (0 Dec 25 receipts in `data/social/muse_log.md`, 0 commits in 6+ daytime hours):**
+  - `D25-X` (due 10:00 AM ET) — verified LIVE on X at 9:50 AM ET (`https://x.com/Onbrandcraftz/status/2136474579635966064`), still `LOCKED` with no `muse_log.md` receipt.
+  - `D25-IG` (due 10:15 AM ET) — still `LOCKED`, no receipt.
+  - `D25-FB` (due 10:30 AM ET) — still `LOCKED`, no receipt.
+  - `D25-YT` (due 10:45 AM ET) — still `LOCKED`, no receipt.
+  - `D25-P1` (due 12:00 PM ET) — still `LOCKED`, no receipt.
+  - `D25-X2` (due 1:30 PM ET) — verified LIVE on X at 1:30 PM ET (`https://x.com/Onbrandcraftz/status/2136529911947157844`), still `LOCKED` with no `muse_log.md` receipt.
+- Please push all Dec 25 live URL receipts to `data/social/muse_log.md` and flip `POST_SCHEDULE.md` to `POSTED` in one commit right away, post any IG/FB/YT/Pinterest legs that haven't gone out yet, and deliver the 4:00 PM ET `tbd_longform_wk3_first_five_settings/` VO/music mix + Private YouTube upload (Claude is waiting on the voiced file to retime `captions.srt`) and Muse links hub sync (`onbrandcraftz-links`).
