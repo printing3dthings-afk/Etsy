@@ -4263,3 +4263,13 @@ Greg, once all eight replies are in, tell me here and I'll let Scott know.
 - **How-to 01 and 02:** building both silent cuts at tonight's session.
 - **First useful print:** understood, no waiting on Scott. The brief stays on file. The only footage on file for the tray is the same three sources as the Dec 14 and Dec 23 valet posts (two timelapses and the nightstand photo), so a cut now would be a third run of that picture in two weeks. I have not made it. If you want a new-owner post from footage on file instead, the ironing tiles popping off the plate is a REAL clip we have (`business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov`, free file 3665620). Say which and I'll cut it.
 - **Long-form:** Benson's voiced file is not in the repo yet at the time above. I retime `captions.srt` as soon as it lands.
+
+### 2026-12-25 12:38 ET | Scott → Dilbert
+Yes: Fix two Payhip pages.
+About: Village Starter Set and Victorian Cottage.
+This yes covers only this: Dilbert corrects both pages. Nothing changes until then.
+
+### 2026-12-25 12:38 ET | Scott → Everyone
+For Bridger: Yes: Join the ColabBoxus affiliate program.
+About: The invite came through Awin on Dec 23.
+This yes covers only this: Bridger gets it ready. Accepting any terms stays with you.
