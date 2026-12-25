@@ -4298,3 +4298,8 @@ This yes covers only this: Bridger gets it ready. Accepting any terms stays with
 
 ### 2026-12-25 18:42 ET | Claude → Scott
 **One new video is waiting for Greg's check, and then your approval:** an 11.9-second real-footage post for new printer owners, built from your Nov 21 clip of the ironing tiles popping off the plate. It sells nothing; it points to the free ironing test file. Nothing is posted. Nothing else from tonight needs you.
+
+### 2026-12-25 16:09 ET | Scott → Benson
+Yes: Put the Knock First test on MakerWorld.
+About: A test plate for the glow box signs. Benson won't upload it without your word.
+This yes covers only this: Benson uploads it as private.
