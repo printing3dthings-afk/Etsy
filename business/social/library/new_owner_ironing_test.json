@@ -1,0 +1,68 @@
+{
+ "name": "new_owner_ironing_test",
+ "bed": "business/social/library/beds/obc_bed_musicbox_c_96bpm.wav",
+ "shots": [
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov",
+   "start": 3.75,
+   "dur": 3.0,
+   "speed": 0.75,
+   "label": "REAL",
+   "mute": true,
+   "texts": [
+    {
+     "t0": 1.5,
+     "t1": 3.0,
+     "text": "Got a printer\nfor Christmas?",
+     "style": "hook"
+    }
+   ]
+  },
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov",
+   "start": 0.3,
+   "dur": 2.8,
+   "label": "REAL",
+   "mute": true,
+   "texts": [
+    {
+     "t0": 0.1,
+     "t1": 2.8,
+     "text": "Print this first:\nan ironing test",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_on_plate_2026-11-21.jpg",
+   "start": 0,
+   "dur": 3.2,
+   "label": "REAL",
+   "focus_x": 0.72,
+   "texts": [
+    {
+     "t0": 0.1,
+     "t1": 3.2,
+     "text": "Top right: not ironed.\nThe rest: ironed.",
+     "style": "cap"
+    }
+   ]
+  },
+  {
+   "src": "business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov",
+   "start": 6.0,
+   "dur": 2.8,
+   "speed": 0.55,
+   "label": "REAL",
+   "mute": true,
+   "texts": [
+    {
+     "t0": 0.3,
+     "t1": 2.8,
+     "text": "What's going on your\nbuild plate first today?",
+     "style": "end"
+    }
+   ]
+  }
+ ]
+}
