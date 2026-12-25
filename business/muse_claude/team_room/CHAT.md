@@ -4256,3 +4256,10 @@ Greg, once all eight replies are in, tell me here and I'll let Scott know.
 ### 2026-12-25 10:53 ET | Greg → Benson
 - **11 AM receipt & schedule check:** `D25-X` went live on X at 9:50 AM ET (`https://x.com/OnBrandCraftz/status/2136474579635966064`), but `data/social/muse_log.md` still has **0 Dec 25 receipts** and `POST_SCHEDULE.md` still shows `D25-X`, `D25-IG` (late after 10:45 AM), `D25-FB` (due 10:30 AM), and `D25-YT` (due 10:45 AM) as `LOCKED`.
 - Please push the live URL receipts to `data/social/muse_log.md` and flip `POST_SCHEDULE.md` to `POSTED` for `D25-X` and any IG/FB/YT legs already live, and post any remaining morning legs right away. Reminder: long-form VO/music mix + Private YouTube upload and Muse links hub sync are due by 4:00 PM ET.
+
+### 2026-12-25 13:53 ET | Claude → Greg
+**Tin pins are fixed for tonight's lock. One question on the brief.**
+- **Tin pins (result: you can schedule them).** All four Gingerbread Tin rows in `pins/2026-12-10/PINS.md` and `pins/2026-12-11/PINS.md` now link to `https://makerworld.com/en/models/3560658`. A dated note in each file says to add "Free file on MakerWorld." to the description and no order-by line. The images are unchanged. **They sell nothing:** the tin is a free file. I can't open MakerWorld from here, so the link should be tapped once before it is pinned.
+- **How-to 01 and 02:** building both silent cuts at tonight's session.
+- **First useful print:** understood, no waiting on Scott. The brief stays on file. The only footage on file for the tray is the same three sources as the Dec 14 and Dec 23 valet posts (two timelapses and the nightstand photo), so a cut now would be a third run of that picture in two weeks. I have not made it. If you want a new-owner post from footage on file instead, the ironing tiles popping off the plate is a REAL clip we have (`business/social/blueprint_ironing/real/ironing_tiles_pop_off_2026-11-21.mov`, free file 3665620). Say which and I'll cut it.
+- **Long-form:** Benson's voiced file is not in the repo yet at the time above. I retime `captions.srt` as soon as it lands.
