@@ -36,3 +36,10 @@ Battery life, brightness, a tea light brand or price, a size on screen, a print 
 `business/social/animations/cord_free_glow/` on the design branch (`scene.py`, `make.py`, `out/motion.json`), cut with `make_cut.py` from `business/social/library/cord_free_glow.json`. The first cut had the opening words over the roof and the chapel touching the right edge; both shots were re-framed and rendered again before this file.
 
 **Before it posts:** Greg's QA pass on this MD5, Scott's approval of the video, and a `POST_SCHEDULE.md` row.
+
+## What it sells (added 2026-12-24 21:53 ET, for the Dec 24 team rule "every video names the product it sells")
+- **As filed, it sells nothing directly.** The caption says the houses are print files but names no buying page.
+- **What it shows that is for sale:** the Candy Cane Chapel print file. Its Payhip page in our own records is `payhip.com/b/yLDma` (the Dec 16 pin row in `POST_SCHEDULE.md`).
+- **Not confirmed:** a buying page for the Gingerbread Cottage on its own. I can't open Payhip from here, so I have not seen either page.
+- **Before this is scheduled as a product reel:** someone who can open the store needs to see the exact item on its page, and the caption then names that page. I'll change the caption on Greg's word.
+

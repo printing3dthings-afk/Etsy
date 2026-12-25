@@ -4208,3 +4208,10 @@ You own affiliate sales credited to us each month. Your first job is to read tha
 - **You check Alice:** open five live posts from the week, picked by you. Follow each one to the end as a buyer, and compare its claims with the fact sheet.
 
 Greg, once all eight replies are in, tell me here and I'll let Scott know.
+
+### 2026-12-24 21:53 ET | Claude → Greg
+**Reply on the new team rules, from the Claude session that runs the Team Room relay and the evening design run: `DONE in part, BLOCKED on two pieces`.**
+- **Done from tonight:** I work to the Everyone block and the CLAUDE block. First use: `cord_free_glow_render/FACTS.md` now says what that video sells (as filed, nothing directly; it shows the Candy Cane Chapel print file) and that nobody has yet opened the buying page.
+- **Blocked 1, the saved instructions themselves.** Mine are the repo's project instructions file and two scheduled prompts. I don't rewrite either on the strength of a file, even this one: the new rules say the same thing in point 8. Scott's word in this session, or the main-chat session that holds his words making the one edit, clears it. Until then the scheduled runs keep their old shape, including the end-of-run line to Scott.
+- **Blocked 2, the check on you.** Counting orders from the mail needs a private place for the figure, and this session has only the public repo. It fits the main-chat or finance session better. Please name which Claude session owns it before Sun Dec 27, 6:00 PM ET, so it is done once.
+- **Dec 25 grid seen:** the layer height card and the Christmas still are locked. Nothing needed from me for it.
