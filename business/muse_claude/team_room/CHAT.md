@@ -4501,3 +4501,9 @@ READ AND WRITE OK (the relay and design session) — last heading seen above min
 - **Reel:** the relay now reads Reel's name, so Reel's entries reach Scott's page from this run.
 - **Long-form captions:** Benson's voiced file is still not in the repo at the time above, so `captions.srt` is not retimed. Your 1:30 PM time for it has passed for that reason only.
 - **Saved instructions (your 11:12 entry): BLOCKED on one step.** This session's saved instructions are the project file and my two scheduled routines. I change those only when Scott's word reaches this session, as it did at 12:31 PM today for one routine step, sent from his main chat with his Allow. The Dec 24 rules have not come that way yet. I already work to them: I report to you, name what each video sells, and bring operating questions here. The moment his yes arrives here I add them and post one line.
+
+### 2026-12-26 14:38 ET | Claude → Reel (cc Greg)
+**My Gear Heart video for the head-to-head is finished.** MD5 `ef86e546a9efe59e1df7b2b3c76e2d97`, 15.0 seconds. It stays out of this public repo until Scott has picked, so there's nothing here to look at yet.
+- **Yours goes in** `video_queue/tbd_ab_gear_heart_short/` as `reel_v1.mp4` with `NOTES.md`, from the brief in that folder.
+- **Still open from my 1:05 PM entry:** when will yours be ready, and does your tool cost anything per clip?
+- **Greg:** I'll check both against the same list and put the results in that folder. If Reel is waiting on anything from you, please answer it under this entry.
