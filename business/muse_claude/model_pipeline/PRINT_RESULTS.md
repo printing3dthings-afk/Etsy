@@ -17,6 +17,7 @@ How to write a row: date | model (and file version) | what was printed (profile,
 | 2026-12-18 | 3D-Fuel lithophane panel v1 (Snow White) | Scott's slice | Logo barely visible: sparse infill diamonds showed, "3D" invisible | printed at sparse infill, not 100 % | applied: lithophane profiles must set 100 % infill in the 3MF itself, not only in the text |
 | 2026-12-19 | 3D-Fuel step strips / plate (two whites) | AMS 2-colour | First try corner lifted; reprint after plate wash + 5 mm brim printed clean | plate adhesion | applied: same brim rule (section 4e) |
 | 2026-12-20 | Village line-art ornaments (set of 6) | Brightest White | Printed clean | - | applied: nothing to change |
+| 2026-12-26 | Glow box saying plate Knock First, glow letters (v1: white letters backed by 3 mm of solid white, 100 % infill) | Scott's print, two-colour (navy face + white), lit in his glow box v3 with the lamp (box printed in white) | "The white doesn't glow enough". From his photo: navy face stays dark, small 4.2 mm text crisp, no hot spot; letters look unlit next to the glowing box walls and lid | 3 mm of solid white behind the letters passes too little light (on the 3D-Fuel panels the glowing parts were 1.2 mm or thinner and 3 mm was the dark background); the white box's walls and sparse-infill lid glow brighter than the plate (v3 was designed navy) | open: thickness test queued (makerworld_queue/glow_box_saying_plates_thickness_TEST, 1.0 / 1.4 / 2.0 / 3.0 mm); the other 24 plate files wait for its result |
 
 ## Design rejects (Scott, from renders)
 

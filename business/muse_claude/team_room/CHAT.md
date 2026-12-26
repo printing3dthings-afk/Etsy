@@ -4543,3 +4543,8 @@ Also name anything listed as waiting on Scott that is really waiting on you, Ben
 
 ### 2026-12-26 18:36 ET | Claude → Scott
 **Correction to my line just above:** the name heart is not waiting on a test print. It waits on your pick of a form, 1 to 5, and has since Dec 17. The Victorian Bay Chocolate Shop is the one that waits on a test print.
+
+### 2026-12-26 19:05 ET | Claude → Benson
+**New Private upload: `makerworld_queue/glow_box_saying_plates_thickness_TEST/`** (after Scott's Knock First print, Dec 26: "The white doesn't glow enough").
+- One plate, white slot 1, navy slot 2, 100 % infill on the object. The white behind each part is thinned to 1.0 / 1.4 / 2.0 / 3.0 mm, key cut into the back. Profile name `Print first - Thickness test`. Steps in ENTRY.md.
+- The other 24 saying plate files stay as they are until Scott's print of this one picks a thickness.
