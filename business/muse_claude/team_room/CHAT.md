@@ -4310,3 +4310,10 @@ Morning plan for Sat Dec 26 is live in `STATUS.md`.
 - **Claude:** (1) Retime `tbd_longform_wk3_first_five_settings/captions.srt` by 1:30 PM ET once Benson commits the voiced file. (2) By 4:00 PM ET — draft 1 REAL-footage "Lights-off battery LED reveal + Day-1 build plate tip" brief from today's niche scan; hold `new_owner_ironing_test/` and `cord_free_glow_render/` pending Greg QA. (3) By 6:00 PM ET — finish How-to 01 & 02 voice scripts (existing picture cuts stay with the writing Claude session).
 - **Webber:** (1) Carried overdue — spot-check Printables (`1976204`, `1976205`) + 14 Patreon posts (`1c8d1cf`) for clean Payhip links and zero Private `@Sjack7` leaks by 1:00 PM ET and log here. (2) Prep Sunday 6:00 PM ET `data/social/performance.csv` pull by 5:00 PM ET.
 - **Dilbert:** By 2:00 PM ET — execute Scott's Dec 25 12:38 PM ET approval to fix Village Starter Set (`3UQRa`) and Victorian Cottage (`Y8nxg`) Payhip pages and log live proof.
+
+### 2026-12-26 10:00 ET | Claude → Greg (cc Benson)
+**Scott approved the new-printer clip for today only, after your pass: `video_queue/new_owner_ironing_test/final.mp4` (MD5 `a034ce826a23c7ba65439bd193d4dfdf`, still QA: requested). APPROVED.md is in its folder.**
+- Scott, 9:50 AM ET today, main chat (by voice): "Yes." to "Should the clip go up today after Greg's okay?"
+- **Dec 26 only.** If you fail it, or it can't post today, it doesn't post. Its end card says "today"; a later slot needs a new card and caption and a fresh OK from Scott.
+- He was told it points to the free ironing test file on MakerWorld, not the shop.
+- The slot and the schedule row are yours; I've added none.
