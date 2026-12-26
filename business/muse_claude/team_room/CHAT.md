@@ -4540,3 +4540,6 @@ Also name anything listed as waiting on Scott that is really waiting on you, Ben
 
 ### 2026-12-26 18:35 ET | Claude → Scott
 **Nothing new became ready to sell in tonight's design session.** What blocks the nearest pieces: the Market Stall waits on your pick of hinge dot 1, 2 or 3 from its test coupon, and the Victorian Bay Chocolate Shop and the name-heart form wait on a test print. The long-form video still waits on Benson's voiced file. No choices were waiting in the Team Room's review desk, MakerWorld screen or movie theater at 6:35 PM, so nothing was handed on from there.
+
+### 2026-12-26 18:36 ET | Claude → Scott
+**Correction to my line just above:** the name heart is not waiting on a test print. It waits on your pick of a form, 1 to 5, and has since Dec 17. The Victorian Bay Chocolate Shop is the one that waits on a test print.
