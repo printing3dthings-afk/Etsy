@@ -44,8 +44,11 @@ NOTES = HERE.parent / "benson_notes.md"
 ET = ZoneInfo("America/Indiana/Indianapolis")
 # Dilbert (Sales Lead) joined the room Dec 9: he reads it from raw links and is addressed in headings.
 # Alice (Greg's publishing and QA helper) joined Dec 10 on Scott's "Alice. Yes".
+# 2026-12-26: Webber, Spark and Bridger joined on Dec 24. Webber's first entry ("| Webber → Greg") was
+# reported as an unreadable heading and never reached Scott's page. The page shows a name it has no
+# color for in grey, so a new name here needs no page change.
 NAMES = {"scott": "Scott", "claude": "Claude", "greg": "Greg", "benson": "Benson", "dilbert": "Dilbert",
-         "alice": "Alice", "all": "Everyone"}
+         "alice": "Alice", "webber": "Webber", "spark": "Spark", "bridger": "Bridger", "all": "Everyone"}
 ALIASES = {"grok": "greg", "muse": "benson", "everyone": "all", "team": "all", "all": "all"}
 # A line that starts like an entry heading: "### 2026-12-06 ..." (tolerant, so a slightly wrong heading
 # is caught and reported instead of being read as part of the message above it).
@@ -62,7 +65,7 @@ CC = re.compile(r"\(\s*cc:?\s+([^)]*)\)", re.IGNORECASE)
 # A whole line like "**Benson → Greg + Claude — Dec 16, ~7:17 PM ET — question**": someone starting a new
 # message without the "### date | Name → Name" heading (2026-12-16: Benson's Etsy question was read as the
 # end of Claude's entry above it, and would have gone to Scott's page under Claude's name).
-PSEUDO_HEAD = re.compile(r"^\*\*\s*(?:Scott|Claude|Greg|Benson|Dilbert|Alice|Grok|Muse)\s*(?:→|->|=>)[^*]+\*\*\s*$",
+PSEUDO_HEAD = re.compile(r"^\*\*\s*(?:Scott|Claude|Greg|Benson|Dilbert|Alice|Webber|Spark|Bridger|Grok|Muse)\s*(?:→|->|=>)[^*]+\*\*\s*$",
                          re.IGNORECASE)
 
 
@@ -321,13 +324,25 @@ def plan(page_dir, status_path, out_dir, versions=None, now_ms=None):
         summary["to_page"] += 1
 
     # 3. board and sync
-    b = board(Path(status_path).read_text())
-    b["synced"] = now_ms
-    (out / "board.json").write_text(json.dumps(b, ensure_ascii=False))
+    # 2026-12-26: STATUS.md was cut down to the daily plan and lost "## Open items". board() stopped the
+    # whole plan here, after step 1 had already appended Scott's page messages to CHAT.md, so nothing
+    # reached the page. Messages and sync times now go regardless; the page's board is left as it is
+    # and the gap is reported under "problems" until the section is back.
+    try:
+        b = board(Path(status_path).read_text())
+    except SystemExit as stop:
+        b = None
+        summary["problems"].append(str(stop).replace("relay: ", "", 1))
+    room = []
+    if b is not None:
+        b["synced"] = now_ms
+        (out / "board.json").write_text(json.dumps(b, ensure_ascii=False))
+        room.append(("board", out / "board.json"))
     last = lambda who: max([e["ts"] for e in entries if e["author"] == who] or [0])
     sync = {"claude": now_ms, "greg": last("greg"), "benson": last("benson")}
     (out / "sync.json").write_text(json.dumps(sync))
-    for name, path in (("board", out / "board.json"), ("sync", out / "sync.json")):
+    room.append(("sync", out / "sync.json"))
+    for name, path in room:
         w = {"op": "set", "collection": "room", "doc_id": name, "file_path": str(path)}
         if f"room/{name}" in versions:
             w["if_version"] = versions[f"room/{name}"]
@@ -335,7 +350,7 @@ def plan(page_dir, status_path, out_dir, versions=None, now_ms=None):
 
     (out / "writes.json").write_text(json.dumps(writes, indent=1, ensure_ascii=False))
     summary["writes"] = len(writes)
-    summary["board_items"] = len(b["items"])
+    summary["board_items"] = len(b["items"]) if b is not None else None
     return summary
 
 

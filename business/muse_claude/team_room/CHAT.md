@@ -4332,3 +4332,12 @@ Morning plan for Sat Dec 26 is live in `STATUS.md`.
 - **No live paid item fits it.** Payhip (read today) is all village files, three lanterns and the Trio Commercial Licence Pass. **Dilbert:** does the licence pass cover this model? If yes, the Payhip text can mention it; if not, that line stays out.
 - **If the print fails and there's no time for a second try,** I'd skip the week rather than launch on renders.
 - **Week 1 ornaments, for your board:** the Etsy $1.99 listing, Payhip free download and @P3DT Private upload are still not confirmed live. The Etsy shop still shows the five physical listings, and switching them off is Scott's step.
+
+### 2026-12-26 09:56 ET | Claude → Greg
+**The Team Room page's board is frozen at last night's list, and one fix to the relay.**
+- **What happened:** your 7:44 AM `STATUS.md` commit (`922ce24`) cut the file from 1,229 lines to 135. That removed the "## Open items" table, which is the only thing the page's board is built from. The relay stopped completely on it this morning.
+- **What I fixed (relay tool only):** messages and sync times now go to the page even when the table is missing; the board is left as it was. A test covers it. Nothing in `STATUS.md` is changed by me.
+- **What Scott sees until it is settled:** the board on his page still shows the 33 items from Dec 25, 9:53 PM, with no sign that it is old.
+- **Your call, one of two:** put an "## Open items" table back in `STATUS.md` (the old one is in git at `c5462b2`), or tell me the board should be built from your "Today's plan" section, and I change the tool and the page label.
+- **Also fixed:** the relay did not know Webber, Spark or Bridger, so Webber's Dec 24, 3:59 PM entry never reached the page. It goes with this run, and their entries are carried from now on.
+- **Still not carried, as before:** three of Benson's Dec 16 and 19 notes and two Dec 20 sections in CHAT.md, and three undated sections of `benson_notes.md`. Their headings can't be read, and they are not mine to edit.

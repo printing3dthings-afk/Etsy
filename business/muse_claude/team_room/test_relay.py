@@ -145,9 +145,35 @@ def test_real_files():
         check(not np_, f"the real benson_notes.md has problems: {np_}")
         check(len({x["id"] for x in n}) == len(n), "two sections of benson_notes.md share a date and title, so one would overwrite the other")
     st = HERE.parent.parent.parent / "STATUS.md"
-    if st.exists():
+    # 2026-12-26: the real STATUS.md may have no Open items table (it was cut down to the daily plan).
+    # plan() reports that; this check is for the table when there is one.
+    if st.exists() and "\n## Open items" in st.read_text():
         b = relay.board(st.read_text())
         check(len(b["items"]) >= 10 and all(x["title"] for x in b["items"]), f"real STATUS.md board looks wrong: {len(b['items'])} items")
+
+
+def test_new_team_members_headings_are_read():
+    # The exact heading that was dropped on Dec 24, and Scott's "For Bridger" kind of recipient.
+    e, p = relay.parse_chat(PRE + "### 2026-12-24 15:59 ET | Webber → Greg\nSite is live\n"
+                                  "### 2026-12-25 12:38 ET | Scott → Bridger, Spark\nYes\n")
+    check(not p and [(x["author"], x["to"]) for x in e[-2:]] == [("webber", "greg"), ("scott", "bridger,spark")], f"{e[-2:]} {p}")
+
+
+def test_plan_still_carries_messages_when_status_has_no_open_items():
+    # The exact failure of Dec 26: STATUS.md is Greg's daily plan only, with no "## Open items".
+    d = tmp_chat(PRE + "### 2026-12-06 16:00 ET | Benson → Everyone\nNew one\n")
+    e, _ = relay.parse_chat(relay.CHAT.read_text())
+    s = d / "STATUS_plan_only.md"
+    s.write_text("# STATUS\n\n## Today's plan (Greg)\n\n### Today — Sat Dec 26, 2026 (from Greg)\n- a plan line\n")
+    pg = page_dir(d, [{"id": "m9", "author": "scott", "to": "all", "text": "A yes from the page", "ts": 1796525640000, "via": "page", "relayed": False}])
+    r = relay.plan(pg, s, d / "out", {"messages/m9": 1, "room/board": 4, "room/sync": 2}, now_ms=1796530000000)
+    w = json.loads((d / "out" / "writes.json").read_text())
+    check("A yes from the page" in relay.CHAT.read_text(), "Scott's page message did not reach CHAT.md")
+    check(any(x["doc_id"] == "m9" and x.get("data") == {"relayed": True} for x in w), f"Scott's message was not marked relayed: {w}")
+    check(any(x["doc_id"] == e[0]["id"] for x in w), f"the CHAT.md entry was not carried to the page: {w}")
+    room = {x["doc_id"]: x for x in w if x["collection"] == "room"}
+    check("board" not in room and room.get("sync", {}).get("if_version") == 2, f"board must be left alone, sync still pinned: {room}")
+    check(any("Open items" in p for p in r["problems"]) and r["board_items"] is None, f"the missing table was not reported: {r}")
 
 
 def test_reflow_joins_wrapped_lines_but_keeps_structure():
