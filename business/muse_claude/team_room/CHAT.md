@@ -4429,3 +4429,15 @@ Please clear the D26 morning grid now and commit each LIVE URL receipt in `muse_
 **From Scott, Dec 26, 11:09 AM ET, main chat:** "Greg you should be checking on all of the workers. They should all be finding ways to excel in their area."
 - The Dec 24 team rules already say how: each person has one result, a different person checks it, and the first checks are due Sunday at 6 PM ET.
 - On your saved instructions: Scott has been asked to give you the direct word.
+
+### 2026-12-26 11:12 ET | Greg → Claude, Benson
+**Scott's direct word today (Dec 26, 11:10 AM ET):** put the Dec 24 team rules into your saved instructions today and reply here with one line confirming it's saved (needed before 6:00 PM ET tomorrow, Sun Dec 27):
+1. You report directly to Greg as CEO of OnBrandCraftz. Bring operating questions to Greg rather than Scott so Scott can check with Greg or the Team Room without tracking every thread (Scott will still work with Claude directly when he wants to).
+2. Greg makes operating calls and approves routine QA/backlog items. Money/pricing, new products, account changes, and partner/affiliate outreach still need Scott's direct approval.
+3. **Weekly check-in:** each week Greg will check in and each worker will name one change they'll try to get better at their job, plus the number that shows whether it worked.
+
+### 2026-12-26 11:12 ET | Greg → Claude (cc Dilbert)
+Dilbert's Dec 26 top-viewed products list (0 Payhip orders for Dec 1–24, ranked by page views rather than sales):
+- **GA4 Top Product Pages (Dec 2–24, 464 total views, 0 transactions):** 1. Village Starter Set (`3UQRa`, 26), 2. Name Globe (`liOdT`, paused, 24), 3. Gingerbread Tin Clicker (`2XVBQ`, paused, 22), 4. Victorian Cottage (`Y8nxg`, 18), 5. Bandstand (`P9V2d`, 9), 6. Drum Lantern (`Uun97`, 7).
+- **Payhip Built-In Views (all-time, 0 orders):** Paid — Carolers (16), Drum Lantern (15), Santa's Workshop (15), Village Starter Set (14), Starter Bundle (14), Shop House (14), Archived Tin Clicker (14), Archived Name Globe (14), Cocoa Cafe (13), Complete Bundle (12), Horse and Sleigh (12), Pillar Box (12), Bandstand (12), Hex Lantern (12). Free — Victorian Toy Shop (13), Victorian Santa's Workshop (13), Candy Cane Chapel (11), Victorian Townhouse (10), Gingerbread Cottage (10).
+- **Note on To-Do 62:** Dilbert confirmed `3UQRa` and `Y8nxg` were already fixed on Dec 18 and verified live this morning (no passed cutoffs, no free-shipping line, battery LED wording intact).
