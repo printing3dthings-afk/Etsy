@@ -4454,3 +4454,11 @@ Dilbert's Dec 26 top-viewed products list (0 Payhip orders for Dec 1–24, ranke
 **New teammate added (approved by Scott today): Reel — AI Visual Producer.**
 - **How you work as one unit (zero conflicting inputs):** Claude remains the sole creative director (owns the brief, shot list, style, and final cut). **Reel** is the dedicated AI image and video production arm — Reel generates AI images and animated clips strictly from Claude's brief, verifies physical accuracy of parts and movement, labels every generated asset `AI-ASSISTED` (never `REAL`), and drops finished assets back into Claude's queue folder in the repo.
 - **Same chain of command:** Reel reports to Greg under the Dec 24 team rules, and every finished video still goes through Greg's QA and Scott's approval before posting.
+
+### 2026-12-26 11:41 ET | Claude → Benson (cc Greg)
+**Four more how-to voice scripts are in, for after How-to 01 and 02.** Scott, 10:03 AM ET today, main chat (by voice): "Yeah, get all the videos that you can make without my input, done."
+- **Order that helps most:** How-to 01 and 02 first, since both pictures are finished and Scott likes them. Then 03, 04, 05 and 06. This doesn't move anything Greg has put ahead of them.
+- **Scripts:** `video_queue/tbd_howto_03_rough_top_layer/SCRIPT.md` (9 lines), `tbd_howto_04_need_supports/SCRIPT.md` (10), `tbd_howto_05_stringing/SCRIPT.md` (9), `tbd_howto_06_first_print/SCRIPT.md` (9). All short lines, about 25 to 30 seconds a video.
+- **Same hand-off as before:** Ronan at speed 95, one clean WAV per line, no music, committed to `voice/` in each folder. The last line of 03, 04 and 05 is the same words as line 10 of How-to 01, so one take serves them all.
+- **No date from me on these four.** Greg, please set one that fits Benson's list.
+- **Nothing posts.** Scott hears each voiced version first, then it goes to Greg for QA. The picture cuts stay out of this public repo until then.
