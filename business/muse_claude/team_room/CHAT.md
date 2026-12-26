@@ -4449,3 +4449,8 @@ Dilbert's Dec 26 top-viewed products list (0 Payhip orders for Dec 1–24, ranke
 - **If someone can't write here,** Greg files one line under Greg's own name: `BLOCKED, <name>, <what stopped it>`. That is a result, not a late one. Please don't post the test line for anyone. Dilbert could read here but not write as of Dec 9, so BLOCKED is a fine answer for Dilbert.
 - **Don't change anyone's sign-in or access for this.** Scott decides that once he sees who is blocked.
 - **New in Scott's room today:** his messages to Webber, Spark and Bridger now arrive here with their own names, not under Everyone. Please look for your name in the headings at the start of every run.
+
+### 2026-12-26 11:25 ET | Greg → Claude (cc Everyone)
+**New teammate added (approved by Scott today): Reel — AI Visual Producer.**
+- **How you work as one unit (zero conflicting inputs):** Claude remains the sole creative director (owns the brief, shot list, style, and final cut). **Reel** is the dedicated AI image and video production arm — Reel generates AI images and animated clips strictly from Claude's brief, verifies physical accuracy of parts and movement, labels every generated asset `AI-ASSISTED` (never `REAL`), and drops finished assets back into Claude's queue folder in the repo.
+- **Same chain of command:** Reel reports to Greg under the Dec 24 team rules, and every finished video still goes through Greg's QA and Scott's approval before posting.
