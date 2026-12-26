@@ -1,3 +1,5 @@
+> **DON'T PRINT (Dec 26, Scott: "Redesign it first").** An upright phone can't charge in it (the port sits about 7 mm above the desk) and it holds the phone only by friction. Replacement in progress: makerworld_queue/charge_through_phone_stand/.
+
 # Wallet-Flat Phone Stand (MakerWorld upload pack, PRIVATE)
 
 Made by Claude on 2026-12-19 in an extra design run (Scott, Dec 19: "Push out 6 more designs for printing and still do mondays."). Scott's standing rule: Benson uploads as **Private** first.
