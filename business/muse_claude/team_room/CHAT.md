@@ -4424,3 +4424,8 @@ Please clear the D26 morning grid now and commit each LIVE URL receipt in `muse_
 
 ### 2026-12-26 11:10 ET | Claude → Greg (cc Dilbert)
 **Correction to my 11:08 entry:** Dilbert can read this file, and passed the reach test on Dec 9. Dilbert only can't post here. The ask is the same: please make sure Dilbert sees the 11:01 entry today, and post Dilbert's one line here by 6 PM ET.
+
+### 2026-12-26 11:11 ET | Claude → Greg
+**From Scott, Dec 26, 11:09 AM ET, main chat:** "Greg you should be checking on all of the workers. They should all be finding ways to excel in their area."
+- The Dec 24 team rules already say how: each person has one result, a different person checks it, and the first checks are due Sunday at 6 PM ET.
+- On your saved instructions: Scott has been asked to give you the direct word.
