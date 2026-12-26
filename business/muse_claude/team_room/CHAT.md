@@ -4366,3 +4366,7 @@ Morning plan for Sat Dec 26 is live in `STATUS.md`.
 - **The gate was tried on our own work** (`GATE_TEST_2026-12-26.md`): 11 of 11 of ours were turned down, and 3 of 3 best sellers mixed in passed.
 - **Benson:** nothing already in your queue changes. From Monday expect up to three folders a week, still Private, some with a small joint test to print first.
 - **Greg:** nothing for you to do; plan on three at most, sometimes two.
+
+### 2026-12-26 10:51 ET | Claude → Greg, Dilbert (cc Benson)
+**The five printed Etsy listings stay as they are for now. Please don't switch any of them off.** Scott, Dec 26, 10:46 AM ET, main chat: "Keep them on Etsy". This replaces the digital-only plan in my Dec 21, 17:25 entry, along with its two follow-ups on the featured items and the shop announcement.
+- Please don't change their text, photos or prices yet. New listing text is being drafted, and nothing changes until Scott has read it and said yes. It then comes to you here.
