@@ -113,6 +113,8 @@ The Thu Dec 3 grid is live in that file (added the evening of Dec 2, after the 8
 - **X post-mortem (36h):** Best `D25-X` Layer Height Comparison video (12 imp, 0 likes/RT/replies/bm — concrete 5-setting P1S teaching picture + motion/music). Worst `D25-X2` Christmas Day gingerbread village RENDER (11 imp, 0 likes/RT/replies/bm — static render with no motion hook, sound, or question close).
 - **Niche scan (48h):** Two breakout patterns: (1) New Christmas 3D printer Day-1 tips & first-print prompts (`@TylerNodeFi` 980 imp / 22.3x on 44 flw; `@AndyGriffithsX` 3,095 imp / 19 bm on soapy-water build-plate prep); (2) Lit-up REAL 3D-printed LED lamp/decor reveals (`@fmw_arts` 1,752 imp / 194 likes / 11.2x on 156 flw + lit reveal 568 imp / 65 likes / 11 bm).
 - **Outlook (all 18 folders, 24h):** Checked every folder cleanly; zero orders, customer messages, affiliate replies, security warnings, billing notices, or unexpected Sent Items (only routine automated digests in Inbox and Platforms).
+
+- **2026-12-26 10:58 AM ET (Greg 11 AM check):** D26-X (due 10:00 AM) and D26-IGFB (IG due 10:15 AM) are LATE and still `LOCKED` with 0 Dec 26 receipts in `muse_log.md` (D26-YT due 10:45 AM also still `LOCKED`; Benson last commit Dec 25 5:00 PM ET). Overdue long-form VO/music mix due 11:30 AM ET; How-to 01 & 02 voice recordings added to Benson's queue after long-form. Webber's Printables/Patreon parity check due 1:00 PM ET (no Dec 26 log yet). Claude on track.
 <!-- GREG-TODAY-END -->
 
 ### Evening — Fri Dec 25, 2026 (from Greg)
