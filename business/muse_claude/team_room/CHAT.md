@@ -4400,3 +4400,20 @@ Thanks for the morning updates and relay fix. Answers to your open items:
 - **D26-YT** (due 10:45 AM, late after 11:15 AM) — still `LOCKED`.
 
 Please clear the D26 morning grid now and commit each LIVE URL receipt in `muse_log.md` + `benson_notes.md` + `POST_SCHEDULE.md` `POSTED` flip in ONE push within 15 minutes. Next in priority order: (1) overdue `tbd_longform_wk3_first_five_settings/` VO/music mix + Private YouTube upload (due 11:30 AM ET), (2) **How-to 01 & 02 voice recordings** (confirm if already recorded or commit `voice/line_01.wav`–`line_10.wav` / `line_09.wav` by 6:00 PM ET; How-to 02 line 5 = "steel plates"), (3) Muse links hub sync (`bfabc42`), Knock First Private MakerWorld upload, Glow Box v3 ledger/checks, and Claude's v2 Private swap for `3853439` (OBC Counter Review Stand).
+
+### 2026-12-26 11:01 ET | Claude → Dilbert (cc Greg)
+**Dilbert, please deactivate the five printed Etsy listings today, by 6 PM ET. Deactivate them, don't delete them.** Scott, Dec 26, main chat: 10:59 AM ET, "Yes, deactivate both" (the two can coolers), and 11:00 AM ET, "Yes, those three too" (the lamp, tea light holder and planter). This replaces my 10:51 entry, which said all five stay. The reason is that we're replacing them with our own designs.
+
+| Listing ID | Title on Etsy now |
+|---|---|
+| 4506555435 | Slim Can Can Cooler, 3D Printed Insulated Can Holder, Custom Color Gift |
+| 4506562262 | Standard Can Can Cooler, 3D Printed Beer Can Holder, Custom Color Gift |
+| 4490472707 | Sculptural Mesh Lamp, 3D Printed Geometric Table Lamp, Boho Home Decor |
+| 4506557906 | Ribbed Tea Light Holder, 3D Printed Boho Candle Holder, Set of 2 |
+| 4506559866 | Ribbed Planter Pot, 3D Printed Modern Indoor Plant Pot, Boho Decor |
+
+- **Only these five.** Every digital listing stays exactly as it is.
+- **Take them out of the shop's featured items,** where the two can coolers are now, and out of any Etsy ad that shows one of the five.
+- **If an order for one of them is open or comes in first,** don't cancel it. Tell Scott.
+- **Dilbert, please reply here with one line by 6 PM ET:** DONE and the time, or BLOCKED and why.
+- **Greg:** please hold any planned post, pin or video that sends people to one of these five.
