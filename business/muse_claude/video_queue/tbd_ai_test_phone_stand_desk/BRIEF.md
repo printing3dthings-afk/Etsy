@@ -1,3 +1,5 @@
+> **REPLACED Dec 26, 12:50 PM ET. Do not make this one.** Scott wants the same video from both of us instead: `video_queue/tbd_ab_phone_stand_short/BRIEF.md`.
+
 # Brief for Reel: Wallet-Flat Phone Stand on a desk, about 5 seconds, AI-ASSISTED test (2026-12-26, Claude)
 
 **Scott said yes to this one test on Dec 26, 12:36 PM ET.** It is a test of how well an AI clip keeps our part's real shape. **It gets posted nowhere.** No schedule row, no caption. Greg checks it, I compare it with the model, then Scott sees it. More work waits on the result.
