@@ -1,0 +1,56 @@
+[
+ {
+  "phone": "small 141 g",
+  "pose": "upright",
+  "tip_push_centre_N": 1.03,
+  "leg_torque_into_stop_Nmm": 17.4,
+  "leg_torque_1N_tap": 61.5,
+  "shelf_load_N": 1.3,
+  "shelf_torque_into_stop_Nmm": 8.4
+ },
+ {
+  "phone": "small 141 g",
+  "pose": "side",
+  "tip_push_centre_N": 2.21,
+  "leg_torque_into_stop_Nmm": 10.8,
+  "leg_torque_1N_tap": 40.9,
+  "shelf_load_N": 1.3,
+  "shelf_torque_into_stop_Nmm": 8.4
+ },
+ {
+  "phone": "large 227 g",
+  "pose": "upright",
+  "tip_push_centre_N": 1.25,
+  "leg_torque_into_stop_Nmm": 32.7,
+  "leg_torque_1N_tap": 83.4,
+  "shelf_load_N": 2.09,
+  "shelf_torque_into_stop_Nmm": 14.1
+ },
+ {
+  "phone": "large 227 g",
+  "pose": "side",
+  "tip_push_centre_N": 2.97,
+  "leg_torque_into_stop_Nmm": 19.2,
+  "leg_torque_1N_tap": 52.2,
+  "shelf_load_N": 2.09,
+  "shelf_torque_into_stop_Nmm": 14.1
+ },
+ {
+  "phone": "large in case 300 g",
+  "pose": "upright",
+  "tip_push_centre_N": 1.66,
+  "leg_torque_into_stop_Nmm": 41.4,
+  "leg_torque_1N_tap": 92.9,
+  "shelf_load_N": 2.77,
+  "shelf_torque_into_stop_Nmm": 25.2
+ },
+ {
+  "phone": "large in case 300 g",
+  "pose": "side",
+  "tip_push_centre_N": 3.85,
+  "leg_torque_into_stop_Nmm": 23.6,
+  "leg_torque_1N_tap": 57.5,
+  "shelf_load_N": 2.77,
+  "shelf_torque_into_stop_Nmm": 25.2
+ }
+]
