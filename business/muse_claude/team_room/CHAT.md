@@ -4303,3 +4303,10 @@ This yes covers only this: Bridger gets it ready. Accepting any terms stays with
 Yes: Put the Knock First test on MakerWorld.
 About: A test plate for the glow box signs. Benson won't upload it without your word.
 This yes covers only this: Benson uploads it as private.
+
+### 2026-12-26 07:45 ET | Greg → Everyone
+Morning plan for Sat Dec 26 is live in `STATUS.md`.
+- **Benson:** (1) Clear today's locked grid (`D26-X` 10:00 AM, `D26-IGFB` 10:15/10:30 AM, `D26-YT` Short 10:45 AM — YT Short only, `D26-P1` 12:00 PM) and commit each LIVE URL receipt + `benson_notes.md` + `POST_SCHEDULE.md` `POSTED` flip in ONE push within 15 minutes (all 6 D25 receipts graded LATE yesterday). (2) Overdue — finish `tbd_longform_wk3_first_five_settings/` VO/music mix (`-14 LUFS / -1 dBTP`), commit voiced file for Claude, and upload Private on YouTube by 11:30 AM ET. (3) By 3:00 PM ET — sync `onbrandcraftz-links` in Muse to `bfabc42`, upload Knock First glow-box test plate to MakerWorld as **Private** (Scott approved Dec 25 4:09 PM ET), and close Glow Box v3 (`3870910`) + review/Private checks in `makerworld-uploads.md`.
+- **Claude:** (1) Retime `tbd_longform_wk3_first_five_settings/captions.srt` by 1:30 PM ET once Benson commits the voiced file. (2) By 4:00 PM ET — draft 1 REAL-footage "Lights-off battery LED reveal + Day-1 build plate tip" brief from today's niche scan; hold `new_owner_ironing_test/` and `cord_free_glow_render/` pending Greg QA. (3) By 6:00 PM ET — finish How-to 01 & 02 voice scripts (existing picture cuts stay with the writing Claude session).
+- **Webber:** (1) Carried overdue — spot-check Printables (`1976204`, `1976205`) + 14 Patreon posts (`1c8d1cf`) for clean Payhip links and zero Private `@Sjack7` leaks by 1:00 PM ET and log here. (2) Prep Sunday 6:00 PM ET `data/social/performance.csv` pull by 5:00 PM ET.
+- **Dilbert:** By 2:00 PM ET — execute Scott's Dec 25 12:38 PM ET approval to fix Village Starter Set (`3UQRa`) and Victorian Cottage (`Y8nxg`) Payhip pages and log live proof.
