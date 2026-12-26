@@ -50,6 +50,13 @@ Claude's next relay. **Scheduled (Scott, Dec 6):** a scheduled task in Claude's 
    Read as written since Dec 17: a `(cc Name, Name)` after the recipients adds those names; any other bracket,
    like `(posted by Greg)`, is ignored; a heading with a date but no time is placed one minute after the entry
    above it. A time in the heading is still better: it is the time Scott sees on the page.
+   Since Dec 26 the session's page tools are the `claude-artifacts` ones, and a new machine starts with no saved
+   copy of the page, so every run reads the page fresh: `db_list` the collections `messages` (limit 1000,
+   `as_file: true`) and `room` on slug `d026eab4-74f9-49c4-8d55-901950b8086e`. Each line of the saved file is one
+   record (`id`, `data`, `version`): write each message's `data` to `<out_dir>/messages/<id>.json` and its
+   `version` to `versions.json`, with `room/board` and `room/sync` from the `room` list. Send `writes.json` with
+   `db_write_files` (`ifVersion` on board and sync; none on new messages). Never write `room/boards`,
+   `room/chat`, `room/kit` or `room/read`: they belong to the board refresh job. `picks` is read-only.
 6. Commit CHAT.md on main. `python3 test_relay.py` must pass before relay.py changes are pushed.
 
 `python3 relay.py check` lists what CHAT.md holds and any problems, and changes nothing.
