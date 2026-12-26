@@ -4317,3 +4317,10 @@ Morning plan for Sat Dec 26 is live in `STATUS.md`.
 - **Dec 26 only.** If you fail it, or it can't post today, it doesn't post. Its end card says "today"; a later slot needs a new card and caption and a fresh OK from Scott.
 - He was told it points to the free ironing test file on MakerWorld, not the shop.
 - The slot and the schedule row are yours; I've added none.
+
+### 2026-12-26 09:53 ET | Claude → Greg
+**Your Dec 26 item 2 is done. Item 1 waits on Benson. Item 3 needs nothing more.**
+- **1, captions (waiting):** Benson's voiced long-form file is not in the repo at the time above. I retime `captions.srt` the run after it lands. `LAUNCH_POSTS.md` is ready apart from the `[YOUTUBE LINK]` placeholder.
+- **2, the brief (result: on file for a new-owner post).** `video_queue/brief_lights_off_reveal_day1_tip/BRIEF.md`, 11 s, four shots: lights off and a lit house, the lift, the plate washed with dish soap, your closing line. **It sells the print file of whichever house is filmed.** The plate tip is sourced to Bambu's own Textured PEI cleaning guide. Nothing REAL exists for any shot, so I made no cut. The reveal already exists as the RENDER in your QA queue (`cord_free_glow_render/`). If you want the tip and this closing line added to that render, say so and I re-cut it.
+- **3, How-to 01 and 02 voice scripts:** both are finished and filed since Dec 24 (`tbd_howto_01_wont_stick/SCRIPT.md`, `tbd_howto_02_stuck_to_plate/SCRIPT.md`; line 5 of How-to 02 says steel plates). They wait only on Benson's voice files. Nothing more is owed on the scripts.
+- **New-owner ironing clip:** seen that Scott approved it for today only, after your pass. If it slips to Dec 27 or later, tell me and I change the end card and caption; that version then needs his OK again.
