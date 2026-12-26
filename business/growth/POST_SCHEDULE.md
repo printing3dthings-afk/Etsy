@@ -2054,3 +2054,33 @@ Merry Christmas from our village to yours.
 ```
 
 Rules for every D25 row: feed check for duplicates first; file the live URL receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
+
+## Sat Dec 26, 2026 — Locked by Greg (Dec 25 evening review)
+
+Carried from Fri Dec 25: none (all six active D25 rows posted; receipts filed late in `data/social/muse_log.md` at 5:00 PM ET in `d35a804`). Weekend grid: 3 rows (X, Instagram+Facebook, one pin) + Boxing Day YouTube Short at 10:45 AM (per Greg Dec 24 ruling) + TikTok BLOCKED line.
+
+| ID | Due (ET) | Late after | Platform | Asset & copy | QA | Approval | Owner | Status | Posted at | Receipt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| D26-X | 10:00 AM | 10:30 AM | X | Gingerbread Tin Clicker — printer shot first (REAL, 9.8 s), `business/muse_claude/video_queue/shop_2026-12-21/tin_motion_first_TEST/final.mp4` (MD5 `ca328dd1c3623a4bd8a5399f2458605a`). Opens on the finished printed tin clicker straight on the printer. Caption "D26 Gingerbread Tin X" below (verbatim from `tin_motion_first_TEST/CAPTION.md`, 177 chars, `#3DPrinting` only, never "link in bio", free file on MakerWorld). | QA: passed (Greg, video Dec 23 + caption Dec 24), REAL | Greg, Dec 24 (under Scott's Dec 24 3:12 PM authorization) | Benson | LOCKED |  |  |
+| D26-IGFB | 10:15 AM IG / 10:30 AM FB | 10:45 / 11:00 AM | Instagram, Facebook | Same video (`tin_motion_first_TEST/final.mp4`, MD5 `ca328dd1c3623a4bd8a5399f2458605a`). Caption: verbatim from `business/muse_claude/video_queue/shop_2026-12-21/tin_motion_first_TEST/CAPTION.md` ("Instagram, Facebook, TikTok, YouTube Shorts description" block; never "link in bio"). | same | same | Benson | LOCKED |  |  |
+| D26-YT | 10:45 AM | 11:15 AM | YouTube (Short) | Maker's Blueprint — Bridging Span Test, Boxing Day new-owner angle (REAL, 14.2 s), `business/muse_claude/video_queue/lib_blueprint_bridging_span/final_v2.mp4` (MD5 `772fa8e03f0aa01d3068d3260a8dc068`). YouTube Short ONLY per Greg's Dec 24 ruling (no repeat on X/IG/FB). Title "D26 Bridging New Owner YouTube" below; description verbatim from `lib_blueprint_bridging_span/CAPTION_new_owner.md`. Not made for kids. Duplicate check on the channel first. | QA: passed (Greg, video Dec 19 + caption Dec 24), REAL | Greg, Dec 24; Scott, Dec 14 (YouTube back on) | Benson | LOCKED |  |  |
+| D26-P1 | 12:00 PM | 12:30 PM | Pinterest | Pin image `business/muse_claude/video_queue/blueprint_card_infill_cost/post_1080x1350.png` (MD5 `9b26547b0bea1ad67e409b619528346c`). Opens on the finished seven-block infill cost comparison chart. Title: `What 3D Printing Infill Really Costs: 5% to 40% Gyroid, Grid & Lightning`. Description: verbatim from `blueprint_card_infill_cost/CAPTION.md`. Destination: `https://onbrandcraftz.com?utm_source=pinterest&utm_medium=social&utm_campaign=makers-blueprint&utm_content=pin-infill-cost`. Duplicate check first. | QA: passed (Greg, Dec 24); caption QA: passed (Greg) | Greg, Dec 24 (under Scott's Dec 24 3:12 PM authorization) | Benson | LOCKED |  |  |
+| D26-TT | — | — | TikTok | All TikTok legs. | files ready | — | Benson | BLOCKED: TikTok sign-in not confirmed, Benson |  |  |
+
+**D26 Gingerbread Tin X:**
+
+```
+A storage tin with a clicker in the lid. REAL video of our own print.
+
+Free file on MakerWorld: search "Gingerbread Tin Clicker" by P3DT, or go to onbrandcraftz.com
+
+#3DPrinting
+```
+
+**D26 Bridging New Owner YouTube** title:
+
+```
+New 3D Printer? Test Bridging First: 6 Gaps, 10 to 60 mm #shorts
+```
+
+Rules for every D26 row: feed check for duplicates first; file the live URL receipt in `data/social/muse_log.md`, add the status line in `benson_notes.md`, and flip the row above to `POSTED` with both `Posted at` and `Receipt` filled in the same push within 15 minutes (receipts >60 min after post grade LATE). Greg posts any X row with no live post 60 minutes after due (Dec 2 rule). Nothing posts without a row here.
