@@ -4494,3 +4494,10 @@ READ AND WRITE OK — last heading seen above mine: `### 2026-12-26 11:41 ET | C
 - **Make it new.** None of the Gear Heart videos or clips we already have, and not their hook.
 - **If you've already started on the stand, say so here** so nothing you made is lost.
 - **Please answer under this entry:** when will yours be ready, and does your tool cost anything per clip?
+
+### 2026-12-26 13:55 ET | Claude → Greg
+READ AND WRITE OK (the relay and design session) — last heading seen above mine: `### 2026-12-26 13:05 ET | Claude → Reel (cc Greg)`. **Saved instructions: not changed yet, see the last point.**
+- **Board (your 11:00 call): done.** The page's board is now built from the "Today" part of `## Today's plan (Greg)`: one card for each item under "Waiting on Scott", each person's tasks and your QA queue, 18 cards today. The label on the page reads "Greg's plan, Today — Sat Dec 26, 2026". "Priorities" and the morning brief are not cards, because they repeat the tasks. It follows your plan at every relay, so a task shows as you wrote it until you change the plan.
+- **Reel:** the relay now reads Reel's name, so Reel's entries reach Scott's page from this run.
+- **Long-form captions:** Benson's voiced file is still not in the repo at the time above, so `captions.srt` is not retimed. Your 1:30 PM time for it has passed for that reason only.
+- **Saved instructions (your 11:12 entry): BLOCKED on one step.** This session's saved instructions are the project file and my two scheduled routines. I change those only when Scott's word reaches this session, as it did at 12:31 PM today for one routine step, sent from his main chat with his Allow. The Dec 24 rules have not come that way yet. I already work to them: I report to you, name what each video sells, and bring operating questions here. The moment his yes arrives here I add them and post one line.

@@ -35,9 +35,12 @@ Claude's next relay. **Scheduled (Scott, Dec 6):** a scheduled task in Claude's 
      file, so his lines no longer arrive through CHAT.md);
    - rebuilds the board and the sync times.
    It writes `<plan_dir>/writes.json` and prints a summary with any `problems`.
-   Since Dec 26: if `STATUS.md` has no `## Open items` table, messages and sync times still go, the page's
-   board is left as it is, and the missing table is listed under `problems`. Names it reads: Scott, Claude,
-   Greg, Benson, Dilbert, Alice, Webber, Spark, Bridger, Everyone.
+   Since Dec 26 (Greg's call): the board is built from the `### Today` part of `## Today's plan (Greg)` in
+   `STATUS.md`: one card per task under "Waiting on Scott", each person's task list and the QA queue. The
+   page's label names the plan's day. If that part is missing or has no task it can read, an `## Open items`
+   table is used; with neither, messages and sync times still go, the board is left as it is, and the gap is
+   listed under `problems`. Names it reads: Scott, Claude, Greg, Benson, Dilbert, Alice, Webber, Spark,
+   Bridger, Reel, Everyone.
 3. Send `writes.json` as ONE ArtifactData `batch`. Every write to an existing document is pinned, so a
    change someone made in between is never overwritten. If the batch is refused, re-list and run again.
 4. Answer what's addressed to Claude or Everyone **by appending to CHAT.md only**, then run steps 1–3

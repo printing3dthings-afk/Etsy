@@ -8,7 +8,7 @@ Claude carries messages both ways. One command does the file side of a whole rel
     python3 relay.py plan PAGE_DIR STATUS.md OUT_DIR [VERSIONS.json]
 
 PAGE_DIR    the page's messages, as ArtifactData `list` saves them with out_dir (PAGE_DIR/<id>.json)
-STATUS.md   the repo's tracker; its "## Open items" table becomes the page's board
+STATUS.md   the repo's tracker; Greg's "## Today's plan" becomes the page's board (or "## Open items")
 OUT_DIR     where the plan is written: writes.json (entries for one ArtifactData `batch`) and docs/
 VERSIONS    optional {"<collection>/<id>": version} for documents that already exist, from the same
             listing (messages/<id>, room/board, room/sync). Writes to existing documents need them.
@@ -48,7 +48,8 @@ ET = ZoneInfo("America/Indiana/Indianapolis")
 # reported as an unreadable heading and never reached Scott's page. The page shows a name it has no
 # color for in grey, so a new name here needs no page change.
 NAMES = {"scott": "Scott", "claude": "Claude", "greg": "Greg", "benson": "Benson", "dilbert": "Dilbert",
-         "alice": "Alice", "webber": "Webber", "spark": "Spark", "bridger": "Bridger", "all": "Everyone"}
+         "alice": "Alice", "webber": "Webber", "spark": "Spark", "bridger": "Bridger", "reel": "Reel",
+         "all": "Everyone"}
 ALIASES = {"grok": "greg", "muse": "benson", "everyone": "all", "team": "all", "all": "all"}
 # A line that starts like an entry heading: "### 2026-12-06 ..." (tolerant, so a slightly wrong heading
 # is caught and reported instead of being read as part of the message above it).
@@ -65,7 +66,7 @@ CC = re.compile(r"\(\s*cc:?\s+([^)]*)\)", re.IGNORECASE)
 # A whole line like "**Benson → Greg + Claude — Dec 16, ~7:17 PM ET — question**": someone starting a new
 # message without the "### date | Name → Name" heading (2026-12-16: Benson's Etsy question was read as the
 # end of Claude's entry above it, and would have gone to Scott's page under Claude's name).
-PSEUDO_HEAD = re.compile(r"^\*\*\s*(?:Scott|Claude|Greg|Benson|Dilbert|Alice|Webber|Spark|Bridger|Grok|Muse)\s*(?:→|->|=>)[^*]+\*\*\s*$",
+PSEUDO_HEAD = re.compile(r"^\*\*\s*(?:Scott|Claude|Greg|Benson|Dilbert|Alice|Webber|Spark|Bridger|Reel|Grok|Muse)\s*(?:→|->|=>)[^*]+\*\*\s*$",
                          re.IGNORECASE)
 
 
@@ -242,12 +243,79 @@ def read_page(page_dir):
     return msgs
 
 
+PLAN_HEAD = "## Today's plan (Greg)"
+
+
+def plan_board(status_text):
+    """The board from Greg's daily plan. Greg, Dec 26, 11:00 AM ET: "Build the page's board from
+    `## Today's plan (Greg)` (and update the page label to match)"; STATUS.md stays one active plan and
+    the Open items table is gone. One card per task under "Waiting on Scott", each person's task list and
+    the QA queue. "Priorities" repeats those tasks and the morning brief is a report, so neither is a card.
+    None when the section or its "### Today" part is missing, or no task in it can be read."""
+    lines = status_text.splitlines()
+    try:
+        i = next(k for k, l in enumerate(lines) if l.strip() == PLAN_HEAD)
+        j = next(k for k in range(i + 1, len(lines)) if lines[k].startswith("### Today"))
+    except StopIteration:
+        return None
+    clean = lambda x: re.sub(r"\*\*|`", "", x).strip()
+    short = lambda x, n: x if len(x) <= n else x[:n - 3].rsplit(" ", 1)[0] + "…"
+    known = lambda raw: [k for k in NAMES if k != "all" and re.search(rf"\b{k}\b", raw.lower())]
+    rows, owners, mode = [], [], None
+    for l in lines[j + 1:]:
+        s = l.strip()
+        if s.startswith("## ") or s.startswith("### ") or "GREG-TODAY-END" in s:
+            break
+        block = re.match(r"^\*\*([^*]+)\*\*$", s)
+        if block:
+            name = block.group(1).lower()
+            if name.startswith("waiting on scott"):
+                owners, mode = ["scott"], "task"
+            elif name.startswith("qa queue"):
+                owners, mode = ["greg"], "qa"
+            elif name.startswith("priorities") or "snapshot" in name:
+                owners, mode = [], None
+            else:
+                owners = known(name)
+                mode = "task" if owners else None
+            continue
+        item = re.match(r"^(?:\d+\.|-)\s+(.*)$", s)
+        if not mode or not item:
+            continue
+        body = item.group(1)
+        if mode == "qa":
+            what, _, state = body.partition(" — ")
+            what = what.replace("business/muse_claude/", "")
+            rows.append({"title": short("QA: " + clean(what), 160), "owners": owners, "next": short(clean(state), 320),
+                         "blocked": "", "due": "", "done": "QA: passed" in body})
+            continue
+        lead = re.match(r"^\*\*(.+?)\*\*\s*(.*)$", body)
+        head, rest = (lead.group(1), lead.group(2)) if lead else ("", body)
+        who, due, title = owners, "", clean(head).rstrip(":")
+        timed = re.match(r"^(By .+?) — (.+)$", title)
+        named = re.match(r"^([A-Za-z]+)(?: \((by [^)]*)\))?$", title)
+        if timed:                                   # "By 1:30 PM ET (after ...) — Retime captions.srt"
+            due, title = timed.group(1), timed.group(2).rstrip(":")
+        elif named and person(named.group(1)):      # "Dilbert (by 2:00 PM ET):" under a shared block
+            who, due, title, rest = [person(named.group(1))], named.group(2) or "", clean(rest), ""
+        rows.append({"title": short(title, 160), "owners": who, "next": short(clean(rest), 320),
+                     "blocked": "", "due": short(due, 80), "done": False})
+    if not rows:        # a plan in a shape this can't read must not blank the board Scott is looking at
+        return None
+    day = re.sub(r"\s*\(from Greg\)\s*$", "", lines[j].lstrip("# ").strip())
+    return {"items": rows, "source": f"STATUS.md › Greg's plan, {day} (main)"}
+
+
 def board(status_text):
+    today = plan_board(status_text)
+    if today is not None:
+        return today
     lines = status_text.splitlines()
     try:
         i = next(k for k, l in enumerate(lines) if l.strip() == "## Open items")
     except StopIteration:
-        raise SystemExit("relay: STATUS.md has no '## Open items' section, so the board was not changed")
+        raise SystemExit("relay: STATUS.md has no \"## Today's plan (Greg)\" with tasks under a \"### Today\" part and no "
+                         "'## Open items' section, so the board was not changed")
     rows = []
     for l in lines[i + 1:]:
         if l.startswith("## "):

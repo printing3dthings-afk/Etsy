@@ -152,11 +152,39 @@ def test_real_files():
         check(len(b["items"]) >= 10 and all(x["title"] for x in b["items"]), f"real STATUS.md board looks wrong: {len(b['items'])} items")
 
 
+def test_board_is_built_from_gregs_daily_plan():
+    # The shape of the real Dec 26 STATUS.md, cut down: no Open items table at all.
+    b = relay.board("# STATUS\n\n## Today's plan (Greg)\n\n<!-- GREG-TODAY-START -->\n### Today — Sat Dec 26, 2026 (from Greg)\n\n"
+                    "**Waiting on Scott**\n1. **Approvals, logins & test prints (To-Do 80):** accept the terms.\n\n"
+                    "**Priorities (profit first)**\n1. **Hit the grid:** not a card.\n\n"
+                    "**Claude (max 3 tasks)**\n1. **By 1:30 PM ET (after Benson commits) — Retime `captions.srt`** and confirm the posts.\n\n"
+                    "**Dilbert & Alice (as needed)**\n- **Dilbert (by 2:00 PM ET):** Fix two pages.\n- **Alice:** Spot-check receipts.\n\n"
+                    "**QA queue (Greg)**\n- `video_queue/a/final.mp4` (11.9 s) — **QA: requested** (Claude).\n"
+                    "- `video_queue/b/final.mp4` — **QA: passed (Greg, Dec 24)**; slot Dec 29+.\n\n"
+                    "**Morning brief snapshot (post-mortem)**\n- **Yesterday's posts:** not a card.\n"
+                    "<!-- GREG-TODAY-END -->\n\n### Evening — Fri Dec 25, 2026 (from Greg)\n**Done**\n- **Claude:** not a card.\n")
+    got = [(x["owners"], x["title"], x["due"], x["done"]) for x in b["items"]]
+    check(got == [(["scott"], "Approvals, logins & test prints (To-Do 80)", "", False),
+                  (["claude"], "Retime captions.srt", "By 1:30 PM ET (after Benson commits)", False),
+                  (["dilbert"], "Fix two pages.", "by 2:00 PM ET", False),
+                  (["alice"], "Spot-check receipts.", "", False),
+                  (["greg"], "QA: video_queue/a/final.mp4 (11.9 s)", "", False),
+                  (["greg"], "QA: video_queue/b/final.mp4", "", True)], f"plan board wrong: {got}")
+    check(b["items"][1]["next"] == "and confirm the posts." and b["source"] == "STATUS.md › Greg's plan, Today — Sat Dec 26, 2026 (main)",
+          f"next or label wrong: {b['items'][1]['next']!r} {b['source']!r}")
+    st = HERE.parent.parent.parent / "STATUS.md"
+    if st.exists() and relay.PLAN_HEAD in st.read_text():
+        real = relay.board(st.read_text())
+        check(len(real["items"]) >= 5 and all(x["title"] and x["owners"] for x in real["items"]),
+              f"the real plan's board looks wrong: {[(x['owners'], x['title'][:40]) for x in real['items']]}")
+
+
 def test_new_team_members_headings_are_read():
     # The exact heading that was dropped on Dec 24, and Scott's "For Bridger" kind of recipient.
     e, p = relay.parse_chat(PRE + "### 2026-12-24 15:59 ET | Webber → Greg\nSite is live\n"
-                                  "### 2026-12-25 12:38 ET | Scott → Bridger, Spark\nYes\n")
-    check(not p and [(x["author"], x["to"]) for x in e[-2:]] == [("webber", "greg"), ("scott", "bridger,spark")], f"{e[-2:]} {p}")
+                                  "### 2026-12-25 12:38 ET | Scott → Bridger, Spark\nYes\n"
+                                  "### 2026-12-26 12:38 ET | Reel → Claude, Greg\nREAD AND WRITE OK\n")
+    check(not p and [(x["author"], x["to"]) for x in e[-3:]] == [("webber", "greg"), ("scott", "bridger,spark"), ("reel", "claude,greg")], f"{e[-3:]} {p}")
 
 
 def test_plan_still_carries_messages_when_status_has_no_open_items():
