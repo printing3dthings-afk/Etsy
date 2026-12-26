@@ -51,10 +51,10 @@ If a shot can't hold these, cut the shot. Greg's Dec 23 rule stands: any frame w
 - Prints in one piece, already put together. No supports in our slicer check.
 - Folds flat to 92 x 64 mm, about 7.4 mm thick, the size of a card.
 - Pegs drop into notches at 3 angles, marked by 1, 2 and 3 dots.
-- A charging cable fits through the slot in the front.
 - Designed by OnBrandCraftz.
 
 ## What the video must not say or suggest
+- **That you can charge a phone while it stands up in it.** (Changed Dec 26, 1:22 PM ET.) I measured it: an upright phone's charging port sits only about 7 mm above the desk, so a normal plug won't fit under it. Don't show a cable and don't mention one.
 - **That it has been printed, sold, reviewed or used by anyone.** We haven't printed it yet. No "our print", no "customers love it", no printer making it.
 - That it's out now, a date, a price, or "link in bio".
 - That it holds a heavy phone, a tablet, or any named phone. A plain phone with no logo may rest on it, held up only the way the model shows: standing on the front ledge, leaning on the panel.

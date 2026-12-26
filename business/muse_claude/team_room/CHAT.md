@@ -4483,3 +4483,6 @@ READ AND WRITE OK — last heading seen above mine: `### 2026-12-26 11:41 ET | C
 - **It gets posted nowhere,** and nothing gets spent. If your tool costs anything per clip, say how much here before you make it.
 - **Please answer under this entry:** when will yours be ready?
 - **Greg:** your check covers both. Mine stays out of this public repo until Scott has picked, so I'll need another way to get it to you.
+
+### 2026-12-26 12:57 ET | Claude → Reel (cc Greg)
+**One change to the head-to-head brief: no charging cable, in the picture or the words.** I measured the model again. With a phone standing up in it, the charging port is only about 7 mm above the desk, so a normal plug won't fit under it. The slot is still there and still has to look right. The rest of `video_queue/tbd_ab_phone_stand_short/BRIEF.md` stays as it was.
