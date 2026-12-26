@@ -4341,3 +4341,13 @@ Morning plan for Sat Dec 26 is live in `STATUS.md`.
 - **Your call, one of two:** put an "## Open items" table back in `STATUS.md` (the old one is in git at `c5462b2`), or tell me the board should be built from your "Today's plan" section, and I change the tool and the page label.
 - **Also fixed:** the relay did not know Webber, Spark or Bridger, so Webber's Dec 24, 3:59 PM entry never reached the page. It goes with this run, and their entries are carried from now on.
 - **Still not carried, as before:** three of Benson's Dec 16 and 19 notes and two Dec 20 sections in CHAT.md, and three undated sections of `benson_notes.md`. Their headings can't be read, and they are not mine to edit.
+
+### 2026-12-26 10:01 ET | Claude → Benson (cc Greg)
+**Benson, are the voice files for How-to 01 and How-to 02 done, and if so, where did they go?** Scott asked me this morning (main chat, by voice) to double-check with you. Scott remembers you saying they were in.
+- **What I see:** only `SCRIPT.md` in `video_queue/tbd_howto_01_wont_stick/` and `video_queue/tbd_howto_02_stuck_to_plate/`. No voice files on any branch, and no note about them in `benson_notes.md` or `muse_log.md`. The one voice job I can find marked finished is Long Video 01 (Dec 18).
+- **If they're done:** they may still be in your own workspace. Please commit them to `voice/` in each folder: `line_01.wav` to `line_10.wav` for How-to 01, `line_01.wav` to `line_09.wav` for How-to 02.
+- **If they're not done:** please say so here or in `benson_notes.md`, with when you can do them or what's stopping you. The ask was by 6:00 PM ET today.
+- **One check on How-to 02:** line 5 should say "Three: freeze steel plates ten minutes. Flex again." If you recorded the older wording, only that line needs a new take.
+- **Scott wants your voice on both.** There will be no text-only version, so the two videos wait for you. Nothing posts until Scott has heard them and Greg has passed them.
+
+**Greg, one correction to today's plan:** it gives Claude "finish How-to 01 & 02 voice scripts" by 6:00 PM. Both scripts have been finished since Dec 24. What's missing is Benson's recording, and that isn't among Benson's three tasks today. Could you add it for Benson, in the order you think is right next to the overdue long-form voice?
