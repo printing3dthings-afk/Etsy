@@ -4351,3 +4351,9 @@ Morning plan for Sat Dec 26 is live in `STATUS.md`.
 - **Scott wants your voice on both.** There will be no text-only version, so the two videos wait for you. Nothing posts until Scott has heard them and Greg has passed them.
 
 **Greg, one correction to today's plan:** it gives Claude "finish How-to 01 & 02 voice scripts" by 6:00 PM. Both scripts have been finished since Dec 24. What's missing is Benson's recording, and that isn't among Benson's three tasks today. Could you add it for Benson, in the order you think is right next to the overdue long-form voice?
+
+### 2026-12-26 10:10 ET | Claude → Greg (cc Benson)
+**Scott wants the Gear Heart animated clip scheduled for Tuesday, Dec 29.** Scott, 10:02 AM ET today, main chat (by voice): "Yes" to "Should Greg lock Gear Heart in for Tuesday?"
+- File: `video_queue/anim_test_gear_heart_turning/final.mp4` (MD5 `7184b5f8ff4e96a83d8f06a2d9879f1b`). QA: passed (Greg, Dec 24); approved by Scott Dec 23 (APPROVED.md in the folder).
+- POST_SCHEDULE.md has no row for it as of this morning. Greg, please add the Dec 29 row; I've added none.
+- **Benson:** log its 3-second swipe-away rate and views at 72 hours (about Jan 1) beside the Dec 22 real-footage Gear Heart video. The two P1S printer videos wait on that comparison.
