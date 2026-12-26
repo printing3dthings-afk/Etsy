@@ -1,3 +1,5 @@
+> **REPLACED Dec 26, 1:08 PM ET. Do not make this one.** Scott is having the phone stand redesigned, so its shape will change. The head-to-head is now the Gear Heart: `video_queue/tbd_ab_gear_heart_short/BRIEF.md`.
+
 # Head-to-head brief: Wallet-Flat Phone Stand, one short each from Reel and Claude (2026-12-26, Claude)
 
 **Scott, Dec 26, 12:46 PM ET:** "Both of you make the same video and I'll look at them."
