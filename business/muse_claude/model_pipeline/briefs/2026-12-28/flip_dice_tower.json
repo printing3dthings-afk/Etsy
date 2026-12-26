@@ -1,0 +1,68 @@
+{
+ "slug": "flip_dice_tower",
+ "built_on": "2026-12-28",
+ "person": "People who play board games at a crowded table",
+ "problem": "Dice roll off the table and into the pieces, and someone always has to fish them out and reload the tower.",
+ "three_seconds": "Flip the tower over like an hourglass; the dice tumble down and land in the window.",
+ "holds": "Up to 5 dice of 16 mm (diagonal about 28 mm)",
+ "demand": [
+  {
+   "title": "Smash! The Auto-Reload Dice Tower",
+   "url": "https://makerworld.com/en/models/882272-smash-the-auto-reload-dice-tower",
+   "downloads": 27800,
+   "likes": 13000,
+   "read_on": "2026-12-26"
+  },
+  {
+   "title": "Dice Tower Castle Stairs",
+   "url": "https://makerworld.com/en/models/509299-dice-tower-castle-stairs",
+   "downloads": 21600,
+   "likes": 6100,
+   "read_on": "2026-12-26"
+  },
+  {
+   "title": "Dice Tower - Dragon's Keep",
+   "url": "https://makerworld.com/en/models/513052-dice-tower-dragon-s-keep",
+   "downloads": 10300,
+   "likes": 3600,
+   "read_on": "2026-12-26"
+  },
+  {
+   "title": "Catan Foldable/Collapsible Dice Tower",
+   "url": "https://makerworld.com/en/models/962236-catan-foldable-collapsible-dice-tower",
+   "downloads": 8000,
+   "likes": 2300,
+   "read_on": "2026-12-26"
+  }
+ ],
+ "best_rival": {
+  "title": "Smash! The Auto-Reload Dice Tower",
+  "looks_like": "Round stone-look castle tower with an arched opening at the foot; push the top down and the dice come out again",
+  "photo_seen_in": "brief 2026-12-28 (photo seen Dec 26)",
+  "does_well": "Rerolls with one hand and the dice never leave the tower"
+ },
+ "rival_faults": [
+  {
+   "fault": "Its printed spring weakens and can stop lifting the top; the maker suggests lubricant or a metal spring",
+   "where": "its page, Dec 19",
+   "our_fix": "No spring at all: the whole tower turns over in a cradle",
+   "number": "0 springs, 2 moving parts"
+  },
+  {
+   "fault": "A long single print",
+   "where": "its page, Dec 19: about 7.9 hours",
+   "our_fix": "Two thin ribbed halves",
+   "number": "target under 4 hours a plate"
+  }
+ ],
+ "why_ours": "Rerolls 5 dice with one flip and has no spring to wear out; the dice stay inside, so none get lost.",
+ "mechanism": {
+  "action": "Turn the drum half a turn in its cradle",
+  "saves": "Picking up, reloading and chasing dice",
+  "stop": "A lug meets the cradle at 0 and 180 degrees",
+  "holds_by": "A flat on the trunnion drops into the cradle at each end",
+  "joint": "Trunnion in an open cradle, lifts out",
+  "proven": "Coupon first: one trunnion and cradle, three gaps"
+ },
+ "seasonal": false
+}

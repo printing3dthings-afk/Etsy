@@ -86,3 +86,8 @@
 - pip_check.py on the queue: ring box, click counter and geneva fidget PASSED; market stall hinge coupon WARN (its deliberate 0.35 mm hinge reaches the first layers, 0.40 mm there; first-layer rule is provisional until that coupon is printed).
 - 2026-12-22 | Bundled Up family ornament (parametric, 1-4 grown-ups, 0-6 kids) + name/face coupon | gift for Scott; 4 colours face down, 0.6 mm colour; 2+3 23 min/15.5 g, 4+6 48 min/34.9 g one-colour; 10 swaps per plate (~17.5 min), so 2+ per plate to pass colour_cost; names Lilita One 3.4 mm floor (condensed fonts fail the 0.8 mm rule); queued Private as makerworld_queue/family_ornament_test
 - 2026-12-23 | family ornament dropped by Scott; Benson asked to delete MW 3889981; queue folder removed
+
+## 2026-12-26 three designs a week, better ones (Scott, saying yes to 3 instead of 6: "put more effort into the three designs... more detail, better mechanisms... what people want to actually use, not cheap")
+- Cause found: all 17 designs of Dec 14 to 19 say "Quality check: passed", all 17 say the best sellers' photos were not seen, 16 of 17 call their own demand evidence weak. The old gate counted surface details and let the builder grade itself.
+- New: ROUTINE_PROMPT sections 1 and 2 (idea gate before CAD, three design rounds, mechanism sheet, in-use and movement pictures) and 4b (blind review by a separate agent); tools/design_gate.py; REVIEWER.md; briefs/2026-12-28.md. Gone: 6 a week, two batches, the five-type mix, the 16-idea research list, the "photos not seen, judge the rest" way out.
+- Tested (GATE_TEST_2026-12-26.md): idea gate fails 17 of 17 even when run generously; the blind review turned down 11 of 11 of ours and passed 3 of 3 best sellers mixed in.

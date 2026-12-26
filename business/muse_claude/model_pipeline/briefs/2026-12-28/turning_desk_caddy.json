@@ -1,0 +1,74 @@
+{
+ "slug": "turning_desk_caddy",
+ "built_on": "2026-12-28",
+ "person": "Someone with a small desk or craft table",
+ "problem": "Pens and small things pile up in one cup, and the one you want is always at the back.",
+ "three_seconds": "A light push and the full caddy glides round; one bin lifts straight out.",
+ "holds": "Pens 8 to 14 mm thick and 150 mm long, scissors, a phone 78 x 165 mm leaning in a slot, sticky notes 76 mm square",
+ "demand": [
+  {
+   "title": "Spinning Organizer | Rotating Storage Box",
+   "url": "https://makerworld.com/en/models/1738386-spinning-organizer-rotating-storage-box",
+   "downloads": 23500,
+   "likes": 12500,
+   "read_on": "2026-12-26"
+  },
+  {
+   "title": "Rotating Desk Organizer | Modern Pencil Holder",
+   "url": "https://makerworld.com/en/models/1960236-rotating-desk-organizer-modern-pencil-holder",
+   "downloads": 11600,
+   "likes": 5800,
+   "read_on": "2026-12-26"
+  },
+  {
+   "title": "Rotatable Makeup & Storage Organizer",
+   "url": "https://makerworld.com/en/models/1964754-rotatable-makeup-storage-organizer",
+   "downloads": 12000,
+   "likes": 10200,
+   "read_on": "2026-12-26"
+  },
+  {
+   "title": "Modular Rotating Desk Organizer (MRDO)",
+   "url": "https://makerworld.com/en/models/3123132-modular-rotating-desk-organizer-mrdo",
+   "downloads": 6600,
+   "likes": 10600,
+   "read_on": "2026-12-26"
+  }
+ ],
+ "best_rival": {
+  "title": "Rotating Desk Organizer | Modern Pencil Holder",
+  "looks_like": "Round ribbed drum in a clay colour, tall pen cup in the middle, four open sections around it, full of pens and notes in the photo",
+  "photo_seen_in": "brief 2026-12-28 (photo seen Dec 26)",
+  "does_well": "Reads at once, looks like home decor, needs no bought parts"
+ },
+ "rival_faults": [
+  {
+   "fault": "The printed roller bearings may need sanding, and one that does not fit has to be flipped",
+   "where": "its page, Dec 18",
+   "our_fix": "Our proven race with 6 mm steel BBs, nothing to sand",
+   "number": "18 BBs at 0.05 mm side gap (best ring in Scott's coupon, Dec 15 to 16)"
+  },
+  {
+   "fault": "Four big fixed sections: small things pile up and pens lean outward",
+   "where": "blind review of its photo, Dec 26",
+   "our_fix": "Lift-out bins, and upright pen tubes",
+   "number": "5 bins that lift out, 12 pen tubes of 15 mm"
+  },
+  {
+   "fault": "The most downloaded turning organizer is too long for the P1S plate, needs supports and nine printed screws",
+   "where": "its page, Dec 24: 320 x 167 x 79 mm",
+   "our_fix": "Fits the plate, no supports, no screws",
+   "number": "under 200 mm across, 0 screws"
+  }
+ ],
+ "why_ours": "Turns on 18 steel balls with a race already proven on Scott's printer, and each of the 5 bins lifts out to use or empty.",
+ "mechanism": {
+  "action": "Push the rim; lift a bin by its thumb scoop",
+  "saves": "Reaching over and digging for the thing at the back",
+  "stop": "None needed for turning; bins drop onto a keyed seat so they only go in one way",
+  "holds_by": "Its own weight on the ball race, bins by a 3 mm deep seat",
+  "joint": "6 mm BB race",
+  "proven": "PRINT_RESULTS Dec 15, Spin Plate BB race coupon, ring 2"
+ },
+ "seasonal": false
+}

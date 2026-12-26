@@ -1,0 +1,61 @@
+{
+ "slug": "petal_twist_gift_box",
+ "built_on": "2026-12-28",
+ "person": "Someone giving a ring, earrings or folded cash on Valentine's Day",
+ "problem": "A small gift in a plain box or bag has no moment to it, and the good printed boxes need glue and pins.",
+ "three_seconds": "Twist the base and the petals open together around the gift.",
+ "holds": "A ring 25 mm across standing in a slot, or a folded bill 35 x 35 x 8 mm",
+ "demand": [
+  {
+   "title": "Satisfying Opening Gift Box",
+   "url": "https://makerworld.com/en/models/895044-satisfying-opening-gift-box-no-ams-needed",
+   "downloads": 18400,
+   "likes": 10900,
+   "read_on": "2026-12-26"
+  },
+  {
+   "title": "Surprise Gift Box, print in place",
+   "url": "https://makerworld.com/en/models/798559-surprise-gift-box-print-in-place-no-ams-required",
+   "downloads": 7600,
+   "likes": 2100,
+   "read_on": "2026-12-26"
+  },
+  {
+   "title": "Gift box with automatic opening",
+   "url": "https://makerworld.com/en/models/817381-gift-box-with-automatic-opening",
+   "downloads": 6300,
+   "likes": 3600,
+   "read_on": "2026-12-26"
+  }
+ ],
+ "best_rival": {
+  "title": "Satisfying Opening Gift Box",
+  "looks_like": "Small red cube with a dark ribbon and a looped bow; pulled, the top splits in four and the corners swing out",
+  "photo_seen_in": "brief 2026-12-28 (photo seen Dec 26)",
+  "does_well": "The opening is the gift, and the before and after picture explains it in a second"
+ },
+ "rival_faults": [
+  {
+   "fault": "Side panels have to be glued on and the hinges pinned with bits of filament",
+   "where": "its page, Dec 17",
+   "our_fix": "Petals, ring gear or cam and base with no glue and no loose pins",
+   "number": "0 glued parts, at most 4 parts in all"
+  },
+  {
+   "fault": "Only 40 mm on each side, with a bare hole inside",
+   "where": "its page, Dec 17, and blind review, Dec 26",
+   "our_fix": "A shaped seat that lifts the gift as the petals open",
+   "number": "at least 40 mm clear inside, seat for a 25 mm ring"
+  }
+ ],
+ "why_ours": "One twist opens all the petals and shows the gift standing up, with 0 glue and 0 loose pins.",
+ "mechanism": {
+  "action": "Hold the base, twist the collar a quarter turn",
+  "saves": "The fumbling with a lid, and the glue and pins in the build",
+  "stop": "Slot ends at 0 and 90 degrees",
+  "holds_by": "A shallow notch at each end of the slot",
+  "joint": "Petal pivots driven by a slotted ring",
+  "proven": "Coupon first: two petals and a slice of the ring, three gaps"
+ },
+ "seasonal": true
+}

@@ -1,0 +1,61 @@
+{
+ "slug": "whos_home_key_shelf",
+ "built_on": "2026-12-28",
+ "person": "A family of three or four sharing one front door",
+ "problem": "Keys get dropped anywhere, and nobody can tell from the hall who is home or whose keys are missing.",
+ "three_seconds": "Hang the keys, the arm drops, and that person's tile flips from OUT to HOME.",
+ "holds": "Up to 4 key rings (25 to 32 mm ring), a phone 78 x 165 mm, sunglasses about 150 mm wide",
+ "demand": [
+  {
+   "title": "Modern Entryway Organizer Shelf with Key Hooks",
+   "url": "https://makerworld.com/en/models/2699152-modern-entryway-organizer-shelf-with-key-hooks-q_c",
+   "downloads": 13400,
+   "likes": 8700,
+   "read_on": "2026-12-26"
+  },
+  {
+   "title": "ArchLine Wall Shelf & Key Holder",
+   "url": "https://makerworld.com/en/models/2759631-archline-wall-shelf-key-holder",
+   "downloads": 8500,
+   "likes": 5700,
+   "read_on": "2026-12-23"
+  },
+  {
+   "title": "Car Key Garage Holder",
+   "url": "https://makerworld.com/en/models/2600796-car-key-garage-holder",
+   "downloads": 6900,
+   "likes": 3100,
+   "read_on": "2026-12-26"
+  }
+ ],
+ "best_rival": {
+  "title": "Modern Entryway Organizer Shelf with Key Hooks",
+  "looks_like": "Low wall shelf with a softly rounded front of fine vertical slats, four small hooks below, no visible screws, sunglasses and a plant on top",
+  "photo_seen_in": "brief 2026-12-28 (photo seen Dec 26)",
+  "does_well": "Holds what people really drop at the door and looks bought; no supports, no colour changes"
+ },
+ "rival_faults": [
+  {
+   "fault": "Nothing moves and nothing tells you who is home; it is four hooks",
+   "where": "its page, Dec 18",
+   "our_fix": "Each hook is a balanced arm; the weight of the keys flips a HOME/OUT tile",
+   "number": "4 arms, target: tips with 20 g on the hook, worked out from the arm's volume and pivot"
+  },
+  {
+   "fault": "The best moving key holder (a cat that pops up when keys are hung) holds one set of keys",
+   "where": "its search photo and blind review, Dec 26",
+   "our_fix": "One row of independent arms, one per person, with a blank label recess",
+   "number": "4 people in one print, under 250 mm wide"
+  }
+ ],
+ "why_ours": "Shows who is home at a glance, for 4 people, worked only by the weight of their keys: no spring, no magnet, no battery.",
+ "mechanism": {
+  "action": "Hang or lift the keys",
+  "saves": "Asking who is home, and hunting for keys",
+  "stop": "The arm lands on a ledge at both ends, about 25 degrees of travel",
+  "holds_by": "Gravity: a counterweight behind the pivot holds OUT, the keys hold HOME",
+  "joint": "Loose pin pivot, pin printed lying down",
+  "proven": "Coupon first: one arm, one tile, three pivot gaps"
+ },
+ "seasonal": false
+}

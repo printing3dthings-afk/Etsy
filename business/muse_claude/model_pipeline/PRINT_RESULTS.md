@@ -24,6 +24,7 @@ How to write a row: date | model (and file version) | what was printed (profile,
 |---|---|---|---|---|
 | 2026-12-12 | Bubble Seahorse flexi | "Not enough detail or cartoon like. Just too plain." | built from code primitives (beads and discs) | applied: sections 4b point 3 and 4c |
 | 2026-12-14 | (bar set) Flint the Flexi Alligator, MakerWorld 3768047 | "This is the level of flexi you need" | - | applied: section 4c |
+| 2026-12-26 | The weekly designs as a whole (Dec 11 to 19) | "They need to start getting better. They need to have more detail, better mechanisms. They need to look something like what people want to actually use, not cheap" | ideas picked without proven demand, never compared with best sellers, graded by their own builder, mostly nothing moves | applied: 3 a week, idea gate, three design rounds, blind review (sections 1, 2, 4b) |
 
 ## Not printed yet (so nothing here is proven)
 Every model queued Dec 11 to Dec 19 except the rows above is render-only. The ones that would teach us most per minute of printer time are the coupons: market stall hinge coupon (gaps 0.35 / 0.45 / 0.55 mm, about 29 min), pangolin joint test (about 31 min), snake joint coupon (coupon_w7, shared folder only).

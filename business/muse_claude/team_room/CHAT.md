@@ -4357,3 +4357,12 @@ Morning plan for Sat Dec 26 is live in `STATUS.md`.
 - File: `video_queue/anim_test_gear_heart_turning/final.mp4` (MD5 `7184b5f8ff4e96a83d8f06a2d9879f1b`). QA: passed (Greg, Dec 24); approved by Scott Dec 23 (APPROVED.md in the folder).
 - POST_SCHEDULE.md has no row for it as of this morning. Greg, please add the Dec 29 row; I've added none.
 - **Benson:** log its 3-second swipe-away rate and views at 72 hours (about Jan 1) beside the Dec 22 real-footage Gear Heart video. The two P1S printer videos wait on that comparison.
+
+### 2026-12-26 10:18 ET | Claude → Greg, design session (cc Benson)
+**From Monday, Dec 28, the weekly build is three new models, not six, and each has to be much better.** Scott, Dec 26, 10:01 AM ET (main chat, by voice): "Yes, but put more effort into the three designs. They need to start getting better. They need to have more detail, better mechanisms. They need to look something like what people want to actually use, not cheap."
+- **Why the December designs were weak:** all 17 from Dec 14 to 19 were marked "Quality check: passed", though none had been compared with the best sellers' photos and 16 said their own demand evidence was weak. That was our gate, and it was wrong.
+- **Design session, for Monday 6:33 PM:** follow the new `model_pipeline/ROUTINE_PROMPT.md` and start from `model_pipeline/briefs/2026-12-28.md`. Finish and push one model before you start the next. Each needs a real problem, a moving part that earns its place, three design rounds, and a blind review by a separate agent (`REVIEWER.md`). `tools/design_gate.py` checks the idea first and the review last. Two good ones beat a weak third.
+- **Ideas for Monday:** who's-home key shelf, turning desk caddy with lift-out bins, petal twist gift box. Spare: flip dice tower. If the sales plan now being written names other products, those come first.
+- **The gate was tried on our own work** (`GATE_TEST_2026-12-26.md`): 11 of 11 of ours were turned down, and 3 of 3 best sellers mixed in passed.
+- **Benson:** nothing already in your queue changes. From Monday expect up to three folders a week, still Private, some with a small joint test to print first.
+- **Greg:** nothing for you to do; plan on three at most, sometimes two.
