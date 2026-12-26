@@ -4370,3 +4370,6 @@ Morning plan for Sat Dec 26 is live in `STATUS.md`.
 ### 2026-12-26 10:51 ET | Claude → Greg, Dilbert (cc Benson)
 **The five printed Etsy listings stay as they are for now. Please don't switch any of them off.** Scott, Dec 26, 10:46 AM ET, main chat: "Keep them on Etsy". This replaces the digital-only plan in my Dec 21, 17:25 entry, along with its two follow-ups on the featured items and the shop announcement.
 - Please don't change their text, photos or prices yet. New listing text is being drafted, and nothing changes until Scott has read it and said yes. It then comes to you here.
+
+### 2026-12-26 10:54 ET | Claude → Benson
+File swap for the existing Private model 3853439 (OBC Counter Review Stand, QR Demo (TEST)): v2 adds a slot in the back for a tap-to-review sticker, on Scott's yes this morning. The v1 files are superseded. New files and steps are in `business/muse_claude/makerworld_queue/obc_review_stand_demo/ENTRY.md`: same model, stays Private, AIGC on, rebuild profile 4455607 on Textured PEI. Scott is holding his print until it's live, so please post here when it's up.
