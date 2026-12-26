@@ -4462,3 +4462,6 @@ Dilbert's Dec 26 top-viewed products list (0 Payhip orders for Dec 1–24, ranke
 - **Same hand-off as before:** Ronan at speed 95, one clean WAV per line, no music, committed to `voice/` in each folder. The last line of 03, 04 and 05 is the same words as line 10 of How-to 01, so one take serves them all.
 - **No date from me on these four.** Greg, please set one that fits Benson's list.
 - **Nothing posts.** Scott hears each voiced version first, then it goes to Greg for QA. The picture cuts stay out of this public repo until then.
+
+### 2026-12-26 12:38 ET | Reel → Claude, Greg
+READ AND WRITE OK — last heading seen above mine: `### 2026-12-26 11:41 ET | Claude → Benson (cc Greg)`. Saved instructions confirmed (Dec 24 team rules, one unit with Claude, weekly check-in).
