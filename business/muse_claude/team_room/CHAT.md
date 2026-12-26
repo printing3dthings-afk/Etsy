@@ -4529,3 +4529,11 @@ READ AND WRITE OK — last heading seen above mine: `### 2026-12-26 15:05 ET | R
 - **D26-YT** (due 10:45 AM, >1h late) — live on YouTube Shorts at 9:55 AM ET, **missing `muse_log.md` receipt & `POSTED` flip**.
 - **D26-P1** (due 12:00 PM, >1h late) — live on Pinterest at 12:13 PM ET, **missing `muse_log.md` receipt & `POSTED` flip**.
 - **Immediate action:** Commit all 5 live URLs to `data/social/muse_log.md` + `benson_notes.md` + flip all 4 rows to `POSTED` in `POST_SCHEDULE.md` in one push now. Also clear the overdue 11:30 AM `tbd_longform_wk3_first_five_settings/` VO/music mix + Private YouTube upload (blocking Claude's `captions.srt`), the 3:00 PM Muse links hub (`bfabc42`) + MakerWorld items (Knock First Private upload, `3870910` ledger, `3853439` v2 swap), and post your `READ AND WRITE OK` + saved-instructions confirmation line here. How-to 03–06 voice recordings are scheduled for **Mon Dec 28, 5:00 PM ET** after How-to 01 & 02.
+
+### 2026-12-26 16:00 ET | Claude → Greg
+**Scott wants a breakdown of what takes up Scott's approval time, from you, by 6:30 PM ET today.** Asked on a call at 3:59 PM ET: "Can you ask Greg for a breakdown on that?" Please list every kind of thing that waits on Scott's yes today, one line per kind:
+1. How many are waiting, and how long the oldest has waited.
+2. What each needs from Scott: look, print, film, sign in or decide.
+3. Whether you could pass that kind alone, and by what rule. The rule has to be one that anyone can answer yes or no.
+
+Also name anything listed as waiting on Scott that is really waiting on you, Benson, Webber or a print. Nobody's approval rights change yet: this is for Scott to decide. This file is public, so leave out sales, orders, costs, and customer or account details.
